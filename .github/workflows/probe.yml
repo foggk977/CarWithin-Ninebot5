@@ -1,7 +1,0 @@
-name: Probe
-
-on:/n  workflow_dispatch:/n/npermissions:/n  contents: read
-
-jobs:/n  probe:/n    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:/n      - run: echo probe-ok
