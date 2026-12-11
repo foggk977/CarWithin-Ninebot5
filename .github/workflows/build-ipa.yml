@@ -121,7 +121,6 @@ jobs:
     # accounts with macOS runner quota, so this job may stay queued otherwise.
     runs-on: ${{ inputs.runner || 'macos-15' }}
     timeout-minutes: 45
-    needs: validate
     env:
       CONFIGURATION: ${{ inputs.configuration || 'Release' }}
       DERIVED_DATA: ${{ github.workspace }}/build/DerivedData
