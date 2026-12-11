@@ -1,1 +1,80 @@
-Ly8NCi8vICBHQ0Quc3dpZnQNCi8vICBCaWdJbnQNCi8vDQovLyAgQ3JlYXRlZCBieSBLw6Fyb2x5IEzFkXJlbnRleSBvbiAyMDE2LTAxLTAzLg0KLy8gIENvcHlyaWdodCDCqSAyMDE2LTIwMTcgS8Ohcm9seSBMxZFyZW50ZXkuDQovLw0KDQpleHRlbnNpb24gQmlnVUludCB7DQogICAgLy9NQVJLOiBHcmVhdGVzdCBDb21tb24gRGl2aXNvcg0KICAgIA0KICAgIC8vLyBSZXR1cm5zIHRoZSBncmVhdGVzdCBjb21tb24gZGl2aXNvciBvZiBgc2VsZmAgYW5kIGBiYC4NCiAgICAvLy8NCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50XjIpIHdoZXJlIGNvdW50ID0gbWF4KHNlbGYuY291bnQsIGIuY291bnQpDQogICAgcHVibGljIGZ1bmMgZ3JlYXRlc3RDb21tb25EaXZpc29yKHdpdGggYjogQmlnVUludCkgLT4gQmlnVUludCB7DQogICAgICAgIC8vIFRoaXMgaXMgU3RlaW4ncyBhbGdvcml0aG06IGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL0JpbmFyeV9HQ0RfYWxnb3JpdGhtDQogICAgICAgIGlmIHNlbGYuaXNaZXJvIHsgcmV0dXJuIGIgfQ0KICAgICAgICBpZiBiLmlzWmVybyB7IHJldHVybiBzZWxmIH0NCg0KICAgICAgICBsZXQgYXogPSBzZWxmLnRyYWlsaW5nWmVyb0JpdENvdW50DQogICAgICAgIGxldCBieiA9IGIudHJhaWxpbmdaZXJvQml0Q291bnQNCiAgICAgICAgbGV0IHR3b3MgPSBTd2lmdC5taW4oYXosIGJ6KQ0KDQogICAgICAgIHZhciAoeCwgeSkgPSAoc2VsZiA+PiBheiwgYiA+PiBieikNCiAgICAgICAgaWYgeCA8IHkgeyBzd2FwKCZ4LCAmeSkgfQ0KDQogICAgICAgIHdoaWxlICF4LmlzWmVybyB7DQogICAgICAgICAgICB4ID4+PSB4LnRyYWlsaW5nWmVyb0JpdENvdW50DQogICAgICAgICAgICBpZiB4IDwgeSB7IHN3YXAoJngsICZ5KSB9DQogICAgICAgICAgICB4IC09IHkNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4geSA8PCB0d29zDQogICAgfQ0KICAgIA0KICAgIC8vLyBSZXR1cm5zIHRoZSBbbXVsdGlwbGljYXRpdmUgaW52ZXJzZSBvZiB0aGlzIGludGVnZXIgaW4gbW9kdWxvIGBtb2R1bHVzYCBhcml0aG1ldGljXVtpbnZlcnNlXSwNCiAgICAvLy8gb3IgYG5pbGAgaWYgdGhlcmUgaXMgbm8gc3VjaCBudW1iZXIuDQogICAgLy8vIA0KICAgIC8vLyBbaW52ZXJzZV06IGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL0V4dGVuZGVkX0V1Y2xpZGVhbl9hbGdvcml0aG0jTW9kdWxhcl9pbnRlZ2Vycw0KICAgIC8vLw0KICAgIC8vLyAtIFJldHVybnM6IElmIGBnY2Qoc2VsZiwgbW9kdWx1cykgPT0gMWAsIHRoZSB2YWx1ZSByZXR1cm5lZCBpcyBhbiBpbnRlZ2VyIGBhIDwgbW9kdWx1c2Agc3VjaCB0aGF0IGAoYSAqIHNlbGYpICUgbW9kdWx1cyA9PSAxYC4gSWYgYHNlbGZgIGFuZCBgbW9kdWx1c2AgYXJlbid0IGNvcHJpbWUsIHRoZSByZXR1cm4gdmFsdWUgaXMgYG5pbGAuDQogICAgLy8vIC0gUmVxdWlyZXM6IG1vZHVsdXMgPiAxDQogICAgLy8vIC0gQ29tcGxleGl0eTogTyhjb3VudF4zKQ0KICAgIHB1YmxpYyBmdW5jIGludmVyc2UoXyBtb2R1bHVzOiBCaWdVSW50KSAtPiBCaWdVSW50PyB7DQogICAgICAgIHByZWNvbmRpdGlvbihtb2R1bHVzID4gMSkNCiAgICAgICAgdmFyIHQxID0gQmlnSW50KDApDQogICAgICAgIHZhciB0MiA9IEJpZ0ludCgxKQ0KICAgICAgICB2YXIgcjEgPSBtb2R1bHVzDQogICAgICAgIHZhciByMiA9IHNlbGYNCiAgICAgICAgd2hpbGUgIXIyLmlzWmVybyB7DQogICAgICAgICAgICBsZXQgcXVvdGllbnQgPSByMSAvIHIyDQogICAgICAgICAgICAodDEsIHQyKSA9ICh0MiwgdDEgLSBCaWdJbnQocXVvdGllbnQpICogdDIpDQogICAgICAgICAgICAocjEsIHIyKSA9IChyMiwgcjEgLSBxdW90aWVudCAqIHIyKQ0KICAgICAgICB9DQogICAgICAgIGlmIHIxID4gMSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBpZiB0MS5zaWduID09IC5taW51cyB7IHJldHVybiBtb2R1bHVzIC0gdDEubWFnbml0dWRlIH0NCiAgICAgICAgcmV0dXJuIHQxLm1hZ25pdHVkZQ0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIEJpZ0ludCB7DQogICAgLy8vIFJldHVybnMgdGhlIGdyZWF0ZXN0IGNvbW1vbiBkaXZpc29yIG9mIGBhYCBhbmQgYGJgLg0KICAgIC8vLw0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oY291bnReMikgd2hlcmUgY291bnQgPSBtYXgoYS5jb3VudCwgYi5jb3VudCkNCiAgICBwdWJsaWMgZnVuYyBncmVhdGVzdENvbW1vbkRpdmlzb3Iod2l0aCBiOiBCaWdJbnQpIC0+IEJpZ0ludCB7DQogICAgICAgIHJldHVybiBCaWdJbnQoc2VsZi5tYWduaXR1ZGUuZ3JlYXRlc3RDb21tb25EaXZpc29yKHdpdGg6IGIubWFnbml0dWRlKSkNCiAgICB9DQoNCiAgICAvLy8gUmV0dXJucyB0aGUgW211bHRpcGxpY2F0aXZlIGludmVyc2Ugb2YgdGhpcyBpbnRlZ2VyIGluIG1vZHVsbyBgbW9kdWx1c2AgYXJpdGhtZXRpY11baW52ZXJzZV0sDQogICAgLy8vIG9yIGBuaWxgIGlmIHRoZXJlIGlzIG5vIHN1Y2ggbnVtYmVyLg0KICAgIC8vLw0KICAgIC8vLyBbaW52ZXJzZV06IGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL0V4dGVuZGVkX0V1Y2xpZGVhbl9hbGdvcml0aG0jTW9kdWxhcl9pbnRlZ2Vycw0KICAgIC8vLw0KICAgIC8vLyAtIFJldHVybnM6IElmIGBnY2Qoc2VsZiwgbW9kdWx1cykgPT0gMWAsIHRoZSB2YWx1ZSByZXR1cm5lZCBpcyBhbiBpbnRlZ2VyIGBhIDwgbW9kdWx1c2Agc3VjaCB0aGF0IGAoYSAqIHNlbGYpICUgbW9kdWx1cyA9PSAxYC4gSWYgYHNlbGZgIGFuZCBgbW9kdWx1c2AgYXJlbid0IGNvcHJpbWUsIHRoZSByZXR1cm4gdmFsdWUgaXMgYG5pbGAuDQogICAgLy8vIC0gUmVxdWlyZXM6IG1vZHVsdXMubWFnbml0dWRlID4gMQ0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oY291bnReMykNCiAgICBwdWJsaWMgZnVuYyBpbnZlcnNlKF8gbW9kdWx1czogQmlnSW50KSAtPiBCaWdJbnQ/IHsNCiAgICAgICAgZ3VhcmQgbGV0IGludiA9IHNlbGYubWFnbml0dWRlLmludmVyc2UobW9kdWx1cy5tYWduaXR1ZGUpIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgcmV0dXJuIEJpZ0ludChzZWxmLnNpZ24gPT0gLnBsdXMgfHwgaW52LmlzWmVybyA/IGludiA6IG1vZHVsdXMubWFnbml0dWRlIC0gaW52KQ0KICAgIH0NCn0NCg==
+//
+//  GCD.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2016-01-03.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+extension BigUInt {
+    //MARK: Greatest Common Divisor
+    
+    /// Returns the greatest common divisor of `self` and `b`.
+    ///
+    /// - Complexity: O(count^2) where count = max(self.count, b.count)
+    public func greatestCommonDivisor(with b: BigUInt) -> BigUInt {
+        // This is Stein's algorithm: https://en.wikipedia.org/wiki/Binary_GCD_algorithm
+        if self.isZero { return b }
+        if b.isZero { return self }
+
+        let az = self.trailingZeroBitCount
+        let bz = b.trailingZeroBitCount
+        let twos = Swift.min(az, bz)
+
+        var (x, y) = (self >> az, b >> bz)
+        if x < y { swap(&x, &y) }
+
+        while !x.isZero {
+            x >>= x.trailingZeroBitCount
+            if x < y { swap(&x, &y) }
+            x -= y
+        }
+        return y << twos
+    }
+    
+    /// Returns the [multiplicative inverse of this integer in modulo `modulus` arithmetic][inverse],
+    /// or `nil` if there is no such number.
+    /// 
+    /// [inverse]: https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm#Modular_integers
+    ///
+    /// - Returns: If `gcd(self, modulus) == 1`, the value returned is an integer `a < modulus` such that `(a * self) % modulus == 1`. If `self` and `modulus` aren't coprime, the return value is `nil`.
+    /// - Requires: modulus > 1
+    /// - Complexity: O(count^3)
+    public func inverse(_ modulus: BigUInt) -> BigUInt? {
+        precondition(modulus > 1)
+        var t1 = BigInt(0)
+        var t2 = BigInt(1)
+        var r1 = modulus
+        var r2 = self
+        while !r2.isZero {
+            let quotient = r1 / r2
+            (t1, t2) = (t2, t1 - BigInt(quotient) * t2)
+            (r1, r2) = (r2, r1 - quotient * r2)
+        }
+        if r1 > 1 { return nil }
+        if t1.sign == .minus { return modulus - t1.magnitude }
+        return t1.magnitude
+    }
+}
+
+extension BigInt {
+    /// Returns the greatest common divisor of `a` and `b`.
+    ///
+    /// - Complexity: O(count^2) where count = max(a.count, b.count)
+    public func greatestCommonDivisor(with b: BigInt) -> BigInt {
+        return BigInt(self.magnitude.greatestCommonDivisor(with: b.magnitude))
+    }
+
+    /// Returns the [multiplicative inverse of this integer in modulo `modulus` arithmetic][inverse],
+    /// or `nil` if there is no such number.
+    ///
+    /// [inverse]: https://en.wikipedia.org/wiki/Extended_Euclidean_algorithm#Modular_integers
+    ///
+    /// - Returns: If `gcd(self, modulus) == 1`, the value returned is an integer `a < modulus` such that `(a * self) % modulus == 1`. If `self` and `modulus` aren't coprime, the return value is `nil`.
+    /// - Requires: modulus.magnitude > 1
+    /// - Complexity: O(count^3)
+    public func inverse(_ modulus: BigInt) -> BigInt? {
+        guard let inv = self.magnitude.inverse(modulus.magnitude) else { return nil }
+        return BigInt(self.sign == .plus || inv.isZero ? inv : modulus.magnitude - inv)
+    }
+}

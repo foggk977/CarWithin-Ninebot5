@@ -1,1 +1,130 @@
-aW1wb3J0IFhDVGVzdA0KQHRlc3RhYmxlIGltcG9ydCBURFNDYXJLaXRDb3JlDQoNCmZpbmFsIGNsYXNzIEFOVEJNU1Nlc3Npb25TdGF0aXN0aWNzVGVzdHM6IFhDVGVzdENhc2Ugew0KICAgIHByaXZhdGUgZnVuYyBzYW1wbGUoYXQgdXB0aW1lOiBUaW1lSW50ZXJ2YWwsIHZvbHRhZ2U6IERvdWJsZSA9IDgyLCBjaGFyZ2U6IEludCA9IDc4LA0KICAgICAgICAgICAgICAgICAgICAgICAgY3VycmVudDogRG91YmxlID0gLTEwLCBwb3dlcjogSW50ID0gLTgyMCwNCiAgICAgICAgICAgICAgICAgICAgICAgIHRlbXBlcmF0dXJlczogW0RvdWJsZT9dID0gWzE0XSwgY2VsbHM6IFtEb3VibGU/XSA9IFs0LjEsIDQuMTA2XSkgLT4gQU5UQk1TU2FtcGxlIHsNCiAgICAgICAgbGV0IHJlYWRpbmcgPSBBTlRCTVNSZWFkaW5nKHZvbHRhZ2U6IHZvbHRhZ2UsIGN1cnJlbnQ6IGN1cnJlbnQsIHBvd2VyOiBwb3dlciwgc3RhdGVPZkNoYXJnZTogY2hhcmdlLA0KICAgICAgICAgICAgc3RhdGVPZkhlYWx0aDogbmlsLCBzdGF0ZUNvZGU6IDQsIGNhcGFjaXR5QWg6IDE3MCwgcmVtYWluaW5nQWg6IDEzMCwgY2VsbHM6IGNlbGxzLA0KICAgICAgICAgICAgdGVtcGVyYXR1cmVzOiB0ZW1wZXJhdHVyZXMsIG1vc1RlbXBlcmF0dXJlOiBuaWwsIHByb3RlY3Rpb25CaXRzOiAwLCB3YXJuaW5nQml0czogMCkNCiAgICAgICAgcmV0dXJuIEFOVEJNU1NhbXBsZShyZWFkaW5nOiByZWFkaW5nLCB1cHRpbWU6IHVwdGltZSkNCiAgICB9DQoNCiAgICBmdW5jIHRlc3REdXBsaWNhdGVzU3RhbGVGcmFtZXNDbG9ja1JldmVyc2FsQW5kT3V0YWdlc0RvTm90Q291bnRBc1JpZGluZ1RpbWUoKSB7DQogICAgICAgIHZhciBzdGF0aXN0aWNzID0gQU5UQk1TU2Vzc2lvblN0YXRpc3RpY3MoKQ0KICAgICAgICBYQ1RBc3NlcnRUcnVlKHN0YXRpc3RpY3MuYXBwZW5kKHNhbXBsZShhdDogMTAwKSwgbm93OiAxMDApKQ0KICAgICAgICBYQ1RBc3NlcnRGYWxzZShzdGF0aXN0aWNzLmFwcGVuZChzYW1wbGUoYXQ6IDEwMCksIG5vdzogMTAxKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2Uoc3RhdGlzdGljcy5hcHBlbmQoc2FtcGxlKGF0OiA5OSksIG5vdzogMTAxKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2Uoc3RhdGlzdGljcy5hcHBlbmQoc2FtcGxlKGF0OiAxMDEpLCBub3c6IDExMCkpDQogICAgICAgIFhDVEFzc2VydFRydWUoc3RhdGlzdGljcy5hcHBlbmQoc2FtcGxlKGF0OiAxMDIpLCBub3c6IDEwMikpDQogICAgICAgIFhDVEFzc2VydFRydWUoc3RhdGlzdGljcy5hcHBlbmQoc2FtcGxlKGF0OiAyMDApLCBub3c6IDIwMCkpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHN0YXRpc3RpY3Muc2FtcGxlQ291bnQsIDMpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHN0YXRpc3RpY3Muc2FtcGxlZFNlY29uZHMsIDIpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0U3RhdGlzdGljc1ByZXNlcnZlU29jUmFuZ2VBbmRTaWduZWRDdXJyZW50TWFnbml0dWRlKCkgdGhyb3dzIHsNCiAgICAgICAgdmFyIHN0YXRpc3RpY3MgPSBBTlRCTVNTZXNzaW9uU3RhdGlzdGljcygpDQogICAgICAgIHN0YXRpc3RpY3MuYXBwZW5kKHNhbXBsZShhdDogMTAwKSwgbm93OiAxMDApDQogICAgICAgIHN0YXRpc3RpY3MuYXBwZW5kKHNhbXBsZShhdDogMTAxLCB2b2x0YWdlOiA4MCwgY2hhcmdlOiA3NSwgY3VycmVudDogMTIsIHBvd2VyOiA5NjAsDQogICAgICAgICAgICB0ZW1wZXJhdHVyZXM6IFtuaWwsIDI4XSwgY2VsbHM6IFs0LjAsIG5pbCwgNC4wMl0pLCBub3c6IDEwMSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RhdGlzdGljcy5maXJzdENoYXJnZSwgNzgpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHN0YXRpc3RpY3MubGFzdENoYXJnZSwgNzUpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHN0YXRpc3RpY3MubWluaW11bVZvbHRhZ2UsIDgwKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdGF0aXN0aWNzLm1heGltdW1Wb2x0YWdlLCA4MikNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RhdGlzdGljcy5wZWFrQWJzb2x1dGVDdXJyZW50LCAxMikNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RhdGlzdGljcy5wZWFrQWJzb2x1dGVQb3dlciwgOTYwKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdGF0aXN0aWNzLm1heGltdW1UZW1wZXJhdHVyZSwgMjgpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHRyeSBYQ1RVbndyYXAoc3RhdGlzdGljcy5tYXhpbXVtQ2VsbERlbHRhKSwgMC4wMiwgYWNjdXJhY3k6IDAuMDAwMDAxKQ0KICAgICAgICBsZXQgcmVzdG9yZWQgPSB0cnkgSlNPTkRlY29kZXIoKS5kZWNvZGUoQU5UQk1TU2Vzc2lvblN0YXRpc3RpY3Muc2VsZiwgZnJvbTogSlNPTkVuY29kZXIoKS5lbmNvZGUoc3RhdGlzdGljcykpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHJlc3RvcmVkLCBzdGF0aXN0aWNzKQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdE1pc3NpbmdTZW5zb3JzU3RheVVua25vd25JblN1bW1hcnkoKSB7DQogICAgICAgIHZhciBzdGF0aXN0aWNzID0gQU5UQk1TU2Vzc2lvblN0YXRpc3RpY3MoKQ0KICAgICAgICBzdGF0aXN0aWNzLmFwcGVuZChzYW1wbGUoYXQ6IDEwMCwgdGVtcGVyYXR1cmVzOiBbbmlsXSwgY2VsbHM6IFtuaWxdKSwgbm93OiAxMDApDQogICAgICAgIFhDVEFzc2VydE5pbChzdGF0aXN0aWNzLm1heGltdW1UZW1wZXJhdHVyZSkNCiAgICAgICAgWENUQXNzZXJ0TmlsKHN0YXRpc3RpY3MubWF4aW11bUNlbGxEZWx0YSkNCiAgICB9DQoNCiAgICBmdW5jIHRlc3RUcmVuZElzQm91bmRlZFdpdGhvdXREaXNjYXJkaW5nV2hvbGVTZXNzaW9uU3RhdGlzdGljcygpIHsNCiAgICAgICAgdmFyIHN0YXRpc3RpY3MgPSBBTlRCTVNTZXNzaW9uU3RhdGlzdGljcygpDQogICAgICAgIGZvciBpbmRleCBpbiAwLi48MTAwMCB7IHN0YXRpc3RpY3MuYXBwZW5kKHNhbXBsZShhdDogRG91YmxlKGluZGV4KSksIG5vdzogRG91YmxlKGluZGV4KSkgfQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdGF0aXN0aWNzLnNhbXBsZUNvdW50LCAxMDAwKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdGF0aXN0aWNzLnNhbXBsZWRTZWNvbmRzLCA5OTkpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHN0YXRpc3RpY3MucG9pbnRzLmNvdW50LCAxMjApDQogICAgICAgIFhDVEFzc2VydEdyZWF0ZXJUaGFuKHN0YXRpc3RpY3MucG9pbnRzLmZpcnN0Py5lbGFwc2VkID8/IDAsIDApDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0U2hvcnRWb2x0YWdlU2FnQmV0d2VlbkZpdmVTZWNvbmRTbmFwc2hvdHNJc1ByZXNlcnZlZCgpIHRocm93cyB7DQogICAgICAgIHZhciBzdGF0aXN0aWNzID0gQU5UQk1TU2Vzc2lvblN0YXRpc3RpY3MoKQ0KICAgICAgICBmb3IgKHNlY29uZCwgdm9sdGFnZSkgaW4gWzg2LjkzLCA4Ni41LCA4My42NywgODUuNSwgODUuMDYsIDg2LjBdLmVudW1lcmF0ZWQoKSB7DQogICAgICAgICAgICBzdGF0aXN0aWNzLmFwcGVuZChzYW1wbGUoYXQ6IERvdWJsZShzZWNvbmQpLCB2b2x0YWdlOiB2b2x0YWdlKSwgbm93OiBEb3VibGUoc2Vjb25kKSkNCiAgICAgICAgfQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdGF0aXN0aWNzLnBvaW50cy5jb3VudCwgMikNCiAgICAgICAgbGV0IGludGVydmFsID0gdHJ5IFhDVFVud3JhcChzdGF0aXN0aWNzLnBvaW50cy5maXJzdCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoaW50ZXJ2YWwubWluaW11bVZvbHRhZ2UsIDgzLjY3KQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChpbnRlcnZhbC5tYXhpbXVtVm9sdGFnZSwgODYuOTMpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKGludGVydmFsLnZvbHRhZ2UsIDg1LjA2KQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChpbnRlcnZhbC5sYXN0RWxhcHNlZCwgNCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RhdGlzdGljcy5wb2ludHMubWFwKFwubG93ZXJWb2x0YWdlKS5taW4oKSwgc3RhdGlzdGljcy5taW5pbXVtVm9sdGFnZSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RhdGlzdGljcy5wb2ludHMubWFwKFwudXBwZXJWb2x0YWdlKS5tYXgoKSwgc3RhdGlzdGljcy5tYXhpbXVtVm9sdGFnZSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RhdGlzdGljcy5wb2ludHMubGFzdD8udm9sdGFnZSwgODYuMCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RhdGlzdGljcy5wb2ludHMubGFzdD8ubGF0ZXN0RWxhcHNlZCwgNSkNCiAgICB9DQoNCiAgICBmdW5jIHRlc3RPdXRhZ2VTdGFydHNOZXdTZWdtZW50RXZlbldoZW5JdElzU2hvcnRlclRoYW5PbGRQbG90VGhyZXNob2xkKCkgdGhyb3dzIHsNCiAgICAgICAgdmFyIHN0YXRpc3RpY3MgPSBBTlRCTVNTZXNzaW9uU3RhdGlzdGljcygpDQogICAgICAgIHN0YXRpc3RpY3MuYXBwZW5kKHNhbXBsZShhdDogMTAwKSwgbm93OiAxMDApDQogICAgICAgIHN0YXRpc3RpY3MuYXBwZW5kKHNhbXBsZShhdDogMTA2LCB2b2x0YWdlOiA4MCksIG5vdzogMTA2KQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdGF0aXN0aWNzLnBvaW50cy5jb3VudCwgMikNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RhdGlzdGljcy5wb2ludHMubGFzdD8uc3RhcnRzU2VnbWVudCwgdHJ1ZSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RhdGlzdGljcy5zYW1wbGVkU2Vjb25kcywgMCkNCiAgICAgICAgc3RhdGlzdGljcy5hcHBlbmQoc2FtcGxlKGF0OiAxMDcsIHZvbHRhZ2U6IDgxKSwgbm93OiAxMDcpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHN0YXRpc3RpY3MucG9pbnRzLmNvdW50LCAyKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdGF0aXN0aWNzLnBvaW50cy5sYXN0Py5taW5pbXVtVm9sdGFnZSwgODApDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHN0YXRpc3RpY3MucG9pbnRzLmxhc3Q/LnN0YXJ0c1NlZ21lbnQsIHRydWUpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHN0YXRpc3RpY3Muc2FtcGxlZFNlY29uZHMsIDEpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0T2xkUmVjb3JkUmVtYWluc1JlYWRhYmxlV2l0aG91dEludmVudGluZ0xvc3RFeHRyZW1hKCkgdGhyb3dzIHsNCiAgICAgICAgdmFyIHN0YXRpc3RpY3MgPSBBTlRCTVNTZXNzaW9uU3RhdGlzdGljcygpDQogICAgICAgIHN0YXRpc3RpY3MuYXBwZW5kKHNhbXBsZShhdDogMTAwLCB2b2x0YWdlOiA4Ni45MyksIG5vdzogMTAwKQ0KICAgICAgICBzdGF0aXN0aWNzLmFwcGVuZChzYW1wbGUoYXQ6IDEwMiwgdm9sdGFnZTogODMuNjcpLCBub3c6IDEwMikNCiAgICAgICAgc3RhdGlzdGljcy5hcHBlbmQoc2FtcGxlKGF0OiAxMDUsIHZvbHRhZ2U6IDg1LjA2KSwgbm93OiAxMDUpDQogICAgICAgIHZhciBqc29uID0gdHJ5IFhDVFVud3JhcChKU09OU2VyaWFsaXphdGlvbi5qc29uT2JqZWN0KHdpdGg6IEpTT05FbmNvZGVyKCkuZW5jb2RlKHN0YXRpc3RpY3MpKSBhcz8gW1N0cmluZzogQW55XSkNCiAgICAgICAganNvblsicG9pbnRzIl0gPSBbWyJlbGFwc2VkIjogMC4wLCAidm9sdGFnZSI6IDg2LjkzXSwgWyJlbGFwc2VkIjogNS4wLCAidm9sdGFnZSI6IDg1LjA2XV0NCiAgICAgICAgbGV0IG9sZCA9IHRyeSBKU09ORGVjb2RlcigpLmRlY29kZShBTlRCTVNTZXNzaW9uU3RhdGlzdGljcy5zZWxmLA0KICAgICAgICAgICAgZnJvbTogSlNPTlNlcmlhbGl6YXRpb24uZGF0YSh3aXRoSlNPTk9iamVjdDoganNvbikpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKG9sZC5taW5pbXVtVm9sdGFnZSwgODMuNjcpDQogICAgICAgIFhDVEFzc2VydE5pbChvbGQucG9pbnRzLmZpcnN0Py5taW5pbXVtVm9sdGFnZSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwob2xkLnBvaW50cy5tYXAoXC5sb3dlclZvbHRhZ2UpLm1pbigpLCA4NS4wNikNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwob2xkLnBvaW50cy5sYXN0Py5sYXRlc3RFbGFwc2VkLCA1KQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbCh0cnkgSlNPTkRlY29kZXIoKS5kZWNvZGUoQU5UQk1TU2Vzc2lvblN0YXRpc3RpY3Muc2VsZiwNCiAgICAgICAgICAgIGZyb206IEpTT05FbmNvZGVyKCkuZW5jb2RlKG9sZCkpLCBvbGQpDQogICAgICAgIFhDVEFzc2VydFRydWUob2xkLnZvbHRhZ2VDU1YuY29udGFpbnMoIjAuMDAwLDAuMDAwLCwsODYuOTMwLCxsZWdhY3lfc2FtcGxlXHJcbiIpKQ0KICAgICAgICBYQ1RBc3NlcnRGYWxzZShvbGQudm9sdGFnZUNTVi5jb250YWlucygiODMuNjcwIiksICJMb3N0IGhpc3RvcmljYWwgZXh0cmVtYSBjYW5ub3QgYmUgYXNzaWduZWQgdG8gYSBDU1YgaW50ZXJ2YWwiKQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdENTVkluY2x1ZGVzSW50ZXJ2YWxFeHRyZW1hQW5kT3V0YWdlQm91bmRhcmllcygpIHsNCiAgICAgICAgdmFyIHN0YXRpc3RpY3MgPSBBTlRCTVNTZXNzaW9uU3RhdGlzdGljcygpDQogICAgICAgIHN0YXRpc3RpY3MuYXBwZW5kKHNhbXBsZShhdDogMTAwLCB2b2x0YWdlOiA4Ni45MyksIG5vdzogMTAwKQ0KICAgICAgICBzdGF0aXN0aWNzLmFwcGVuZChzYW1wbGUoYXQ6IDEwMiwgdm9sdGFnZTogODMuNjcpLCBub3c6IDEwMikNCiAgICAgICAgc3RhdGlzdGljcy5hcHBlbmQoc2FtcGxlKGF0OiAxMDQsIHZvbHRhZ2U6IDg1LjA2KSwgbm93OiAxMDQpDQogICAgICAgIHN0YXRpc3RpY3MuYXBwZW5kKHNhbXBsZShhdDogMTEwLCB2b2x0YWdlOiA4NiksIG5vdzogMTEwKQ0KICAgICAgICBsZXQgY3N2ID0gc3RhdGlzdGljcy52b2x0YWdlQ1NWDQogICAgICAgIFhDVEFzc2VydFRydWUoY3N2LmNvbnRhaW5zKCIwLjAwMCw0LjAwMCw4My42NzAsODYuOTMwLDg1LjA2MCx0cnVlLGludGVydmFsXHJcbiIpKQ0KICAgICAgICBYQ1RBc3NlcnRUcnVlKGNzdi5jb250YWlucygiMTAuMDAwLDEwLjAwMCw4Ni4wMDAsODYuMDAwLDg2LjAwMCx0cnVlLGludGVydmFsXHJcbiIpKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChjc3YuY29tcG9uZW50cyhzZXBhcmF0ZWRCeTogIlxyXG4iKS5maWx0ZXIgeyAhJDAuaXNFbXB0eSB9LmNvdW50LCAzKQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdEVtcHR5Q1NWSGFzT25seVRoZUhlYWRlckFuZExvbmdTZXNzaW9uc0V4cG9ydE9ubHlSZXRhaW5lZEludGVydmFscygpIHsNCiAgICAgICAgdmFyIHN0YXRpc3RpY3MgPSBBTlRCTVNTZXNzaW9uU3RhdGlzdGljcygpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHN0YXRpc3RpY3Mudm9sdGFnZUNTVi5jb21wb25lbnRzKHNlcGFyYXRlZEJ5OiAiXHJcbiIpLmNvdW50LCAyKQ0KICAgICAgICBmb3IgaW5kZXggaW4gMC4uPDEwMDAgeyBzdGF0aXN0aWNzLmFwcGVuZChzYW1wbGUoYXQ6IERvdWJsZShpbmRleCkpLCBub3c6IERvdWJsZShpbmRleCkpIH0NCiAgICAgICAgbGV0IHJvd3MgPSBzdGF0aXN0aWNzLnZvbHRhZ2VDU1YuY29tcG9uZW50cyhzZXBhcmF0ZWRCeTogIlxyXG4iKS5maWx0ZXIgeyAhJDAuaXNFbXB0eSB9DQogICAgICAgIFhDVEFzc2VydEVxdWFsKHJvd3MuY291bnQsIDEyMSkNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShyb3dzWzFdLmhhc1ByZWZpeCgiNDAwLjAwMCwiKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2Uocm93c1sxXS5oYXNQcmVmaXgoIjAuMDAwLCIpKQ0KICAgIH0NCn0NCg==
+import XCTest
+@testable import TDSCarKitCore
+
+final class ANTBMSSessionStatisticsTests: XCTestCase {
+    private func sample(at uptime: TimeInterval, voltage: Double = 82, charge: Int = 78,
+                        current: Double = -10, power: Int = -820,
+                        temperatures: [Double?] = [14], cells: [Double?] = [4.1, 4.106]) -> ANTBMSSample {
+        let reading = ANTBMSReading(voltage: voltage, current: current, power: power, stateOfCharge: charge,
+            stateOfHealth: nil, stateCode: 4, capacityAh: 170, remainingAh: 130, cells: cells,
+            temperatures: temperatures, mosTemperature: nil, protectionBits: 0, warningBits: 0)
+        return ANTBMSSample(reading: reading, uptime: uptime)
+    }
+
+    func testDuplicatesStaleFramesClockReversalAndOutagesDoNotCountAsRidingTime() {
+        var statistics = ANTBMSSessionStatistics()
+        XCTAssertTrue(statistics.append(sample(at: 100), now: 100))
+        XCTAssertFalse(statistics.append(sample(at: 100), now: 101))
+        XCTAssertFalse(statistics.append(sample(at: 99), now: 101))
+        XCTAssertFalse(statistics.append(sample(at: 101), now: 110))
+        XCTAssertTrue(statistics.append(sample(at: 102), now: 102))
+        XCTAssertTrue(statistics.append(sample(at: 200), now: 200))
+        XCTAssertEqual(statistics.sampleCount, 3)
+        XCTAssertEqual(statistics.sampledSeconds, 2)
+    }
+
+    func testStatisticsPreserveSocRangeAndSignedCurrentMagnitude() throws {
+        var statistics = ANTBMSSessionStatistics()
+        statistics.append(sample(at: 100), now: 100)
+        statistics.append(sample(at: 101, voltage: 80, charge: 75, current: 12, power: 960,
+            temperatures: [nil, 28], cells: [4.0, nil, 4.02]), now: 101)
+        XCTAssertEqual(statistics.firstCharge, 78)
+        XCTAssertEqual(statistics.lastCharge, 75)
+        XCTAssertEqual(statistics.minimumVoltage, 80)
+        XCTAssertEqual(statistics.maximumVoltage, 82)
+        XCTAssertEqual(statistics.peakAbsoluteCurrent, 12)
+        XCTAssertEqual(statistics.peakAbsolutePower, 960)
+        XCTAssertEqual(statistics.maximumTemperature, 28)
+        XCTAssertEqual(try XCTUnwrap(statistics.maximumCellDelta), 0.02, accuracy: 0.000001)
+        let restored = try JSONDecoder().decode(ANTBMSSessionStatistics.self, from: JSONEncoder().encode(statistics))
+        XCTAssertEqual(restored, statistics)
+    }
+
+    func testMissingSensorsStayUnknownInSummary() {
+        var statistics = ANTBMSSessionStatistics()
+        statistics.append(sample(at: 100, temperatures: [nil], cells: [nil]), now: 100)
+        XCTAssertNil(statistics.maximumTemperature)
+        XCTAssertNil(statistics.maximumCellDelta)
+    }
+
+    func testTrendIsBoundedWithoutDiscardingWholeSessionStatistics() {
+        var statistics = ANTBMSSessionStatistics()
+        for index in 0..<1000 { statistics.append(sample(at: Double(index)), now: Double(index)) }
+        XCTAssertEqual(statistics.sampleCount, 1000)
+        XCTAssertEqual(statistics.sampledSeconds, 999)
+        XCTAssertEqual(statistics.points.count, 120)
+        XCTAssertGreaterThan(statistics.points.first?.elapsed ?? 0, 0)
+    }
+
+    func testShortVoltageSagBetweenFiveSecondSnapshotsIsPreserved() throws {
+        var statistics = ANTBMSSessionStatistics()
+        for (second, voltage) in [86.93, 86.5, 83.67, 85.5, 85.06, 86.0].enumerated() {
+            statistics.append(sample(at: Double(second), voltage: voltage), now: Double(second))
+        }
+        XCTAssertEqual(statistics.points.count, 2)
+        let interval = try XCTUnwrap(statistics.points.first)
+        XCTAssertEqual(interval.minimumVoltage, 83.67)
+        XCTAssertEqual(interval.maximumVoltage, 86.93)
+        XCTAssertEqual(interval.voltage, 85.06)
+        XCTAssertEqual(interval.lastElapsed, 4)
+        XCTAssertEqual(statistics.points.map(\.lowerVoltage).min(), statistics.minimumVoltage)
+        XCTAssertEqual(statistics.points.map(\.upperVoltage).max(), statistics.maximumVoltage)
+        XCTAssertEqual(statistics.points.last?.voltage, 86.0)
+        XCTAssertEqual(statistics.points.last?.latestElapsed, 5)
+    }
+
+    func testOutageStartsNewSegmentEvenWhenItIsShorterThanOldPlotThreshold() throws {
+        var statistics = ANTBMSSessionStatistics()
+        statistics.append(sample(at: 100), now: 100)
+        statistics.append(sample(at: 106, voltage: 80), now: 106)
+        XCTAssertEqual(statistics.points.count, 2)
+        XCTAssertEqual(statistics.points.last?.startsSegment, true)
+        XCTAssertEqual(statistics.sampledSeconds, 0)
+        statistics.append(sample(at: 107, voltage: 81), now: 107)
+        XCTAssertEqual(statistics.points.count, 2)
+        XCTAssertEqual(statistics.points.last?.minimumVoltage, 80)
+        XCTAssertEqual(statistics.points.last?.startsSegment, true)
+        XCTAssertEqual(statistics.sampledSeconds, 1)
+    }
+
+    func testOldRecordRemainsReadableWithoutInventingLostExtrema() throws {
+        var statistics = ANTBMSSessionStatistics()
+        statistics.append(sample(at: 100, voltage: 86.93), now: 100)
+        statistics.append(sample(at: 102, voltage: 83.67), now: 102)
+        statistics.append(sample(at: 105, voltage: 85.06), now: 105)
+        var json = try XCTUnwrap(JSONSerialization.jsonObject(with: JSONEncoder().encode(statistics)) as? [String: Any])
+        json["points"] = [["elapsed": 0.0, "voltage": 86.93], ["elapsed": 5.0, "voltage": 85.06]]
+        let old = try JSONDecoder().decode(ANTBMSSessionStatistics.self,
+            from: JSONSerialization.data(withJSONObject: json))
+        XCTAssertEqual(old.minimumVoltage, 83.67)
+        XCTAssertNil(old.points.first?.minimumVoltage)
+        XCTAssertEqual(old.points.map(\.lowerVoltage).min(), 85.06)
+        XCTAssertEqual(old.points.last?.latestElapsed, 5)
+        XCTAssertEqual(try JSONDecoder().decode(ANTBMSSessionStatistics.self,
+            from: JSONEncoder().encode(old)), old)
+        XCTAssertTrue(old.voltageCSV.contains("0.000,0.000,,,86.930,,legacy_sample\r\n"))
+        XCTAssertFalse(old.voltageCSV.contains("83.670"), "Lost historical extrema cannot be assigned to a CSV interval")
+    }
+
+    func testCSVIncludesIntervalExtremaAndOutageBoundaries() {
+        var statistics = ANTBMSSessionStatistics()
+        statistics.append(sample(at: 100, voltage: 86.93), now: 100)
+        statistics.append(sample(at: 102, voltage: 83.67), now: 102)
+        statistics.append(sample(at: 104, voltage: 85.06), now: 104)
+        statistics.append(sample(at: 110, voltage: 86), now: 110)
+        let csv = statistics.voltageCSV
+        XCTAssertTrue(csv.contains("0.000,4.000,83.670,86.930,85.060,true,interval\r\n"))
+        XCTAssertTrue(csv.contains("10.000,10.000,86.000,86.000,86.000,true,interval\r\n"))
+        XCTAssertEqual(csv.components(separatedBy: "\r\n").filter { !$0.isEmpty }.count, 3)
+    }
+
+    func testEmptyCSVHasOnlyTheHeaderAndLongSessionsExportOnlyRetainedIntervals() {
+        var statistics = ANTBMSSessionStatistics()
+        XCTAssertEqual(statistics.voltageCSV.components(separatedBy: "\r\n").count, 2)
+        for index in 0..<1000 { statistics.append(sample(at: Double(index)), now: Double(index)) }
+        let rows = statistics.voltageCSV.components(separatedBy: "\r\n").filter { !$0.isEmpty }
+        XCTAssertEqual(rows.count, 121)
+        XCTAssertTrue(rows[1].hasPrefix("400.000,"))
+        XCTAssertFalse(rows[1].hasPrefix("0.000,"))
+    }
+}

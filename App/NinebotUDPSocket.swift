@@ -1,1 +1,169 @@
-Ly8gQWRhcHRlZCBmcm9tIHhtejI4L25pbmVib3RfcHJvLg0KaW1wb3J0IERhcndpbg0KaW1wb3J0IEZvdW5kYXRpb24NCg0KZmluYWwgY2xhc3MgTmluZWJvdFVEUFNvY2tldDogQHVuY2hlY2tlZCBTZW5kYWJsZSB7DQogICAgbGV0IGxvY2FsUG9ydDogVUludDE2DQogICAgbGV0IHJlbW90ZVBvcnQ6IFVJbnQxNg0KDQogICAgcHJpdmF0ZSBsZXQgbG9jayA9IE5TTG9jaygpDQogICAgcHJpdmF0ZSB2YXIgZGVzY3JpcHRvcjogSW50MzIgPSAtMQ0KDQogICAgaW5pdChsb2NhbElQOiBTdHJpbmcsIGxvY2FsUG9ydDogVUludDE2LCByZW1vdGVJUDogU3RyaW5nLCByZW1vdGVQb3J0OiBVSW50MTYpIHRocm93cyB7DQogICAgICAgIHNlbGYubG9jYWxQb3J0ID0gbG9jYWxQb3J0DQogICAgICAgIHNlbGYucmVtb3RlUG9ydCA9IHJlbW90ZVBvcnQNCg0KICAgICAgICBsZXQgZmQgPSBEYXJ3aW4uc29ja2V0KEFGX0lORVQsIFNPQ0tfREdSQU0sIDApDQogICAgICAgIGd1YXJkIGZkID49IDAgZWxzZSB7DQogICAgICAgICAgICBsZXQgY29kZSA9IGVycm5vDQogICAgICAgICAgICB0aHJvdyBOaW5lYm90U29ja2V0RXJyb3Iub3BlcmF0aW9uKENXTCgi5Yib5bu6IFVEUCBzb2NrZXQiKSwgY29kZSkNCiAgICAgICAgfQ0KDQogICAgICAgIGRvIHsNCiAgICAgICAgICAgIHZhciBzZW5kQnVmZmVyOiBJbnQzMiA9IDI1NiAqIDFfMDI0DQogICAgICAgICAgICBfID0gc2V0c29ja29wdChmZCwgU09MX1NPQ0tFVCwgU09fU05EQlVGLCAmc2VuZEJ1ZmZlciwgc29ja2xlbl90KE1lbW9yeUxheW91dC5zaXplKG9mVmFsdWU6IHNlbmRCdWZmZXIpKSkNCiAgICAgICAgICAgIHZhciBub1NpZ1BpcGU6IEludDMyID0gMQ0KICAgICAgICAgICAgXyA9IHNldHNvY2tvcHQoZmQsIFNPTF9TT0NLRVQsIFNPX05PU0lHUElQRSwgJm5vU2lnUGlwZSwgc29ja2xlbl90KE1lbW9yeUxheW91dC5zaXplKG9mVmFsdWU6IG5vU2lnUGlwZSkpKQ0KDQogICAgICAgICAgICB2YXIgbG9jYWxBZGRyZXNzID0gdHJ5IFNlbGYuYWRkcmVzcyhpcDogbG9jYWxJUCwgcG9ydDogbG9jYWxQb3J0KQ0KICAgICAgICAgICAgbGV0IGJpbmRSZXN1bHQgPSB3aXRoVW5zYWZlUG9pbnRlcih0bzogJmxvY2FsQWRkcmVzcykgew0KICAgICAgICAgICAgICAgICQwLndpdGhNZW1vcnlSZWJvdW5kKHRvOiBzb2NrYWRkci5zZWxmLCBjYXBhY2l0eTogMSkgew0KICAgICAgICAgICAgICAgICAgICBEYXJ3aW4uYmluZChmZCwgJDAsIHNvY2tsZW5fdChNZW1vcnlMYXlvdXQ8c29ja2FkZHJfaW4+LnNpemUpKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGd1YXJkIGJpbmRSZXN1bHQgPT0gMCBlbHNlIHsNCiAgICAgICAgICAgICAgICBsZXQgY29kZSA9IGVycm5vDQogICAgICAgICAgICAgICAgdGhyb3cgTmluZWJvdFNvY2tldEVycm9yLm9wZXJhdGlvbihDV0woIue7keWumiB7MX06ezJ9IiwgW2xvY2FsSVAsIFN0cmluZyhsb2NhbFBvcnQpXSksIGNvZGUpDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIHZhciByZW1vdGVBZGRyZXNzID0gdHJ5IFNlbGYuYWRkcmVzcyhpcDogcmVtb3RlSVAsIHBvcnQ6IHJlbW90ZVBvcnQpDQogICAgICAgICAgICBsZXQgY29ubmVjdFJlc3VsdCA9IHdpdGhVbnNhZmVQb2ludGVyKHRvOiAmcmVtb3RlQWRkcmVzcykgew0KICAgICAgICAgICAgICAgICQwLndpdGhNZW1vcnlSZWJvdW5kKHRvOiBzb2NrYWRkci5zZWxmLCBjYXBhY2l0eTogMSkgew0KICAgICAgICAgICAgICAgICAgICBEYXJ3aW4uY29ubmVjdChmZCwgJDAsIHNvY2tsZW5fdChNZW1vcnlMYXlvdXQ8c29ja2FkZHJfaW4+LnNpemUpKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGd1YXJkIGNvbm5lY3RSZXN1bHQgPT0gMCBlbHNlIHsNCiAgICAgICAgICAgICAgICBsZXQgY29kZSA9IGVycm5vDQogICAgICAgICAgICAgICAgdGhyb3cgTmluZWJvdFNvY2tldEVycm9yLm9wZXJhdGlvbihDV0woIui/nuaOpSB7MX06ezJ9IiwgW3JlbW90ZUlQLCBTdHJpbmcocmVtb3RlUG9ydCldKSwgY29kZSkNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgbGV0IGN1cnJlbnRGbGFncyA9IGZjbnRsKGZkLCBGX0dFVEZMLCAwKQ0KICAgICAgICAgICAgaWYgY3VycmVudEZsYWdzID49IDAgeyBfID0gZmNudGwoZmQsIEZfU0VURkwsIGN1cnJlbnRGbGFncyB8IE9fTk9OQkxPQ0spIH0NCiAgICAgICAgICAgIGRlc2NyaXB0b3IgPSBmZA0KICAgICAgICB9IGNhdGNoIHsNCiAgICAgICAgICAgIERhcndpbi5jbG9zZShmZCkNCiAgICAgICAgICAgIHRocm93IGVycm9yDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBkZWluaXQgeyBjbG9zZSgpIH0NCg0KICAgIC8vLyDpnZ7pmLvloZ7lj5HpgIHjgILlj5HpgIHnvJPlhrLljLrmu6HvvIhFQUdBSU4vRU5PQlVGU++8ieaXtuefreaagumAgOmBv+mHjeivle+8jA0KICAgIC8vLyDku43lpLHotKXliJnmipvlh7ogYE5pbmVib3RTb2NrZXRFcnJvci5pc1RyYW5zaWVudCA9PSB0cnVlYCDnmoTplJnor6/vvIznlLHosIPnlKjmlrnlhrPlrprkuKLluKfov5jmmK/nu4jmraLjgIINCiAgICBmdW5jIHNlbmQoXyBkYXRhOiBEYXRhLCByZXRyeU9uQmFja3ByZXNzdXJlOiBCb29sID0gdHJ1ZSkgdGhyb3dzIHsNCiAgICAgICAgbG9jay5sb2NrKCkNCiAgICAgICAgZGVmZXIgeyBsb2NrLnVubG9jaygpIH0NCiAgICAgICAgZ3VhcmQgZGVzY3JpcHRvciA+PSAwIGVsc2UgeyB0aHJvdyBOaW5lYm90U29ja2V0RXJyb3IuY2xvc2VkIH0NCiAgICAgICAgdmFyIGF0dGVtcHQgPSAwDQogICAgICAgIHdoaWxlIHRydWUgew0KICAgICAgICAgICAgbGV0IChzZW50LCBjb2RlKSA9IGRhdGEud2l0aFVuc2FmZUJ5dGVzIHsgYnl0ZXMgLT4gKEludCwgSW50MzIpIGluDQogICAgICAgICAgICAgICAgZ3VhcmQgbGV0IGJhc2VBZGRyZXNzID0gYnl0ZXMuYmFzZUFkZHJlc3MgZWxzZSB7IHJldHVybiAoMCwgMCkgfQ0KICAgICAgICAgICAgICAgIGxldCBzZW50ID0gRGFyd2luLnNlbmQoZGVzY3JpcHRvciwgYmFzZUFkZHJlc3MsIGJ5dGVzLmNvdW50LCAwKQ0KICAgICAgICAgICAgICAgIHJldHVybiAoc2VudCwgc2VudCA8IDAgPyBlcnJubyA6IDApDQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiBzZW50ID49IDAgew0KICAgICAgICAgICAgICAgIGd1YXJkIHNlbnQgPT0gZGF0YS5jb3VudCBlbHNlIHsgdGhyb3cgTmluZWJvdFNvY2tldEVycm9yLnNob3J0V3JpdGUoZXhwZWN0ZWQ6IGRhdGEuY291bnQsIGFjdHVhbDogc2VudCkgfQ0KICAgICAgICAgICAgICAgIHJldHVybg0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgbGV0IHJldHJ5YWJsZSA9IGNvZGUgPT0gRUFHQUlOIHx8IGNvZGUgPT0gRVdPVUxEQkxPQ0sgfHwgY29kZSA9PSBFTk9CVUZTIHx8IGNvZGUgPT0gRUlOVFINCiAgICAgICAgICAgIGd1YXJkIHJldHJ5T25CYWNrcHJlc3N1cmUsIHJldHJ5YWJsZSwgYXR0ZW1wdCA8IDQgZWxzZSB7IHRocm93IE5pbmVib3RTb2NrZXRFcnJvci5vcGVyYXRpb24oQ1dMKCLlj5HpgIEgVURQIOaVsOaNriIpLCBjb2RlKSB9DQogICAgICAgICAgICBhdHRlbXB0ICs9IDENCiAgICAgICAgICAgIC8vIDEgKyAyICsgMyArIDQgbXPvvIzmnIDlnY/nuqYgMTAgbXPvvIznu5kgV2ktRmkg6amx5Yqo6Zif5YiX5o6S56m655qE5pe26Ze0DQogICAgICAgICAgICB1c2xlZXAodXNlY29uZHNfdCgxXzAwMCAqIGF0dGVtcHQpKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgZnVuYyByZWNlaXZlKHRvbGVyYXRpbmdSb3V0aW5nRXJyb3JzOiBCb29sID0gZmFsc2UpIHRocm93cyAtPiBEYXRhPyB7DQogICAgICAgIGxvY2subG9jaygpDQogICAgICAgIGRlZmVyIHsgbG9jay51bmxvY2soKSB9DQogICAgICAgIGd1YXJkIGRlc2NyaXB0b3IgPj0gMCBlbHNlIHsgdGhyb3cgTmluZWJvdFNvY2tldEVycm9yLmNsb3NlZCB9DQogICAgICAgIHZhciBieXRlcyA9IFtVSW50OF0ocmVwZWF0aW5nOiAwLCBjb3VudDogMl8wNDgpDQogICAgICAgIGxldCBjb3VudCA9IERhcndpbi5yZWN2KGRlc2NyaXB0b3IsICZieXRlcywgYnl0ZXMuY291bnQsIE1TR19ET05UV0FJVCkNCiAgICAgICAgaWYgY291bnQgPiAwIHsgcmV0dXJuIERhdGEoYnl0ZXMucHJlZml4KGNvdW50KSkgfQ0KICAgICAgICBpZiBjb3VudCA9PSAwIHsgcmV0dXJuIG5pbCB9DQogICAgICAgIGxldCBjb2RlID0gZXJybm8NCiAgICAgICAgaWYgY29kZSA9PSBFQUdBSU4gfHwgY29kZSA9PSBFV09VTERCTE9DSyB8fCBjb2RlID09IEVJTlRSIHx8IGNvZGUgPT0gRUNPTk5SRUZVU0VEIHsgcmV0dXJuIG5pbCB9DQogICAgICAgIGlmIHRvbGVyYXRpbmdSb3V0aW5nRXJyb3JzLCBOaW5lYm90U29ja2V0RXJyb3IuaXNSb3V0aW5nRXJyb3IoY29kZSkgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgdGhyb3cgTmluZWJvdFNvY2tldEVycm9yLm9wZXJhdGlvbihDV0woIuaOpeaUtiBVRFAg5pWw5o2uIiksIGNvZGUpDQogICAgfQ0KDQogICAgZnVuYyBjbG9zZSgpIHsNCiAgICAgICAgbG9jay5sb2NrKCkNCiAgICAgICAgbGV0IGZkID0gZGVzY3JpcHRvcg0KICAgICAgICBkZXNjcmlwdG9yID0gLTENCiAgICAgICAgbG9jay51bmxvY2soKQ0KICAgICAgICBpZiBmZCA+PSAwIHsgRGFyd2luLmNsb3NlKGZkKSB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBhZGRyZXNzKGlwOiBTdHJpbmcsIHBvcnQ6IFVJbnQxNikgdGhyb3dzIC0+IHNvY2thZGRyX2luIHsNCiAgICAgICAgdmFyIHZhbHVlID0gc29ja2FkZHJfaW4oKQ0KICAgICAgICB2YWx1ZS5zaW5fbGVuID0gVUludDgoTWVtb3J5TGF5b3V0PHNvY2thZGRyX2luPi5zaXplKQ0KICAgICAgICB2YWx1ZS5zaW5fZmFtaWx5ID0gc2FfZmFtaWx5X3QoQUZfSU5FVCkNCiAgICAgICAgdmFsdWUuc2luX3BvcnQgPSBwb3J0LmJpZ0VuZGlhbg0KICAgICAgICBndWFyZCBpbmV0X3B0b24oQUZfSU5FVCwgaXAsICZ2YWx1ZS5zaW5fYWRkcikgPT0gMSBlbHNlIHsgdGhyb3cgTmluZWJvdFNvY2tldEVycm9yLmludmFsaWRBZGRyZXNzKGlwKSB9DQogICAgICAgIHJldHVybiB2YWx1ZQ0KICAgIH0NCn0NCg0KZW51bSBOaW5lYm90U29ja2V0RXJyb3I6IExvY2FsaXplZEVycm9yIHsNCiAgICBjYXNlIGludmFsaWRBZGRyZXNzKFN0cmluZykNCiAgICBjYXNlIG9wZXJhdGlvbihTdHJpbmcsIEludDMyKQ0KICAgIGNhc2Ugc2hvcnRXcml0ZShleHBlY3RlZDogSW50LCBhY3R1YWw6IEludCkNCiAgICBjYXNlIGNsb3NlZA0KDQogICAgLy8vIOWPkemAgee8k+WGsuWMuua7oeaIluWvueerr+err+WPo+aaguS4jeWPr+i+vu+8jOS4ouW8g+W9k+WJjeaVsOaNruWNs+WPr++8jOS4jemcgOimgee7k+adn+S8muivnQ0KICAgIHZhciBpc1RyYW5zaWVudDogQm9vbCB7DQogICAgICAgIGd1YXJkIGNhc2UgLm9wZXJhdGlvbihfLCBsZXQgY29kZSkgPSBzZWxmIGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICByZXR1cm4gY29kZSA9PSBFQUdBSU4gfHwgY29kZSA9PSBFV09VTERCTE9DSyB8fCBjb2RlID09IEVOT0JVRlMgfHwgY29kZSA9PSBFSU5UUiB8fCBjb2RlID09IEVDT05OUkVGVVNFRA0KICAgIH0NCg0KICAgIC8vLyBBIGNvbm5lY3RlZCBVRFAgc29ja2V0IGNhbiByZXBvcnQgYSByb3V0aW5nIG9yIElDTVAgZXJyb3Igd2hpbGUgdGhlDQogICAgLy8vIGluc3RydW1lbnQncyBXaS1GaSBhbmQgY2FzdGluZyBzZXJ2aWNlIGFyZSBzdGFydGluZy4gQSBsYXRlciB0aWNrIHJldHJpZXMuDQogICAgc3RhdGljIGZ1bmMgaXNSb3V0aW5nRXJyb3IoXyBjb2RlOiBJbnQzMikgLT4gQm9vbCB7DQogICAgICAgIHN3aXRjaCBjb2RlIHsNCiAgICAgICAgY2FzZSBFSE9TVFVOUkVBQ0gsIEVIT1NURE9XTiwgRU5FVFVOUkVBQ0gsIEVORVRET1dOLCBFQUREUk5PVEFWQUlMOg0KICAgICAgICAgICAgcmV0dXJuIHRydWUNCiAgICAgICAgZGVmYXVsdDoNCiAgICAgICAgICAgIHJldHVybiBmYWxzZQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgdmFyIGlzQWRkcmVzc0luVXNlOiBCb29sIHsNCiAgICAgICAgaWYgY2FzZSAub3BlcmF0aW9uKF8sIEVBRERSSU5VU0UpID0gc2VsZiB7IHJldHVybiB0cnVlIH0NCiAgICAgICAgcmV0dXJuIGZhbHNlDQogICAgfQ0KDQogICAgdmFyIGlzUm91dGluZ0Vycm9yOiBCb29sIHsNCiAgICAgICAgZ3VhcmQgY2FzZSAub3BlcmF0aW9uKF8sIGxldCBjb2RlKSA9IHNlbGYgZWxzZSB7IHJldHVybiBmYWxzZSB9DQogICAgICAgIHJldHVybiBTZWxmLmlzUm91dGluZ0Vycm9yKGNvZGUpDQogICAgfQ0KDQogICAgLy8vIEEgYnJva2VuIHNvY2tldCBtdXN0IGJlIHJlb3BlbmVkIGV2ZW4gaWYgV2ktRmkgc3RpbGwgaGFzIHRoZSBzYW1lIElQLg0KICAgIHZhciByZXF1aXJlc1JlYmluZDogQm9vbCB7DQogICAgICAgIGd1YXJkIGNhc2UgLm9wZXJhdGlvbihfLCBsZXQgY29kZSkgPSBzZWxmIGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICByZXR1cm4gY29kZSA9PSBFUElQRSB8fCBTZWxmLmlzUm91dGluZ0Vycm9yKGNvZGUpDQogICAgfQ0KDQogICAgdmFyIGVycm9yRGVzY3JpcHRpb246IFN0cmluZz8gew0KICAgICAgICBzd2l0Y2ggc2VsZiB7DQogICAgICAgIGNhc2UgLmludmFsaWRBZGRyZXNzKGxldCBhZGRyZXNzKToNCiAgICAgICAgICAgIENXTCgiSVB2NCDlnLDlnYDml6DmlYjvvJp7MX0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGFkZHJlc3MpXSkNCiAgICAgICAgY2FzZSAub3BlcmF0aW9uKGxldCBvcGVyYXRpb24sIGxldCBjb2RlKToNCiAgICAgICAgICAgIENXTCgiezF95aSx6LSl77yaezJ9IChlcnJubyB7M30pIiwgW1N0cmluZyhkZXNjcmliaW5nOiBvcGVyYXRpb24pLCBTdHJpbmcoZGVzY3JpYmluZzogU3RyaW5nKGNTdHJpbmc6IHN0cmVycm9yKGNvZGUpKSksIFN0cmluZyhkZXNjcmliaW5nOiBjb2RlKV0pDQogICAgICAgIGNhc2UgLnNob3J0V3JpdGUobGV0IGV4cGVjdGVkLCBsZXQgYWN0dWFsKToNCiAgICAgICAgICAgIENXTCgiVURQIOaVsOaNruWPkemAgeS4jeWujOaVtO+8muW6lOWPkemAgSB7MX0g5a2X6IqC77yM5a6e6ZmFIHsyfSDlrZfoioIiLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGV4cGVjdGVkKSwgU3RyaW5nKGRlc2NyaWJpbmc6IGFjdHVhbCldKQ0KICAgICAgICBjYXNlIC5jbG9zZWQ6DQogICAgICAgICAgICBDV0woIlVEUCBzb2NrZXQg5bey5YWz6ZetIikNCiAgICAgICAgfQ0KICAgIH0NCn0NCg==
+// Adapted from xmz28/ninebot_pro.
+import Darwin
+import Foundation
+
+final class NinebotUDPSocket: @unchecked Sendable {
+    let localPort: UInt16
+    let remotePort: UInt16
+
+    private let lock = NSLock()
+    private var descriptor: Int32 = -1
+
+    init(localIP: String, localPort: UInt16, remoteIP: String, remotePort: UInt16) throws {
+        self.localPort = localPort
+        self.remotePort = remotePort
+
+        let fd = Darwin.socket(AF_INET, SOCK_DGRAM, 0)
+        guard fd >= 0 else {
+            let code = errno
+            throw NinebotSocketError.operation(CWL("创建 UDP socket"), code)
+        }
+
+        do {
+            var sendBuffer: Int32 = 256 * 1_024
+            _ = setsockopt(fd, SOL_SOCKET, SO_SNDBUF, &sendBuffer, socklen_t(MemoryLayout.size(ofValue: sendBuffer)))
+            var noSigPipe: Int32 = 1
+            _ = setsockopt(fd, SOL_SOCKET, SO_NOSIGPIPE, &noSigPipe, socklen_t(MemoryLayout.size(ofValue: noSigPipe)))
+
+            var localAddress = try Self.address(ip: localIP, port: localPort)
+            let bindResult = withUnsafePointer(to: &localAddress) {
+                $0.withMemoryRebound(to: sockaddr.self, capacity: 1) {
+                    Darwin.bind(fd, $0, socklen_t(MemoryLayout<sockaddr_in>.size))
+                }
+            }
+            guard bindResult == 0 else {
+                let code = errno
+                throw NinebotSocketError.operation(CWL("绑定 {1}:{2}", [localIP, String(localPort)]), code)
+            }
+
+            var remoteAddress = try Self.address(ip: remoteIP, port: remotePort)
+            let connectResult = withUnsafePointer(to: &remoteAddress) {
+                $0.withMemoryRebound(to: sockaddr.self, capacity: 1) {
+                    Darwin.connect(fd, $0, socklen_t(MemoryLayout<sockaddr_in>.size))
+                }
+            }
+            guard connectResult == 0 else {
+                let code = errno
+                throw NinebotSocketError.operation(CWL("连接 {1}:{2}", [remoteIP, String(remotePort)]), code)
+            }
+
+            let currentFlags = fcntl(fd, F_GETFL, 0)
+            if currentFlags >= 0 { _ = fcntl(fd, F_SETFL, currentFlags | O_NONBLOCK) }
+            descriptor = fd
+        } catch {
+            Darwin.close(fd)
+            throw error
+        }
+    }
+
+    deinit { close() }
+
+    /// 非阻塞发送。发送缓冲区满（EAGAIN/ENOBUFS）时短暂退避重试，
+    /// 仍失败则抛出 `NinebotSocketError.isTransient == true` 的错误，由调用方决定丢帧还是终止。
+    func send(_ data: Data, retryOnBackpressure: Bool = true) throws {
+        lock.lock()
+        defer { lock.unlock() }
+        guard descriptor >= 0 else { throw NinebotSocketError.closed }
+        var attempt = 0
+        while true {
+            let (sent, code) = data.withUnsafeBytes { bytes -> (Int, Int32) in
+                guard let baseAddress = bytes.baseAddress else { return (0, 0) }
+                let sent = Darwin.send(descriptor, baseAddress, bytes.count, 0)
+                return (sent, sent < 0 ? errno : 0)
+            }
+            if sent >= 0 {
+                guard sent == data.count else { throw NinebotSocketError.shortWrite(expected: data.count, actual: sent) }
+                return
+            }
+            let retryable = code == EAGAIN || code == EWOULDBLOCK || code == ENOBUFS || code == EINTR
+            guard retryOnBackpressure, retryable, attempt < 4 else { throw NinebotSocketError.operation(CWL("发送 UDP 数据"), code) }
+            attempt += 1
+            // 1 + 2 + 3 + 4 ms，最坏约 10 ms，给 Wi-Fi 驱动队列排空的时间
+            usleep(useconds_t(1_000 * attempt))
+        }
+    }
+
+    func receive(toleratingRoutingErrors: Bool = false) throws -> Data? {
+        lock.lock()
+        defer { lock.unlock() }
+        guard descriptor >= 0 else { throw NinebotSocketError.closed }
+        var bytes = [UInt8](repeating: 0, count: 2_048)
+        let count = Darwin.recv(descriptor, &bytes, bytes.count, MSG_DONTWAIT)
+        if count > 0 { return Data(bytes.prefix(count)) }
+        if count == 0 { return nil }
+        let code = errno
+        if code == EAGAIN || code == EWOULDBLOCK || code == EINTR || code == ECONNREFUSED { return nil }
+        if toleratingRoutingErrors, NinebotSocketError.isRoutingError(code) { return nil }
+        throw NinebotSocketError.operation(CWL("接收 UDP 数据"), code)
+    }
+
+    func close() {
+        lock.lock()
+        let fd = descriptor
+        descriptor = -1
+        lock.unlock()
+        if fd >= 0 { Darwin.close(fd) }
+    }
+
+    private static func address(ip: String, port: UInt16) throws -> sockaddr_in {
+        var value = sockaddr_in()
+        value.sin_len = UInt8(MemoryLayout<sockaddr_in>.size)
+        value.sin_family = sa_family_t(AF_INET)
+        value.sin_port = port.bigEndian
+        guard inet_pton(AF_INET, ip, &value.sin_addr) == 1 else { throw NinebotSocketError.invalidAddress(ip) }
+        return value
+    }
+}
+
+enum NinebotSocketError: LocalizedError {
+    case invalidAddress(String)
+    case operation(String, Int32)
+    case shortWrite(expected: Int, actual: Int)
+    case closed
+
+    /// 发送缓冲区满或对端端口暂不可达，丢弃当前数据即可，不需要结束会话
+    var isTransient: Bool {
+        guard case .operation(_, let code) = self else { return false }
+        return code == EAGAIN || code == EWOULDBLOCK || code == ENOBUFS || code == EINTR || code == ECONNREFUSED
+    }
+
+    /// A connected UDP socket can report a routing or ICMP error while the
+    /// instrument's Wi-Fi and casting service are starting. A later tick retries.
+    static func isRoutingError(_ code: Int32) -> Bool {
+        switch code {
+        case EHOSTUNREACH, EHOSTDOWN, ENETUNREACH, ENETDOWN, EADDRNOTAVAIL:
+            return true
+        default:
+            return false
+        }
+    }
+
+    var isAddressInUse: Bool {
+        if case .operation(_, EADDRINUSE) = self { return true }
+        return false
+    }
+
+    var isRoutingError: Bool {
+        guard case .operation(_, let code) = self else { return false }
+        return Self.isRoutingError(code)
+    }
+
+    /// A broken socket must be reopened even if Wi-Fi still has the same IP.
+    var requiresRebind: Bool {
+        guard case .operation(_, let code) = self else { return false }
+        return code == EPIPE || Self.isRoutingError(code)
+    }
+
+    var errorDescription: String? {
+        switch self {
+        case .invalidAddress(let address):
+            CWL("IPv4 地址无效：{1}", [String(describing: address)])
+        case .operation(let operation, let code):
+            CWL("{1}失败：{2} (errno {3})", [String(describing: operation), String(describing: String(cString: strerror(code))), String(describing: code)])
+        case .shortWrite(let expected, let actual):
+            CWL("UDP 数据发送不完整：应发送 {1} 字节，实际 {2} 字节", [String(describing: expected), String(describing: actual)])
+        case .closed:
+            CWL("UDP socket 已关闭")
+        }
+    }
+}

@@ -1,1 +1,70 @@
-aW1wb3J0IFVJS2l0DQoNCi8vLyBBIGNvbXBhY3Qgb3ZlcnZpZXcgb2YgZnJlc2ggdGVsZW1ldHJ5LiBNaXNzaW5nIGRhdGEgbmV2ZXIgcmV0YWlucyBvbGQgdmFsdWVzLg0KZmluYWwgY2xhc3MgQk1TTGl2ZVN1bW1hcnlWaWV3OiBVSVZpZXcgew0KICAgIHByaXZhdGUgdmFyIHZhbHVlczogW0FOVEJNU0NhcmRDb25maWd1cmF0aW9uLkZpZWxkOiBVSUxhYmVsXSA9IFs6XQ0KICAgIHByaXZhdGUgdmFyIHRpbGVzOiBbQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uRmllbGQ6IFVJVmlld10gPSBbOl0NCiAgICBwcml2YXRlIHZhciByb3dzOiBbVUlTdGFja1ZpZXddID0gW10NCg0KICAgIGluaXQoZmllbGRzOiBbQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uRmllbGRdID0gWy5jaGFyZ2UsIC52b2x0YWdlLCAuY3VycmVudCwgLnBvd2VyLCAuY2FwYWNpdHksIC5yZW1haW5pbmcsIC50ZW1wZXJhdHVyZSwgLmNlbGxEZWx0YV0pIHsNCiAgICAgICAgc3VwZXIuaW5pdChmcmFtZTogLnplcm8pDQogICAgICAgIGxldCBncmlkID0gVUlTdGFja1ZpZXcoKTsgZ3JpZC5heGlzID0gLnZlcnRpY2FsOyBncmlkLnNwYWNpbmcgPSA4DQogICAgICAgIGdyaWQudHJhbnNsYXRlc0F1dG9yZXNpemluZ01hc2tJbnRvQ29uc3RyYWludHMgPSBmYWxzZQ0KICAgICAgICBhZGRTdWJ2aWV3KGdyaWQpDQogICAgICAgIE5TTGF5b3V0Q29uc3RyYWludC5hY3RpdmF0ZShbZ3JpZC5sZWFkaW5nQW5jaG9yLmNvbnN0cmFpbnQoZXF1YWxUbzogbGVhZGluZ0FuY2hvciksDQogICAgICAgICAgICBncmlkLnRyYWlsaW5nQW5jaG9yLmNvbnN0cmFpbnQoZXF1YWxUbzogdHJhaWxpbmdBbmNob3IpLCBncmlkLnRvcEFuY2hvci5jb25zdHJhaW50KGVxdWFsVG86IHRvcEFuY2hvciksDQogICAgICAgICAgICBncmlkLmJvdHRvbUFuY2hvci5jb25zdHJhaW50KGVxdWFsVG86IGJvdHRvbUFuY2hvcildKQ0KICAgICAgICBmb3Igb2Zmc2V0IGluIHN0cmlkZShmcm9tOiAwLCB0bzogZmllbGRzLmNvdW50LCBieTogMikgew0KICAgICAgICAgICAgbGV0IHJvdyA9IFVJU3RhY2tWaWV3KCk7IHJvdy5zcGFjaW5nID0gODsgcm93LmRpc3RyaWJ1dGlvbiA9IC5maWxsRXF1YWxseQ0KICAgICAgICAgICAgZm9yIGZpZWxkIGluIGZpZWxkc1tvZmZzZXQuLjxtaW4ob2Zmc2V0ICsgMiwgZmllbGRzLmNvdW50KV0gew0KICAgICAgICAgICAgICAgIGxldCBsYWJlbCA9IFVJTGFiZWwoKTsgbGFiZWwudGV4dCA9IGZpZWxkLnRpdGxlDQogICAgICAgICAgICAgICAgbGFiZWwuZm9udCA9IC5wcmVmZXJyZWRGb250KGZvclRleHRTdHlsZTogLmNhcHRpb24xKTsgbGFiZWwudGV4dENvbG9yID0gLnNlY29uZGFyeUxhYmVsDQogICAgICAgICAgICAgICAgbGFiZWwuYWRqdXN0c0ZvbnRGb3JDb250ZW50U2l6ZUNhdGVnb3J5ID0gdHJ1ZTsgbGFiZWwubnVtYmVyT2ZMaW5lcyA9IDANCiAgICAgICAgICAgICAgICBsZXQgdmFsdWUgPSBVSUxhYmVsKCk7IHZhbHVlLnRleHQgPSAiLS0iOyB2YWx1ZS5mb250ID0gLnByZWZlcnJlZEZvbnQoZm9yVGV4dFN0eWxlOiAudGl0bGUzKQ0KICAgICAgICAgICAgICAgIHZhbHVlLmFkanVzdHNGb250Rm9yQ29udGVudFNpemVDYXRlZ29yeSA9IHRydWU7IHZhbHVlLm51bWJlck9mTGluZXMgPSAwDQogICAgICAgICAgICAgICAgdmFsdWUuYWRqdXN0c0ZvbnRTaXplVG9GaXRXaWR0aCA9IHRydWU7IHZhbHVlLm1pbmltdW1TY2FsZUZhY3RvciA9IDAuNjUNCiAgICAgICAgICAgICAgICBsZXQgdGlsZSA9IFVJU3RhY2tWaWV3KGFycmFuZ2VkU3Vidmlld3M6IFtsYWJlbCwgdmFsdWVdKQ0KICAgICAgICAgICAgICAgIHRpbGUuYXhpcyA9IC52ZXJ0aWNhbDsgdGlsZS5zcGFjaW5nID0gNA0KICAgICAgICAgICAgICAgIHRpbGUuaXNMYXlvdXRNYXJnaW5zUmVsYXRpdmVBcnJhbmdlbWVudCA9IHRydWUNCiAgICAgICAgICAgICAgICB0aWxlLmRpcmVjdGlvbmFsTGF5b3V0TWFyZ2lucyA9IE5TRGlyZWN0aW9uYWxFZGdlSW5zZXRzKHRvcDogMTAsIGxlYWRpbmc6IDEyLCBib3R0b206IDEwLCB0cmFpbGluZzogMTIpDQogICAgICAgICAgICAgICAgdGlsZS5iYWNrZ3JvdW5kQ29sb3IgPSAudGVydGlhcnlTeXN0ZW1GaWxsOyB0aWxlLmxheWVyLmNvcm5lclJhZGl1cyA9IDEyDQogICAgICAgICAgICAgICAgdGlsZS5pc0FjY2Vzc2liaWxpdHlFbGVtZW50ID0gdHJ1ZTsgdGlsZS5hY2Nlc3NpYmlsaXR5TGFiZWwgPSBmaWVsZC50aXRsZQ0KICAgICAgICAgICAgICAgIHZhbHVlc1tmaWVsZF0gPSB2YWx1ZTsgdGlsZXNbZmllbGRdID0gdGlsZTsgcm93LmFkZEFycmFuZ2VkU3Vidmlldyh0aWxlKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgZ3JpZC5hZGRBcnJhbmdlZFN1YnZpZXcocm93KTsgcm93cy5hcHBlbmQocm93KQ0KICAgICAgICB9DQogICAgICAgIHVwZGF0ZUxheW91dEZvclRleHRTaXplKCkNCiAgICB9DQogICAgcmVxdWlyZWQgaW5pdD8oY29kZXI6IE5TQ29kZXIpIHsgZmF0YWxFcnJvcigiaW5pdChjb2RlcjopIGlzIG5vdCBzdXBwb3J0ZWQiKSB9DQoNCiAgICBvdmVycmlkZSBmdW5jIHRyYWl0Q29sbGVjdGlvbkRpZENoYW5nZShfIHByZXZpb3VzVHJhaXRDb2xsZWN0aW9uOiBVSVRyYWl0Q29sbGVjdGlvbj8pIHsNCiAgICAgICAgc3VwZXIudHJhaXRDb2xsZWN0aW9uRGlkQ2hhbmdlKHByZXZpb3VzVHJhaXRDb2xsZWN0aW9uKQ0KICAgICAgICBpZiBwcmV2aW91c1RyYWl0Q29sbGVjdGlvbj8ucHJlZmVycmVkQ29udGVudFNpemVDYXRlZ29yeSAhPSB0cmFpdENvbGxlY3Rpb24ucHJlZmVycmVkQ29udGVudFNpemVDYXRlZ29yeSB7DQogICAgICAgICAgICB1cGRhdGVMYXlvdXRGb3JUZXh0U2l6ZSgpDQogICAgICAgIH0NCiAgICB9DQogICAgcHJpdmF0ZSBmdW5jIHVwZGF0ZUxheW91dEZvclRleHRTaXplKCkgew0KICAgICAgICBsZXQgYWNjZXNzaWJsZSA9IHRyYWl0Q29sbGVjdGlvbi5wcmVmZXJyZWRDb250ZW50U2l6ZUNhdGVnb3J5LmlzQWNjZXNzaWJpbGl0eUNhdGVnb3J5DQogICAgICAgIGZvciByb3cgaW4gcm93cyB7IHJvdy5heGlzID0gYWNjZXNzaWJsZSA/IC52ZXJ0aWNhbCA6IC5ob3Jpem9udGFsIH0NCiAgICAgICAgZm9yIHZhbHVlIGluIHZhbHVlcy52YWx1ZXMgeyB2YWx1ZS5hZGp1c3RzRm9udFNpemVUb0ZpdFdpZHRoID0gIWFjY2Vzc2libGUgfQ0KICAgICAgICBOb3RpZmljYXRpb25DZW50ZXIuZGVmYXVsdC5wb3N0KG5hbWU6IFN0YXR1c0xhYmVsLmRpZENoYW5nZSwgb2JqZWN0OiBzZWxmKQ0KICAgIH0NCg0KICAgIGZ1bmMgdXBkYXRlKF8gcmVhZGluZzogQU5UQk1TUmVhZGluZz8sIHZpc2libGVGaWVsZHM6IFtBTlRCTVNDYXJkQ29uZmlndXJhdGlvbi5GaWVsZF0/ID0gbmlsKSB7DQogICAgICAgIGxldCBmaWVsZHMgPSB2aXNpYmxlRmllbGRzLm1hcCB7IFNldCgkMCkgfQ0KICAgICAgICB2YXIgY2hhbmdlZCA9IGZhbHNlDQogICAgICAgIGZvciAoZmllbGQsIHRpbGUpIGluIHRpbGVzIHsNCiAgICAgICAgICAgIGxldCBoaWRkZW4gPSBmaWVsZHMubWFwIHsgISQwLmNvbnRhaW5zKGZpZWxkKSB9ID8/IGZhbHNlDQogICAgICAgICAgICBpZiB0aWxlLmlzSGlkZGVuICE9IGhpZGRlbiB7IHRpbGUuaXNIaWRkZW4gPSBoaWRkZW47IGNoYW5nZWQgPSB0cnVlIH0NCiAgICAgICAgfQ0KICAgICAgICBmb3Igcm93IGluIHJvd3MgeyByb3cuaXNIaWRkZW4gPSByb3cuYXJyYW5nZWRTdWJ2aWV3cy5hbGxTYXRpc2Z5KFwuaXNIaWRkZW4pIH0NCiAgICAgICAgaXNIaWRkZW4gPSByb3dzLmFsbFNhdGlzZnkoXC5pc0hpZGRlbikNCiAgICAgICAgaWYgY2hhbmdlZCB7IE5vdGlmaWNhdGlvbkNlbnRlci5kZWZhdWx0LnBvc3QobmFtZTogU3RhdHVzTGFiZWwuZGlkQ2hhbmdlLCBvYmplY3Q6IHNlbGYpIH0NCiAgICAgICAgZm9yIChmaWVsZCwgbGFiZWwpIGluIHZhbHVlcyB7DQogICAgICAgICAgICBsZXQgdGV4dCA9IHJlYWRpbmcubWFwIHsgZmllbGQudGV4dCgkMCkucmVwbGFjaW5nT2NjdXJyZW5jZXMob2Y6ICLljovlt64gIiwgd2l0aDogIiIpIH0gPz8gIi0tIg0KICAgICAgICAgICAgbGFiZWwudGV4dCA9IHRleHQNCiAgICAgICAgICAgIGxhYmVsLnRleHRDb2xvciA9IHJlYWRpbmcgPT0gbmlsID8gLnNlY29uZGFyeUxhYmVsIDogLmxhYmVsDQogICAgICAgICAgICB0aWxlc1tmaWVsZF0/LmFjY2Vzc2liaWxpdHlWYWx1ZSA9IHJlYWRpbmcgPT0gbmlsID8gIuayoeacieWunuaXtuaVsOaNriIgOiB0ZXh0DQogICAgICAgIH0NCiAgICB9DQp9DQo=
+import UIKit
+
+/// A compact overview of fresh telemetry. Missing data never retains old values.
+final class BMSLiveSummaryView: UIView {
+    private var values: [ANTBMSCardConfiguration.Field: UILabel] = [:]
+    private var tiles: [ANTBMSCardConfiguration.Field: UIView] = [:]
+    private var rows: [UIStackView] = []
+
+    init(fields: [ANTBMSCardConfiguration.Field] = [.charge, .voltage, .current, .power, .capacity, .remaining, .temperature, .cellDelta]) {
+        super.init(frame: .zero)
+        let grid = UIStackView(); grid.axis = .vertical; grid.spacing = 8
+        grid.translatesAutoresizingMaskIntoConstraints = false
+        addSubview(grid)
+        NSLayoutConstraint.activate([grid.leadingAnchor.constraint(equalTo: leadingAnchor),
+            grid.trailingAnchor.constraint(equalTo: trailingAnchor), grid.topAnchor.constraint(equalTo: topAnchor),
+            grid.bottomAnchor.constraint(equalTo: bottomAnchor)])
+        for offset in stride(from: 0, to: fields.count, by: 2) {
+            let row = UIStackView(); row.spacing = 8; row.distribution = .fillEqually
+            for field in fields[offset..<min(offset + 2, fields.count)] {
+                let label = UILabel(); label.text = field.title
+                label.font = .preferredFont(forTextStyle: .caption1); label.textColor = .secondaryLabel
+                label.adjustsFontForContentSizeCategory = true; label.numberOfLines = 0
+                let value = UILabel(); value.text = "--"; value.font = .preferredFont(forTextStyle: .title3)
+                value.adjustsFontForContentSizeCategory = true; value.numberOfLines = 0
+                value.adjustsFontSizeToFitWidth = true; value.minimumScaleFactor = 0.65
+                let tile = UIStackView(arrangedSubviews: [label, value])
+                tile.axis = .vertical; tile.spacing = 4
+                tile.isLayoutMarginsRelativeArrangement = true
+                tile.directionalLayoutMargins = NSDirectionalEdgeInsets(top: 10, leading: 12, bottom: 10, trailing: 12)
+                tile.backgroundColor = .tertiarySystemFill; tile.layer.cornerRadius = 12
+                tile.isAccessibilityElement = true; tile.accessibilityLabel = field.title
+                values[field] = value; tiles[field] = tile; row.addArrangedSubview(tile)
+            }
+            grid.addArrangedSubview(row); rows.append(row)
+        }
+        updateLayoutForTextSize()
+    }
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not supported") }
+
+    override func traitCollectionDidChange(_ previousTraitCollection: UITraitCollection?) {
+        super.traitCollectionDidChange(previousTraitCollection)
+        if previousTraitCollection?.preferredContentSizeCategory != traitCollection.preferredContentSizeCategory {
+            updateLayoutForTextSize()
+        }
+    }
+    private func updateLayoutForTextSize() {
+        let accessible = traitCollection.preferredContentSizeCategory.isAccessibilityCategory
+        for row in rows { row.axis = accessible ? .vertical : .horizontal }
+        for value in values.values { value.adjustsFontSizeToFitWidth = !accessible }
+        NotificationCenter.default.post(name: StatusLabel.didChange, object: self)
+    }
+
+    func update(_ reading: ANTBMSReading?, visibleFields: [ANTBMSCardConfiguration.Field]? = nil) {
+        let fields = visibleFields.map { Set($0) }
+        var changed = false
+        for (field, tile) in tiles {
+            let hidden = fields.map { !$0.contains(field) } ?? false
+            if tile.isHidden != hidden { tile.isHidden = hidden; changed = true }
+        }
+        for row in rows { row.isHidden = row.arrangedSubviews.allSatisfy(\.isHidden) }
+        isHidden = rows.allSatisfy(\.isHidden)
+        if changed { NotificationCenter.default.post(name: StatusLabel.didChange, object: self) }
+        for (field, label) in values {
+            let text = reading.map { field.text($0).replacingOccurrences(of: "压差 ", with: "") } ?? "--"
+            label.text = text
+            label.textColor = reading == nil ? .secondaryLabel : .label
+            tiles[field]?.accessibilityValue = reading == nil ? "没有实时数据" : text
+        }
+    }
+}

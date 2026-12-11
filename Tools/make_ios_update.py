@@ -1,1 +1,55 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMw0KIyAtKi0gY29kaW5nOiB1dGYtOCAtKi0NCiIiIkdlbmVyYXRlIGlvcy11cGRhdGUuanNvbiBmcm9tIHRoZSBleGFjdCBwdWJsaWMgSVBBLiBObyB1cGxvYWQgaXMgcGVyZm9ybWVkLiIiIg0KaW1wb3J0IGFyZ3BhcnNlDQppbXBvcnQgaGFzaGxpYg0KaW1wb3J0IGpzb24NCmltcG9ydCBwbGlzdGxpYg0KaW1wb3J0IHJlDQppbXBvcnQgemlwZmlsZQ0KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoDQoNCg0KZGVmIG1haW4oKToNCiAgICBwYXJzZXIgPSBhcmdwYXJzZS5Bcmd1bWVudFBhcnNlcihkZXNjcmlwdGlvbj1fX2RvY19fKQ0KICAgIHBhcnNlci5hZGRfYXJndW1lbnQoImlwYSIsIHR5cGU9UGF0aCkNCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLW5vdGVzIiwgdHlwZT1QYXRoLCByZXF1aXJlZD1UcnVlLCBoZWxwPSJVVEYtOCB1cGRhdGUgc3VtbWFyeSIpDQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1ub3Rlcy1lbiIsIHR5cGU9UGF0aCwgaGVscD0iT3B0aW9uYWwgVVRGLTggRW5nbGlzaCB1cGRhdGUgc3VtbWFyeSIpDQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1vdXRwdXQiLCB0eXBlPVBhdGgsIHJlcXVpcmVkPVRydWUpDQogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkNCiAgICBpZiBhcmdzLmlwYS5yZXNvbHZlKCkgPT0gYXJncy5vdXRwdXQucmVzb2x2ZSgpOg0KICAgICAgICBwYXJzZXIuZXJyb3IoIm91dHB1dCBtdXN0IG5vdCBvdmVyd3JpdGUgdGhlIElQQSIpDQogICAgd2l0aCB6aXBmaWxlLlppcEZpbGUoYXJncy5pcGEpIGFzIGFyY2hpdmU6DQogICAgICAgIG5hbWVzID0gW24gZm9yIG4gaW4gYXJjaGl2ZS5uYW1lbGlzdCgpIGlmIHJlLmZ1bGxtYXRjaChyIlBheWxvYWQvW14vXStcLmFwcC9JbmZvXC5wbGlzdCIsIG4pXQ0KICAgICAgICBpZiBsZW4obmFtZXMpICE9IDE6DQogICAgICAgICAgICBwYXJzZXIuZXJyb3IoImV4cGVjdGVkIGV4YWN0bHkgb25lIG1haW4gYXBwbGljYXRpb24gSW5mby5wbGlzdCIpDQogICAgICAgIGluZm8gPSBwbGlzdGxpYi5sb2FkcyhhcmNoaXZlLnJlYWQobmFtZXNbMF0pKQ0KICAgIHZlcnNpb24gPSBpbmZvWyJDRkJ1bmRsZVNob3J0VmVyc2lvblN0cmluZyJdDQogICAgYnVpbGRfdGV4dCA9IGluZm9bIkNGQnVuZGxlVmVyc2lvbiJdDQogICAgbWluaW11bSA9IGluZm9bIk1pbmltdW1PU1ZlcnNpb24iXQ0KICAgIGlmIG5vdCByZS5mdWxsbWF0Y2gociJbMC05XStcLlswLTldK1wuWzAtOV0rIiwgdmVyc2lvbik6DQogICAgICAgIHBhcnNlci5lcnJvcigidmVyc2lvbiBtdXN0IGhhdmUgdGhyZWUgbnVtZXJpYyBjb21wb25lbnRzIikNCiAgICBpZiBub3QgcmUuZnVsbG1hdGNoKHIiWzAtOV0rIiwgYnVpbGRfdGV4dCkgb3IgaW50KGJ1aWxkX3RleHQpIDw9IDA6DQogICAgICAgIHBhcnNlci5lcnJvcigiYnVpbGQgbXVzdCBiZSBhIHBvc2l0aXZlIGludGVnZXIiKQ0KICAgIG5vdGVzID0gYXJncy5ub3Rlcy5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04Iikuc3RyaXAoKQ0KICAgIGlmIG5vdCBub3RlczoNCiAgICAgICAgcGFyc2VyLmVycm9yKCJub3RlcyBtdXN0IG5vdCBiZSBlbXB0eSIpDQogICAgZGlnZXN0ID0gaGFzaGxpYi5zaGEyNTYoKQ0KICAgIHdpdGggYXJncy5pcGEub3BlbigicmIiKSBhcyBzdHJlYW06DQogICAgICAgIGZvciBjaHVuayBpbiBpdGVyKGxhbWJkYTogc3RyZWFtLnJlYWQoMTAyNCAqIDEwMjQpLCBiIiIpOg0KICAgICAgICAgICAgZGlnZXN0LnVwZGF0ZShjaHVuaykNCiAgICBtZXRhZGF0YSA9IGRpY3Qoc2NoZW1hVmVyc2lvbj0xLCBwcm9kdWN0PSJDYXJXaXRoaW4iLCBwbGF0Zm9ybT0iaW9zIiwgdmVyc2lvbj12ZXJzaW9uLA0KICAgICAgICAgICAgICAgICAgICBidWlsZD1pbnQoYnVpbGRfdGV4dCksIG1pbmltdW1PU1ZlcnNpb249bWluaW11bSwgcmVsZWFzZVRhZz0idiIgKyB2ZXJzaW9uLA0KICAgICAgICAgICAgICAgICAgICBpcGFOYW1lPWFyZ3MuaXBhLm5hbWUsIHNpemU9YXJncy5pcGEuc3RhdCgpLnN0X3NpemUsDQogICAgICAgICAgICAgICAgICAgIHNoYTI1Nj1kaWdlc3QuaGV4ZGlnZXN0KCksIG5vdGVzPW5vdGVzKQ0KICAgIGlmIGFyZ3Mubm90ZXNfZW4gaXMgbm90IE5vbmU6DQogICAgICAgIG5vdGVzX2VuID0gYXJncy5ub3Rlc19lbi5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04Iikuc3RyaXAoKQ0KICAgICAgICBpZiBub3Qgbm90ZXNfZW46DQogICAgICAgICAgICBwYXJzZXIuZXJyb3IoIkVuZ2xpc2ggbm90ZXMgbXVzdCBub3QgYmUgZW1wdHkgd2hlbiBzdXBwbGllZCIpDQogICAgICAgIG1ldGFkYXRhWyJub3Rlc0VuIl0gPSBub3Rlc19lbg0KICAgIGFyZ3Mub3V0cHV0LndyaXRlX3RleHQoanNvbi5kdW1wcyhtZXRhZGF0YSwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikgKyAiXG4iLCBlbmNvZGluZz0idXRmLTgiKQ0KICAgIHByaW50KGFyZ3Mub3V0cHV0KQ0KDQoNCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6DQogICAgbWFpbigpDQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Generate ios-update.json from the exact public IPA. No upload is performed."""
+import argparse
+import hashlib
+import json
+import plistlib
+import re
+import zipfile
+from pathlib import Path
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("ipa", type=Path)
+    parser.add_argument("--notes", type=Path, required=True, help="UTF-8 update summary")
+    parser.add_argument("--notes-en", type=Path, help="Optional UTF-8 English update summary")
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    if args.ipa.resolve() == args.output.resolve():
+        parser.error("output must not overwrite the IPA")
+    with zipfile.ZipFile(args.ipa) as archive:
+        names = [n for n in archive.namelist() if re.fullmatch(r"Payload/[^/]+\.app/Info\.plist", n)]
+        if len(names) != 1:
+            parser.error("expected exactly one main application Info.plist")
+        info = plistlib.loads(archive.read(names[0]))
+    version = info["CFBundleShortVersionString"]
+    build_text = info["CFBundleVersion"]
+    minimum = info["MinimumOSVersion"]
+    if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version):
+        parser.error("version must have three numeric components")
+    if not re.fullmatch(r"[0-9]+", build_text) or int(build_text) <= 0:
+        parser.error("build must be a positive integer")
+    notes = args.notes.read_text(encoding="utf-8").strip()
+    if not notes:
+        parser.error("notes must not be empty")
+    digest = hashlib.sha256()
+    with args.ipa.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            digest.update(chunk)
+    metadata = dict(schemaVersion=1, product="CarWithin", platform="ios", version=version,
+                    build=int(build_text), minimumOSVersion=minimum, releaseTag="v" + version,
+                    ipaName=args.ipa.name, size=args.ipa.stat().st_size,
+                    sha256=digest.hexdigest(), notes=notes)
+    if args.notes_en is not None:
+        notes_en = args.notes_en.read_text(encoding="utf-8").strip()
+        if not notes_en:
+            parser.error("English notes must not be empty when supplied")
+        metadata["notesEn"] = notes_en
+    args.output.write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(args.output)
+
+
+if __name__ == "__main__":
+    main()

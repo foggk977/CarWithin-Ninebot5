@@ -1,1 +1,28 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KZW51bSBWZWhpY2xlTmF2aWdhdGlvblBvbGljeSB7DQogICAgc3RhdGljIGZ1bmMgcGVybWl0cyhfIGZyYW1lOiBWZWhpY2xlQkxFRnJhbWUsIHBhaXJpbmc6IEJvb2wsIGF1dGhlbnRpY2F0ZWQ6IEJvb2wsIHdhbnRzTmF2aWdhdGlvbjogQm9vbCkgLT4gQm9vbCB7DQogICAgICAgIGd1YXJkIGZyYW1lLnNyYyA9PSAweDNlIGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICBzd2l0Y2ggKGZyYW1lLmRzdCwgZnJhbWUuY29tbWFuZCwgZnJhbWUuaW5kZXgpIHsNCiAgICAgICAgY2FzZSAoMHgwNCwgMHg1YiwgMCk6DQogICAgICAgICAgICByZXR1cm4gIWF1dGhlbnRpY2F0ZWQgJiYgZnJhbWUucGF5bG9hZC5pc0VtcHR5DQogICAgICAgIGNhc2UgKDB4MDQsIDB4NWMsIDApOg0KICAgICAgICAgICAgcmV0dXJuIHBhaXJpbmcgJiYgIWF1dGhlbnRpY2F0ZWQgJiYgZnJhbWUucGF5bG9hZC5jb3VudCA9PSAzMg0KICAgICAgICBjYXNlICgweDA0LCAweDVkLCAwKToNCiAgICAgICAgICAgIHJldHVybiAhYXV0aGVudGljYXRlZCAmJiAoMS4uLjY0KS5jb250YWlucyhmcmFtZS5wYXlsb2FkLmNvdW50KQ0KICAgICAgICBjYXNlICgweDIzLCAweDcxLCAwKToNCiAgICAgICAgICAgIHJldHVybiBhdXRoZW50aWNhdGVkICYmIGZyYW1lLnBheWxvYWQgPT0gRGF0YShbd2FudHNOYXZpZ2F0aW9uID8gMSA6IDBdKQ0KICAgICAgICBjYXNlICgweDIzLCAweDcxLCAweDMwKToNCiAgICAgICAgICAgIHJldHVybiBhdXRoZW50aWNhdGVkICYmIHdhbnRzTmF2aWdhdGlvbiAmJiBmcmFtZS5wYXlsb2FkID09IERhdGEoWzFdKQ0KICAgICAgICBjYXNlICgweDIzLCAweDcxLCAweGZmKToNCiAgICAgICAgICAgIHJldHVybiBhdXRoZW50aWNhdGVkICYmICF3YW50c05hdmlnYXRpb24gJiYgZnJhbWUucGF5bG9hZC5pc0VtcHR5DQogICAgICAgIGRlZmF1bHQ6DQogICAgICAgICAgICByZXR1cm4gZmFsc2UNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHN0YXRpYyBmdW5jIGlzTmF2aWdhdGlvblN0YXJ0QWNrbm93bGVkZ2VtZW50KF8gZnJhbWU6IFZlaGljbGVCTEVGcmFtZSkgLT4gQm9vbCB7DQogICAgICAgIGZyYW1lLnNyYyA9PSAweDIzICYmIGZyYW1lLmRzdCA9PSAweDNlICYmIGZyYW1lLmNvbW1hbmQgPT0gMHg3MSAmJiBmcmFtZS5pbmRleCA9PSAwDQogICAgICAgICAgICAmJiAoZnJhbWUucGF5bG9hZC5pc0VtcHR5IHx8IGZyYW1lLnBheWxvYWQgPT0gRGF0YShbMF0pIHx8IGZyYW1lLnBheWxvYWQgPT0gRGF0YShbMV0pKQ0KICAgIH0NCn0NCg==
+import Foundation
+
+enum VehicleNavigationPolicy {
+    static func permits(_ frame: VehicleBLEFrame, pairing: Bool, authenticated: Bool, wantsNavigation: Bool) -> Bool {
+        guard frame.src == 0x3e else { return false }
+        switch (frame.dst, frame.command, frame.index) {
+        case (0x04, 0x5b, 0):
+            return !authenticated && frame.payload.isEmpty
+        case (0x04, 0x5c, 0):
+            return pairing && !authenticated && frame.payload.count == 32
+        case (0x04, 0x5d, 0):
+            return !authenticated && (1...64).contains(frame.payload.count)
+        case (0x23, 0x71, 0):
+            return authenticated && frame.payload == Data([wantsNavigation ? 1 : 0])
+        case (0x23, 0x71, 0x30):
+            return authenticated && wantsNavigation && frame.payload == Data([1])
+        case (0x23, 0x71, 0xff):
+            return authenticated && !wantsNavigation && frame.payload.isEmpty
+        default:
+            return false
+        }
+    }
+
+    static func isNavigationStartAcknowledgement(_ frame: VehicleBLEFrame) -> Bool {
+        frame.src == 0x23 && frame.dst == 0x3e && frame.command == 0x71 && frame.index == 0
+            && (frame.payload.isEmpty || frame.payload == Data([0]) || frame.payload == Data([1]))
+    }
+}

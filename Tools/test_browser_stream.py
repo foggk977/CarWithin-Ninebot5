@@ -1,1 +1,160 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMw0KIiIiVmVyaWZ5IENhcldpdGhpbidzIGxpdmUgTEFOIHRyYW5zcG9ydCAoV2ViU29ja2V0IHBhY2tldHMsIG5vdCBicm93c2VyIHJlbmRlcmluZykuIiIiDQoNCmltcG9ydCBhcmdwYXJzZQ0KaW1wb3J0IGFzeW5jaW8NCmltcG9ydCBqc29uDQppbXBvcnQgc3NsDQppbXBvcnQgdGltZQ0KZnJvbSBjb250ZXh0bGliIGltcG9ydCBBc3luY0V4aXRTdGFjaywgYXN5bmNjb250ZXh0bWFuYWdlcg0KDQpmcm9tIHdlYnNvY2tldHMuZXhjZXB0aW9ucyBpbXBvcnQgSW52YWxpZFN0YXR1c0NvZGUNCmZyb20gd2Vic29ja2V0cy5sZWdhY3kuY2xpZW50IGltcG9ydCBjb25uZWN0DQoNCg0KZGVmIGxvZyhtZXNzYWdlKToNCiAgICBwcmludCh0aW1lLnN0cmZ0aW1lKCIlSDolTTolUyIpLCBtZXNzYWdlLCBmbHVzaD1UcnVlKQ0KDQoNCmRlZiBlbmRwb2ludChhcmdzLCBzZWN1cmUpOg0KICAgIHNjaGVtZSwgcG9ydCA9ICgid3NzIiwgYXJncy5odHRwc19wb3J0KSBpZiBzZWN1cmUgZWxzZSAoIndzIiwgYXJncy5odHRwX3BvcnQpDQogICAgb3B0aW9ucyA9IHt9DQogICAgaWYgc2VjdXJlIGFuZCBhcmdzLmluc2VjdXJlOg0KICAgICAgICBjb250ZXh0ID0gc3NsLmNyZWF0ZV9kZWZhdWx0X2NvbnRleHQoKQ0KICAgICAgICBjb250ZXh0LmNoZWNrX2hvc3RuYW1lID0gRmFsc2UNCiAgICAgICAgY29udGV4dC52ZXJpZnlfbW9kZSA9IHNzbC5DRVJUX05PTkUNCiAgICAgICAgb3B0aW9uc1sic3NsIl0gPSBjb250ZXh0DQogICAgcmV0dXJuIGNvbm5lY3QoZiJ7c2NoZW1lfTovL3thcmdzLmhvc3R9Ontwb3J0fS9zdHJlYW0iLCBvcGVuX3RpbWVvdXQ9NSwNCiAgICAgICAgICAgICAgICAgICBjbG9zZV90aW1lb3V0PTEsIG1heF9zaXplPTE2ICogMTAyNCAqIDEwMjQsICoqb3B0aW9ucykNCg0KDQpAYXN5bmNjb250ZXh0bWFuYWdlcg0KYXN5bmMgZGVmIHZpZXdlcihhcmdzLCBkZWNvZGVyKToNCiAgICBhc3luYyB3aXRoIGVuZHBvaW50KGFyZ3MsIHNlY3VyZT1kZWNvZGVyID09ICJ3ZWJjb2RlY3MiKSBhcyB3czoNCiAgICAgICAgaGVsbG8gPSBqc29uLmxvYWRzKGF3YWl0IGFzeW5jaW8ud2FpdF9mb3Iod3MucmVjdigpLCA1KSkNCiAgICAgICAgaWYgaGVsbG8uZ2V0KCJ0eXBlIikgIT0gImhlbGxvIjoNCiAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcigibWlzc2luZyBoZWxsbyBtZXNzYWdlIikNCiAgICAgICAgYXdhaXQgd3Muc2VuZChqc29uLmR1bXBzKHsidHlwZSI6ICJyZWFkeSIsICJkZWNvZGVyIjogZGVjb2Rlcn0pKQ0KICAgICAgICB5aWVsZCB3cw0KDQoNCmFzeW5jIGRlZiBtb25pdG9yKHdzLCBuYW1lLCBkZWNvZGVyLCBkdXJhdGlvbiwgbWF4X2dhcCk6DQogICAgc3RhcnQgPSBsYXN0X2ZyYW1lID0gbGFzdF9yZXBvcnQgPSB0aW1lLm1vbm90b25pYygpDQogICAgbmV4dF9waW5nID0gc3RhcnQNCiAgICBmcmFtZXMgPSBrZXlmcmFtZXMgPSBwb25ncyA9IDANCiAgICByZWNvdmVyeV9hdCA9IE5vbmUNCiAgICByZWNvdmVyaWVzID0gaWRsZV9wcm9iZXMgPSAwDQogICAgaW5pdGlhbGl6ZWQgPSBGYWxzZQ0KICAgIGxhc3RfcGluZyA9IE5vbmUNCiAgICBmbXQgPSBOb25lDQogICAgbGFyZ2VzdF9nYXAgPSAwDQogICAgd2hpbGUgdGltZS5tb25vdG9uaWMoKSAtIHN0YXJ0IDwgZHVyYXRpb246DQogICAgICAgIG5vdyA9IHRpbWUubW9ub3RvbmljKCkNCiAgICAgICAgaWYgbm93ID49IG5leHRfcGluZzoNCiAgICAgICAgICAgIGlmIGxhc3RfcGluZyBpcyBub3QgTm9uZToNCiAgICAgICAgICAgICAgICByYWlzZSBUaW1lb3V0RXJyb3IoZiJ7bmFtZX06IG5vIHBvbmcgd2l0aGluIDUgc2Vjb25kcyIpDQogICAgICAgICAgICBsYXN0X3BpbmcgPSBpbnQobm93ICogMTAwMCkNCiAgICAgICAgICAgIGF3YWl0IHdzLnNlbmQoanNvbi5kdW1wcyh7InR5cGUiOiAicGluZyIsICJ0MCI6IGxhc3RfcGluZ30pKQ0KICAgICAgICAgICAgbmV4dF9waW5nID0gbm93ICsgNQ0KICAgICAgICB0cnk6DQogICAgICAgICAgICBtc2cgPSBhd2FpdCBhc3luY2lvLndhaXRfZm9yKHdzLnJlY3YoKSwgbWluKDEsIG1heF9nYXApKQ0KICAgICAgICBleGNlcHQgYXN5bmNpby5UaW1lb3V0RXJyb3I6DQogICAgICAgICAgICBtc2cgPSBOb25lDQogICAgICAgIG5vdyA9IHRpbWUubW9ub3RvbmljKCkNCiAgICAgICAgaWYgbm93IC0gbGFzdF9mcmFtZSA+PSBtYXhfZ2FwOg0KICAgICAgICAgICAgcmFpc2UgVGltZW91dEVycm9yKGYie25hbWV9OiBubyB2aWRlbyBmcmFtZSBmb3Ige25vdyAtIGxhc3RfZnJhbWU6LjJmfXMiKQ0KICAgICAgICBpZiBpc2luc3RhbmNlKG1zZywgc3RyKToNCiAgICAgICAgICAgIGRhdGEgPSBqc29uLmxvYWRzKG1zZykNCiAgICAgICAgICAgIGlmIGRhdGEuZ2V0KCJ0eXBlIikgPT0gImZvcm1hdCI6DQogICAgICAgICAgICAgICAgZm10ID0gZGF0YQ0KICAgICAgICAgICAgICAgIGlmIGRhdGEuZ2V0KCJkZWNvZGVyIikgIT0gZGVjb2RlciBvciAoDQogICAgICAgICAgICAgICAgICAgIGRlY29kZXIgPT0gIndlYmNvZGVjcyIgYW5kIG5vdCBkYXRhLmdldCgiZGVzY3JpcHRpb24iKQ0KICAgICAgICAgICAgICAgICk6DQogICAgICAgICAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcihmIntuYW1lfTogdW5leHBlY3RlZCBmb3JtYXQge2RhdGF9IikNCiAgICAgICAgICAgICAgICBsb2coZiJ7bmFtZX06IHtkYXRhWydjb2RlYyddfSB7ZGF0YVsnd2lkdGgnXX3Dl3tkYXRhWydoZWlnaHQnXX0gKHtkZWNvZGVyfSkiKQ0KICAgICAgICAgICAgZWxpZiBkYXRhLmdldCgidHlwZSIpID09ICJwb25nIiBhbmQgbGFzdF9waW5nIGlzIG5vdCBOb25lIGFuZCBkYXRhLmdldCgidDAiKSA9PSBsYXN0X3Bpbmc6DQogICAgICAgICAgICAgICAgcG9uZ3MgKz0gMQ0KICAgICAgICAgICAgICAgIGxhc3RfcGluZyA9IE5vbmUNCiAgICAgICAgZWxpZiBtc2cgaXMgbm90IE5vbmU6DQogICAgICAgICAgICBpZiBub3QgbXNnIG9yIG1zZ1swXSBub3QgaW4gKDAsIDEsIDIpOg0KICAgICAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcihmIntuYW1lfTogbWFsZm9ybWVkIHZpZGVvIHBhY2tldCIpDQogICAgICAgICAgICBpZiBtc2dbMF0gPT0gMjoNCiAgICAgICAgICAgICAgICBpbml0aWFsaXplZCA9IGIiZnR5cCIgaW4gbXNnIGFuZCBiIm1vb3YiIGluIG1zZw0KICAgICAgICAgICAgZWxzZToNCiAgICAgICAgICAgICAgICBpZiBkZWNvZGVyID09ICJtc2UiIGFuZCAobm90IGluaXRpYWxpemVkIG9yIGIibW9vZiIgbm90IGluIG1zZyBvciBiIm1kYXQiIG5vdCBpbiBtc2cpOg0KICAgICAgICAgICAgICAgICAgICByYWlzZSBSdW50aW1lRXJyb3IoZiJ7bmFtZX06IG1hbGZvcm1lZCBNUDQgZnJhZ21lbnQiKQ0KICAgICAgICAgICAgICAgIGlmIGRlY29kZXIgPT0gIndlYmNvZGVjcyIgYW5kIChsZW4obXNnKSA8PSAxMyBvciBub3QgaW50LmZyb21fYnl0ZXMobXNnWzE6OV0sICJiaWciKSk6DQogICAgICAgICAgICAgICAgICAgIHJhaXNlIFJ1bnRpbWVFcnJvcihmIntuYW1lfTogbWFsZm9ybWVkIFdlYkNvZGVjcyBwYWNrZXQiKQ0KICAgICAgICAgICAgICAgIGZyYW1lcyArPSAxDQogICAgICAgICAgICAgICAga2V5ZnJhbWVzICs9IG1zZ1swXSA9PSAxDQogICAgICAgICAgICAgICAgaWYgbXNnWzBdID09IDEgYW5kIHJlY292ZXJ5X2F0IGlzIG5vdCBOb25lOg0KICAgICAgICAgICAgICAgICAgICByZWNvdmVyaWVzICs9IDENCiAgICAgICAgICAgICAgICAgICAgcmVjb3ZlcnlfYXQgPSBOb25lDQogICAgICAgICAgICAgICAgbGFyZ2VzdF9nYXAgPSBtYXgobGFyZ2VzdF9nYXAsIG5vdyAtIGxhc3RfZnJhbWUpDQogICAgICAgICAgICAgICAgbGFzdF9mcmFtZSA9IG5vdw0KICAgICAgICBpZiByZWNvdmVyeV9hdCBpcyBub3QgTm9uZSBhbmQgbm93IC0gcmVjb3ZlcnlfYXQgPj0gMzoNCiAgICAgICAgICAgIHJhaXNlIFRpbWVvdXRFcnJvcihmIntuYW1lfTogbm8ga2V5ZnJhbWUgd2l0aGluIDMgc2Vjb25kcyBvZiBhIHJlY292ZXJ5IHJlcXVlc3QiKQ0KICAgICAgICAjIENhclBsYXkgY2FuIHN0b3AgcHJvZHVjaW5nIG9yZGluYXJ5IGZyYW1lcyB3aGVuIHRoZSBzY3JlZW4gaXMgc3RhdGljLg0KICAgICAgICAjIFByb2JlIHRoZSBzb3VyY2Ugd2l0aCBhIGtleWZyYW1lIHJlcXVlc3QgYmVmb3JlIHRyZWF0aW5nIGEgcGF1c2UgYXMgYSBzdGFsbC4NCiAgICAgICAgaWYgcmVjb3ZlcnlfYXQgaXMgTm9uZSBhbmQgKG5vdyAtIGxhc3RfZnJhbWUgPj0gbWluKDMsIG1heF9nYXAgLyAyKSBvciAoZnJhbWVzID49IDMwIGFuZCBub3QgcmVjb3ZlcmllcykpOg0KICAgICAgICAgICAgYXdhaXQgd3Muc2VuZCgneyJ0eXBlIjoia2V5ZnJhbWUiLCJyZWFzb24iOiJ0cmFuc3BvcnQgc3RhYmlsaXR5IHRlc3QifScpDQogICAgICAgICAgICByZWNvdmVyeV9hdCA9IG5vdw0KICAgICAgICAgICAgaWRsZV9wcm9iZXMgKz0gbm93IC0gbGFzdF9mcmFtZSA+PSBtaW4oMywgbWF4X2dhcCAvIDIpDQogICAgICAgIGlmIG5vdyAtIGxhc3RfcmVwb3J0ID49IDIwOg0KICAgICAgICAgICAgbG9nKGYie25hbWV9OiB7bm93LXN0YXJ0Oi4xZn1zLCB7ZnJhbWVzfSBmcmFtZXMsIHtwb25nc30gcG9uZ3MsIG1heCBnYXAge2xhcmdlc3RfZ2FwOi4zZn1zIikNCiAgICAgICAgICAgIGxhc3RfcmVwb3J0ID0gbm93DQogICAgaWYgbm90IGZtdCBvciBub3QgZnJhbWVzIG9yIG5vdCByZWNvdmVyaWVzIG9yIG5vdCBwb25nczoNCiAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKGYie25hbWV9OiBpbmNvbXBsZXRlIHN0cmVhbSBvciBrZXlmcmFtZSByZWNvdmVyeSIpDQogICAgbG9nKGYie25hbWV9OiBQQVNTIHt0aW1lLm1vbm90b25pYygpLXN0YXJ0Oi4xZn1zLCB7ZnJhbWVzfSBmcmFtZXMsICINCiAgICAgICAgZiJ7a2V5ZnJhbWVzfSBrZXlmcmFtZXMsIHtyZWNvdmVyaWVzfSByZWNvdmVyaWVzICh7aWRsZV9wcm9iZXN9IGlkbGUgcHJvYmVzKSwgIg0KICAgICAgICBmIntwb25nc30gcG9uZ3MsIG1heCBnYXAge2xhcmdlc3RfZ2FwOi4zZn1zIikNCg0KDQphc3luYyBkZWYgcnVuKGFyZ3MpOg0KICAgIGFzeW5jIHdpdGggdmlld2VyKGFyZ3MsIGFyZ3MuZGVjb2RlcikgYXMgcHJpbWFyeToNCiAgICAgICAgaWYgbm90IGFyZ3MubXVsdGk6DQogICAgICAgICAgICBhd2FpdCBtb25pdG9yKHByaW1hcnksICJwcmltYXJ5IiwgYXJncy5kZWNvZGVyLCBhcmdzLmR1cmF0aW9uLCBhcmdzLm1heF9nYXApDQogICAgICAgICAgICByZXR1cm4NCiAgICAgICAgYXN5bmMgd2l0aCBBc3luY0V4aXRTdGFjaygpIGFzIHN0YWNrOg0KICAgICAgICAgICAgc2Vjb25kID0gYXdhaXQgc3RhY2suZW50ZXJfYXN5bmNfY29udGV4dCh2aWV3ZXIoYXJncywgIm1zZSIpKQ0KICAgICAgICAgICAgdGhpcmQgPSBhd2FpdCBzdGFjay5lbnRlcl9hc3luY19jb250ZXh0KHZpZXdlcihhcmdzLCAid2ViY29kZWNzIikpDQogICAgICAgICAgICBmb3VydGggPSBOb25lIGlmIGFyZ3MuZXhpc3Rpbmdfdmlld2VyIGVsc2UgYXdhaXQgc3RhY2suZW50ZXJfYXN5bmNfY29udGV4dCh2aWV3ZXIoYXJncywgIm1zZSIpKQ0KICAgICAgICAgICAgdHJ5Og0KICAgICAgICAgICAgICAgIGFzeW5jIHdpdGggZW5kcG9pbnQoYXJncywgc2VjdXJlPUZhbHNlKToNCiAgICAgICAgICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCJ1bmV4cGVjdGVkbHkgYWNjZXB0ZWQgYSBmaWZ0aCB2aWV3ZXIiKQ0KICAgICAgICAgICAgZXhjZXB0IEludmFsaWRTdGF0dXNDb2RlIGFzIGVycm9yOg0KICAgICAgICAgICAgICAgIGlmIGVycm9yLnN0YXR1c19jb2RlICE9IDUwMzoNCiAgICAgICAgICAgICAgICAgICAgcmFpc2UNCiAgICAgICAgICAgICAgICBsb2coImZpZnRoIHZpZXdlcjogUEFTUyBIVFRQIDUwMyIpDQoNCiAgICAgICAgICAgIGFzeW5jIGRlZiByZWNvbm5lY3QoKToNCiAgICAgICAgICAgICAgICBhd2FpdCBtb25pdG9yKHNlY29uZCwgInNlY29uZCIsICJtc2UiLCA4LCBhcmdzLm1heF9nYXApDQogICAgICAgICAgICAgICAgYXdhaXQgc2Vjb25kLmNsb3NlKCkNCiAgICAgICAgICAgICAgICBhd2FpdCBhc3luY2lvLnNsZWVwKDAuNSkNCiAgICAgICAgICAgICAgICBhc3luYyB3aXRoIHZpZXdlcihhcmdzLCAibXNlIikgYXMgcmVjb25uZWN0ZWQ6DQogICAgICAgICAgICAgICAgICAgIGF3YWl0IG1vbml0b3IocmVjb25uZWN0ZWQsICJzZWNvbmQgcmVjb25uZWN0ZWQiLCAibXNlIiwgOCwgYXJncy5tYXhfZ2FwKQ0KDQogICAgICAgICAgICBjaGVja3MgPSBbbW9uaXRvcihwcmltYXJ5LCAicHJpbWFyeSIsIGFyZ3MuZGVjb2RlciwgYXJncy5kdXJhdGlvbiwgYXJncy5tYXhfZ2FwKSwNCiAgICAgICAgICAgICAgICAgICAgICByZWNvbm5lY3QoKSwgbW9uaXRvcih0aGlyZCwgInRoaXJkIiwgIndlYmNvZGVjcyIsIGFyZ3MuZHVyYXRpb24sIGFyZ3MubWF4X2dhcCldDQogICAgICAgICAgICBpZiBmb3VydGggaXMgbm90IE5vbmU6DQogICAgICAgICAgICAgICAgY2hlY2tzLmFwcGVuZChtb25pdG9yKGZvdXJ0aCwgImZvdXJ0aCIsICJtc2UiLCBhcmdzLmR1cmF0aW9uLCBhcmdzLm1heF9nYXApKQ0KICAgICAgICAgICAgYXdhaXQgYXN5bmNpby5nYXRoZXIoKmNoZWNrcykNCg0KDQppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOg0KICAgIHBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKGRlc2NyaXB0aW9uPV9fZG9jX18pDQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiaG9zdCIsIGhlbHA9ImlQaG9uZSBJUHY0IGFkZHJlc3Mgb24gdGhpcyBMQU4iKQ0KICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0taHR0cC1wb3J0IiwgdHlwZT1pbnQsIGRlZmF1bHQ9OTg4OCkNCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLWh0dHBzLXBvcnQiLCB0eXBlPWludCwgZGVmYXVsdD05ODg5KQ0KICAgIHBhcnNlci5hZGRfYXJndW1lbnQoIi0tZGVjb2RlciIsIGNob2ljZXM9WyJ3ZWJjb2RlY3MiLCAibXNlIl0sIGRlZmF1bHQ9IndlYmNvZGVjcyIpDQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1kdXJhdGlvbiIsIHR5cGU9ZmxvYXQsIGRlZmF1bHQ9MzAsIGhlbHA9InNlY29uZHMgcGVyIHBlcnNpc3RlbnQgY29ubmVjdGlvbiIpDQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1tYXgtZ2FwIiwgdHlwZT1mbG9hdCwgZGVmYXVsdD01LCBoZWxwPSJtYXhpbXVtIGFjY2VwdGFibGUgZ2FwIGJldHdlZW4gcGFja2V0cyBpbiBzZWNvbmRzIikNCiAgICBwYXJzZXIuYWRkX2FyZ3VtZW50KCItLW11bHRpIiwgYWN0aW9uPSJzdG9yZV90cnVlIiwgaGVscD0iY2hlY2sgZm91ciB2aWV3ZXJzLCBsaW1pdCwgYW5kIHJlY29ubmVjdCIpDQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1leGlzdGluZy12aWV3ZXIiLCBhY3Rpb249InN0b3JlX3RydWUiLCBoZWxwPSJ3aXRoIC0tbXVsdGksIGtlZXAgb25lIGFscmVhZHkgY29ubmVjdGVkIHZpZXdlciBpbiB0aGUgZm91ciBzbG90cyIpDQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1pbnNlY3VyZSIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIsIGhlbHA9ImFjY2VwdCB0aGUgcGhvbmUncyBzZWxmLXNpZ25lZCBjZXJ0aWZpY2F0ZSBvbiB0aGlzIHRlc3QgTEFOIikNCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQ0KICAgIGlmIGFyZ3MuZHVyYXRpb24gPCAoMjAgaWYgYXJncy5tdWx0aSBlbHNlIDgpIG9yIGFyZ3MubWF4X2dhcCA8PSAwOg0KICAgICAgICBwYXJzZXIuZXJyb3IoInVzZSBhdCBsZWFzdCA4IHNlY29uZHMgKDIwIHdpdGggLS1tdWx0aSkgYW5kIGEgcG9zaXRpdmUgLS1tYXgtZ2FwIikNCiAgICBpZiBhcmdzLmV4aXN0aW5nX3ZpZXdlciBhbmQgbm90IGFyZ3MubXVsdGk6DQogICAgICAgIHBhcnNlci5lcnJvcigiLS1leGlzdGluZy12aWV3ZXIgcmVxdWlyZXMgLS1tdWx0aSIpDQogICAgYXN5bmNpby5ydW4ocnVuKGFyZ3MpKQ0K
+#!/usr/bin/env python3
+"""Verify CarWithin's live LAN transport (WebSocket packets, not browser rendering)."""
+
+import argparse
+import asyncio
+import json
+import ssl
+import time
+from contextlib import AsyncExitStack, asynccontextmanager
+
+from websockets.exceptions import InvalidStatusCode
+from websockets.legacy.client import connect
+
+
+def log(message):
+    print(time.strftime("%H:%M:%S"), message, flush=True)
+
+
+def endpoint(args, secure):
+    scheme, port = ("wss", args.https_port) if secure else ("ws", args.http_port)
+    options = {}
+    if secure and args.insecure:
+        context = ssl.create_default_context()
+        context.check_hostname = False
+        context.verify_mode = ssl.CERT_NONE
+        options["ssl"] = context
+    return connect(f"{scheme}://{args.host}:{port}/stream", open_timeout=5,
+                   close_timeout=1, max_size=16 * 1024 * 1024, **options)
+
+
+@asynccontextmanager
+async def viewer(args, decoder):
+    async with endpoint(args, secure=decoder == "webcodecs") as ws:
+        hello = json.loads(await asyncio.wait_for(ws.recv(), 5))
+        if hello.get("type") != "hello":
+            raise RuntimeError("missing hello message")
+        await ws.send(json.dumps({"type": "ready", "decoder": decoder}))
+        yield ws
+
+
+async def monitor(ws, name, decoder, duration, max_gap):
+    start = last_frame = last_report = time.monotonic()
+    next_ping = start
+    frames = keyframes = pongs = 0
+    recovery_at = None
+    recoveries = idle_probes = 0
+    initialized = False
+    last_ping = None
+    fmt = None
+    largest_gap = 0
+    while time.monotonic() - start < duration:
+        now = time.monotonic()
+        if now >= next_ping:
+            if last_ping is not None:
+                raise TimeoutError(f"{name}: no pong within 5 seconds")
+            last_ping = int(now * 1000)
+            await ws.send(json.dumps({"type": "ping", "t0": last_ping}))
+            next_ping = now + 5
+        try:
+            msg = await asyncio.wait_for(ws.recv(), min(1, max_gap))
+        except asyncio.TimeoutError:
+            msg = None
+        now = time.monotonic()
+        if now - last_frame >= max_gap:
+            raise TimeoutError(f"{name}: no video frame for {now - last_frame:.2f}s")
+        if isinstance(msg, str):
+            data = json.loads(msg)
+            if data.get("type") == "format":
+                fmt = data
+                if data.get("decoder") != decoder or (
+                    decoder == "webcodecs" and not data.get("description")
+                ):
+                    raise RuntimeError(f"{name}: unexpected format {data}")
+                log(f"{name}: {data['codec']} {data['width']}×{data['height']} ({decoder})")
+            elif data.get("type") == "pong" and last_ping is not None and data.get("t0") == last_ping:
+                pongs += 1
+                last_ping = None
+        elif msg is not None:
+            if not msg or msg[0] not in (0, 1, 2):
+                raise RuntimeError(f"{name}: malformed video packet")
+            if msg[0] == 2:
+                initialized = b"ftyp" in msg and b"moov" in msg
+            else:
+                if decoder == "mse" and (not initialized or b"moof" not in msg or b"mdat" not in msg):
+                    raise RuntimeError(f"{name}: malformed MP4 fragment")
+                if decoder == "webcodecs" and (len(msg) <= 13 or not int.from_bytes(msg[1:9], "big")):
+                    raise RuntimeError(f"{name}: malformed WebCodecs packet")
+                frames += 1
+                keyframes += msg[0] == 1
+                if msg[0] == 1 and recovery_at is not None:
+                    recoveries += 1
+                    recovery_at = None
+                largest_gap = max(largest_gap, now - last_frame)
+                last_frame = now
+        if recovery_at is not None and now - recovery_at >= 3:
+            raise TimeoutError(f"{name}: no keyframe within 3 seconds of a recovery request")
+        # CarPlay can stop producing ordinary frames when the screen is static.
+        # Probe the source with a keyframe request before treating a pause as a stall.
+        if recovery_at is None and (now - last_frame >= min(3, max_gap / 2) or (frames >= 30 and not recoveries)):
+            await ws.send('{"type":"keyframe","reason":"transport stability test"}')
+            recovery_at = now
+            idle_probes += now - last_frame >= min(3, max_gap / 2)
+        if now - last_report >= 20:
+            log(f"{name}: {now-start:.1f}s, {frames} frames, {pongs} pongs, max gap {largest_gap:.3f}s")
+            last_report = now
+    if not fmt or not frames or not recoveries or not pongs:
+        raise RuntimeError(f"{name}: incomplete stream or keyframe recovery")
+    log(f"{name}: PASS {time.monotonic()-start:.1f}s, {frames} frames, "
+        f"{keyframes} keyframes, {recoveries} recoveries ({idle_probes} idle probes), "
+        f"{pongs} pongs, max gap {largest_gap:.3f}s")
+
+
+async def run(args):
+    async with viewer(args, args.decoder) as primary:
+        if not args.multi:
+            await monitor(primary, "primary", args.decoder, args.duration, args.max_gap)
+            return
+        async with AsyncExitStack() as stack:
+            second = await stack.enter_async_context(viewer(args, "mse"))
+            third = await stack.enter_async_context(viewer(args, "webcodecs"))
+            fourth = None if args.existing_viewer else await stack.enter_async_context(viewer(args, "mse"))
+            try:
+                async with endpoint(args, secure=False):
+                    raise RuntimeError("unexpectedly accepted a fifth viewer")
+            except InvalidStatusCode as error:
+                if error.status_code != 503:
+                    raise
+                log("fifth viewer: PASS HTTP 503")
+
+            async def reconnect():
+                await monitor(second, "second", "mse", 8, args.max_gap)
+                await second.close()
+                await asyncio.sleep(0.5)
+                async with viewer(args, "mse") as reconnected:
+                    await monitor(reconnected, "second reconnected", "mse", 8, args.max_gap)
+
+            checks = [monitor(primary, "primary", args.decoder, args.duration, args.max_gap),
+                      reconnect(), monitor(third, "third", "webcodecs", args.duration, args.max_gap)]
+            if fourth is not None:
+                checks.append(monitor(fourth, "fourth", "mse", args.duration, args.max_gap))
+            await asyncio.gather(*checks)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("host", help="iPhone IPv4 address on this LAN")
+    parser.add_argument("--http-port", type=int, default=9888)
+    parser.add_argument("--https-port", type=int, default=9889)
+    parser.add_argument("--decoder", choices=["webcodecs", "mse"], default="webcodecs")
+    parser.add_argument("--duration", type=float, default=30, help="seconds per persistent connection")
+    parser.add_argument("--max-gap", type=float, default=5, help="maximum acceptable gap between packets in seconds")
+    parser.add_argument("--multi", action="store_true", help="check four viewers, limit, and reconnect")
+    parser.add_argument("--existing-viewer", action="store_true", help="with --multi, keep one already connected viewer in the four slots")
+    parser.add_argument("--insecure", action="store_true", help="accept the phone's self-signed certificate on this test LAN")
+    args = parser.parse_args()
+    if args.duration < (20 if args.multi else 8) or args.max_gap <= 0:
+        parser.error("use at least 8 seconds (20 with --multi) and a positive --max-gap")
+    if args.existing_viewer and not args.multi:
+        parser.error("--existing-viewer requires --multi")
+    asyncio.run(run(args))

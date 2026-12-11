@@ -1,1 +1,235 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIE1pbmltYWwgc2luZ2xlLXRyYWNrIGZyYWdtZW50ZWQgTVA0IHdyaXRlciBmb3IgbGl2ZSBILjI2NCAvIEguMjY1IGFjY2VzcyB1bml0cy4NCmVudW0gRnJhZ21lbnRlZE1QNCB7DQogICAgc3RydWN0IEZvcm1hdCB7DQogICAgICAgIGxldCBjb2RlY1N0cmluZzogU3RyaW5nDQogICAgICAgIGxldCBpbml0aWFsaXphdGlvblNlZ21lbnQ6IERhdGENCiAgICAgICAgbGV0IHNhbXBsZUR1cmF0aW9uOiBVSW50MzINCiAgICAgICAgbGV0IHRpbWVzY2FsZTogVUludDMyDQogICAgfQ0KDQogICAgc3RhdGljIGZ1bmMgZm9ybWF0KHBhcmFtZXRlcnM6IFZpZGVvUGFyYW1ldGVyU2V0cywgd2lkdGg6IEludCwgaGVpZ2h0OiBJbnQsIGZwczogSW50KSB0aHJvd3MgLT4gRm9ybWF0IHsNCiAgICAgICAgZ3VhcmQgcGFyYW1ldGVycy5pc0NvbXBsZXRlLA0KICAgICAgICAgICAgICAoMS4uLjY1XzUzNSkuY29udGFpbnMod2lkdGgpLCAoMS4uLjY1XzUzNSkuY29udGFpbnMoaGVpZ2h0KSwNCiAgICAgICAgICAgICAgKDMwLi4uNjApLmNvbnRhaW5zKGZwcyksIGZwcy5pc011bHRpcGxlKG9mOiA1KSBlbHNlIHsNCiAgICAgICAgICAgIHRocm93IE1QNEVycm9yLmludmFsaWRGb3JtYXQNCiAgICAgICAgfQ0KICAgICAgICAvLyBFYWNoIENhclBsYXkgcmF0ZSBmcm9tIDMwIHRvIDYwIEZQUyBpbiBzdGVwcyBvZiBmaXZlIGRpdmlkZXMgdGhpcyBleGFjdGx5Lg0KICAgICAgICBsZXQgdGltZXNjYWxlOiBVSW50MzIgPSAxMzhfNjAwDQogICAgICAgIGxldCBkdXJhdGlvbiA9IHRpbWVzY2FsZSAvIFVJbnQzMihmcHMpDQogICAgICAgIGxldCByZWNvcmQgPSB0cnkgcGFyYW1ldGVycy5kZWNvZGVyQ29uZmlndXJhdGlvblJlY29yZCgpDQogICAgICAgIGxldCBlbnRyeTogKFN0cmluZywgU3RyaW5nKSA9IHBhcmFtZXRlcnMuY29kZWMgPT0gLmgyNjQgPyAoImF2YzEiLCAiYXZjQyIpIDogKCJodmMxIiwgImh2Y0MiKQ0KICAgICAgICByZXR1cm4gRm9ybWF0KGNvZGVjU3RyaW5nOiB0cnkgcGFyYW1ldGVycy5jb2RlY1N0cmluZygpLA0KICAgICAgICAgICAgICAgICAgICAgIGluaXRpYWxpemF0aW9uU2VnbWVudDogaW5pdGlhbGl6YXRpb24oc2FtcGxlRW50cnk6IGVudHJ5LjAsIGNvbmZpZ0JveDogZW50cnkuMSwgcmVjb3JkOiByZWNvcmQsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3aWR0aDogd2lkdGgsIGhlaWdodDogaGVpZ2h0LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGltZXNjYWxlOiB0aW1lc2NhbGUsIGRlZmF1bHREdXJhdGlvbjogZHVyYXRpb24pLA0KICAgICAgICAgICAgICAgICAgICAgIHNhbXBsZUR1cmF0aW9uOiBkdXJhdGlvbiwgdGltZXNjYWxlOiB0aW1lc2NhbGUpDQogICAgfQ0KDQogICAgc3RhdGljIGZ1bmMgZnJhZ21lbnQoc2VxdWVuY2U6IFVJbnQzMiwgZGVjb2RlVGltZTogVUludDY0LCBkdXJhdGlvbjogVUludDMyLA0KICAgICAgICAgICAgICAgICAgICAgICAgIGFjY2Vzc1VuaXQ6IERhdGEsIGtleWZyYW1lOiBCb29sKSAtPiBEYXRhIHsNCiAgICAgICAgbGV0IGZsYWdzOiBVSW50MzIgPSBrZXlmcmFtZSA/IDB4MDIwMDAwMDAgOiAweDAxMDEwMDAwDQogICAgICAgIGZ1bmMgbWFrZU1vb2YoZGF0YU9mZnNldDogVUludDMyKSAtPiBEYXRhIHsNCiAgICAgICAgICAgIGxldCBtZmhkID0gZnVsbEJveCgibWZoZCIsIGJvZHk6IGJlMzIoc2VxdWVuY2UpKQ0KICAgICAgICAgICAgbGV0IHRmaGQgPSBmdWxsQm94KCJ0ZmhkIiwgZmxhZ3M6IDB4MDIwMDAwLCBib2R5OiBiZTMyKDEpKQ0KICAgICAgICAgICAgbGV0IHRmZHQgPSBmdWxsQm94KCJ0ZmR0IiwgdmVyc2lvbjogMSwgYm9keTogYmU2NChkZWNvZGVUaW1lKSkNCiAgICAgICAgICAgIHZhciB0cnVuQm9keSA9IGJlMzIoMSkNCiAgICAgICAgICAgIHRydW5Cb2R5LmFwcGVuZChiZTMyKGRhdGFPZmZzZXQpKQ0KICAgICAgICAgICAgdHJ1bkJvZHkuYXBwZW5kKGJlMzIoZHVyYXRpb24pKQ0KICAgICAgICAgICAgdHJ1bkJvZHkuYXBwZW5kKGJlMzIoVUludDMyKGFjY2Vzc1VuaXQuY291bnQpKSkNCiAgICAgICAgICAgIHRydW5Cb2R5LmFwcGVuZChiZTMyKGZsYWdzKSkNCiAgICAgICAgICAgIGxldCB0cnVuID0gZnVsbEJveCgidHJ1biIsIGZsYWdzOiAweDAwMDcwMSwgYm9keTogdHJ1bkJvZHkpDQogICAgICAgICAgICByZXR1cm4gYm94KCJtb29mIiwgbWZoZCArIGJveCgidHJhZiIsIHRmaGQgKyB0ZmR0ICsgdHJ1bikpDQogICAgICAgIH0NCiAgICAgICAgbGV0IHBsYWNlaG9sZGVyID0gbWFrZU1vb2YoZGF0YU9mZnNldDogMCkNCiAgICAgICAgbGV0IG1vb2YgPSBtYWtlTW9vZihkYXRhT2Zmc2V0OiBVSW50MzIocGxhY2Vob2xkZXIuY291bnQgKyA4KSkNCiAgICAgICAgcmV0dXJuIG1vb2YgKyBib3goIm1kYXQiLCBhY2Nlc3NVbml0KQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgaW5pdGlhbGl6YXRpb24oc2FtcGxlRW50cnk6IFN0cmluZywgY29uZmlnQm94OiBTdHJpbmcsIHJlY29yZDogRGF0YSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdpZHRoOiBJbnQsIGhlaWdodDogSW50LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGltZXNjYWxlOiBVSW50MzIsIGRlZmF1bHREdXJhdGlvbjogVUludDMyKSAtPiBEYXRhIHsNCiAgICAgICAgbGV0IGJyYW5kcyA9IHNhbXBsZUVudHJ5ID09ICJhdmMxIiA/ICJpc29taXNvNmF2YzFtcDQxIiA6ICJpc29taXNvNmh2YzFtcDQxIg0KICAgICAgICBsZXQgZnR5cCA9IGJveCgiZnR5cCIsIERhdGEoImlzb20iLnV0ZjgpICsgYmUzMigweDIwMCkgKyBEYXRhKGJyYW5kcy51dGY4KSkNCg0KICAgICAgICB2YXIgbXZoZCA9IGJlMzIoMCkgKyBiZTMyKDApICsgYmUzMih0aW1lc2NhbGUpICsgYmUzMigwKQ0KICAgICAgICBtdmhkLmFwcGVuZChiZTMyKDB4MDAwMTAwMDApKTsgbXZoZC5hcHBlbmQoYmUxNigweDAxMDApKTsgbXZoZC5hcHBlbmQoRGF0YShjb3VudDogMTApKQ0KICAgICAgICBtdmhkLmFwcGVuZChtYXRyaXgoKSk7IG12aGQuYXBwZW5kKERhdGEoY291bnQ6IDI0KSk7IG12aGQuYXBwZW5kKGJlMzIoMikpDQoNCiAgICAgICAgdmFyIHRraGQgPSBiZTMyKDApICsgYmUzMigwKSArIGJlMzIoMSkgKyBiZTMyKDApICsgYmUzMigwKSArIERhdGEoY291bnQ6IDgpDQogICAgICAgIHRraGQuYXBwZW5kKGJlMTYoMCkpOyB0a2hkLmFwcGVuZChiZTE2KDApKTsgdGtoZC5hcHBlbmQoYmUxNigwKSk7IHRraGQuYXBwZW5kKGJlMTYoMCkpDQogICAgICAgIHRraGQuYXBwZW5kKG1hdHJpeCgpKTsgdGtoZC5hcHBlbmQoYmUzMihVSW50MzIod2lkdGgpIDw8IDE2KSk7IHRraGQuYXBwZW5kKGJlMzIoVUludDMyKGhlaWdodCkgPDwgMTYpKQ0KDQogICAgICAgIHZhciBtZGhkID0gYmUzMigwKSArIGJlMzIoMCkgKyBiZTMyKHRpbWVzY2FsZSkgKyBiZTMyKDApDQogICAgICAgIG1kaGQuYXBwZW5kKGJlMTYoMHg1NWM0KSk7IG1kaGQuYXBwZW5kKGJlMTYoMCkpDQogICAgICAgIGxldCBoZGxyID0gYmUzMigwKSArIERhdGEoInZpZGUiLnV0ZjgpICsgRGF0YShjb3VudDogMTIpICsgRGF0YSgiQ2FyV2l0aGluXDAiLnV0ZjgpDQogICAgICAgIGxldCB2bWhkID0gYmUxNigwKSArIGJlMTYoMCkgKyBiZTE2KDApICsgYmUxNigwKQ0KICAgICAgICBsZXQgdXJsID0gZnVsbEJveCgidXJsICIsIGZsYWdzOiAxLCBib2R5OiBEYXRhKCkpDQogICAgICAgIGxldCBkcmVmID0gZnVsbEJveCgiZHJlZiIsIGJvZHk6IGJlMzIoMSkgKyB1cmwpDQogICAgICAgIGxldCBkaW5mID0gYm94KCJkaW5mIiwgZHJlZikNCg0KICAgICAgICB2YXIgdmlzdWFsID0gRGF0YShjb3VudDogNik7IHZpc3VhbC5hcHBlbmQoYmUxNigxKSk7IHZpc3VhbC5hcHBlbmQoRGF0YShjb3VudDogMTYpKQ0KICAgICAgICB2aXN1YWwuYXBwZW5kKGJlMTYoVUludDE2KHdpZHRoKSkpOyB2aXN1YWwuYXBwZW5kKGJlMTYoVUludDE2KGhlaWdodCkpKQ0KICAgICAgICB2aXN1YWwuYXBwZW5kKGJlMzIoMHgwMDQ4MDAwMCkpOyB2aXN1YWwuYXBwZW5kKGJlMzIoMHgwMDQ4MDAwMCkpOyB2aXN1YWwuYXBwZW5kKGJlMzIoMCkpOyB2aXN1YWwuYXBwZW5kKGJlMTYoMSkpDQogICAgICAgIHZpc3VhbC5hcHBlbmQoRGF0YShjb3VudDogMzIpKTsgdmlzdWFsLmFwcGVuZChiZTE2KDB4MDAxOCkpOyB2aXN1YWwuYXBwZW5kKGJlMTYoMHhmZmZmKSkNCiAgICAgICAgdmlzdWFsLmFwcGVuZChib3goY29uZmlnQm94LCByZWNvcmQpKQ0KICAgICAgICBsZXQgc3RzZCA9IGZ1bGxCb3goInN0c2QiLCBib2R5OiBiZTMyKDEpICsgYm94KHNhbXBsZUVudHJ5LCB2aXN1YWwpKQ0KICAgICAgICBsZXQgZW1wdHlUYWJsZSA9IGJlMzIoMCkNCiAgICAgICAgbGV0IHN0YmwgPSBib3goInN0YmwiLCBzdHNkICsgZnVsbEJveCgic3R0cyIsIGJvZHk6IGVtcHR5VGFibGUpICsgZnVsbEJveCgic3RzYyIsIGJvZHk6IGVtcHR5VGFibGUpDQogICAgICAgICAgICAgICAgICAgICAgICsgZnVsbEJveCgic3RzeiIsIGJvZHk6IGJlMzIoMCkgKyBiZTMyKDApKSArIGZ1bGxCb3goInN0Y28iLCBib2R5OiBlbXB0eVRhYmxlKSkNCiAgICAgICAgbGV0IG1pbmYgPSBib3goIm1pbmYiLCBmdWxsQm94KCJ2bWhkIiwgZmxhZ3M6IDEsIGJvZHk6IHZtaGQpICsgZGluZiArIHN0YmwpDQogICAgICAgIGxldCBtZGlhID0gYm94KCJtZGlhIiwgZnVsbEJveCgibWRoZCIsIGJvZHk6IG1kaGQpICsgZnVsbEJveCgiaGRsciIsIGJvZHk6IGhkbHIpICsgbWluZikNCiAgICAgICAgbGV0IHRyYWsgPSBib3goInRyYWsiLCBmdWxsQm94KCJ0a2hkIiwgZmxhZ3M6IDcsIGJvZHk6IHRraGQpICsgbWRpYSkNCiAgICAgICAgbGV0IHRyZXggPSBmdWxsQm94KCJ0cmV4IiwgYm9keTogYmUzMigxKSArIGJlMzIoMSkgKyBiZTMyKGRlZmF1bHREdXJhdGlvbikgKyBiZTMyKDApICsgYmUzMigwKSkNCiAgICAgICAgbGV0IG1vb3YgPSBib3goIm1vb3YiLCBmdWxsQm94KCJtdmhkIiwgYm9keTogbXZoZCkgKyB0cmFrICsgYm94KCJtdmV4IiwgdHJleCkpDQogICAgICAgIHJldHVybiBmdHlwICsgbW9vdg0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgbWF0cml4KCkgLT4gRGF0YSB7DQogICAgICAgIGJlMzIoMHgwMDAxMDAwMCkgKyBiZTMyKDApICsgYmUzMigwKSArIGJlMzIoMCkgKyBiZTMyKDB4MDAwMTAwMDApICsgYmUzMigwKQ0KICAgICAgICAgICAgKyBiZTMyKDApICsgYmUzMigwKSArIGJlMzIoMHg0MDAwMDAwMCkNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIGZ1bGxCb3goXyB0eXBlOiBTdHJpbmcsIHZlcnNpb246IFVJbnQ4ID0gMCwgZmxhZ3M6IFVJbnQzMiA9IDAsIGJvZHk6IERhdGEpIC0+IERhdGEgew0KICAgICAgICBib3godHlwZSwgRGF0YShbdmVyc2lvbiwgVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiBmbGFncyA+PiAxNiksDQogICAgICAgICAgICAgICAgICAgICAgICBVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IGZsYWdzID4+IDgpLCBVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IGZsYWdzKV0pICsgYm9keSkNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIGJveChfIHR5cGU6IFN0cmluZywgXyBib2R5OiBEYXRhKSAtPiBEYXRhIHsNCiAgICAgICAgcHJlY29uZGl0aW9uKHR5cGUudXRmOC5jb3VudCA9PSA0KQ0KICAgICAgICByZXR1cm4gYmUzMihVSW50MzIoYm9keS5jb3VudCArIDgpKSArIERhdGEodHlwZS51dGY4KSArIGJvZHkNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIGJlMTYoXyB2YWx1ZTogVUludDE2KSAtPiBEYXRhIHsNCiAgICAgICAgRGF0YShbVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiB2YWx1ZSA+PiA4KSwgVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiB2YWx1ZSldKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgYmUzMihfIHZhbHVlOiBVSW50MzIpIC0+IERhdGEgew0KICAgICAgICBEYXRhKFsyNCwgMTYsIDgsIDBdLm1hcCB7IFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogdmFsdWUgPj4gJDApIH0pDQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBiZTY0KF8gdmFsdWU6IFVJbnQ2NCkgLT4gRGF0YSB7DQogICAgICAgIERhdGEoc3RyaWRlKGZyb206IDU2LCB0aHJvdWdoOiAwLCBieTogLTgpLm1hcCB7IFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogdmFsdWUgPj4gJDApIH0pDQogICAgfQ0KDQogICAgcHJpdmF0ZSBlbnVtIE1QNEVycm9yOiBMb2NhbGl6ZWRFcnJvciB7DQogICAgICAgIGNhc2UgaW52YWxpZEZvcm1hdA0KICAgICAgICB2YXIgZXJyb3JEZXNjcmlwdGlvbjogU3RyaW5nPyB7IENXTCgi5peg5rOV55Sf5oiQ5rWP6KeI5Zmo5omA6ZyA55qEIE1QNCDop4bpopHphY3nva4iKSB9DQogICAgfQ0KfQ0KDQovLy8gUm9sbGluZywgdmlkZW8tb25seSBITFMgZm9yIEFWUGxheWVyIGFuZCBBaXJQbGF5IHZpZGVvIHJlY2VpdmVycy4gQWNjZXNzIHN0YXlzIHNjb3BlZA0KLy8vIHRvIHRoZSBjdXJyZW50IHNlc3Npb24gVVJMLCBhbmQgdGhlIHNlcnZlciBvd25zIGFsbCBtdXRhdGlvbnMgb24gaXRzIHNlcmlhbCBxdWV1ZS4NCmZpbmFsIGNsYXNzIENhclBsYXlITFMgew0KICAgIHByaXZhdGUgc3RhdGljIGxldCB0YXJnZXREdXJhdGlvbiA9IDMNCiAgICBlbnVtIEV2ZW50IHsgY2FzZSBub25lLCByZWFkeSwga2V5ZnJhbWVOZWVkZWQgfQ0KICAgIHByaXZhdGUgc3RydWN0IFNlZ21lbnQgew0KICAgICAgICBsZXQgbnVtYmVyOiBVSW50NjQNCiAgICAgICAgbGV0IGR1cmF0aW9uOiBEb3VibGUNCiAgICAgICAgbGV0IGRhdGE6IERhdGENCiAgICB9DQoNCiAgICBsZXQgaWQ6IFVVSUQNCiAgICBwcml2YXRlIGxldCBiYXNlVVJMOiBTdHJpbmcNCiAgICBwcml2YXRlIHZhciBpbml0aWFsaXphdGlvbjogRGF0YT8NCiAgICBwcml2YXRlIHZhciBjb2RlY1N0cmluZzogU3RyaW5nPw0KICAgIHByaXZhdGUgdmFyIHNlZ21lbnRzOiBbU2VnbWVudF0gPSBbXQ0KICAgIHByaXZhdGUgdmFyIHBlbmRpbmcgPSBEYXRhKCkNCiAgICBwcml2YXRlIHZhciBwZW5kaW5nRnJhbWVzID0gMA0KICAgIHByaXZhdGUgdmFyIHBlbmRpbmdEdXJhdGlvbjogVUludDY0ID0gMA0KICAgIHByaXZhdGUgdmFyIHNlcXVlbmNlOiBVSW50MzIgPSAxDQogICAgcHJpdmF0ZSB2YXIgc2VnbWVudE51bWJlcjogVUludDY0ID0gMA0KICAgIHByaXZhdGUgdmFyIGRlY29kZVRpbWU6IFVJbnQ2NCA9IDANCiAgICBwcml2YXRlIHZhciByZXF1ZXN0ZWRBdDogVUludDY0ID0gMA0KICAgIHByaXZhdGUgdmFyIGFubm91bmNlZCA9IGZhbHNlDQogICAgcHJpdmF0ZSB2YXIgcHJldmlvdXNBcnJpdmFsVXM6IFVJbnQ2ND8NCiAgICBwcml2YXRlIHZhciBmb3JtYXRHZW5lcmF0aW9uID0gMA0KDQogICAgaW5pdChpZDogVVVJRCwgb3JpZ2luOiBTdHJpbmcpIHsNCiAgICAgICAgc2VsZi5pZCA9IGlkDQogICAgICAgIGJhc2VVUkwgPSAiXChvcmlnaW4pL2FpcnBsYXkvXChpZC51dWlkU3RyaW5nKSINCiAgICB9DQoNCiAgICBmdW5jIGFwcGVuZChzYW1wbGU6IERhdGEsIGtleWZyYW1lOiBCb29sLCBmb3JtYXQ6IEZyYWdtZW50ZWRNUDQuRm9ybWF0LCBhcnJpdmFsVXM6IFVJbnQ2NCkgLT4gRXZlbnQgew0KICAgICAgICBpZiBpbml0aWFsaXphdGlvbiAhPSBmb3JtYXQuaW5pdGlhbGl6YXRpb25TZWdtZW50IHsNCiAgICAgICAgICAgIGlmIGluaXRpYWxpemF0aW9uICE9IG5pbCB7IGZvcm1hdEdlbmVyYXRpb24gKz0gMSB9DQogICAgICAgICAgICBkaXNjYXJkUGVuZGluZygpDQogICAgICAgICAgICBpbml0aWFsaXphdGlvbiA9IGZvcm1hdC5pbml0aWFsaXphdGlvblNlZ21lbnQNCiAgICAgICAgICAgIGNvZGVjU3RyaW5nID0gZm9ybWF0LmNvZGVjU3RyaW5nDQogICAgICAgICAgICBzZWdtZW50cy5yZW1vdmVBbGwoKQ0KICAgICAgICAgICAgYW5ub3VuY2VkID0gZmFsc2UNCiAgICAgICAgICAgIHByZXZpb3VzQXJyaXZhbFVzID0gbmlsDQogICAgICAgIH0NCiAgICAgICAgaWYga2V5ZnJhbWUsIHBlbmRpbmdGcmFtZXMgPiAwIHsNCiAgICAgICAgICAgIHNlZ21lbnRzLmFwcGVuZChTZWdtZW50KG51bWJlcjogc2VnbWVudE51bWJlciwNCiAgICAgICAgICAgICAgICBkdXJhdGlvbjogRG91YmxlKHBlbmRpbmdEdXJhdGlvbikgLyBEb3VibGUoZm9ybWF0LnRpbWVzY2FsZSksIGRhdGE6IHBlbmRpbmcpKQ0KICAgICAgICAgICAgc2VnbWVudE51bWJlciArPSAxDQogICAgICAgICAgICB3aGlsZSBzZWdtZW50cy5jb3VudCA+IDEyIHx8IHNlZ21lbnRzLnJlZHVjZSgwLCB7ICQwICsgJDEuZGF0YS5jb3VudCB9KSA+IDMyICogMTAyNCAqIDEwMjQgew0KICAgICAgICAgICAgICAgIHNlZ21lbnRzLnJlbW92ZUZpcnN0KCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHBlbmRpbmcgPSBEYXRhKCk7IHBlbmRpbmdGcmFtZXMgPSAwOyBwZW5kaW5nRHVyYXRpb24gPSAwDQogICAgICAgIH0NCiAgICAgICAgaWYga2V5ZnJhbWUgfHwgcGVuZGluZ0ZyYW1lcyA+IDAgew0KICAgICAgICAgICAgLy8gQ2FyUGxheSBpcyB2YXJpYWJsZS1yYXRlIChlc3BlY2lhbGx5IG9uIHN0YXRpYyBzY3JlZW5zKS4gQ291bnRpbmcgZXZlcnkNCiAgICAgICAgICAgIC8vIHNhbXBsZSBhcyAxL21heEZQUyBjb21wcmVzc2VzIHJlYWwgdGltZSBhbmQgZHJhaW5zIGEgbGl2ZSBwbGF5ZXIncyBidWZmZXIuDQogICAgICAgICAgICBsZXQgZWxhcHNlZFVzID0gcHJldmlvdXNBcnJpdmFsVXMuZmxhdE1hcCB7IGFycml2YWxVcyA+PSAkMCA/IGFycml2YWxVcyAtICQwIDogbmlsIH0NCiAgICAgICAgICAgIGxldCBkdXJhdGlvbiA9IGVsYXBzZWRVcy5tYXAgew0KICAgICAgICAgICAgICAgIFVJbnQzMihtYXgoMSwgbWluKERvdWJsZShmb3JtYXQudGltZXNjYWxlKSAqIDMsDQogICAgICAgICAgICAgICAgICAgIChEb3VibGUoJDApICogRG91YmxlKGZvcm1hdC50aW1lc2NhbGUpIC8gMV8wMDBfMDAwKS5yb3VuZGVkKCkpKSkNCiAgICAgICAgICAgIH0gPz8gZm9ybWF0LnNhbXBsZUR1cmF0aW9uDQogICAgICAgICAgICBwcmV2aW91c0Fycml2YWxVcyA9IGFycml2YWxVcw0KICAgICAgICAgICAgbGV0IGZyYWdtZW50ID0gRnJhZ21lbnRlZE1QNC5mcmFnbWVudChzZXF1ZW5jZTogc2VxdWVuY2UsIGRlY29kZVRpbWU6IGRlY29kZVRpbWUsDQogICAgICAgICAgICAgICAgZHVyYXRpb246IGR1cmF0aW9uLCBhY2Nlc3NVbml0OiBzYW1wbGUsIGtleWZyYW1lOiBrZXlmcmFtZSkNCiAgICAgICAgICAgIHBlbmRpbmcuYXBwZW5kKGZyYWdtZW50KTsgcGVuZGluZ0ZyYW1lcyArPSAxDQogICAgICAgICAgICBzZXF1ZW5jZSAmKz0gMQ0KICAgICAgICAgICAgcGVuZGluZ0R1cmF0aW9uICs9IFVJbnQ2NChkdXJhdGlvbikNCiAgICAgICAgICAgIGRlY29kZVRpbWUgKz0gVUludDY0KGR1cmF0aW9uKQ0KICAgICAgICAgICAgaWYgcGVuZGluZy5jb3VudCA+IDggKiAxMDI0ICogMTAyNCB8fCBwZW5kaW5nRHVyYXRpb24gPiBVSW50NjQoU2VsZi50YXJnZXREdXJhdGlvbikgKiBVSW50NjQoZm9ybWF0LnRpbWVzY2FsZSkgew0KICAgICAgICAgICAgICAgIGRpc2NhcmRQZW5kaW5nKCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBpZiBzZWdtZW50cy5jb3VudCA+PSAzLCAhYW5ub3VuY2VkIHsNCiAgICAgICAgICAgIGFubm91bmNlZCA9IHRydWUNCiAgICAgICAgICAgIHJldHVybiAucmVhZHkNCiAgICAgICAgfQ0KICAgICAgICBsZXQgZHVyYXRpb24gPSBEb3VibGUocGVuZGluZ0R1cmF0aW9uKSAvIERvdWJsZShmb3JtYXQudGltZXNjYWxlKQ0KICAgICAgICBpZiAoZHVyYXRpb24gPj0gMSB8fCBwZW5kaW5nRnJhbWVzID09IDApLCBhcnJpdmFsVXMgLSByZXF1ZXN0ZWRBdCA+PSAxXzAwMF8wMDAgew0KICAgICAgICAgICAgcmVxdWVzdGVkQXQgPSBhcnJpdmFsVXMNCiAgICAgICAgICAgIHJldHVybiAua2V5ZnJhbWVOZWVkZWQNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gLm5vbmUNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgZGlzY2FyZFBlbmRpbmcoKSB7DQogICAgICAgIGRlY29kZVRpbWUgLT0gcGVuZGluZ0R1cmF0aW9uDQogICAgICAgIHBlbmRpbmcgPSBEYXRhKCk7IHBlbmRpbmdGcmFtZXMgPSAwOyBwZW5kaW5nRHVyYXRpb24gPSAwDQogICAgfQ0KDQogICAgZnVuYyByZXNvdXJjZShhdCBwYXRoOiBTdHJpbmcpIC0+ICh0eXBlOiBTdHJpbmcsIGJvZHk6IERhdGEpPyB7DQogICAgICAgIGxldCBwcmVmaXggPSAiL2FpcnBsYXkvXChpZC51dWlkU3RyaW5nKS8iDQogICAgICAgIGd1YXJkIHBhdGguaGFzUHJlZml4KHByZWZpeCkgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBsZXQgdGFpbCA9IHBhdGguZHJvcEZpcnN0KHByZWZpeC5jb3VudCkNCiAgICAgICAgaWYgdGFpbCA9PSAibWFzdGVyLm0zdTgiLCBsZXQgY29kZWNTdHJpbmcsICFzZWdtZW50cy5pc0VtcHR5IHsNCiAgICAgICAgICAgIGxldCBiYW5kd2lkdGggPSBzZWdtZW50cy5tYXAgeyBJbnQoY2VpbChEb3VibGUoJDAuZGF0YS5jb3VudCAqIDgpIC8gJDAuZHVyYXRpb24pKSB9Lm1heCgpID8/IDANCiAgICAgICAgICAgIGxldCB0ZXh0ID0gIiNFWFRNM1VcbiNFWFQtWC1WRVJTSU9OOjdcbiNFWFQtWC1JTkRFUEVOREVOVC1TRUdNRU5UU1xuI0VYVC1YLVNUUkVBTS1JTkY6QkFORFdJRFRIPVwobWF4KDIwXzAwMF8wMDAsIGJhbmR3aWR0aCkpLENPREVDUz1cIlwoY29kZWNTdHJpbmcpXCJcblwoYmFzZVVSTCkvaW5kZXgubTN1OFxuIg0KICAgICAgICAgICAgcmV0dXJuICgiYXBwbGljYXRpb24vdm5kLmFwcGxlLm1wZWd1cmwiLCBEYXRhKHRleHQudXRmOCkpDQogICAgICAgIH0NCiAgICAgICAgaWYgdGFpbCA9PSAiaW5kZXgubTN1OCIsIGxldCBmaXJzdCA9IHNlZ21lbnRzLmZpcnN0IHsNCiAgICAgICAgICAgIHZhciB0ZXh0ID0gIiNFWFRNM1VcbiNFWFQtWC1WRVJTSU9OOjdcbiNFWFQtWC1JTkRFUEVOREVOVC1TRUdNRU5UU1xuI0VYVC1YLVRBUkdFVERVUkFUSU9OOlwoU2VsZi50YXJnZXREdXJhdGlvbilcbiINCiAgICAgICAgICAgIHRleHQgKz0gIiNFWFQtWC1NRURJQS1TRVFVRU5DRTpcKGZpcnN0Lm51bWJlcilcbiNFWFQtWC1ESVNDT05USU5VSVRZLVNFUVVFTkNFOlwoZm9ybWF0R2VuZXJhdGlvbilcbiINCiAgICAgICAgICAgIHRleHQgKz0gIiNFWFQtWC1NQVA6VVJJPVwiXChiYXNlVVJMKS9pbml0LVwoZm9ybWF0R2VuZXJhdGlvbikubXA0XCJcbiINCiAgICAgICAgICAgIGZvciBzZWdtZW50IGluIHNlZ21lbnRzIHsNCiAgICAgICAgICAgICAgICB0ZXh0ICs9IFN0cmluZyhmb3JtYXQ6ICIjRVhUSU5GOiUuM2YsXG4iLCBsb2NhbGU6IExvY2FsZShpZGVudGlmaWVyOiAiZW5fVVNfUE9TSVgiKSwgc2VnbWVudC5kdXJhdGlvbikNCiAgICAgICAgICAgICAgICB0ZXh0ICs9ICJcKGJhc2VVUkwpL1woc2VnbWVudC5udW1iZXIpLm00c1xuIg0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgcmV0dXJuICgiYXBwbGljYXRpb24vdm5kLmFwcGxlLm1wZWd1cmwiLCBEYXRhKHRleHQudXRmOCkpDQogICAgICAgIH0NCiAgICAgICAgaWYgdGFpbCA9PSAiaW5pdC1cKGZvcm1hdEdlbmVyYXRpb24pLm1wNCIsIGxldCBpbml0aWFsaXphdGlvbiB7IHJldHVybiAoInZpZGVvL21wNCIsIGluaXRpYWxpemF0aW9uKSB9DQogICAgICAgIGlmIHRhaWwuaGFzU3VmZml4KCIubTRzIiksIGxldCBudW1iZXIgPSBVSW50NjQodGFpbC5kcm9wTGFzdCg0KSksDQogICAgICAgICAgIGxldCBzZWdtZW50ID0gc2VnbWVudHMuZmlyc3Qod2hlcmU6IHsgJDAubnVtYmVyID09IG51bWJlciB9KSB7DQogICAgICAgICAgICByZXR1cm4gKCJ2aWRlby9pc28uc2VnbWVudCIsIHNlZ21lbnQuZGF0YSkNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gbmlsDQogICAgfQ0KfQ0K
+import Foundation
+
+/// Minimal single-track fragmented MP4 writer for live H.264 / H.265 access units.
+enum FragmentedMP4 {
+    struct Format {
+        let codecString: String
+        let initializationSegment: Data
+        let sampleDuration: UInt32
+        let timescale: UInt32
+    }
+
+    static func format(parameters: VideoParameterSets, width: Int, height: Int, fps: Int) throws -> Format {
+        guard parameters.isComplete,
+              (1...65_535).contains(width), (1...65_535).contains(height),
+              (30...60).contains(fps), fps.isMultiple(of: 5) else {
+            throw MP4Error.invalidFormat
+        }
+        // Each CarPlay rate from 30 to 60 FPS in steps of five divides this exactly.
+        let timescale: UInt32 = 138_600
+        let duration = timescale / UInt32(fps)
+        let record = try parameters.decoderConfigurationRecord()
+        let entry: (String, String) = parameters.codec == .h264 ? ("avc1", "avcC") : ("hvc1", "hvcC")
+        return Format(codecString: try parameters.codecString(),
+                      initializationSegment: initialization(sampleEntry: entry.0, configBox: entry.1, record: record,
+                                                            width: width, height: height,
+                                                            timescale: timescale, defaultDuration: duration),
+                      sampleDuration: duration, timescale: timescale)
+    }
+
+    static func fragment(sequence: UInt32, decodeTime: UInt64, duration: UInt32,
+                         accessUnit: Data, keyframe: Bool) -> Data {
+        let flags: UInt32 = keyframe ? 0x02000000 : 0x01010000
+        func makeMoof(dataOffset: UInt32) -> Data {
+            let mfhd = fullBox("mfhd", body: be32(sequence))
+            let tfhd = fullBox("tfhd", flags: 0x020000, body: be32(1))
+            let tfdt = fullBox("tfdt", version: 1, body: be64(decodeTime))
+            var trunBody = be32(1)
+            trunBody.append(be32(dataOffset))
+            trunBody.append(be32(duration))
+            trunBody.append(be32(UInt32(accessUnit.count)))
+            trunBody.append(be32(flags))
+            let trun = fullBox("trun", flags: 0x000701, body: trunBody)
+            return box("moof", mfhd + box("traf", tfhd + tfdt + trun))
+        }
+        let placeholder = makeMoof(dataOffset: 0)
+        let moof = makeMoof(dataOffset: UInt32(placeholder.count + 8))
+        return moof + box("mdat", accessUnit)
+    }
+
+    private static func initialization(sampleEntry: String, configBox: String, record: Data,
+                                       width: Int, height: Int,
+                                       timescale: UInt32, defaultDuration: UInt32) -> Data {
+        let brands = sampleEntry == "avc1" ? "isomiso6avc1mp41" : "isomiso6hvc1mp41"
+        let ftyp = box("ftyp", Data("isom".utf8) + be32(0x200) + Data(brands.utf8))
+
+        var mvhd = be32(0) + be32(0) + be32(timescale) + be32(0)
+        mvhd.append(be32(0x00010000)); mvhd.append(be16(0x0100)); mvhd.append(Data(count: 10))
+        mvhd.append(matrix()); mvhd.append(Data(count: 24)); mvhd.append(be32(2))
+
+        var tkhd = be32(0) + be32(0) + be32(1) + be32(0) + be32(0) + Data(count: 8)
+        tkhd.append(be16(0)); tkhd.append(be16(0)); tkhd.append(be16(0)); tkhd.append(be16(0))
+        tkhd.append(matrix()); tkhd.append(be32(UInt32(width) << 16)); tkhd.append(be32(UInt32(height) << 16))
+
+        var mdhd = be32(0) + be32(0) + be32(timescale) + be32(0)
+        mdhd.append(be16(0x55c4)); mdhd.append(be16(0))
+        let hdlr = be32(0) + Data("vide".utf8) + Data(count: 12) + Data("CarWithin\0".utf8)
+        let vmhd = be16(0) + be16(0) + be16(0) + be16(0)
+        let url = fullBox("url ", flags: 1, body: Data())
+        let dref = fullBox("dref", body: be32(1) + url)
+        let dinf = box("dinf", dref)
+
+        var visual = Data(count: 6); visual.append(be16(1)); visual.append(Data(count: 16))
+        visual.append(be16(UInt16(width))); visual.append(be16(UInt16(height)))
+        visual.append(be32(0x00480000)); visual.append(be32(0x00480000)); visual.append(be32(0)); visual.append(be16(1))
+        visual.append(Data(count: 32)); visual.append(be16(0x0018)); visual.append(be16(0xffff))
+        visual.append(box(configBox, record))
+        let stsd = fullBox("stsd", body: be32(1) + box(sampleEntry, visual))
+        let emptyTable = be32(0)
+        let stbl = box("stbl", stsd + fullBox("stts", body: emptyTable) + fullBox("stsc", body: emptyTable)
+                       + fullBox("stsz", body: be32(0) + be32(0)) + fullBox("stco", body: emptyTable))
+        let minf = box("minf", fullBox("vmhd", flags: 1, body: vmhd) + dinf + stbl)
+        let mdia = box("mdia", fullBox("mdhd", body: mdhd) + fullBox("hdlr", body: hdlr) + minf)
+        let trak = box("trak", fullBox("tkhd", flags: 7, body: tkhd) + mdia)
+        let trex = fullBox("trex", body: be32(1) + be32(1) + be32(defaultDuration) + be32(0) + be32(0))
+        let moov = box("moov", fullBox("mvhd", body: mvhd) + trak + box("mvex", trex))
+        return ftyp + moov
+    }
+
+    private static func matrix() -> Data {
+        be32(0x00010000) + be32(0) + be32(0) + be32(0) + be32(0x00010000) + be32(0)
+            + be32(0) + be32(0) + be32(0x40000000)
+    }
+
+    private static func fullBox(_ type: String, version: UInt8 = 0, flags: UInt32 = 0, body: Data) -> Data {
+        box(type, Data([version, UInt8(truncatingIfNeeded: flags >> 16),
+                        UInt8(truncatingIfNeeded: flags >> 8), UInt8(truncatingIfNeeded: flags)]) + body)
+    }
+
+    private static func box(_ type: String, _ body: Data) -> Data {
+        precondition(type.utf8.count == 4)
+        return be32(UInt32(body.count + 8)) + Data(type.utf8) + body
+    }
+
+    private static func be16(_ value: UInt16) -> Data {
+        Data([UInt8(truncatingIfNeeded: value >> 8), UInt8(truncatingIfNeeded: value)])
+    }
+
+    private static func be32(_ value: UInt32) -> Data {
+        Data([24, 16, 8, 0].map { UInt8(truncatingIfNeeded: value >> $0) })
+    }
+
+    private static func be64(_ value: UInt64) -> Data {
+        Data(stride(from: 56, through: 0, by: -8).map { UInt8(truncatingIfNeeded: value >> $0) })
+    }
+
+    private enum MP4Error: LocalizedError {
+        case invalidFormat
+        var errorDescription: String? { CWL("无法生成浏览器所需的 MP4 视频配置") }
+    }
+}
+
+/// Rolling, video-only HLS for AVPlayer and AirPlay video receivers. Access stays scoped
+/// to the current session URL, and the server owns all mutations on its serial queue.
+final class CarPlayHLS {
+    private static let targetDuration = 3
+    enum Event { case none, ready, keyframeNeeded }
+    private struct Segment {
+        let number: UInt64
+        let duration: Double
+        let data: Data
+    }
+
+    let id: UUID
+    private let baseURL: String
+    private var initialization: Data?
+    private var codecString: String?
+    private var segments: [Segment] = []
+    private var pending = Data()
+    private var pendingFrames = 0
+    private var pendingDuration: UInt64 = 0
+    private var sequence: UInt32 = 1
+    private var segmentNumber: UInt64 = 0
+    private var decodeTime: UInt64 = 0
+    private var requestedAt: UInt64 = 0
+    private var announced = false
+    private var previousArrivalUs: UInt64?
+    private var formatGeneration = 0
+
+    init(id: UUID, origin: String) {
+        self.id = id
+        baseURL = "\(origin)/airplay/\(id.uuidString)"
+    }
+
+    func append(sample: Data, keyframe: Bool, format: FragmentedMP4.Format, arrivalUs: UInt64) -> Event {
+        if initialization != format.initializationSegment {
+            if initialization != nil { formatGeneration += 1 }
+            discardPending()
+            initialization = format.initializationSegment
+            codecString = format.codecString
+            segments.removeAll()
+            announced = false
+            previousArrivalUs = nil
+        }
+        if keyframe, pendingFrames > 0 {
+            segments.append(Segment(number: segmentNumber,
+                duration: Double(pendingDuration) / Double(format.timescale), data: pending))
+            segmentNumber += 1
+            while segments.count > 12 || segments.reduce(0, { $0 + $1.data.count }) > 32 * 1024 * 1024 {
+                segments.removeFirst()
+            }
+            pending = Data(); pendingFrames = 0; pendingDuration = 0
+        }
+        if keyframe || pendingFrames > 0 {
+            // CarPlay is variable-rate (especially on static screens). Counting every
+            // sample as 1/maxFPS compresses real time and drains a live player's buffer.
+            let elapsedUs = previousArrivalUs.flatMap { arrivalUs >= $0 ? arrivalUs - $0 : nil }
+            let duration = elapsedUs.map {
+                UInt32(max(1, min(Double(format.timescale) * 3,
+                    (Double($0) * Double(format.timescale) / 1_000_000).rounded())))
+            } ?? format.sampleDuration
+            previousArrivalUs = arrivalUs
+            let fragment = FragmentedMP4.fragment(sequence: sequence, decodeTime: decodeTime,
+                duration: duration, accessUnit: sample, keyframe: keyframe)
+            pending.append(fragment); pendingFrames += 1
+            sequence &+= 1
+            pendingDuration += UInt64(duration)
+            decodeTime += UInt64(duration)
+            if pending.count > 8 * 1024 * 1024 || pendingDuration > UInt64(Self.targetDuration) * UInt64(format.timescale) {
+                discardPending()
+            }
+        }
+        if segments.count >= 3, !announced {
+            announced = true
+            return .ready
+        }
+        let duration = Double(pendingDuration) / Double(format.timescale)
+        if (duration >= 1 || pendingFrames == 0), arrivalUs - requestedAt >= 1_000_000 {
+            requestedAt = arrivalUs
+            return .keyframeNeeded
+        }
+        return .none
+    }
+
+    private func discardPending() {
+        decodeTime -= pendingDuration
+        pending = Data(); pendingFrames = 0; pendingDuration = 0
+    }
+
+    func resource(at path: String) -> (type: String, body: Data)? {
+        let prefix = "/airplay/\(id.uuidString)/"
+        guard path.hasPrefix(prefix) else { return nil }
+        let tail = path.dropFirst(prefix.count)
+        if tail == "master.m3u8", let codecString, !segments.isEmpty {
+            let bandwidth = segments.map { Int(ceil(Double($0.data.count * 8) / $0.duration)) }.max() ?? 0
+            let text = "#EXTM3U\n#EXT-X-VERSION:7\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXT-X-STREAM-INF:BANDWIDTH=\(max(20_000_000, bandwidth)),CODECS=\"\(codecString)\"\n\(baseURL)/index.m3u8\n"
+            return ("application/vnd.apple.mpegurl", Data(text.utf8))
+        }
+        if tail == "index.m3u8", let first = segments.first {
+            var text = "#EXTM3U\n#EXT-X-VERSION:7\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXT-X-TARGETDURATION:\(Self.targetDuration)\n"
+            text += "#EXT-X-MEDIA-SEQUENCE:\(first.number)\n#EXT-X-DISCONTINUITY-SEQUENCE:\(formatGeneration)\n"
+            text += "#EXT-X-MAP:URI=\"\(baseURL)/init-\(formatGeneration).mp4\"\n"
+            for segment in segments {
+                text += String(format: "#EXTINF:%.3f,\n", locale: Locale(identifier: "en_US_POSIX"), segment.duration)
+                text += "\(baseURL)/\(segment.number).m4s\n"
+            }
+            return ("application/vnd.apple.mpegurl", Data(text.utf8))
+        }
+        if tail == "init-\(formatGeneration).mp4", let initialization { return ("video/mp4", initialization) }
+        if tail.hasSuffix(".m4s"), let number = UInt64(tail.dropLast(4)),
+           let segment = segments.first(where: { $0.number == number }) {
+            return ("video/iso.segment", segment.data)
+        }
+        return nil
+    }
+}

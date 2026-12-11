@@ -1,1 +1,51 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEFHUEwtMy4wLW9ubHkNCi8vDQovLyDnp4HmnIkgQVBJ77ya6YCa6L+HIEFWU3lzdGVtQ29udHJvbGxlciDorr7nva7ns7vnu5/lqpLkvZPpn7Pph4/vvIgwfjHvvInjgIINCi8vDQovLyDov57kuIrovabmnLrlkI4gTVBWb2x1bWVWaWV3IOS4jeWGjeWMheWQq+mfs+mHjyBzbGlkZXLvvIjooqvot6/lvoTlkI3mm7/mjaLvvInvvIzlhazlvIAgQVBJIOaXoOazleaLqOWbnumfs+mHj+OAgg0KLy8gQVZTeXN0ZW1Db250cm9sbGVyIOS9jeS6jiBDZWxlc3RpYWwg56eB5pyJ5qGG5p6277yM6KKrIFVJS2l0IOmXtOaOpeWKoOi9veOAgui/memHjOeUqA0KLy8gTlNDbGFzc0Zyb21TdHJpbmcgKyBOU0ludm9jYXRpb24g5Yqo5oCB6LCD55So77yM6YG/5YWN5Zyo6ZO+5o6l5pyf55u05o6l5byV55So56eB5pyJ5qGG5p6255qE57G756ym5Y+344CCDQovLyDku4Xoh6rnlKjvvIjpnZ4gQXBwIFN0b3Jl77yJ44CCDQoNCiNpbXBvcnQgPEZvdW5kYXRpb24vRm91bmRhdGlvbi5oPg0KI2ltcG9ydCA8c3RyaW5nLmg+DQojaW1wb3J0IDxzdGRib29sLmg+DQoNCmJvb2wgdGRzX3NldF9zeXN0ZW1fdm9sdW1lKGZsb2F0IHZvbHVtZSkgew0KICAgIENsYXNzIGNvbnRyb2xsZXJDbGFzcyA9IE5TQ2xhc3NGcm9tU3RyaW5nKEAiQVZTeXN0ZW1Db250cm9sbGVyIik7DQogICAgaWYgKCFbY29udHJvbGxlckNsYXNzIHJlc3BvbmRzVG9TZWxlY3RvcjpAc2VsZWN0b3Ioc2hhcmVkQVZTeXN0ZW1Db250cm9sbGVyKV0pIHsNCiAgICAgICAgcmV0dXJuIGZhbHNlOw0KICAgIH0NCiAgICBpZCBjb250cm9sbGVyID0gW2NvbnRyb2xsZXJDbGFzcyBwZXJmb3JtU2VsZWN0b3I6QHNlbGVjdG9yKHNoYXJlZEFWU3lzdGVtQ29udHJvbGxlcildOw0KICAgIGlmICghY29udHJvbGxlcikgew0KICAgICAgICByZXR1cm4gZmFsc2U7DQogICAgfQ0KDQogICAgU0VMIHNlbGVjdG9yID0gQHNlbGVjdG9yKHNldFZvbHVtZVRvOmZvckNhdGVnb3J5Oik7DQogICAgTlNNZXRob2RTaWduYXR1cmUgKnNpZ25hdHVyZSA9IFtjb250cm9sbGVyIG1ldGhvZFNpZ25hdHVyZUZvclNlbGVjdG9yOnNlbGVjdG9yXTsNCiAgICBpZiAoc2lnbmF0dXJlLm51bWJlck9mQXJndW1lbnRzICE9IDQgfHwNCiAgICAgICAgc3RyY21wKFtzaWduYXR1cmUgZ2V0QXJndW1lbnRUeXBlQXRJbmRleDoyXSwgQGVuY29kZShmbG9hdCkpICE9IDAgfHwNCiAgICAgICAgc3RyY21wKFtzaWduYXR1cmUgZ2V0QXJndW1lbnRUeXBlQXRJbmRleDozXSwgQGVuY29kZShpZCkpICE9IDAgfHwNCiAgICAgICAgc2lnbmF0dXJlLm1ldGhvZFJldHVybkxlbmd0aCAhPSBzaXplb2YoQk9PTCkpIHsNCiAgICAgICAgcmV0dXJuIGZhbHNlOw0KICAgIH0NCg0KICAgIE5TSW52b2NhdGlvbiAqaW52b2NhdGlvbiA9IFtOU0ludm9jYXRpb24gaW52b2NhdGlvbldpdGhNZXRob2RTaWduYXR1cmU6c2lnbmF0dXJlXTsNCiAgICBpbnZvY2F0aW9uLnRhcmdldCA9IGNvbnRyb2xsZXI7DQogICAgaW52b2NhdGlvbi5zZWxlY3RvciA9IHNlbGVjdG9yOw0KICAgIE5TU3RyaW5nICpjYXRlZ29yeSA9IEAiQXVkaW8vVmlkZW8iOw0KICAgIC8vIOWPguaVsOe0ouW8le+8mjA9c2VsZiwgMT1fY21kLCAyPXZvbHVtZSwgMz1jYXRlZ29yeeOAgg0KICAgIFtpbnZvY2F0aW9uIHNldEFyZ3VtZW50OiZ2b2x1bWUgYXRJbmRleDoyXTsNCiAgICBbaW52b2NhdGlvbiBzZXRBcmd1bWVudDomY2F0ZWdvcnkgYXRJbmRleDozXTsNCiAgICBAdHJ5IHsNCiAgICAgICAgW2ludm9jYXRpb24gaW52b2tlXTsNCiAgICB9IEBjYXRjaCAoTlNFeGNlcHRpb24gKmV4Y2VwdGlvbikgew0KICAgICAgICByZXR1cm4gZmFsc2U7DQogICAgfQ0KDQogICAgQk9PTCByZXN1bHQgPSBOTzsNCiAgICBpZiAoc3RyY21wKHNpZ25hdHVyZS5tZXRob2RSZXR1cm5UeXBlLCBAZW5jb2RlKEJPT0wpKSA9PSAwKSB7DQogICAgICAgIFtpbnZvY2F0aW9uIGdldFJldHVyblZhbHVlOiZyZXN1bHRdOw0KICAgIH0NCiAgICByZXR1cm4gcmVzdWx0Ow0KfQ0K
+// SPDX-License-Identifier: AGPL-3.0-only
+//
+// 私有 API：通过 AVSystemController 设置系统媒体音量（0~1）。
+//
+// 连上车机后 MPVolumeView 不再包含音量 slider（被路径名替换），公开 API 无法拨回音量。
+// AVSystemController 位于 Celestial 私有框架，被 UIKit 间接加载。这里用
+// NSClassFromString + NSInvocation 动态调用，避免在链接期直接引用私有框架的类符号。
+// 仅自用（非 App Store）。
+
+#import <Foundation/Foundation.h>
+#import <string.h>
+#import <stdbool.h>
+
+bool tds_set_system_volume(float volume) {
+    Class controllerClass = NSClassFromString(@"AVSystemController");
+    if (![controllerClass respondsToSelector:@selector(sharedAVSystemController)]) {
+        return false;
+    }
+    id controller = [controllerClass performSelector:@selector(sharedAVSystemController)];
+    if (!controller) {
+        return false;
+    }
+
+    SEL selector = @selector(setVolumeTo:forCategory:);
+    NSMethodSignature *signature = [controller methodSignatureForSelector:selector];
+    if (signature.numberOfArguments != 4 ||
+        strcmp([signature getArgumentTypeAtIndex:2], @encode(float)) != 0 ||
+        strcmp([signature getArgumentTypeAtIndex:3], @encode(id)) != 0 ||
+        signature.methodReturnLength != sizeof(BOOL)) {
+        return false;
+    }
+
+    NSInvocation *invocation = [NSInvocation invocationWithMethodSignature:signature];
+    invocation.target = controller;
+    invocation.selector = selector;
+    NSString *category = @"Audio/Video";
+    // 参数索引：0=self, 1=_cmd, 2=volume, 3=category。
+    [invocation setArgument:&volume atIndex:2];
+    [invocation setArgument:&category atIndex:3];
+    @try {
+        [invocation invoke];
+    } @catch (NSException *exception) {
+        return false;
+    }
+
+    BOOL result = NO;
+    if (strcmp(signature.methodReturnType, @encode(BOOL)) == 0) {
+        [invocation getReturnValue:&result];
+    }
+    return result;
+}

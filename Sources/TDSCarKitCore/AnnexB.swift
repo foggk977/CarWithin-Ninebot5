@@ -1,1 +1,36 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KcHVibGljIGVudW0gQW5uZXhCIHsNCiAgICAvLy8gU3BsaXRzIGNvbXBsZXRlIEFubmV4LUIgYWNjZXNzIHVuaXRzIGludG8gcmF3IE5BTCB1bml0cyAod2l0aG91dCBzdGFydCBjb2RlcykuDQogICAgcHVibGljIHN0YXRpYyBmdW5jIHVuaXRzKGluIGRhdGE6IERhdGEpIHRocm93cyAtPiBbRGF0YV0gew0KICAgICAgICBsZXQgYnl0ZXMgPSBbVUludDhdKGRhdGEpDQogICAgICAgIGd1YXJkIGJ5dGVzLmNvdW50IDw9IDggKiAxMDI0ICogMTAyNCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5saW1pdEV4Y2VlZGVkKCJ2aWRlbyBhY2Nlc3MgdW5pdCIpIH0NCiAgICAgICAgdmFyIHN0YXJ0czogWyhJbnQsIEludCldID0gW107IHZhciBpID0gMA0KICAgICAgICB3aGlsZSBpICsgMiA8IGJ5dGVzLmNvdW50IHsNCiAgICAgICAgICAgIGlmIGJ5dGVzW2ldID09IDAsIGJ5dGVzW2kgKyAxXSA9PSAwIHsNCiAgICAgICAgICAgICAgICBpZiBieXRlc1tpICsgMl0gPT0gMSB7IHN0YXJ0cy5hcHBlbmQoKGksIDMpKTsgaSArPSAzOyBjb250aW51ZSB9DQogICAgICAgICAgICAgICAgaWYgaSArIDMgPCBieXRlcy5jb3VudCwgYnl0ZXNbaSArIDJdID09IDAsIGJ5dGVzW2kgKyAzXSA9PSAxIHsNCiAgICAgICAgICAgICAgICAgICAgc3RhcnRzLmFwcGVuZCgoaSwgNCkpOyBpICs9IDQ7IGNvbnRpbnVlDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaSArPSAxDQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgbGV0IGZpcnN0ID0gc3RhcnRzLmZpcnN0LCBieXRlcy5wcmVmaXgoZmlyc3QuMCkuYWxsU2F0aXNmeSh7ICQwID09IDAgfSkgZWxzZSB7DQogICAgICAgICAgICB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgiQW5uZXggQiBzdGFydCBjb2RlIikNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gdHJ5IHN0YXJ0cy5lbnVtZXJhdGVkKCkubWFwIHsgaW5kZXgsIGVudHJ5IGluDQogICAgICAgICAgICBsZXQgYmVnaW4gPSBlbnRyeS4wICsgZW50cnkuMQ0KICAgICAgICAgICAgbGV0IGVuZCA9IGluZGV4ICsgMSA8IHN0YXJ0cy5jb3VudCA/IHN0YXJ0c1tpbmRleCArIDFdLjAgOiBieXRlcy5jb3VudA0KICAgICAgICAgICAgZ3VhcmQgZW5kID4gYmVnaW4gZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKCJlbXB0eSBOQUwgdW5pdCIpIH0NCiAgICAgICAgICAgIHJldHVybiBEYXRhKGJ5dGVzW2JlZ2luLi48ZW5kXSkNCiAgICAgICAgfQ0KICAgIH0NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgbGVuZ3RoUHJlZml4ZWQoXyB1bml0czogW0RhdGFdKSB0aHJvd3MgLT4gRGF0YSB7DQogICAgICAgIHZhciByZXN1bHQgPSBEYXRhKCkNCiAgICAgICAgZm9yIHVuaXQgaW4gdW5pdHMgew0KICAgICAgICAgICAgZ3VhcmQgIXVuaXQuaXNFbXB0eSwgdW5pdC5jb3VudCA8PSA4ICogMTAyNCAqIDEwMjQgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKCJOQUwgdW5pdCBzaXplIikgfQ0KICAgICAgICAgICAgcmVzdWx0LnB1dEJFMzIoVUludDMyKHVuaXQuY291bnQpKTsgcmVzdWx0LmFwcGVuZCh1bml0KQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiByZXN1bHQNCiAgICB9DQp9DQo=
+import Foundation
+
+public enum AnnexB {
+    /// Splits complete Annex-B access units into raw NAL units (without start codes).
+    public static func units(in data: Data) throws -> [Data] {
+        let bytes = [UInt8](data)
+        guard bytes.count <= 8 * 1024 * 1024 else { throw ProtocolError.limitExceeded("video access unit") }
+        var starts: [(Int, Int)] = []; var i = 0
+        while i + 2 < bytes.count {
+            if bytes[i] == 0, bytes[i + 1] == 0 {
+                if bytes[i + 2] == 1 { starts.append((i, 3)); i += 3; continue }
+                if i + 3 < bytes.count, bytes[i + 2] == 0, bytes[i + 3] == 1 {
+                    starts.append((i, 4)); i += 4; continue
+                }
+            }
+            i += 1
+        }
+        guard let first = starts.first, bytes.prefix(first.0).allSatisfy({ $0 == 0 }) else {
+            throw ProtocolError.malformed("Annex B start code")
+        }
+        return try starts.enumerated().map { index, entry in
+            let begin = entry.0 + entry.1
+            let end = index + 1 < starts.count ? starts[index + 1].0 : bytes.count
+            guard end > begin else { throw ProtocolError.malformed("empty NAL unit") }
+            return Data(bytes[begin..<end])
+        }
+    }
+    public static func lengthPrefixed(_ units: [Data]) throws -> Data {
+        var result = Data()
+        for unit in units {
+            guard !unit.isEmpty, unit.count <= 8 * 1024 * 1024 else { throw ProtocolError.malformed("NAL unit size") }
+            result.putBE32(UInt32(unit.count)); result.append(unit)
+        }
+        return result
+    }
+}

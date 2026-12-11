@@ -1,1 +1,267 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBTZWN1cml0eQ0KaW1wb3J0IENyeXB0b0tpdA0KDQovLy8gSFRUUFMgaWRlbnRpdHkgd2l0aCBhIGRldmljZS1sb2NhbCBDQSwgcmV0YWluZWQgd2hlbiB0aGUgcGhvbmUncyBJUCBjaGFuZ2VzLg0KZW51bSBMb2NhbFRMU0lkZW50aXR5IHsNCiAgICBwcml2YXRlIHN0YXRpYyBsZXQga2V5VGFnID0gRGF0YSgiY29tLmNhcnBsYXlzLmJyb3dzZXItaHR0cHMua2V5Ii51dGY4KQ0KICAgIC8vLyBJbnRlcm5hbCBLZXljaGFpbiBsYWJlbCBmcm9tIGJlZm9yZSB0aGUgcmVuYW1lOyBrZXB0IHNvIHRoZSB0cnVzdGVkIGNlcnRpZmljYXRlIHN1cnZpdmVzIHVwZGF0ZXMuDQogICAgcHJpdmF0ZSBzdGF0aWMgbGV0IGNlcnRpZmljYXRlTGFiZWwgPSBDV0woIkNhclBsYXlzIOa1j+iniOWZqCBIVFRQUyIpDQogICAgcHJpdmF0ZSBzdGF0aWMgbGV0IHJvb3RUYWcgPSBEYXRhKCJjb20uY2Fyd2l0aGluLmJyb3dzZXItaHR0cHMucm9vdCIudXRmOCkNCiAgICBwcml2YXRlIHN0YXRpYyBsZXQgcm9vdExhYmVsID0gIkNhcldpdGhpbiBIVFRQUyBSb290Ig0KICAgIHByaXZhdGUgc3RhdGljIGxldCBhZGRyZXNzZXNLZXkgPSAiYnJvd3NlckhUVFBTQWRkcmVzc2VzLnYyIg0KICAgIHByaXZhdGUgc3RhdGljIGxldCBleHBpcnlLZXkgPSAiYnJvd3NlckhUVFBTRXhwaXJ5LnYyIg0KICAgIHByaXZhdGUgc3RhdGljIGxldCB2YWxpZGl0eURheXMgPSAzOTcNCg0KICAgIHN0cnVjdCBSZXN1bHQgeyBsZXQgaWRlbnRpdHk6IFNlY0lkZW50aXR5OyBsZXQgcm9vdERFUjogRGF0YTsgbGV0IGNyZWF0ZWQ6IEJvb2w7IHZhciBjaGFpbjogW1NlY0NlcnRpZmljYXRlXSA9IFtdIH0NCg0KICAgIC8vLyBSZXR1cm5zIGEgdXNhYmxlIGlkZW50aXR5IGNvdmVyaW5nIGBhZGRyZXNzZXNgLCBjcmVhdGluZyBvciByZW5ld2luZyBpdCB3aGVuIG5lZWRlZC4NCiAgICBzdGF0aWMgZnVuYyBsb2FkKGFkZHJlc3NlczogW1N0cmluZ10pIHRocm93cyAtPiBSZXN1bHQgew0KICAgICAgICBpZiBIVFRQU0NvbmZpZ3VyYXRpb24ubW9kZSA9PSAuZHVja0ROUyB7DQogICAgICAgICAgICBsZXQgbWF0ZXJpYWwgPSB0cnkgSFRUUFNDb25maWd1cmF0aW9uLmNlcnRpZmljYXRlSWRlbnRpdHkoKQ0KICAgICAgICAgICAgcmV0dXJuIFJlc3VsdChpZGVudGl0eTogbWF0ZXJpYWwuaWRlbnRpdHksIHJvb3RERVI6IERhdGEoKSwgY3JlYXRlZDogZmFsc2UsIGNoYWluOiBtYXRlcmlhbC5jaGFpbikNCiAgICAgICAgfQ0KICAgICAgICBsZXQgYWRkcmVzc2VzID0gSFRUUFNDb25maWd1cmF0aW9uLm1vZGUgPT0gLnNzbGlwDQogICAgICAgICAgICA/IGFkZHJlc3NlcyArIGFkZHJlc3Nlcy5tYXAgeyAkMC5yZXBsYWNpbmdPY2N1cnJlbmNlcyhvZjogIi4iLCB3aXRoOiAiLSIpICsgIi5zc2xpcC5pbyIgfSA6IGFkZHJlc3Nlcw0KICAgICAgICBsZXQgZGVmYXVsdHMgPSBVc2VyRGVmYXVsdHMuc3RhbmRhcmQNCiAgICAgICAgbGV0IChyb290S2V5LCByb290REVSKSA9IHRyeSBsb2FkUm9vdCgpDQogICAgICAgIGxldCBjb3ZlcmVkID0gU2V0KGRlZmF1bHRzLnN0cmluZ0FycmF5KGZvcktleTogYWRkcmVzc2VzS2V5KSA/PyBbXSkNCiAgICAgICAgbGV0IGV4cGlyeSA9IGRlZmF1bHRzLm9iamVjdChmb3JLZXk6IGV4cGlyeUtleSkgYXM/IERhdGUgPz8gLmRpc3RhbnRQYXN0DQogICAgICAgIGlmIFNldChhZGRyZXNzZXMpLmlzU3Vic2V0KG9mOiBjb3ZlcmVkKSwgZXhwaXJ5LnRpbWVJbnRlcnZhbFNpbmNlTm93ID4gMzAgKiA4Nl80MDAsDQogICAgICAgICAgIGxldCBleGlzdGluZyA9IHRyeT8gZmluZElkZW50aXR5KCkgew0KICAgICAgICAgICAgcmV0dXJuIFJlc3VsdChpZGVudGl0eTogZXhpc3RpbmcuaWRlbnRpdHksIHJvb3RERVI6IHJvb3RERVIsIGNyZWF0ZWQ6IGZhbHNlKQ0KICAgICAgICB9DQogICAgICAgIGxldCB3YW50ZWQgPSBBcnJheShTZXQoYWRkcmVzc2VzKSkuc29ydGVkKCkNCiAgICAgICAgbGV0IGNyZWF0ZWQgPSB0cnkgY3JlYXRlKGFkZHJlc3Nlczogd2FudGVkLCByb290S2V5OiByb290S2V5KQ0KICAgICAgICBkZWZhdWx0cy5zZXQod2FudGVkLCBmb3JLZXk6IGFkZHJlc3Nlc0tleSkNCiAgICAgICAgZGVmYXVsdHMuc2V0KGNyZWF0ZWQuZXhwaXJ5LCBmb3JLZXk6IGV4cGlyeUtleSkNCiAgICAgICAgcmV0dXJuIFJlc3VsdChpZGVudGl0eTogY3JlYXRlZC5pZGVudGl0eSwgcm9vdERFUjogcm9vdERFUiwgY3JlYXRlZDogdHJ1ZSkNCiAgICB9DQoNCiAgICBzdGF0aWMgZnVuYyBmaW5nZXJwcmludChfIGRlcjogRGF0YSkgLT4gU3RyaW5nIHsNCiAgICAgICAgU0hBMjU2Lmhhc2goZGF0YTogZGVyKS5tYXAgeyBTdHJpbmcoZm9ybWF0OiAiJTAyWCIsICQwKSB9LmpvaW5lZChzZXBhcmF0b3I6ICI6IikNCiAgICB9DQoNCiAgICAvLyBNQVJLOiBLZXljaGFpbg0KDQogICAgLy8vIGlPUyBvbmx5IGhhcyB0aGUgZGF0YS1wcm90ZWN0aW9uIGtleWNoYWluOyBvbiBtYWNPUyB0aGlzIGtlZXBzIHRlc3QgcnVucyBvdXQgb2YgdGhlIGxvZ2luIGtleWNoYWluLg0KICAgIHByaXZhdGUgc3RhdGljIGxldCBrZXljaGFpbjogW0NGU3RyaW5nOiBBbnldID0gW2tTZWNVc2VEYXRhUHJvdGVjdGlvbktleWNoYWluOiB0cnVlXQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBmaW5kQ2VydGlmaWNhdGUobGFiZWw6IFN0cmluZykgdGhyb3dzIC0+IFNlY0NlcnRpZmljYXRlIHsNCiAgICAgICAgdmFyIGl0ZW06IENGVHlwZVJlZj8NCiAgICAgICAgbGV0IHN0YXR1cyA9IFNlY0l0ZW1Db3B5TWF0Y2hpbmcoa2V5Y2hhaW4ubWVyZ2luZyhba1NlY0NsYXNzOiBrU2VjQ2xhc3NDZXJ0aWZpY2F0ZSwga1NlY0F0dHJMYWJlbDogbGFiZWwsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrU2VjUmV0dXJuUmVmOiB0cnVlXSkgeyAkMSB9IGFzIENGRGljdGlvbmFyeSwgJml0ZW0pDQogICAgICAgIGd1YXJkIHN0YXR1cyA9PSBlcnJTZWNTdWNjZXNzLCBsZXQgaXRlbSwgQ0ZHZXRUeXBlSUQoaXRlbSkgPT0gU2VjQ2VydGlmaWNhdGVHZXRUeXBlSUQoKSBlbHNlIHsNCiAgICAgICAgICAgIHRocm93IFRMU0lkZW50aXR5RXJyb3Iua2V5Y2hhaW4oQ1dMKCLmn6Xmib7or4HkuaYiKSwgc3RhdHVzKQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBpdGVtIGFzISBTZWNDZXJ0aWZpY2F0ZQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgZmluZElkZW50aXR5KCkgdGhyb3dzIC0+IChpZGVudGl0eTogU2VjSWRlbnRpdHksIGNlcnRpZmljYXRlOiBTZWNDZXJ0aWZpY2F0ZSkgew0KICAgICAgICBsZXQgY2VydGlmaWNhdGUgPSB0cnkgZmluZENlcnRpZmljYXRlKGxhYmVsOiBjZXJ0aWZpY2F0ZUxhYmVsKQ0KICAgICAgICByZXR1cm4gKHRyeSBpZGVudGl0eShmb3I6IGNlcnRpZmljYXRlKSwgY2VydGlmaWNhdGUpDQogICAgfQ0KDQogICAgLy8vIElkZW50aXRpZXMgcGFpciBhIHN0b3JlZCBjZXJ0aWZpY2F0ZSB3aXRoIHRoZSBwcml2YXRlIGtleSBvZiB0aGUgc2FtZSBwdWJsaWMga2V5IGhhc2guDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBpZGVudGl0eShmb3IgY2VydGlmaWNhdGU6IFNlY0NlcnRpZmljYXRlKSB0aHJvd3MgLT4gU2VjSWRlbnRpdHkgew0KICAgICAgICBsZXQgZGVyID0gU2VjQ2VydGlmaWNhdGVDb3B5RGF0YShjZXJ0aWZpY2F0ZSkgYXMgRGF0YQ0KICAgICAgICB2YXIgaWRlbnRpdGllczogQ0ZUeXBlUmVmPw0KICAgICAgICBsZXQgZm91bmQgPSBTZWNJdGVtQ29weU1hdGNoaW5nKGtleWNoYWluLm1lcmdpbmcoW2tTZWNDbGFzczoga1NlY0NsYXNzSWRlbnRpdHksIGtTZWNNYXRjaExpbWl0OiBrU2VjTWF0Y2hMaW1pdEFsbCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga1NlY1JldHVyblJlZjogdHJ1ZV0pIHsgJDEgfSBhcyBDRkRpY3Rpb25hcnksICZpZGVudGl0aWVzKQ0KICAgICAgICBndWFyZCBmb3VuZCA9PSBlcnJTZWNTdWNjZXNzLCBsZXQgbGlzdCA9IGlkZW50aXRpZXMgYXM/IFtTZWNJZGVudGl0eV0gZWxzZSB7IHRocm93IFRMU0lkZW50aXR5RXJyb3Iua2V5Y2hhaW4oQ1dMKCLmn6Xmib7ouqvku70iKSwgZm91bmQpIH0NCiAgICAgICAgZm9yIGlkZW50aXR5IGluIGxpc3Qgew0KICAgICAgICAgICAgdmFyIGNhbmRpZGF0ZTogU2VjQ2VydGlmaWNhdGU/DQogICAgICAgICAgICBpZiBTZWNJZGVudGl0eUNvcHlDZXJ0aWZpY2F0ZShpZGVudGl0eSwgJmNhbmRpZGF0ZSkgPT0gZXJyU2VjU3VjY2VzcywgbGV0IGNhbmRpZGF0ZSwNCiAgICAgICAgICAgICAgIFNlY0NlcnRpZmljYXRlQ29weURhdGEoY2FuZGlkYXRlKSBhcyBEYXRhID09IGRlciB7IHJldHVybiBpZGVudGl0eSB9DQogICAgICAgIH0NCiAgICAgICAgdGhyb3cgVExTSWRlbnRpdHlFcnJvci5rZXljaGFpbihDV0woIuWMuemFjeengemSpSIpLCBlcnJTZWNJdGVtTm90Rm91bmQpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBsb2FkUm9vdCgpIHRocm93cyAtPiAoU2VjS2V5LCBEYXRhKSB7DQogICAgICAgIHZhciBpdGVtOiBDRlR5cGVSZWY/DQogICAgICAgIGxldCBzdGF0dXMgPSBTZWNJdGVtQ29weU1hdGNoaW5nKGtleWNoYWluLm1lcmdpbmcoWw0KICAgICAgICAgICAga1NlY0NsYXNzOiBrU2VjQ2xhc3NLZXksIGtTZWNBdHRyQXBwbGljYXRpb25UYWc6IHJvb3RUYWcsIGtTZWNSZXR1cm5SZWY6IHRydWUNCiAgICAgICAgXSkgeyAkMSB9IGFzIENGRGljdGlvbmFyeSwgJml0ZW0pDQogICAgICAgIGxldCBrZXk6IFNlY0tleQ0KICAgICAgICBpZiBzdGF0dXMgPT0gZXJyU2VjSXRlbU5vdEZvdW5kIHsNCiAgICAgICAgICAgIGtleSA9IHRyeSBjcmVhdGVLZXkodGFnOiByb290VGFnKQ0KICAgICAgICAgICAgU2VjSXRlbURlbGV0ZShrZXljaGFpbi5tZXJnaW5nKFtrU2VjQ2xhc3M6IGtTZWNDbGFzc0NlcnRpZmljYXRlLCBrU2VjQXR0ckxhYmVsOiByb290TGFiZWxdKSB7ICQxIH0gYXMgQ0ZEaWN0aW9uYXJ5KQ0KICAgICAgICAgICAgVXNlckRlZmF1bHRzLnN0YW5kYXJkLnJlbW92ZU9iamVjdChmb3JLZXk6IGV4cGlyeUtleSkNCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIGd1YXJkIHN0YXR1cyA9PSBlcnJTZWNTdWNjZXNzLCBsZXQgaXRlbSwgQ0ZHZXRUeXBlSUQoaXRlbSkgPT0gU2VjS2V5R2V0VHlwZUlEKCkgZWxzZSB7DQogICAgICAgICAgICAgICAgdGhyb3cgVExTSWRlbnRpdHlFcnJvci5rZXljaGFpbihDV0woIuivu+WPliBIVFRQUyDmoLnor4Hkuabnp4HpkqUiKSwgc3RhdHVzKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAga2V5ID0gaXRlbSBhcyEgU2VjS2V5DQogICAgICAgIH0NCiAgICAgICAgaWYgbGV0IGNlcnQgPSB0cnk/IGZpbmRDZXJ0aWZpY2F0ZShsYWJlbDogcm9vdExhYmVsKSB7IHJldHVybiAoa2V5LCBTZWNDZXJ0aWZpY2F0ZUNvcHlEYXRhKGNlcnQpIGFzIERhdGEpIH0NCiAgICAgICAgbGV0IChkZXIsIF8pID0gdHJ5IGVuY29kZUNlcnRpZmljYXRlKGtleToga2V5LCBpc3N1ZXJLZXk6IGtleSwgYWRkcmVzc2VzOiBbXSwgaXNSb290OiB0cnVlKQ0KICAgICAgICBfID0gdHJ5IHN0b3JlQ2VydGlmaWNhdGUoZGVyLCBsYWJlbDogcm9vdExhYmVsKQ0KICAgICAgICByZXR1cm4gKGtleSwgZGVyKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgY3JlYXRlKGFkZHJlc3NlczogW1N0cmluZ10sIHJvb3RLZXk6IFNlY0tleSkgdGhyb3dzIC0+IChpZGVudGl0eTogU2VjSWRlbnRpdHksIGV4cGlyeTogRGF0ZSkgew0KICAgICAgICBTZWNJdGVtRGVsZXRlKGtleWNoYWluLm1lcmdpbmcoW2tTZWNDbGFzczoga1NlY0NsYXNzQ2VydGlmaWNhdGUsIGtTZWNBdHRyTGFiZWw6IGNlcnRpZmljYXRlTGFiZWxdKSB7ICQxIH0gYXMgQ0ZEaWN0aW9uYXJ5KQ0KICAgICAgICBTZWNJdGVtRGVsZXRlKGtleWNoYWluLm1lcmdpbmcoW2tTZWNDbGFzczoga1NlY0NsYXNzS2V5LCBrU2VjQXR0ckFwcGxpY2F0aW9uVGFnOiBrZXlUYWddKSB7ICQxIH0gYXMgQ0ZEaWN0aW9uYXJ5KQ0KICAgICAgICBsZXQga2V5ID0gdHJ5IGNyZWF0ZUtleSh0YWc6IGtleVRhZykNCiAgICAgICAgbGV0IChkZXIsIG5vdEFmdGVyKSA9IHRyeSBlbmNvZGVDZXJ0aWZpY2F0ZShrZXk6IGtleSwgaXNzdWVyS2V5OiByb290S2V5LCBhZGRyZXNzZXM6IGFkZHJlc3NlcywgaXNSb290OiBmYWxzZSkNCiAgICAgICAgcmV0dXJuICh0cnkgaWRlbnRpdHkoZm9yOiBzdG9yZUNlcnRpZmljYXRlKGRlciwgbGFiZWw6IGNlcnRpZmljYXRlTGFiZWwpKSwgbm90QWZ0ZXIpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBjcmVhdGVLZXkodGFnOiBEYXRhKSB0aHJvd3MgLT4gU2VjS2V5IHsNCiAgICAgICAgdmFyIGVycm9yOiBVbm1hbmFnZWQ8Q0ZFcnJvcj4/DQogICAgICAgIGd1YXJkIGxldCBrZXkgPSBTZWNLZXlDcmVhdGVSYW5kb21LZXkoa2V5Y2hhaW4ubWVyZ2luZyhbDQogICAgICAgICAgICBrU2VjQXR0cktleVR5cGU6IGtTZWNBdHRyS2V5VHlwZUVDU0VDUHJpbWVSYW5kb20sIGtTZWNBdHRyS2V5U2l6ZUluQml0czogMjU2LA0KICAgICAgICAgICAga1NlY1ByaXZhdGVLZXlBdHRyczogW2tTZWNBdHRySXNQZXJtYW5lbnQ6IHRydWUsIGtTZWNBdHRyQXBwbGljYXRpb25UYWc6IHRhZywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrU2VjQXR0ckFjY2Vzc2libGU6IGtTZWNBdHRyQWNjZXNzaWJsZUFmdGVyRmlyc3RVbmxvY2tUaGlzRGV2aWNlT25seV0NCiAgICAgICAgXSkgeyAkMSB9IGFzIENGRGljdGlvbmFyeSwgJmVycm9yKSBlbHNlIHsgdGhyb3cgZXJyb3IhLnRha2VSZXRhaW5lZFZhbHVlKCkgYXMgRXJyb3IgfQ0KICAgICAgICByZXR1cm4ga2V5DQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBzdG9yZUNlcnRpZmljYXRlKF8gZGVyOiBEYXRhLCBsYWJlbDogU3RyaW5nKSB0aHJvd3MgLT4gU2VjQ2VydGlmaWNhdGUgew0KICAgICAgICBndWFyZCBsZXQgY2VydGlmaWNhdGUgPSBTZWNDZXJ0aWZpY2F0ZUNyZWF0ZVdpdGhEYXRhKG5pbCwgZGVyIGFzIENGRGF0YSkgZWxzZSB7DQogICAgICAgICAgICB0aHJvdyBUTFNJZGVudGl0eUVycm9yLmNlcnRpZmljYXRlKENXTCgi6K+B5Lmm57yW56CB5peg5pWIIikpDQogICAgICAgIH0NCiAgICAgICAgbGV0IGFkZGVkID0gU2VjSXRlbUFkZChrZXljaGFpbi5tZXJnaW5nKFtrU2VjQ2xhc3M6IGtTZWNDbGFzc0NlcnRpZmljYXRlLCBrU2VjVmFsdWVSZWY6IGNlcnRpZmljYXRlLCBrU2VjQXR0ckxhYmVsOiBsYWJlbCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga1NlY0F0dHJBY2Nlc3NpYmxlOiBrU2VjQXR0ckFjY2Vzc2libGVBZnRlckZpcnN0VW5sb2NrVGhpc0RldmljZU9ubHldKSB7ICQxIH0gYXMgQ0ZEaWN0aW9uYXJ5LCBuaWwpDQogICAgICAgIGd1YXJkIGFkZGVkID09IGVyclNlY1N1Y2Nlc3MgZWxzZSB7IHRocm93IFRMU0lkZW50aXR5RXJyb3Iua2V5Y2hhaW4oQ1dMKCLkv53lrZjor4HkuaYiKSwgYWRkZWQpIH0NCiAgICAgICAgcmV0dXJuIGNlcnRpZmljYXRlDQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBwdWJsaWNLZXlQb2ludChfIGtleTogU2VjS2V5KSB0aHJvd3MgLT4gRGF0YSB7DQogICAgICAgIHZhciBlcnJvcjogVW5tYW5hZ2VkPENGRXJyb3I+Pw0KICAgICAgICBndWFyZCBsZXQgcHVibGljS2V5ID0gU2VjS2V5Q29weVB1YmxpY0tleShrZXkpLA0KICAgICAgICAgICAgICBsZXQgcG9pbnQgPSBTZWNLZXlDb3B5RXh0ZXJuYWxSZXByZXNlbnRhdGlvbihwdWJsaWNLZXksICZlcnJvcikgYXMgRGF0YT8gZWxzZSB7DQogICAgICAgICAgICB0aHJvdyBUTFNJZGVudGl0eUVycm9yLmNlcnRpZmljYXRlKENXTCgi5peg5rOV6K+75Y+W5YWs6ZKlIikpDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHBvaW50DQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBlbmNvZGVDZXJ0aWZpY2F0ZShrZXk6IFNlY0tleSwgaXNzdWVyS2V5OiBTZWNLZXksIGFkZHJlc3NlczogW1N0cmluZ10sIGlzUm9vdDogQm9vbCkNCiAgICAgICAgdGhyb3dzIC0+IChkZXI6IERhdGEsIG5vdEFmdGVyOiBEYXRlKSB7DQogICAgICAgIGxldCBwb2ludCA9IHRyeSBwdWJsaWNLZXlQb2ludChrZXkpDQogICAgICAgIGxldCBpc3N1ZXJQb2ludCA9IGlzUm9vdCA/IHBvaW50IDogdHJ5IHB1YmxpY0tleVBvaW50KGlzc3VlcktleSkNCiAgICAgICAgbGV0IHN1ZmZpeCA9IFNIQTI1Ni5oYXNoKGRhdGE6IGlzc3VlclBvaW50KS5wcmVmaXgoNCkubWFwIHsgU3RyaW5nKGZvcm1hdDogIiUwMlgiLCAkMCkgfS5qb2luZWQoKQ0KICAgICAgICBsZXQgaXNzdWVyID0gbmFtZSgiQ2FyV2l0aGluIEhUVFBTICIgKyBzdWZmaXgpDQogICAgICAgIGxldCBub3RCZWZvcmUgPSBEYXRlKCkuYWRkaW5nVGltZUludGVydmFsKC0zNjAwKQ0KICAgICAgICBsZXQgbm90QWZ0ZXIgPSBEYXRlKCkuYWRkaW5nVGltZUludGVydmFsKChpc1Jvb3QgPyAzNjUwIDogMzk3KSAqIDg2XzQwMCkNCiAgICAgICAgbGV0IHRicyA9IHRic0NlcnRpZmljYXRlKHB1YmxpY0tleTogcG9pbnQsIGlzc3VlcjogaXNzdWVyLCBzdWJqZWN0OiBpc1Jvb3QgPyBpc3N1ZXIgOiBuYW1lKCJDYXJXaXRoaW4iKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFkZHJlc3NlczogYWRkcmVzc2VzLCBub3RCZWZvcmU6IG5vdEJlZm9yZSwgbm90QWZ0ZXI6IG5vdEFmdGVyLCBpc1Jvb3Q6IGlzUm9vdCkNCiAgICAgICAgdmFyIGVycm9yOiBVbm1hbmFnZWQ8Q0ZFcnJvcj4/DQogICAgICAgIGd1YXJkIGxldCBzaWduYXR1cmUgPSBTZWNLZXlDcmVhdGVTaWduYXR1cmUoaXNzdWVyS2V5LCAuZWNkc2FTaWduYXR1cmVNZXNzYWdlWDk2MlNIQTI1NiwgdGJzIGFzIENGRGF0YSwgJmVycm9yKSBhcyBEYXRhPyBlbHNlIHsNCiAgICAgICAgICAgIHRocm93IGVycm9yIS50YWtlUmV0YWluZWRWYWx1ZSgpIGFzIEVycm9yDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIChERVIuc2VxdWVuY2UodGJzICsgc2lnbmF0dXJlQWxnb3JpdGhtICsgREVSLmJpdFN0cmluZyhzaWduYXR1cmUpKSwgbm90QWZ0ZXIpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBuYW1lKF8gY29tbW9uTmFtZTogU3RyaW5nKSAtPiBEYXRhIHsNCiAgICAgICAgREVSLnNlcXVlbmNlKERFUi5zZXQoREVSLnNlcXVlbmNlKERFUi5vaWQoWzB4NTUsIDB4MDQsIDB4MDNdKSArIERFUi51dGY4KGNvbW1vbk5hbWUpKSkpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgbGV0IHNpZ25hdHVyZUFsZ29yaXRobSA9IERFUi5zZXF1ZW5jZShERVIub2lkKFsweDJhLCAweDg2LCAweDQ4LCAweGNlLCAweDNkLCAweDA0LCAweDAzLCAweDAyXSkpDQoNCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIHRic0NlcnRpZmljYXRlKHB1YmxpY0tleTogRGF0YSwgaXNzdWVyOiBEYXRhLCBzdWJqZWN0OiBEYXRhLCBhZGRyZXNzZXM6IFtTdHJpbmddLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbm90QmVmb3JlOiBEYXRlLCBub3RBZnRlcjogRGF0ZSwgaXNSb290OiBCb29sKSAtPiBEYXRhIHsNCiAgICAgICAgdmFyIHNlcmlhbCA9IFtVSW50OF0ocmVwZWF0aW5nOiAwLCBjb3VudDogMTYpDQogICAgICAgIF8gPSBTZWNSYW5kb21Db3B5Qnl0ZXMoa1NlY1JhbmRvbURlZmF1bHQsIHNlcmlhbC5jb3VudCwgJnNlcmlhbCkNCiAgICAgICAgc2VyaWFsWzBdID0gKHNlcmlhbFswXSAmIDB4N2YpIHwgMHgwMQ0KICAgICAgICBsZXQgdmFsaWRpdHkgPSBERVIuc2VxdWVuY2UoREVSLnV0Y1RpbWUobm90QmVmb3JlKSArIERFUi51dGNUaW1lKG5vdEFmdGVyKSkNCiAgICAgICAgbGV0IHNwa2kgPSBERVIuc2VxdWVuY2UoDQogICAgICAgICAgICBERVIuc2VxdWVuY2UoREVSLm9pZChbMHgyYSwgMHg4NiwgMHg0OCwgMHhjZSwgMHgzZCwgMHgwMiwgMHgwMV0pICsgREVSLm9pZChbMHgyYSwgMHg4NiwgMHg0OCwgMHhjZSwgMHgzZCwgMHgwMywgMHgwMSwgMHgwN10pKSArDQogICAgICAgICAgICBERVIuYml0U3RyaW5nKHB1YmxpY0tleSkpDQogICAgICAgIHZhciBuYW1lcyA9IERFUi50YWdnZWQoMHg4MiwgRGF0YSgibG9jYWxob3N0Ii51dGY4KSkNCiAgICAgICAgZm9yIGFkZHJlc3MgaW4gYWRkcmVzc2VzIHsNCiAgICAgICAgICAgIHZhciByYXcgPSBpbl9hZGRyKCkNCiAgICAgICAgICAgIGlmIGluZXRfcHRvbihBRl9JTkVULCBhZGRyZXNzLCAmcmF3KSA9PSAxIHsNCiAgICAgICAgICAgICAgICBuYW1lcyArPSBERVIudGFnZ2VkKDB4ODcsIHdpdGhVbnNhZmVCeXRlcyhvZjogcmF3LnNfYWRkcikgeyBEYXRhKCQwKSB9KQ0KICAgICAgICAgICAgfSBlbHNlIGlmIGFkZHJlc3MuaGFzU3VmZml4KCIuc3NsaXAuaW8iKSB7DQogICAgICAgICAgICAgICAgbmFtZXMgKz0gREVSLnRhZ2dlZCgweDgyLCBEYXRhKGFkZHJlc3MudXRmOCkpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgbGV0IGV4dGVuc2lvbnMgPSBpc1Jvb3QgPyBERVIuc2VxdWVuY2UoDQogICAgICAgICAgICBERVIuc2VxdWVuY2UoREVSLm9pZChbMHg1NSwgMHgxZCwgMHgxM10pICsgREVSLmJvb2xlYW4odHJ1ZSkgKw0KICAgICAgICAgICAgICAgICAgICAgICAgIERFUi5vY3RldFN0cmluZyhERVIuc2VxdWVuY2UoREVSLmJvb2xlYW4odHJ1ZSkgKyBERVIuaW50ZWdlcihEYXRhKFswXSkpKSkpICsNCiAgICAgICAgICAgIERFUi5zZXF1ZW5jZShERVIub2lkKFsweDU1LCAweDFkLCAweDBmXSkgKyBERVIuYm9vbGVhbih0cnVlKSArIERFUi5vY3RldFN0cmluZyhEYXRhKFsweDAzLCAweDAyLCAweDAyLCAweDA0XSkpKQ0KICAgICAgICApIDogREVSLnNlcXVlbmNlKA0KICAgICAgICAgICAgREVSLnNlcXVlbmNlKERFUi5vaWQoWzB4NTUsIDB4MWQsIDB4MTNdKSArIERFUi5ib29sZWFuKHRydWUpICsgREVSLm9jdGV0U3RyaW5nKERFUi5zZXF1ZW5jZShEYXRhKCkpKSkgKw0KICAgICAgICAgICAgREVSLnNlcXVlbmNlKERFUi5vaWQoWzB4NTUsIDB4MWQsIDB4MGZdKSArIERFUi5ib29sZWFuKHRydWUpICsgREVSLm9jdGV0U3RyaW5nKERhdGEoWzB4MDMsIDB4MDIsIDB4MDcsIDB4ODBdKSkpICsNCiAgICAgICAgICAgIERFUi5zZXF1ZW5jZShERVIub2lkKFsweDU1LCAweDFkLCAweDI1XSkgKyBERVIub2N0ZXRTdHJpbmcoREVSLnNlcXVlbmNlKERFUi5vaWQoWzB4MmIsIDB4MDYsIDB4MDEsIDB4MDUsIDB4MDUsIDB4MDcsIDB4MDMsIDB4MDFdKSkpKSArDQogICAgICAgICAgICBERVIuc2VxdWVuY2UoREVSLm9pZChbMHg1NSwgMHgxZCwgMHgxMV0pICsgREVSLm9jdGV0U3RyaW5nKERFUi5zZXF1ZW5jZShuYW1lcykpKSkNCiAgICAgICAgcmV0dXJuIERFUi5zZXF1ZW5jZSgNCiAgICAgICAgICAgIERFUi50YWdnZWQoMHhhMCwgREVSLmludGVnZXIoRGF0YShbMl0pKSkgKyBERVIuaW50ZWdlcihEYXRhKHNlcmlhbCkpICsgc2lnbmF0dXJlQWxnb3JpdGhtICsNCiAgICAgICAgICAgIGlzc3VlciArIHZhbGlkaXR5ICsgc3ViamVjdCArIHNwa2kgKyBERVIudGFnZ2VkKDB4YTMsIGV4dGVuc2lvbnMpKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZW51bSBERVIgew0KICAgICAgICBzdGF0aWMgZnVuYyB0YWdnZWQoXyB0YWc6IFVJbnQ4LCBfIGNvbnRlbnQ6IERhdGEpIC0+IERhdGEgew0KICAgICAgICAgICAgdmFyIG91dCA9IERhdGEoW3RhZ10pDQogICAgICAgICAgICBpZiBjb250ZW50LmNvdW50IDwgMHg4MCB7IG91dC5hcHBlbmQoVUludDgoY29udGVudC5jb3VudCkpIH0NCiAgICAgICAgICAgIGVsc2Ugew0KICAgICAgICAgICAgICAgIHZhciBsZW5ndGggPSBjb250ZW50LmNvdW50LCBieXRlczogW1VJbnQ4XSA9IFtdDQogICAgICAgICAgICAgICAgd2hpbGUgbGVuZ3RoID4gMCB7IGJ5dGVzLmluc2VydChVSW50OChsZW5ndGggJiAweGZmKSwgYXQ6IDApOyBsZW5ndGggPj49IDggfQ0KICAgICAgICAgICAgICAgIG91dC5hcHBlbmQoMHg4MCB8IFVJbnQ4KGJ5dGVzLmNvdW50KSk7IG91dC5hcHBlbmQoY29udGVudHNPZjogYnl0ZXMpDQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gb3V0ICsgY29udGVudA0KICAgICAgICB9DQogICAgICAgIHN0YXRpYyBmdW5jIHNlcXVlbmNlKF8gY29udGVudDogRGF0YSkgLT4gRGF0YSB7IHRhZ2dlZCgweDMwLCBjb250ZW50KSB9DQogICAgICAgIHN0YXRpYyBmdW5jIHNldChfIGNvbnRlbnQ6IERhdGEpIC0+IERhdGEgeyB0YWdnZWQoMHgzMSwgY29udGVudCkgfQ0KICAgICAgICBzdGF0aWMgZnVuYyBvaWQoXyBieXRlczogW1VJbnQ4XSkgLT4gRGF0YSB7IHRhZ2dlZCgweDA2LCBEYXRhKGJ5dGVzKSkgfQ0KICAgICAgICBzdGF0aWMgZnVuYyBpbnRlZ2VyKF8gYnl0ZXM6IERhdGEpIC0+IERhdGEgeyB0YWdnZWQoMHgwMiwgYnl0ZXMpIH0NCiAgICAgICAgc3RhdGljIGZ1bmMgYm9vbGVhbihfIHZhbHVlOiBCb29sKSAtPiBEYXRhIHsgdGFnZ2VkKDB4MDEsIERhdGEoW3ZhbHVlID8gMHhmZiA6IDB4MDBdKSkgfQ0KICAgICAgICBzdGF0aWMgZnVuYyBvY3RldFN0cmluZyhfIGNvbnRlbnQ6IERhdGEpIC0+IERhdGEgeyB0YWdnZWQoMHgwNCwgY29udGVudCkgfQ0KICAgICAgICBzdGF0aWMgZnVuYyBiaXRTdHJpbmcoXyBjb250ZW50OiBEYXRhKSAtPiBEYXRhIHsgdGFnZ2VkKDB4MDMsIERhdGEoWzBdKSArIGNvbnRlbnQpIH0NCiAgICAgICAgc3RhdGljIGZ1bmMgdXRmOChfIHRleHQ6IFN0cmluZykgLT4gRGF0YSB7IHRhZ2dlZCgweDBjLCBEYXRhKHRleHQudXRmOCkpIH0NCiAgICAgICAgc3RhdGljIGZ1bmMgdXRjVGltZShfIGRhdGU6IERhdGUpIC0+IERhdGEgew0KICAgICAgICAgICAgbGV0IGZvcm1hdHRlciA9IERhdGVGb3JtYXR0ZXIoKQ0KICAgICAgICAgICAgZm9ybWF0dGVyLmxvY2FsZSA9IExvY2FsZShpZGVudGlmaWVyOiAiZW5fVVNfUE9TSVgiKTsgZm9ybWF0dGVyLnRpbWVab25lID0gVGltZVpvbmUoaWRlbnRpZmllcjogIlVUQyIpDQogICAgICAgICAgICBmb3JtYXR0ZXIuZGF0ZUZvcm1hdCA9ICJ5eU1NZGRISG1tc3MnWiciDQogICAgICAgICAgICByZXR1cm4gdGFnZ2VkKDB4MTcsIERhdGEoZm9ybWF0dGVyLnN0cmluZyhmcm9tOiBkYXRlKS51dGY4KSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGVudW0gVExTSWRlbnRpdHlFcnJvcjogTG9jYWxpemVkRXJyb3Igew0KICAgICAgICBjYXNlIGtleWNoYWluKFN0cmluZywgT1NTdGF0dXMpLCBjZXJ0aWZpY2F0ZShTdHJpbmcpDQogICAgICAgIHZhciBlcnJvckRlc2NyaXB0aW9uOiBTdHJpbmc/IHsNCiAgICAgICAgICAgIHN3aXRjaCBzZWxmIHsNCiAgICAgICAgICAgIGNhc2UgLmtleWNoYWluKGxldCBzdGVwLCBsZXQgc3RhdHVzKTogQ1dMKCJ7MX3lpLHotKXvvIh7Mn3vvIkiLCBbU3RyaW5nKGRlc2NyaWJpbmc6IHN0ZXApLCBTdHJpbmcoZGVzY3JpYmluZzogc3RhdHVzKV0pDQogICAgICAgICAgICBjYXNlIC5jZXJ0aWZpY2F0ZShsZXQgbWVzc2FnZSk6IG1lc3NhZ2UNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIExvY2FsVExTSWRlbnRpdHkgew0KICAgIHN0YXRpYyBmdW5jIHByb2ZpbGUocm9vdDogRGF0YSkgdGhyb3dzIC0+IERhdGEgew0KICAgICAgICBsZXQgaWQgPSBmaW5nZXJwcmludChyb290KS5yZXBsYWNpbmdPY2N1cnJlbmNlcyhvZjogIjoiLCB3aXRoOiAiIikucHJlZml4KDE2KQ0KICAgICAgICBsZXQgaWRlbnRpZmllciA9ICJjb20uY2Fyd2l0aGluLmh0dHBzLlwoaWQpIg0KICAgICAgICBsZXQgY2VydGlmaWNhdGU6IFtTdHJpbmc6IEFueV0gPSBbDQogICAgICAgICAgICAiUGF5bG9hZFR5cGUiOiAiY29tLmFwcGxlLnNlY3VyaXR5LnJvb3QiLCAiUGF5bG9hZFZlcnNpb24iOiAxLA0KICAgICAgICAgICAgIlBheWxvYWRVVUlEIjogVVVJRCgpLnV1aWRTdHJpbmcsICJQYXlsb2FkSWRlbnRpZmllciI6IGlkZW50aWZpZXIgKyAiLnJvb3QiLA0KICAgICAgICAgICAgIlBheWxvYWREaXNwbGF5TmFtZSI6IENXTCgiQ2FyV2l0aGluIEhUVFBTIOagueivgeS5piIpLCAiUGF5bG9hZENvbnRlbnQiOiByb290DQogICAgICAgIF0NCiAgICAgICAgbGV0IGNvbmZpZ3VyYXRpb246IFtTdHJpbmc6IEFueV0gPSBbDQogICAgICAgICAgICAiUGF5bG9hZFR5cGUiOiAiQ29uZmlndXJhdGlvbiIsICJQYXlsb2FkVmVyc2lvbiI6IDEsDQogICAgICAgICAgICAiUGF5bG9hZFVVSUQiOiBVVUlEKCkudXVpZFN0cmluZywgIlBheWxvYWRJZGVudGlmaWVyIjogaWRlbnRpZmllciwNCiAgICAgICAgICAgICJQYXlsb2FkRGlzcGxheU5hbWUiOiAiQ2FyV2l0aGluIEhUVFBTIiwgIlBheWxvYWRDb250ZW50IjogW2NlcnRpZmljYXRlXQ0KICAgICAgICBdDQogICAgICAgIHJldHVybiB0cnkgUHJvcGVydHlMaXN0U2VyaWFsaXphdGlvbi5kYXRhKGZyb21Qcm9wZXJ0eUxpc3Q6IGNvbmZpZ3VyYXRpb24sIGZvcm1hdDogLnhtbCwgb3B0aW9uczogMCkNCiAgICB9DQoNCiAgICBzdGF0aWMgZnVuYyBzZXR1cFBhZ2Uocm9vdDogRGF0YSwgcG9ydDogVUludDE2KSAtPiBEYXRhIHsNCiAgICAgICAgRGF0YSgiIiINCiAgICAgICAgPCFkb2N0eXBlIGh0bWw+PGh0bWwgbGFuZz0iemgtQ04iPjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij48bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLGluaXRpYWwtc2NhbGU9MSI+DQogICAgICAgIDx0aXRsZT5DYXJXaXRoaW4gSFRUUFM8L3RpdGxlPjxzdHlsZT4NCiAgICAgICAgOnJvb3R7Y29sb3Itc2NoZW1lOmxpZ2h0IGRhcmt9Ym9keXttYXgtd2lkdGg6NDByZW07bWFyZ2luOjNyZW0gYXV0bztwYWRkaW5nOjAgMXJlbTtmb250OjE2cHgvMS42IHN5c3RlbS11aX0NCiAgICAgICAgY29kZXtvdmVyZmxvdy13cmFwOmFueXdoZXJlfWxpe21hcmdpbjouNzVyZW0gMH0NCiAgICAgICAgPC9zdHlsZT4NCiAgICAgICAgPGgxPlwoQ1dMKCLphY3nva4gQ2FyV2l0aGluIEhUVFBTIikpPC9oMT4NCiAgICAgICAgPG9sPg0KICAgICAgICA8bGk+XChDV0woIuWcqCBDYXJXaXRoaW4g55qE5pel5b+X5Lit5qC45a+55qC56K+B5LmmIFNIQS0yNTYiKSk8YnI+PGNvZGU+XChmaW5nZXJwcmludChyb290KSk8L2NvZGU+PC9saT4NCiAgICAgICAgPGxpPmlQaG9uZSAvIGlQYWTvvJo8YSBocmVmPSIvY2Fyd2l0aGluLm1vYmlsZWNvbmZpZyI+XChDV0woIuS4i+i9veaPj+i/sOaWh+S7tiIpKTwvYT5cKENXTCgi77yM5Zyo44CM6K6+572u44CN5a6J6KOF44CC5LmL5ZCO6L+b5YWl44CM6YCa55SoIOKGkiDlhbPkuo7mnKzmnLog4oaSIOivgeS5puS/oeS7u+iuvue9ruOAje+8jOS4uuivpeivgeS5puWQr+eUqOWujOWFqOS/oeS7u+OAgiIpKTwvbGk+DQogICAgICAgIDxsaT5BbmRyb2lk77yaPGEgaHJlZj0iL2NhcndpdGhpbi5jcnQiIGRvd25sb2FkPlwoQ1dMKCLkuIvovb0gQ0Eg6K+B5LmmIikpPC9hPlwoQ1dMKCLvvIzlnKjns7vnu5/jgIzorr7nva7jgI3mkJzntKLjgIzlronoo4Xor4HkuabjgI3vvIzpgInmi6njgIxDQSDor4HkuabjgI3vvIzlronoo4XkuIvovb3nmoTmlofku7bjgILkuI3lkIzmnLrlnovnmoToj5zljZXlkI3np7Dlj6/og73kuI3lkIzjgILlronoo4XlkI7nlKjmlK/mjIHns7vnu5/nlKjmiLfor4HkuabnmoTmtY/op4jlmajmiZPlvIAgSFRUUFMg5o6l5pS26aG144CCIikpPC9saT4NCiAgICAgICAgPC9vbD4NCiAgICAgICAgPHA+PGEgaWQ9InBsYXkiIGhyZWY9Ii8iPlwoQ1dMKCLmiZPlvIAgSFRUUFMg5o6l5pS26aG1IikpPC9hPiDCtyA8YSBocmVmPSIvIj5cKENXTCgi5L2/55SoIEhUVFAg5o6l5pS26aG1IikpPC9hPjwvcD4NCiAgICAgICAgPHNjcmlwdD5kb2N1bWVudC5nZXRFbGVtZW50QnlJZCgncGxheScpLmhyZWY9J2h0dHBzOi8vJytsb2NhdGlvbi5ob3N0bmFtZSsnOlwocG9ydCkvJzs8L3NjcmlwdD4NCiAgICAgICAgPC9odG1sPg0KICAgICAgICAiIiIudXRmOCkNCiAgICB9DQp9DQo=
+import Foundation
+import Security
+import CryptoKit
+
+/// HTTPS identity with a device-local CA, retained when the phone's IP changes.
+enum LocalTLSIdentity {
+    private static let keyTag = Data("com.carplays.browser-https.key".utf8)
+    /// Internal Keychain label from before the rename; kept so the trusted certificate survives updates.
+    private static let certificateLabel = CWL("CarPlays 浏览器 HTTPS")
+    private static let rootTag = Data("com.carwithin.browser-https.root".utf8)
+    private static let rootLabel = "CarWithin HTTPS Root"
+    private static let addressesKey = "browserHTTPSAddresses.v2"
+    private static let expiryKey = "browserHTTPSExpiry.v2"
+    private static let validityDays = 397
+
+    struct Result { let identity: SecIdentity; let rootDER: Data; let created: Bool; var chain: [SecCertificate] = [] }
+
+    /// Returns a usable identity covering `addresses`, creating or renewing it when needed.
+    static func load(addresses: [String]) throws -> Result {
+        if HTTPSConfiguration.mode == .duckDNS {
+            let material = try HTTPSConfiguration.certificateIdentity()
+            return Result(identity: material.identity, rootDER: Data(), created: false, chain: material.chain)
+        }
+        let addresses = HTTPSConfiguration.mode == .sslip
+            ? addresses + addresses.map { $0.replacingOccurrences(of: ".", with: "-") + ".sslip.io" } : addresses
+        let defaults = UserDefaults.standard
+        let (rootKey, rootDER) = try loadRoot()
+        let covered = Set(defaults.stringArray(forKey: addressesKey) ?? [])
+        let expiry = defaults.object(forKey: expiryKey) as? Date ?? .distantPast
+        if Set(addresses).isSubset(of: covered), expiry.timeIntervalSinceNow > 30 * 86_400,
+           let existing = try? findIdentity() {
+            return Result(identity: existing.identity, rootDER: rootDER, created: false)
+        }
+        let wanted = Array(Set(addresses)).sorted()
+        let created = try create(addresses: wanted, rootKey: rootKey)
+        defaults.set(wanted, forKey: addressesKey)
+        defaults.set(created.expiry, forKey: expiryKey)
+        return Result(identity: created.identity, rootDER: rootDER, created: true)
+    }
+
+    static func fingerprint(_ der: Data) -> String {
+        SHA256.hash(data: der).map { String(format: "%02X", $0) }.joined(separator: ":")
+    }
+
+    // MARK: Keychain
+
+    /// iOS only has the data-protection keychain; on macOS this keeps test runs out of the login keychain.
+    private static let keychain: [CFString: Any] = [kSecUseDataProtectionKeychain: true]
+
+    private static func findCertificate(label: String) throws -> SecCertificate {
+        var item: CFTypeRef?
+        let status = SecItemCopyMatching(keychain.merging([kSecClass: kSecClassCertificate, kSecAttrLabel: label,
+                                          kSecReturnRef: true]) { $1 } as CFDictionary, &item)
+        guard status == errSecSuccess, let item, CFGetTypeID(item) == SecCertificateGetTypeID() else {
+            throw TLSIdentityError.keychain(CWL("查找证书"), status)
+        }
+        return item as! SecCertificate
+    }
+
+    private static func findIdentity() throws -> (identity: SecIdentity, certificate: SecCertificate) {
+        let certificate = try findCertificate(label: certificateLabel)
+        return (try identity(for: certificate), certificate)
+    }
+
+    /// Identities pair a stored certificate with the private key of the same public key hash.
+    private static func identity(for certificate: SecCertificate) throws -> SecIdentity {
+        let der = SecCertificateCopyData(certificate) as Data
+        var identities: CFTypeRef?
+        let found = SecItemCopyMatching(keychain.merging([kSecClass: kSecClassIdentity, kSecMatchLimit: kSecMatchLimitAll,
+                                         kSecReturnRef: true]) { $1 } as CFDictionary, &identities)
+        guard found == errSecSuccess, let list = identities as? [SecIdentity] else { throw TLSIdentityError.keychain(CWL("查找身份"), found) }
+        for identity in list {
+            var candidate: SecCertificate?
+            if SecIdentityCopyCertificate(identity, &candidate) == errSecSuccess, let candidate,
+               SecCertificateCopyData(candidate) as Data == der { return identity }
+        }
+        throw TLSIdentityError.keychain(CWL("匹配私钥"), errSecItemNotFound)
+    }
+
+    private static func loadRoot() throws -> (SecKey, Data) {
+        var item: CFTypeRef?
+        let status = SecItemCopyMatching(keychain.merging([
+            kSecClass: kSecClassKey, kSecAttrApplicationTag: rootTag, kSecReturnRef: true
+        ]) { $1 } as CFDictionary, &item)
+        let key: SecKey
+        if status == errSecItemNotFound {
+            key = try createKey(tag: rootTag)
+            SecItemDelete(keychain.merging([kSecClass: kSecClassCertificate, kSecAttrLabel: rootLabel]) { $1 } as CFDictionary)
+            UserDefaults.standard.removeObject(forKey: expiryKey)
+        } else {
+            guard status == errSecSuccess, let item, CFGetTypeID(item) == SecKeyGetTypeID() else {
+                throw TLSIdentityError.keychain(CWL("读取 HTTPS 根证书私钥"), status)
+            }
+            key = item as! SecKey
+        }
+        if let cert = try? findCertificate(label: rootLabel) { return (key, SecCertificateCopyData(cert) as Data) }
+        let (der, _) = try encodeCertificate(key: key, issuerKey: key, addresses: [], isRoot: true)
+        _ = try storeCertificate(der, label: rootLabel)
+        return (key, der)
+    }
+
+    private static func create(addresses: [String], rootKey: SecKey) throws -> (identity: SecIdentity, expiry: Date) {
+        SecItemDelete(keychain.merging([kSecClass: kSecClassCertificate, kSecAttrLabel: certificateLabel]) { $1 } as CFDictionary)
+        SecItemDelete(keychain.merging([kSecClass: kSecClassKey, kSecAttrApplicationTag: keyTag]) { $1 } as CFDictionary)
+        let key = try createKey(tag: keyTag)
+        let (der, notAfter) = try encodeCertificate(key: key, issuerKey: rootKey, addresses: addresses, isRoot: false)
+        return (try identity(for: storeCertificate(der, label: certificateLabel)), notAfter)
+    }
+
+    private static func createKey(tag: Data) throws -> SecKey {
+        var error: Unmanaged<CFError>?
+        guard let key = SecKeyCreateRandomKey(keychain.merging([
+            kSecAttrKeyType: kSecAttrKeyTypeECSECPrimeRandom, kSecAttrKeySizeInBits: 256,
+            kSecPrivateKeyAttrs: [kSecAttrIsPermanent: true, kSecAttrApplicationTag: tag,
+                                  kSecAttrAccessible: kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly]
+        ]) { $1 } as CFDictionary, &error) else { throw error!.takeRetainedValue() as Error }
+        return key
+    }
+
+    private static func storeCertificate(_ der: Data, label: String) throws -> SecCertificate {
+        guard let certificate = SecCertificateCreateWithData(nil, der as CFData) else {
+            throw TLSIdentityError.certificate(CWL("证书编码无效"))
+        }
+        let added = SecItemAdd(keychain.merging([kSecClass: kSecClassCertificate, kSecValueRef: certificate, kSecAttrLabel: label,
+                                kSecAttrAccessible: kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly]) { $1 } as CFDictionary, nil)
+        guard added == errSecSuccess else { throw TLSIdentityError.keychain(CWL("保存证书"), added) }
+        return certificate
+    }
+
+    private static func publicKeyPoint(_ key: SecKey) throws -> Data {
+        var error: Unmanaged<CFError>?
+        guard let publicKey = SecKeyCopyPublicKey(key),
+              let point = SecKeyCopyExternalRepresentation(publicKey, &error) as Data? else {
+            throw TLSIdentityError.certificate(CWL("无法读取公钥"))
+        }
+        return point
+    }
+
+    private static func encodeCertificate(key: SecKey, issuerKey: SecKey, addresses: [String], isRoot: Bool)
+        throws -> (der: Data, notAfter: Date) {
+        let point = try publicKeyPoint(key)
+        let issuerPoint = isRoot ? point : try publicKeyPoint(issuerKey)
+        let suffix = SHA256.hash(data: issuerPoint).prefix(4).map { String(format: "%02X", $0) }.joined()
+        let issuer = name("CarWithin HTTPS " + suffix)
+        let notBefore = Date().addingTimeInterval(-3600)
+        let notAfter = Date().addingTimeInterval((isRoot ? 3650 : 397) * 86_400)
+        let tbs = tbsCertificate(publicKey: point, issuer: issuer, subject: isRoot ? issuer : name("CarWithin"),
+                                 addresses: addresses, notBefore: notBefore, notAfter: notAfter, isRoot: isRoot)
+        var error: Unmanaged<CFError>?
+        guard let signature = SecKeyCreateSignature(issuerKey, .ecdsaSignatureMessageX962SHA256, tbs as CFData, &error) as Data? else {
+            throw error!.takeRetainedValue() as Error
+        }
+        return (DER.sequence(tbs + signatureAlgorithm + DER.bitString(signature)), notAfter)
+    }
+
+    private static func name(_ commonName: String) -> Data {
+        DER.sequence(DER.set(DER.sequence(DER.oid([0x55, 0x04, 0x03]) + DER.utf8(commonName))))
+    }
+
+    private static let signatureAlgorithm = DER.sequence(DER.oid([0x2a, 0x86, 0x48, 0xce, 0x3d, 0x04, 0x03, 0x02]))
+
+    private static func tbsCertificate(publicKey: Data, issuer: Data, subject: Data, addresses: [String],
+                                       notBefore: Date, notAfter: Date, isRoot: Bool) -> Data {
+        var serial = [UInt8](repeating: 0, count: 16)
+        _ = SecRandomCopyBytes(kSecRandomDefault, serial.count, &serial)
+        serial[0] = (serial[0] & 0x7f) | 0x01
+        let validity = DER.sequence(DER.utcTime(notBefore) + DER.utcTime(notAfter))
+        let spki = DER.sequence(
+            DER.sequence(DER.oid([0x2a, 0x86, 0x48, 0xce, 0x3d, 0x02, 0x01]) + DER.oid([0x2a, 0x86, 0x48, 0xce, 0x3d, 0x03, 0x01, 0x07])) +
+            DER.bitString(publicKey))
+        var names = DER.tagged(0x82, Data("localhost".utf8))
+        for address in addresses {
+            var raw = in_addr()
+            if inet_pton(AF_INET, address, &raw) == 1 {
+                names += DER.tagged(0x87, withUnsafeBytes(of: raw.s_addr) { Data($0) })
+            } else if address.hasSuffix(".sslip.io") {
+                names += DER.tagged(0x82, Data(address.utf8))
+            }
+        }
+        let extensions = isRoot ? DER.sequence(
+            DER.sequence(DER.oid([0x55, 0x1d, 0x13]) + DER.boolean(true) +
+                         DER.octetString(DER.sequence(DER.boolean(true) + DER.integer(Data([0]))))) +
+            DER.sequence(DER.oid([0x55, 0x1d, 0x0f]) + DER.boolean(true) + DER.octetString(Data([0x03, 0x02, 0x02, 0x04])))
+        ) : DER.sequence(
+            DER.sequence(DER.oid([0x55, 0x1d, 0x13]) + DER.boolean(true) + DER.octetString(DER.sequence(Data()))) +
+            DER.sequence(DER.oid([0x55, 0x1d, 0x0f]) + DER.boolean(true) + DER.octetString(Data([0x03, 0x02, 0x07, 0x80]))) +
+            DER.sequence(DER.oid([0x55, 0x1d, 0x25]) + DER.octetString(DER.sequence(DER.oid([0x2b, 0x06, 0x01, 0x05, 0x05, 0x07, 0x03, 0x01])))) +
+            DER.sequence(DER.oid([0x55, 0x1d, 0x11]) + DER.octetString(DER.sequence(names))))
+        return DER.sequence(
+            DER.tagged(0xa0, DER.integer(Data([2]))) + DER.integer(Data(serial)) + signatureAlgorithm +
+            issuer + validity + subject + spki + DER.tagged(0xa3, extensions))
+    }
+
+    private enum DER {
+        static func tagged(_ tag: UInt8, _ content: Data) -> Data {
+            var out = Data([tag])
+            if content.count < 0x80 { out.append(UInt8(content.count)) }
+            else {
+                var length = content.count, bytes: [UInt8] = []
+                while length > 0 { bytes.insert(UInt8(length & 0xff), at: 0); length >>= 8 }
+                out.append(0x80 | UInt8(bytes.count)); out.append(contentsOf: bytes)
+            }
+            return out + content
+        }
+        static func sequence(_ content: Data) -> Data { tagged(0x30, content) }
+        static func set(_ content: Data) -> Data { tagged(0x31, content) }
+        static func oid(_ bytes: [UInt8]) -> Data { tagged(0x06, Data(bytes)) }
+        static func integer(_ bytes: Data) -> Data { tagged(0x02, bytes) }
+        static func boolean(_ value: Bool) -> Data { tagged(0x01, Data([value ? 0xff : 0x00])) }
+        static func octetString(_ content: Data) -> Data { tagged(0x04, content) }
+        static func bitString(_ content: Data) -> Data { tagged(0x03, Data([0]) + content) }
+        static func utf8(_ text: String) -> Data { tagged(0x0c, Data(text.utf8)) }
+        static func utcTime(_ date: Date) -> Data {
+            let formatter = DateFormatter()
+            formatter.locale = Locale(identifier: "en_US_POSIX"); formatter.timeZone = TimeZone(identifier: "UTC")
+            formatter.dateFormat = "yyMMddHHmmss'Z'"
+            return tagged(0x17, Data(formatter.string(from: date).utf8))
+        }
+    }
+
+    enum TLSIdentityError: LocalizedError {
+        case keychain(String, OSStatus), certificate(String)
+        var errorDescription: String? {
+            switch self {
+            case .keychain(let step, let status): CWL("{1}失败（{2}）", [String(describing: step), String(describing: status)])
+            case .certificate(let message): message
+            }
+        }
+    }
+}
+
+extension LocalTLSIdentity {
+    static func profile(root: Data) throws -> Data {
+        let id = fingerprint(root).replacingOccurrences(of: ":", with: "").prefix(16)
+        let identifier = "com.carwithin.https.\(id)"
+        let certificate: [String: Any] = [
+            "PayloadType": "com.apple.security.root", "PayloadVersion": 1,
+            "PayloadUUID": UUID().uuidString, "PayloadIdentifier": identifier + ".root",
+            "PayloadDisplayName": CWL("CarWithin HTTPS 根证书"), "PayloadContent": root
+        ]
+        let configuration: [String: Any] = [
+            "PayloadType": "Configuration", "PayloadVersion": 1,
+            "PayloadUUID": UUID().uuidString, "PayloadIdentifier": identifier,
+            "PayloadDisplayName": "CarWithin HTTPS", "PayloadContent": [certificate]
+        ]
+        return try PropertyListSerialization.data(fromPropertyList: configuration, format: .xml, options: 0)
+    }
+
+    static func setupPage(root: Data, port: UInt16) -> Data {
+        Data("""
+        <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>CarWithin HTTPS</title><style>
+        :root{color-scheme:light dark}body{max-width:40rem;margin:3rem auto;padding:0 1rem;font:16px/1.6 system-ui}
+        code{overflow-wrap:anywhere}li{margin:.75rem 0}
+        </style>
+        <h1>\(CWL("配置 CarWithin HTTPS"))</h1>
+        <ol>
+        <li>\(CWL("在 CarWithin 的日志中核对根证书 SHA-256"))<br><code>\(fingerprint(root))</code></li>
+        <li>iPhone / iPad：<a href="/carwithin.mobileconfig">\(CWL("下载描述文件"))</a>\(CWL("，在「设置」安装。之后进入「通用 → 关于本机 → 证书信任设置」，为该证书启用完全信任。"))</li>
+        <li>Android：<a href="/carwithin.crt" download>\(CWL("下载 CA 证书"))</a>\(CWL("，在系统「设置」搜索「安装证书」，选择「CA 证书」，安装下载的文件。不同机型的菜单名称可能不同。安装后用支持系统用户证书的浏览器打开 HTTPS 接收页。"))</li>
+        </ol>
+        <p><a id="play" href="/">\(CWL("打开 HTTPS 接收页"))</a> · <a href="/">\(CWL("使用 HTTP 接收页"))</a></p>
+        <script>document.getElementById('play').href='https://'+location.hostname+':\(port)/';</script>
+        </html>
+        """.utf8)
+    }
+}

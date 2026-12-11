@@ -1,1 +1,83 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KcHVibGljIGVudW0gVmVoaWNsZUJMRUZyYW1lRXJyb3I6IEVycm9yLCBMb2NhbGl6ZWRFcnJvciwgRXF1YXRhYmxlIHsNCiAgICBjYXNlIG1hbGZvcm1lZA0KICAgIGNhc2UgcGF5bG9hZFRvb0xhcmdlDQoNCiAgICBwdWJsaWMgdmFyIGVycm9yRGVzY3JpcHRpb246IFN0cmluZz8gew0KICAgICAgICBzd2l0Y2ggc2VsZiB7DQogICAgICAgIGNhc2UgLm1hbGZvcm1lZDogcmV0dXJuIENXTCgi6JOd54mZ5bin5qC85byP5oiW6ZW/5bqm5LiN5q2j56GuIikNCiAgICAgICAgY2FzZSAucGF5bG9hZFRvb0xhcmdlOiByZXR1cm4gQ1dMKCLok53niZnluKfmlbDmja7otoXov4cgMjQyIOWtl+iKgiIpDQogICAgICAgIH0NCiAgICB9DQp9DQoNCnB1YmxpYyBzdHJ1Y3QgVmVoaWNsZUJMRUZyYW1lOiBFcXVhdGFibGUsIFNlbmRhYmxlIHsNCiAgICBwdWJsaWMgc3RhdGljIGxldCBtYXhpbXVtUGF5bG9hZExlbmd0aCA9IDI0Mg0KICAgIHB1YmxpYyBsZXQgc3JjOiBVSW50OA0KICAgIHB1YmxpYyBsZXQgZHN0OiBVSW50OA0KICAgIHB1YmxpYyBsZXQgY29tbWFuZDogVUludDgNCiAgICBwdWJsaWMgbGV0IGluZGV4OiBVSW50OA0KICAgIHB1YmxpYyBsZXQgcGF5bG9hZDogRGF0YQ0KDQogICAgcHVibGljIGluaXQoc3JjOiBVSW50OCwgZHN0OiBVSW50OCwgY29tbWFuZDogVUludDgsIGluZGV4OiBVSW50OCwgcGF5bG9hZDogRGF0YSA9IERhdGEoKSkgew0KICAgICAgICBzZWxmLnNyYyA9IHNyYw0KICAgICAgICBzZWxmLmRzdCA9IGRzdA0KICAgICAgICBzZWxmLmNvbW1hbmQgPSBjb21tYW5kDQogICAgICAgIHNlbGYuaW5kZXggPSBpbmRleA0KICAgICAgICBzZWxmLnBheWxvYWQgPSBwYXlsb2FkDQogICAgfQ0KDQogICAgcHVibGljIGZ1bmMgZW5jb2RlKCkgdGhyb3dzIC0+IERhdGEgew0KICAgICAgICBndWFyZCBwYXlsb2FkLmNvdW50IDw9IFNlbGYubWF4aW11bVBheWxvYWRMZW5ndGggZWxzZSB7IHRocm93IFZlaGljbGVCTEVGcmFtZUVycm9yLnBheWxvYWRUb29MYXJnZSB9DQogICAgICAgIHJldHVybiBEYXRhKFsweDVhLCAweGE1LCBVSW50OChwYXlsb2FkLmNvdW50KSwgc3JjLCBkc3QsIGNvbW1hbmQsIGluZGV4XSkgKyBwYXlsb2FkDQogICAgfQ0KDQogICAgcHVibGljIHN0YXRpYyBmdW5jIGRlY29kZShfIGRhdGE6IERhdGEpIHRocm93cyAtPiBWZWhpY2xlQkxFRnJhbWUgew0KICAgICAgICBsZXQgYnl0ZXMgPSBbVUludDhdKGRhdGEpDQogICAgICAgIGd1YXJkIGJ5dGVzLmNvdW50ID49IDcsIGJ5dGVzWzBdID09IDB4NWEsIGJ5dGVzWzFdID09IDB4YTUsDQogICAgICAgICAgICAgIGJ5dGVzWzJdIDw9IG1heGltdW1QYXlsb2FkTGVuZ3RoLCBieXRlcy5jb3VudCA9PSBJbnQoYnl0ZXNbMl0pICsgNyBlbHNlIHsNCiAgICAgICAgICAgIHRocm93IFZlaGljbGVCTEVGcmFtZUVycm9yLm1hbGZvcm1lZA0KICAgICAgICB9DQogICAgICAgIHJldHVybiBWZWhpY2xlQkxFRnJhbWUoc3JjOiBieXRlc1szXSwgZHN0OiBieXRlc1s0XSwgY29tbWFuZDogYnl0ZXNbNV0sIGluZGV4OiBieXRlc1s2XSwNCiAgICAgICAgICAgICAgICAgICAgICAgIHBheWxvYWQ6IERhdGEoYnl0ZXMuZHJvcEZpcnN0KDcpKSkNCiAgICB9DQp9DQoNCi8vLyBSZWFzc2VtYmxlcyBhcmJpdHJhcnkgR0FUVCBub3RpZmljYXRpb24gZnJhZ21lbnRzLiBDYWxsIGZyb20gdGhlIHNlc3Npb24ncyBzZXJpYWwgcXVldWUuDQovLy8gQSBwYXJ0aWFsIGZyYW1lIG5ldmVyIGhvbGRzIG1vcmUgdGhhbiAyNTUgYnl0ZXMsIGV2ZW4gaWYgYSBub3RpZmljYXRpb24gY29udGFpbnMgZ2FyYmFnZS4NCnB1YmxpYyBmaW5hbCBjbGFzcyBWZWhpY2xlQkxFRnJhbWVBc3NlbWJsZXIgew0KICAgIHByaXZhdGUgdmFyIGJ1ZmZlciA9IFtVSW50OF0oKQ0KICAgIHByaXZhdGUgbGV0IHRyYWlsZXJMZW5ndGg6IEludA0KICAgIHByaXZhdGUgbGV0IG1heGltdW1CdWZmZXJlZEJ5dGVzOiBJbnQNCiAgICBwdWJsaWMgdmFyIGJ1ZmZlcmVkQnl0ZUNvdW50OiBJbnQgeyBidWZmZXIuY291bnQgfQ0KDQogICAgcHVibGljIGluaXQoZW5jcnlwdGVkOiBCb29sID0gdHJ1ZSwgbWF4QnVmZmVyZWRCeXRlczogSW50ID0gMTAyNCkgew0KICAgICAgICB0cmFpbGVyTGVuZ3RoID0gZW5jcnlwdGVkID8gMTMgOiA3DQogICAgICAgIG1heGltdW1CdWZmZXJlZEJ5dGVzID0gbWF4KDI1NSwgbWF4QnVmZmVyZWRCeXRlcykNCiAgICB9DQoNCiAgICBwdWJsaWMgZnVuYyByZXNldCgpIHsgYnVmZmVyLnJlbW92ZUFsbChrZWVwaW5nQ2FwYWNpdHk6IHRydWUpIH0NCg0KICAgIHB1YmxpYyBmdW5jIGFwcGVuZChfIGRhdGE6IERhdGEpIC0+IFtEYXRhXSB7DQogICAgICAgIHZhciBmcmFtZXMgPSBbRGF0YV0oKQ0KICAgICAgICBmb3IgYnl0ZSBpbiBkYXRhIHsNCiAgICAgICAgICAgIGlmIGJ1ZmZlci5jb3VudCA+PSBtYXhpbXVtQnVmZmVyZWRCeXRlcyB7IGJ1ZmZlci5yZW1vdmVGaXJzdCgpIH0NCiAgICAgICAgICAgIGJ1ZmZlci5hcHBlbmQoYnl0ZSkNCiAgICAgICAgICAgIHdoaWxlICFidWZmZXIuaXNFbXB0eSB7DQogICAgICAgICAgICAgICAgZ3VhcmQgYnVmZmVyWzBdID09IDB4NWEgZWxzZSB7IGJ1ZmZlci5yZW1vdmVGaXJzdCgpOyBjb250aW51ZSB9DQogICAgICAgICAgICAgICAgZ3VhcmQgYnVmZmVyLmNvdW50ID49IDIgZWxzZSB7IGJyZWFrIH0NCiAgICAgICAgICAgICAgICBndWFyZCBidWZmZXJbMV0gPT0gMHhhNSBlbHNlIHsgYnVmZmVyLnJlbW92ZUZpcnN0KCk7IGNvbnRpbnVlIH0NCiAgICAgICAgICAgICAgICBndWFyZCBidWZmZXIuY291bnQgPj0gMyBlbHNlIHsgYnJlYWsgfQ0KICAgICAgICAgICAgICAgIGd1YXJkIEludChidWZmZXJbMl0pIDw9IFZlaGljbGVCTEVGcmFtZS5tYXhpbXVtUGF5bG9hZExlbmd0aCBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgYnVmZmVyLnJlbW92ZUZpcnN0KCk7IGNvbnRpbnVlDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGxldCBsZW5ndGggPSBJbnQoYnVmZmVyWzJdKSArIHRyYWlsZXJMZW5ndGgNCiAgICAgICAgICAgICAgICBndWFyZCBidWZmZXIuY291bnQgPj0gbGVuZ3RoIGVsc2UgeyBicmVhayB9DQogICAgICAgICAgICAgICAgZnJhbWVzLmFwcGVuZChEYXRhKGJ1ZmZlci5wcmVmaXgobGVuZ3RoKSkpDQogICAgICAgICAgICAgICAgYnVmZmVyLnJlbW92ZUZpcnN0KGxlbmd0aCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gZnJhbWVzDQogICAgfQ0KfQ0K
+import Foundation
+
+public enum VehicleBLEFrameError: Error, LocalizedError, Equatable {
+    case malformed
+    case payloadTooLarge
+
+    public var errorDescription: String? {
+        switch self {
+        case .malformed: return CWL("蓝牙帧格式或长度不正确")
+        case .payloadTooLarge: return CWL("蓝牙帧数据超过 242 字节")
+        }
+    }
+}
+
+public struct VehicleBLEFrame: Equatable, Sendable {
+    public static let maximumPayloadLength = 242
+    public let src: UInt8
+    public let dst: UInt8
+    public let command: UInt8
+    public let index: UInt8
+    public let payload: Data
+
+    public init(src: UInt8, dst: UInt8, command: UInt8, index: UInt8, payload: Data = Data()) {
+        self.src = src
+        self.dst = dst
+        self.command = command
+        self.index = index
+        self.payload = payload
+    }
+
+    public func encode() throws -> Data {
+        guard payload.count <= Self.maximumPayloadLength else { throw VehicleBLEFrameError.payloadTooLarge }
+        return Data([0x5a, 0xa5, UInt8(payload.count), src, dst, command, index]) + payload
+    }
+
+    public static func decode(_ data: Data) throws -> VehicleBLEFrame {
+        let bytes = [UInt8](data)
+        guard bytes.count >= 7, bytes[0] == 0x5a, bytes[1] == 0xa5,
+              bytes[2] <= maximumPayloadLength, bytes.count == Int(bytes[2]) + 7 else {
+            throw VehicleBLEFrameError.malformed
+        }
+        return VehicleBLEFrame(src: bytes[3], dst: bytes[4], command: bytes[5], index: bytes[6],
+                        payload: Data(bytes.dropFirst(7)))
+    }
+}
+
+/// Reassembles arbitrary GATT notification fragments. Call from the session's serial queue.
+/// A partial frame never holds more than 255 bytes, even if a notification contains garbage.
+public final class VehicleBLEFrameAssembler {
+    private var buffer = [UInt8]()
+    private let trailerLength: Int
+    private let maximumBufferedBytes: Int
+    public var bufferedByteCount: Int { buffer.count }
+
+    public init(encrypted: Bool = true, maxBufferedBytes: Int = 1024) {
+        trailerLength = encrypted ? 13 : 7
+        maximumBufferedBytes = max(255, maxBufferedBytes)
+    }
+
+    public func reset() { buffer.removeAll(keepingCapacity: true) }
+
+    public func append(_ data: Data) -> [Data] {
+        var frames = [Data]()
+        for byte in data {
+            if buffer.count >= maximumBufferedBytes { buffer.removeFirst() }
+            buffer.append(byte)
+            while !buffer.isEmpty {
+                guard buffer[0] == 0x5a else { buffer.removeFirst(); continue }
+                guard buffer.count >= 2 else { break }
+                guard buffer[1] == 0xa5 else { buffer.removeFirst(); continue }
+                guard buffer.count >= 3 else { break }
+                guard Int(buffer[2]) <= VehicleBLEFrame.maximumPayloadLength else {
+                    buffer.removeFirst(); continue
+                }
+                let length = Int(buffer[2]) + trailerLength
+                guard buffer.count >= length else { break }
+                frames.append(Data(buffer.prefix(length)))
+                buffer.removeFirst(length)
+            }
+        }
+        return frames
+    }
+}

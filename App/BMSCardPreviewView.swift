@@ -1,1 +1,116 @@
-aW1wb3J0IFVJS2l0DQoNCi8vLyBBIHNjaGVtYXRpYyBiYWNrZ3JvdW5kLCB1c2luZyB0aGUgc2FtZSBiaXRtYXAgYW5kIHNjYWxlIGFzIHRoZSByZWFsIHZpZGVvLg0KLy8vIEV4YW1wbGUgcmVhZGluZ3Mgc3RheSBpbiB0aGlzIHNldHRpbmdzIHZpZXcgYW5kIG5ldmVyIGVudGVyIGxpdmUgdGVsZW1ldHJ5Lg0KZmluYWwgY2xhc3MgQk1TQ2FyZFByZXZpZXdWaWV3OiBVSVZpZXcsIFVJR2VzdHVyZVJlY29nbml6ZXJEZWxlZ2F0ZSB7DQogICAgdmFyIG9uTW92ZTogKChBTlRCTVNDYXJkQ29uZmlndXJhdGlvbi5BbmNob3IpIC0+IFZvaWQpPw0KICAgIHByaXZhdGUgdmFyIGRyYWdnaW5nID0gZmFsc2UNCiAgICBwcml2YXRlIHZhciBkcmFnT3JpZ2luID0gQ0dQb2ludC56ZXJvDQogICAgcHJpdmF0ZSB2YXIgZHJhZ1N0YXJ0OiBBTlRCTVNDYXJkQ29uZmlndXJhdGlvbi5BbmNob3I/DQogICAgdmFyIGNvbmZpZ3VyYXRpb24gPSBBTlRCTVNDYXJkQ29uZmlndXJhdGlvbigpIHsgZGlkU2V0IHsgc2V0TmVlZHNEaXNwbGF5KCkgfSB9DQogICAgdmFyIGltYWdlOiBDR0ltYWdlPyB7IGRpZFNldCB7IHNldE5lZWRzRGlzcGxheSgpIH0gfQ0KICAgIHZhciB2aWRlb0FzcGVjdFJhdGlvOiBDR0Zsb2F0ID0gODQ4IC8gNDgwIHsNCiAgICAgICAgZGlkU2V0IHsNCiAgICAgICAgICAgIGd1YXJkIHZpZGVvQXNwZWN0UmF0aW8gIT0gb2xkVmFsdWUgZWxzZSB7IHJldHVybiB9DQogICAgICAgICAgICBhc3BlY3RDb25zdHJhaW50Py5pc0FjdGl2ZSA9IGZhbHNlDQogICAgICAgICAgICBhc3BlY3RDb25zdHJhaW50ID0gaGVpZ2h0QW5jaG9yLmNvbnN0cmFpbnQoZXF1YWxUbzogd2lkdGhBbmNob3IsIG11bHRpcGxpZXI6IDEgLyBtYXgoMC4xLCB2aWRlb0FzcGVjdFJhdGlvKSkNCiAgICAgICAgICAgIGFzcGVjdENvbnN0cmFpbnQ/LmlzQWN0aXZlID0gdHJ1ZQ0KICAgICAgICB9DQogICAgfQ0KICAgIHByaXZhdGUgdmFyIGFzcGVjdENvbnN0cmFpbnQ6IE5TTGF5b3V0Q29uc3RyYWludD8NCiAgICBwcml2YXRlIHZhciByZW5kZXJlZFRleHQ6IFtTdHJpbmddPw0KICAgIHByaXZhdGUgdmFyIHJlbmRlcmVkU3RhdGU6IEludD8NCiAgICBwcml2YXRlIHZhciByZW5kZXJlZEhhc1N0YXRlID0gZmFsc2UNCiAgICBwcml2YXRlIHZhciByZW5kZXJlZENvbmZpZ3VyYXRpb246IEFOVEJNU0NhcmRDb25maWd1cmF0aW9uPw0KDQogICAgZnVuYyB1cGRhdGUocmVhZGluZzogQU5UQk1TUmVhZGluZz8sIGNvbmZpZ3VyYXRpb246IEFOVEJNU0NhcmRDb25maWd1cmF0aW9uLCBhc3BlY3RSYXRpbzogQ0dGbG9hdCwgZmFtaWx5OiBCTVNGYW1pbHk/ID0gbmlsKSB7DQogICAgICAgIGlmICFkcmFnZ2luZywgc2VsZi5jb25maWd1cmF0aW9uICE9IGNvbmZpZ3VyYXRpb24geyBzZWxmLmNvbmZpZ3VyYXRpb24gPSBjb25maWd1cmF0aW9uIH0NCiAgICAgICAgdmlkZW9Bc3BlY3RSYXRpbyA9IGFzcGVjdFJhdGlvDQogICAgICAgIHZhciBwcmV2aWV3UmVhZGluZyA9IHJlYWRpbmcgPz8gU2VsZi5leGFtcGxlDQogICAgICAgIGlmIHJlYWRpbmcgPT0gbmlsLCBsZXQgZmFtaWx5IHsgcHJldmlld1JlYWRpbmcuZmFtaWx5ID0gZmFtaWx5IH0NCiAgICAgICAgbGV0IHRleHQgPSBjb25maWd1cmF0aW9uLmxpbmVzKGZvcjogcHJldmlld1JlYWRpbmcpDQogICAgICAgIGlmIHJlbmRlcmVkVGV4dCAhPSB0ZXh0IHx8IHJlbmRlcmVkU3RhdGUgIT0gcHJldmlld1JlYWRpbmcuc3RhdGVDb2RlIHx8IHJlbmRlcmVkSGFzU3RhdGUgIT0gcHJldmlld1JlYWRpbmcuYXZhaWxhYmxlLmNvbnRhaW5zKCJzdGF0ZSIpIHx8IHJlbmRlcmVkQ29uZmlndXJhdGlvbj8uZmllbGRzICE9IGNvbmZpZ3VyYXRpb24uZmllbGRzIHx8IHJlbmRlcmVkQ29uZmlndXJhdGlvbj8uc3R5bGUgIT0gY29uZmlndXJhdGlvbi5zdHlsZSB8fCByZW5kZXJlZENvbmZpZ3VyYXRpb24/LmJhY2tncm91bmQgIT0gY29uZmlndXJhdGlvbi5iYWNrZ3JvdW5kIHsNCiAgICAgICAgICAgIHJlbmRlcmVkVGV4dCA9IHRleHQ7IHJlbmRlcmVkQ29uZmlndXJhdGlvbiA9IGNvbmZpZ3VyYXRpb24NCiAgICAgICAgICAgIHJlbmRlcmVkU3RhdGUgPSBwcmV2aWV3UmVhZGluZy5zdGF0ZUNvZGU7IHJlbmRlcmVkSGFzU3RhdGUgPSBwcmV2aWV3UmVhZGluZy5hdmFpbGFibGUuY29udGFpbnMoInN0YXRlIikNCiAgICAgICAgICAgIGltYWdlID0gQk1TT3ZlcmxheVByZXNlbnRlci5wcmV2aWV3KHByZXZpZXdSZWFkaW5nLCBjb25maWd1cmF0aW9uOiBjb25maWd1cmF0aW9uKQ0KICAgICAgICB9DQogICAgICAgIGFjY2Vzc2liaWxpdHlWYWx1ZSA9IChyZWFkaW5nID09IG5pbCA/ICLnpLrkvovmlbDmja7vvIzpnZ7lrp7ml7bor7vmlbDjgIIiIDogIuWunuaXtuaVsOaNruOAgiIpDQogICAgICAgICAgICArIChzZWxmLmNvbmZpZ3VyYXRpb24uY3VzdG9tQW5jaG9yID09IG5pbCA/IGNvbmZpZ3VyYXRpb24ucG9zaXRpb24udGl0bGUgOiAi6Ieq5a6a5LmJ5L2N572uIikgKyAi77yMIiArIHRleHQuam9pbmVkKHNlcGFyYXRvcjogIu+8jCIpDQogICAgfQ0KDQogICAgc3RhdGljIGxldCBleGFtcGxlID0gQU5UQk1TUmVhZGluZyh2b2x0YWdlOiA4Mi43OCwgY3VycmVudDogLTEyLjMsIHBvd2VyOiAtMTAxOCwgc3RhdGVPZkNoYXJnZTogNzgsDQogICAgICAgIHN0YXRlT2ZIZWFsdGg6IG5pbCwgc3RhdGVDb2RlOiA0LCBjYXBhY2l0eUFoOiAxNzAsIHJlbWFpbmluZ0FoOiAxMzEuOTIsIGNlbGxzOiBbNC4xLCA0LjEwNl0sDQogICAgICAgIHRlbXBlcmF0dXJlczogWzE0XSwgbW9zVGVtcGVyYXR1cmU6IDE1LCBwcm90ZWN0aW9uQml0czogMCwgd2FybmluZ0JpdHM6IDApDQoNCiAgICBvdmVycmlkZSBpbml0KGZyYW1lOiBDR1JlY3QpIHsNCiAgICAgICAgc3VwZXIuaW5pdChmcmFtZTogZnJhbWUpDQogICAgICAgIGlzT3BhcXVlID0gZmFsc2U7IGlzQWNjZXNzaWJpbGl0eUVsZW1lbnQgPSB0cnVlOyBhY2Nlc3NpYmlsaXR5TGFiZWwgPSAiQk1TIOWNoeeJh+W4g+WxgOmihOiniCINCiAgICAgICAgbGF5ZXIuY29ybmVyUmFkaXVzID0gMTI7IGNsaXBzVG9Cb3VuZHMgPSB0cnVlDQogICAgICAgIGFzcGVjdENvbnN0cmFpbnQgPSBoZWlnaHRBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiB3aWR0aEFuY2hvciwgbXVsdGlwbGllcjogNDgwIC8gODQ4KQ0KICAgICAgICBhc3BlY3RDb25zdHJhaW50Py5pc0FjdGl2ZSA9IHRydWUNCiAgICAgICAgYWNjZXNzaWJpbGl0eUhpbnQgPSAi5ouW5Yqo5Y2h54mH6LCD5pW05L2N572u77yM5Lmf5Y+v5Lul5L2/55So5LiL5pa55L2N572u6I+c5Y2V5ZKM5b6u6LCD5oyJ6ZKu44CCIg0KICAgICAgICBsZXQgcGFuID0gVUlQYW5HZXN0dXJlUmVjb2duaXplcih0YXJnZXQ6IHNlbGYsIGFjdGlvbjogI3NlbGVjdG9yKGRyYWcoXzopKSkNCiAgICAgICAgcGFuLmRlbGVnYXRlID0gc2VsZjsgYWRkR2VzdHVyZVJlY29nbml6ZXIocGFuKQ0KICAgICAgICBhY2Nlc3NpYmlsaXR5Q3VzdG9tQWN0aW9ucyA9IFsNCiAgICAgICAgICAgIFVJQWNjZXNzaWJpbGl0eUN1c3RvbUFjdGlvbihuYW1lOiAi5ZCR5bem56e75YqoIikgeyBbd2VhayBzZWxmXSBfIGluIHNlbGY/Lm51ZGdlKGR4OiAtMC4wNSwgZHk6IDApID8/IGZhbHNlIH0sDQogICAgICAgICAgICBVSUFjY2Vzc2liaWxpdHlDdXN0b21BY3Rpb24obmFtZTogIuWQkeWPs+enu+WKqCIpIHsgW3dlYWsgc2VsZl0gXyBpbiBzZWxmPy5udWRnZShkeDogMC4wNSwgZHk6IDApID8/IGZhbHNlIH0sDQogICAgICAgICAgICBVSUFjY2Vzc2liaWxpdHlDdXN0b21BY3Rpb24obmFtZTogIuWQkeS4iuenu+WKqCIpIHsgW3dlYWsgc2VsZl0gXyBpbiBzZWxmPy5udWRnZShkeDogMCwgZHk6IC0wLjA1KSA/PyBmYWxzZSB9LA0KICAgICAgICAgICAgVUlBY2Nlc3NpYmlsaXR5Q3VzdG9tQWN0aW9uKG5hbWU6ICLlkJHkuIvnp7vliqgiKSB7IFt3ZWFrIHNlbGZdIF8gaW4gc2VsZj8ubnVkZ2UoZHg6IDAsIGR5OiAwLjA1KSA/PyBmYWxzZSB9DQogICAgICAgIF0NCiAgICB9DQogICAgcHJpdmF0ZSB2YXIgY2FyZEZyYW1lOiBDR1JlY3Qgew0KICAgICAgICBndWFyZCBsZXQgaW1hZ2UgZWxzZSB7IHJldHVybiAuemVybyB9DQogICAgICAgIHJldHVybiBjb25maWd1cmF0aW9uLm92ZXJsYXlGcmFtZShpbjogYm91bmRzLCBpbWFnZVNpemU6IENHU2l6ZSh3aWR0aDogaW1hZ2Uud2lkdGgsIGhlaWdodDogaW1hZ2UuaGVpZ2h0KSkNCiAgICB9DQogICAgb3ZlcnJpZGUgZnVuYyBnZXN0dXJlUmVjb2duaXplclNob3VsZEJlZ2luKF8gcmVjb2duaXplcjogVUlHZXN0dXJlUmVjb2duaXplcikgLT4gQm9vbCB7DQogICAgICAgIGxldCBsb2NhdGlvbiA9IHJlY29nbml6ZXIubG9jYXRpb24oaW46IHNlbGYpDQogICAgICAgIGxldCBmcmFtZSA9IGNhcmRGcmFtZQ0KICAgICAgICBsZXQgdGFyZ2V0ID0gZnJhbWUuaW5zZXRCeShkeDogLW1heCgxMiwgKDQ0IC0gZnJhbWUud2lkdGgpIC8gMiksIGR5OiAtbWF4KDEyLCAoNDQgLSBmcmFtZS5oZWlnaHQpIC8gMikpDQogICAgICAgIHJldHVybiBsb2NhdGlvbi54ID4gMTYgJiYgdGFyZ2V0LmNvbnRhaW5zKGxvY2F0aW9uKQ0KICAgIH0NCiAgICBAb2JqYyBwcml2YXRlIGZ1bmMgZHJhZyhfIHJlY29nbml6ZXI6IFVJUGFuR2VzdHVyZVJlY29nbml6ZXIpIHsNCiAgICAgICAgc3dpdGNoIHJlY29nbml6ZXIuc3RhdGUgew0KICAgICAgICBjYXNlIC5iZWdhbjogZHJhZ2dpbmcgPSB0cnVlOyBkcmFnT3JpZ2luID0gY2FyZEZyYW1lLm9yaWdpbjsgZHJhZ1N0YXJ0ID0gY29uZmlndXJhdGlvbi5jdXN0b21BbmNob3INCiAgICAgICAgY2FzZSAuY2hhbmdlZCwgLmVuZGVkOg0KICAgICAgICAgICAgbGV0IHRyYW5zbGF0aW9uID0gcmVjb2duaXplci50cmFuc2xhdGlvbihpbjogc2VsZiksIGZyYW1lID0gY2FyZEZyYW1lDQogICAgICAgICAgICBsZXQgbWFyZ2luID0gbWluKG1heCg2LCBib3VuZHMud2lkdGggKiAwLjAwNyksIG1pbihib3VuZHMud2lkdGgsIGJvdW5kcy5oZWlnaHQpIC8gNCkNCiAgICAgICAgICAgIGxldCB4ID0gRG91YmxlKChkcmFnT3JpZ2luLnggKyB0cmFuc2xhdGlvbi54IC0gYm91bmRzLm1pblggLSBtYXJnaW4pIC8gbWF4KDEsIGJvdW5kcy53aWR0aCAtIDIgKiBtYXJnaW4gLSBmcmFtZS53aWR0aCkpDQogICAgICAgICAgICBsZXQgeSA9IERvdWJsZSgoZHJhZ09yaWdpbi55ICsgdHJhbnNsYXRpb24ueSAtIGJvdW5kcy5taW5ZIC0gbWFyZ2luKSAvIG1heCgxLCBib3VuZHMuaGVpZ2h0IC0gMiAqIG1hcmdpbiAtIGZyYW1lLmhlaWdodCkpDQogICAgICAgICAgICBjb25maWd1cmF0aW9uLmN1c3RvbUFuY2hvciA9IC5pbml0KHg6IHgsIHk6IHkpDQogICAgICAgICAgICBpZiByZWNvZ25pemVyLnN0YXRlID09IC5lbmRlZCwgbGV0IGFuY2hvciA9IGNvbmZpZ3VyYXRpb24uY3VzdG9tQW5jaG9yIHsgZHJhZ2dpbmcgPSBmYWxzZTsgb25Nb3ZlPyhhbmNob3IpIH0NCiAgICAgICAgY2FzZSAuY2FuY2VsbGVkLCAuZmFpbGVkOiBkcmFnZ2luZyA9IGZhbHNlOyBjb25maWd1cmF0aW9uLmN1c3RvbUFuY2hvciA9IGRyYWdTdGFydA0KICAgICAgICBkZWZhdWx0OiBicmVhaw0KICAgICAgICB9DQogICAgfQ0KICAgIEBkaXNjYXJkYWJsZVJlc3VsdA0KICAgIGZ1bmMgbnVkZ2UoZHg6IERvdWJsZSwgZHk6IERvdWJsZSkgLT4gQm9vbCB7DQogICAgICAgIGxldCBvbGQgPSBjb25maWd1cmF0aW9uLmFuY2hvcg0KICAgICAgICBsZXQgYW5jaG9yID0gQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uQW5jaG9yKHg6IG9sZC54ICsgZHgsIHk6IG9sZC55ICsgZHkpDQogICAgICAgIGd1YXJkIGFuY2hvciAhPSBvbGQgZWxzZSB7IHJldHVybiBmYWxzZSB9DQogICAgICAgIGNvbmZpZ3VyYXRpb24uY3VzdG9tQW5jaG9yID0gYW5jaG9yOyBvbk1vdmU/KGFuY2hvcik7IHJldHVybiB0cnVlDQogICAgfQ0KICAgIHJlcXVpcmVkIGluaXQ/KGNvZGVyOiBOU0NvZGVyKSB7IGZhdGFsRXJyb3IoImluaXQoY29kZXI6KSBpcyBub3Qgc3VwcG9ydGVkIikgfQ0KDQogICAgb3ZlcnJpZGUgZnVuYyBkcmF3KF8gcmVjdDogQ0dSZWN0KSB7DQogICAgICAgIFVJQ29sb3Iuc2Vjb25kYXJ5U3lzdGVtQmFja2dyb3VuZC5zZXRGaWxsKCk7IFVJUmVjdEZpbGwoYm91bmRzKQ0KICAgICAgICBsZXQgcm9hZHMgPSBVSUJlemllclBhdGgoKQ0KICAgICAgICBmb3IgeCBpbiBzdHJpZGUoZnJvbTogQ0dGbG9hdCgyNCksIHRvOiBib3VuZHMud2lkdGgsIGJ5OiA1NCkgew0KICAgICAgICAgICAgcm9hZHMubW92ZSh0bzogQ0dQb2ludCh4OiB4LCB5OiAwKSk7IHJvYWRzLmFkZExpbmUodG86IENHUG9pbnQoeDogeCArIDI0LCB5OiBib3VuZHMuaGVpZ2h0KSkNCiAgICAgICAgfQ0KICAgICAgICBmb3IgeSBpbiBzdHJpZGUoZnJvbTogQ0dGbG9hdCgyMiksIHRvOiBib3VuZHMuaGVpZ2h0LCBieTogNDIpIHsNCiAgICAgICAgICAgIHJvYWRzLm1vdmUodG86IENHUG9pbnQoeDogMCwgeTogeSkpOyByb2Fkcy5hZGRMaW5lKHRvOiBDR1BvaW50KHg6IGJvdW5kcy53aWR0aCwgeTogeSArIDEyKSkNCiAgICAgICAgfQ0KICAgICAgICBVSUNvbG9yLnNlcGFyYXRvci53aXRoQWxwaGFDb21wb25lbnQoMC40NSkuc2V0U3Ryb2tlKCk7IHJvYWRzLmxpbmVXaWR0aCA9IDc7IHJvYWRzLnN0cm9rZSgpDQogICAgICAgIGxldCByb3V0ZSA9IFVJQmV6aWVyUGF0aCgpDQogICAgICAgIHJvdXRlLm1vdmUodG86IENHUG9pbnQoeDogYm91bmRzLndpZHRoICogMC4zLCB5OiBib3VuZHMuaGVpZ2h0KSkNCiAgICAgICAgcm91dGUuYWRkTGluZSh0bzogQ0dQb2ludCh4OiBib3VuZHMud2lkdGggKiAwLjQsIHk6IGJvdW5kcy5oZWlnaHQgKiAwLjUyKSkNCiAgICAgICAgcm91dGUuYWRkTGluZSh0bzogQ0dQb2ludCh4OiBib3VuZHMud2lkdGggKiAwLjYzLCB5OiBib3VuZHMuaGVpZ2h0ICogMC41MikpDQogICAgICAgIHJvdXRlLmFkZExpbmUodG86IENHUG9pbnQoeDogYm91bmRzLndpZHRoICogMC42OCwgeTogMCkpDQogICAgICAgIFVJQ29sb3Iuc3lzdGVtQmx1ZS53aXRoQWxwaGFDb21wb25lbnQoMC43KS5zZXRTdHJva2UoKTsgcm91dGUubGluZVdpZHRoID0gNTsgcm91dGUubGluZUpvaW5TdHlsZSA9IC5yb3VuZDsgcm91dGUuc3Ryb2tlKCkNCiAgICAgICAgZ3VhcmQgbGV0IGltYWdlIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBVSUltYWdlKGNnSW1hZ2U6IGltYWdlKS5kcmF3KGluOiBjYXJkRnJhbWUpDQogICAgICAgIFVJQ29sb3Iuc3lzdGVtQmx1ZS53aXRoQWxwaGFDb21wb25lbnQoMC44KS5zZXRTdHJva2UoKQ0KICAgICAgICBsZXQgb3V0bGluZSA9IFVJQmV6aWVyUGF0aChyb3VuZGVkUmVjdDogY2FyZEZyYW1lLmluc2V0QnkoZHg6IC0yLCBkeTogLTIpLCBjb3JuZXJSYWRpdXM6IDUpDQogICAgICAgIG91dGxpbmUuc2V0TGluZURhc2goWzQsIDNdLCBjb3VudDogMiwgcGhhc2U6IDApOyBvdXRsaW5lLmxpbmVXaWR0aCA9IDE7IG91dGxpbmUuc3Ryb2tlKCkNCiAgICB9DQp9DQo=
+import UIKit
+
+/// A schematic background, using the same bitmap and scale as the real video.
+/// Example readings stay in this settings view and never enter live telemetry.
+final class BMSCardPreviewView: UIView, UIGestureRecognizerDelegate {
+    var onMove: ((ANTBMSCardConfiguration.Anchor) -> Void)?
+    private var dragging = false
+    private var dragOrigin = CGPoint.zero
+    private var dragStart: ANTBMSCardConfiguration.Anchor?
+    var configuration = ANTBMSCardConfiguration() { didSet { setNeedsDisplay() } }
+    var image: CGImage? { didSet { setNeedsDisplay() } }
+    var videoAspectRatio: CGFloat = 848 / 480 {
+        didSet {
+            guard videoAspectRatio != oldValue else { return }
+            aspectConstraint?.isActive = false
+            aspectConstraint = heightAnchor.constraint(equalTo: widthAnchor, multiplier: 1 / max(0.1, videoAspectRatio))
+            aspectConstraint?.isActive = true
+        }
+    }
+    private var aspectConstraint: NSLayoutConstraint?
+    private var renderedText: [String]?
+    private var renderedState: Int?
+    private var renderedHasState = false
+    private var renderedConfiguration: ANTBMSCardConfiguration?
+
+    func update(reading: ANTBMSReading?, configuration: ANTBMSCardConfiguration, aspectRatio: CGFloat, family: BMSFamily? = nil) {
+        if !dragging, self.configuration != configuration { self.configuration = configuration }
+        videoAspectRatio = aspectRatio
+        var previewReading = reading ?? Self.example
+        if reading == nil, let family { previewReading.family = family }
+        let text = configuration.lines(for: previewReading)
+        if renderedText != text || renderedState != previewReading.stateCode || renderedHasState != previewReading.available.contains("state") || renderedConfiguration?.fields != configuration.fields || renderedConfiguration?.style != configuration.style || renderedConfiguration?.background != configuration.background {
+            renderedText = text; renderedConfiguration = configuration
+            renderedState = previewReading.stateCode; renderedHasState = previewReading.available.contains("state")
+            image = BMSOverlayPresenter.preview(previewReading, configuration: configuration)
+        }
+        accessibilityValue = (reading == nil ? "示例数据，非实时读数。" : "实时数据。")
+            + (self.configuration.customAnchor == nil ? configuration.position.title : "自定义位置") + "，" + text.joined(separator: "，")
+    }
+
+    static let example = ANTBMSReading(voltage: 82.78, current: -12.3, power: -1018, stateOfCharge: 78,
+        stateOfHealth: nil, stateCode: 4, capacityAh: 170, remainingAh: 131.92, cells: [4.1, 4.106],
+        temperatures: [14], mosTemperature: 15, protectionBits: 0, warningBits: 0)
+
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        isOpaque = false; isAccessibilityElement = true; accessibilityLabel = "BMS 卡片布局预览"
+        layer.cornerRadius = 12; clipsToBounds = true
+        aspectConstraint = heightAnchor.constraint(equalTo: widthAnchor, multiplier: 480 / 848)
+        aspectConstraint?.isActive = true
+        accessibilityHint = "拖动卡片调整位置，也可以使用下方位置菜单和微调按钮。"
+        let pan = UIPanGestureRecognizer(target: self, action: #selector(drag(_:)))
+        pan.delegate = self; addGestureRecognizer(pan)
+        accessibilityCustomActions = [
+            UIAccessibilityCustomAction(name: "向左移动") { [weak self] _ in self?.nudge(dx: -0.05, dy: 0) ?? false },
+            UIAccessibilityCustomAction(name: "向右移动") { [weak self] _ in self?.nudge(dx: 0.05, dy: 0) ?? false },
+            UIAccessibilityCustomAction(name: "向上移动") { [weak self] _ in self?.nudge(dx: 0, dy: -0.05) ?? false },
+            UIAccessibilityCustomAction(name: "向下移动") { [weak self] _ in self?.nudge(dx: 0, dy: 0.05) ?? false }
+        ]
+    }
+    private var cardFrame: CGRect {
+        guard let image else { return .zero }
+        return configuration.overlayFrame(in: bounds, imageSize: CGSize(width: image.width, height: image.height))
+    }
+    override func gestureRecognizerShouldBegin(_ recognizer: UIGestureRecognizer) -> Bool {
+        let location = recognizer.location(in: self)
+        let frame = cardFrame
+        let target = frame.insetBy(dx: -max(12, (44 - frame.width) / 2), dy: -max(12, (44 - frame.height) / 2))
+        return location.x > 16 && target.contains(location)
+    }
+    @objc private func drag(_ recognizer: UIPanGestureRecognizer) {
+        switch recognizer.state {
+        case .began: dragging = true; dragOrigin = cardFrame.origin; dragStart = configuration.customAnchor
+        case .changed, .ended:
+            let translation = recognizer.translation(in: self), frame = cardFrame
+            let margin = min(max(6, bounds.width * 0.007), min(bounds.width, bounds.height) / 4)
+            let x = Double((dragOrigin.x + translation.x - bounds.minX - margin) / max(1, bounds.width - 2 * margin - frame.width))
+            let y = Double((dragOrigin.y + translation.y - bounds.minY - margin) / max(1, bounds.height - 2 * margin - frame.height))
+            configuration.customAnchor = .init(x: x, y: y)
+            if recognizer.state == .ended, let anchor = configuration.customAnchor { dragging = false; onMove?(anchor) }
+        case .cancelled, .failed: dragging = false; configuration.customAnchor = dragStart
+        default: break
+        }
+    }
+    @discardableResult
+    func nudge(dx: Double, dy: Double) -> Bool {
+        let old = configuration.anchor
+        let anchor = ANTBMSCardConfiguration.Anchor(x: old.x + dx, y: old.y + dy)
+        guard anchor != old else { return false }
+        configuration.customAnchor = anchor; onMove?(anchor); return true
+    }
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not supported") }
+
+    override func draw(_ rect: CGRect) {
+        UIColor.secondarySystemBackground.setFill(); UIRectFill(bounds)
+        let roads = UIBezierPath()
+        for x in stride(from: CGFloat(24), to: bounds.width, by: 54) {
+            roads.move(to: CGPoint(x: x, y: 0)); roads.addLine(to: CGPoint(x: x + 24, y: bounds.height))
+        }
+        for y in stride(from: CGFloat(22), to: bounds.height, by: 42) {
+            roads.move(to: CGPoint(x: 0, y: y)); roads.addLine(to: CGPoint(x: bounds.width, y: y + 12))
+        }
+        UIColor.separator.withAlphaComponent(0.45).setStroke(); roads.lineWidth = 7; roads.stroke()
+        let route = UIBezierPath()
+        route.move(to: CGPoint(x: bounds.width * 0.3, y: bounds.height))
+        route.addLine(to: CGPoint(x: bounds.width * 0.4, y: bounds.height * 0.52))
+        route.addLine(to: CGPoint(x: bounds.width * 0.63, y: bounds.height * 0.52))
+        route.addLine(to: CGPoint(x: bounds.width * 0.68, y: 0))
+        UIColor.systemBlue.withAlphaComponent(0.7).setStroke(); route.lineWidth = 5; route.lineJoinStyle = .round; route.stroke()
+        guard let image else { return }
+        UIImage(cgImage: image).draw(in: cardFrame)
+        UIColor.systemBlue.withAlphaComponent(0.8).setStroke()
+        let outline = UIBezierPath(roundedRect: cardFrame.insetBy(dx: -2, dy: -2), cornerRadius: 5)
+        outline.setLineDash([4, 3], count: 2, phase: 0); outline.lineWidth = 1; outline.stroke()
+    }
+}

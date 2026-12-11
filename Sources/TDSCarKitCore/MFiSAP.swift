@@ -1,1 +1,42 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEdQTC0zLjAtb3ItbGF0ZXINCi8vIE5hdGl2ZSBTd2lmdCBhZGFwdGF0aW9uIG9mIHRoZSBNRmlTQVAgbWVzc2FnZSBjb25zdHJ1Y3Rpb24gZGVzY3JpYmVkIGJ5DQovLyBQbGF5UG9ydCAvIERpUGxheSAvIHhjZXJ0cGxheSdzIE1maVNhcEF1dGhTZXR1cC5rdC4gU2VlIFRISVJEX1BBUlRZX05PVElDRVMudHh0Lg0KaW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBDcnlwdG9LaXQNCiNpZiBTV0lGVF9QQUNLQUdFDQppbXBvcnQgQ1REU0NhcktpdENyeXB0bw0KI2VuZGlmDQoNCnB1YmxpYyBlbnVtIE1GaVNBUCB7DQogICAgcHVibGljIHN0YXRpYyBmdW5jIHJlc3BvbmQodG8gcmVxdWVzdDogRGF0YSwgaWRlbnRpdHk6IEFjY2Vzc29yeUlkZW50aXR5KSB0aHJvd3MgLT4gRGF0YSB7DQogICAgICAgIGd1YXJkIHJlcXVlc3QuY291bnQgPT0gMzMsIHJlcXVlc3QuZmlyc3QgPT0gMSBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoIk1GaVNBUCB2ZXJzaW9uL3B1YmxpYyBrZXkiKSB9DQogICAgICAgIGxldCBwZWVyID0gdHJ5IEN1cnZlMjU1MTkuS2V5QWdyZWVtZW50LlB1YmxpY0tleShyYXdSZXByZXNlbnRhdGlvbjogcmVxdWVzdC5kcm9wRmlyc3QoKSkNCiAgICAgICAgbGV0IGVwaGVtZXJhbCA9IEN1cnZlMjU1MTkuS2V5QWdyZWVtZW50LlByaXZhdGVLZXkoKQ0KICAgICAgICBsZXQgc2hhcmVkID0gdHJ5IGVwaGVtZXJhbC5zaGFyZWRTZWNyZXRGcm9tS2V5QWdyZWVtZW50KHdpdGg6IHBlZXIpDQogICAgICAgIGxldCBzZWNyZXQgPSBzaGFyZWQud2l0aFVuc2FmZUJ5dGVzIHsgRGF0YSgkMCkgfQ0KICAgICAgICBndWFyZCBzZWNyZXQuY29udGFpbnMod2hlcmU6IHsgJDAgIT0gMCB9KSBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoIk1GaVNBUCB6ZXJvIHNoYXJlZCBzZWNyZXQiKSB9DQogICAgICAgIGxldCBwdWJsaWNLZXkgPSBlcGhlbWVyYWwucHVibGljS2V5LnJhd1JlcHJlc2VudGF0aW9uDQogICAgICAgIGxldCBrZXkgPSBEYXRhKEluc2VjdXJlLlNIQTEuaGFzaChkYXRhOiBEYXRhKCJBRVMtS0VZIi51dGY4KSArIHNlY3JldCkucHJlZml4KDE2KSkNCiAgICAgICAgbGV0IGl2ID0gRGF0YShJbnNlY3VyZS5TSEExLmhhc2goZGF0YTogRGF0YSgiQUVTLUlWIi51dGY4KSArIHNlY3JldCkucHJlZml4KDE2KSkNCiAgICAgICAgbGV0IGRpZ2VzdCA9IERhdGEoU0hBMjU2Lmhhc2goZGF0YTogcHVibGljS2V5ICsgcGVlci5yYXdSZXByZXNlbnRhdGlvbikpDQogICAgICAgIGxldCBzaWduYXR1cmUgPSB0cnkgaWRlbnRpdHkuc2lnbihjaGFsbGVuZ2U6IGRpZ2VzdCkNCiAgICAgICAgbGV0IGVuY3J5cHRlZCA9IHRyeSBhZXNDVFIoa2V5OiBrZXksIGl2OiBpdiwgZGF0YTogc2lnbmF0dXJlKQ0KICAgICAgICB2YXIgcmVzcG9uc2UgPSBwdWJsaWNLZXkNCiAgICAgICAgcmVzcG9uc2UucHV0QkUzMihVSW50MzIoaWRlbnRpdHkuY2VydGlmaWNhdGVDaGFpbi5jb3VudCkpOyByZXNwb25zZS5hcHBlbmQoaWRlbnRpdHkuY2VydGlmaWNhdGVDaGFpbikNCiAgICAgICAgcmVzcG9uc2UucHV0QkUzMihVSW50MzIoZW5jcnlwdGVkLmNvdW50KSk7IHJlc3BvbnNlLmFwcGVuZChlbmNyeXB0ZWQpDQogICAgICAgIHJldHVybiByZXNwb25zZQ0KICAgIH0NCiAgICBzdGF0aWMgZnVuYyBhZXNDVFIoa2V5OiBEYXRhLCBpdjogRGF0YSwgZGF0YTogRGF0YSkgdGhyb3dzIC0+IERhdGEgew0KICAgICAgICBndWFyZCBrZXkuY291bnQgPT0gMTYsIGl2LmNvdW50ID09IDE2IGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgiQUVTIGRpbWVuc2lvbnMiKSB9DQogICAgICAgIGlmIGRhdGEuaXNFbXB0eSB7IHJldHVybiBEYXRhKCkgfQ0KICAgICAgICB2YXIgb3V0cHV0ID0gRGF0YShjb3VudDogZGF0YS5jb3VudCkNCiAgICAgICAgbGV0IHN0YXR1cyA9IGtleS53aXRoVW5zYWZlQnl0ZXMgeyBrIGluIGl2LndpdGhVbnNhZmVCeXRlcyB7IHYgaW4gZGF0YS53aXRoVW5zYWZlQnl0ZXMgeyBkIGluDQogICAgICAgICAgICBvdXRwdXQud2l0aFVuc2FmZU11dGFibGVCeXRlcyB7IG8gaW4NCiAgICAgICAgICAgICAgICB0ZHNfY2FyX2tpdF9hZXNfY3RyKGsuYmluZE1lbW9yeSh0bzogVUludDguc2VsZikuYmFzZUFkZHJlc3MhLCB2LmJpbmRNZW1vcnkodG86IFVJbnQ4LnNlbGYpLmJhc2VBZGRyZXNzISwNCiAgICAgICAgICAgICAgICAgICAgZC5iaW5kTWVtb3J5KHRvOiBVSW50OC5zZWxmKS5iYXNlQWRkcmVzcyEsIGRhdGEuY291bnQsIG8uYmluZE1lbW9yeSh0bzogVUludDguc2VsZikuYmFzZUFkZHJlc3MhKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9IH0gfQ0KICAgICAgICBndWFyZCBzdGF0dXMgPT0gMCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoIkFFUy1DVFIgZmFpbHVyZSBcKHN0YXR1cykiKSB9DQogICAgICAgIHJldHVybiBvdXRwdXQNCiAgICB9DQp9DQo=
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Native Swift adaptation of the MFiSAP message construction described by
+// PlayPort / DiPlay / xcertplay's MfiSapAuthSetup.kt. See THIRD_PARTY_NOTICES.txt.
+import Foundation
+import CryptoKit
+#if SWIFT_PACKAGE
+import CTDSCarKitCrypto
+#endif
+
+public enum MFiSAP {
+    public static func respond(to request: Data, identity: AccessoryIdentity) throws -> Data {
+        guard request.count == 33, request.first == 1 else { throw ProtocolError.malformed("MFiSAP version/public key") }
+        let peer = try Curve25519.KeyAgreement.PublicKey(rawRepresentation: request.dropFirst())
+        let ephemeral = Curve25519.KeyAgreement.PrivateKey()
+        let shared = try ephemeral.sharedSecretFromKeyAgreement(with: peer)
+        let secret = shared.withUnsafeBytes { Data($0) }
+        guard secret.contains(where: { $0 != 0 }) else { throw ProtocolError.malformed("MFiSAP zero shared secret") }
+        let publicKey = ephemeral.publicKey.rawRepresentation
+        let key = Data(Insecure.SHA1.hash(data: Data("AES-KEY".utf8) + secret).prefix(16))
+        let iv = Data(Insecure.SHA1.hash(data: Data("AES-IV".utf8) + secret).prefix(16))
+        let digest = Data(SHA256.hash(data: publicKey + peer.rawRepresentation))
+        let signature = try identity.sign(challenge: digest)
+        let encrypted = try aesCTR(key: key, iv: iv, data: signature)
+        var response = publicKey
+        response.putBE32(UInt32(identity.certificateChain.count)); response.append(identity.certificateChain)
+        response.putBE32(UInt32(encrypted.count)); response.append(encrypted)
+        return response
+    }
+    static func aesCTR(key: Data, iv: Data, data: Data) throws -> Data {
+        guard key.count == 16, iv.count == 16 else { throw ProtocolError.malformed("AES dimensions") }
+        if data.isEmpty { return Data() }
+        var output = Data(count: data.count)
+        let status = key.withUnsafeBytes { k in iv.withUnsafeBytes { v in data.withUnsafeBytes { d in
+            output.withUnsafeMutableBytes { o in
+                tds_car_kit_aes_ctr(k.bindMemory(to: UInt8.self).baseAddress!, v.bindMemory(to: UInt8.self).baseAddress!,
+                    d.bindMemory(to: UInt8.self).baseAddress!, data.count, o.bindMemory(to: UInt8.self).baseAddress!)
+            }
+        } } }
+        guard status == 0 else { throw ProtocolError.malformed("AES-CTR failure \(status)") }
+        return output
+    }
+}

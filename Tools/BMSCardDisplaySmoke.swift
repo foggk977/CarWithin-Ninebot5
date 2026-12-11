@@ -1,1 +1,94 @@
-aW1wb3J0IENvcmVHcmFwaGljcw0KaW1wb3J0IENvcmVJbWFnZQ0KaW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBJbWFnZUlPDQoNCkBtYWluDQpzdHJ1Y3QgQk1TQ2FyZERpc3BsYXlTbW9rZSB7DQogICAgc3RhdGljIGZ1bmMgbWFpbigpIHRocm93cyB7DQogICAgICAgIHZhciByZWFkaW5nID0gQU5UQk1TUmVhZGluZyh2b2x0YWdlOiA4Mi43OCwgY3VycmVudDogLTEyLjMsIHBvd2VyOiAtMTAxOCwgc3RhdGVPZkNoYXJnZTogNzgsDQogICAgICAgICAgICBzdGF0ZU9mSGVhbHRoOiBuaWwsIHN0YXRlQ29kZTogMiwgY2FwYWNpdHlBaDogMTcwLCByZW1haW5pbmdBaDogMTMxLjkyLA0KICAgICAgICAgICAgY2VsbHM6IFs0LjEwMCwgNC4xMDZdLCB0ZW1wZXJhdHVyZXM6IFsyNF0sIG1vc1RlbXBlcmF0dXJlOiBuaWwsIHByb3RlY3Rpb25CaXRzOiAwLCB3YXJuaW5nQml0czogMCkNCiAgICAgICAgcmVhZGluZy5mYW1pbHkgPSAuYW50DQogICAgICAgIGxldCBkaXJlY3RvcnkgPSBDb21tYW5kTGluZS5hcmd1bWVudHMuZHJvcEZpcnN0KCkuZmlyc3QubWFwIHsgVVJMKGZpbGVVUkxXaXRoUGF0aDogJDAsIGlzRGlyZWN0b3J5OiB0cnVlKSB9DQogICAgICAgIGlmIGxldCBkaXJlY3RvcnkgeyB0cnkgRmlsZU1hbmFnZXIuZGVmYXVsdC5jcmVhdGVEaXJlY3RvcnkoYXQ6IGRpcmVjdG9yeSwgd2l0aEludGVybWVkaWF0ZURpcmVjdG9yaWVzOiB0cnVlKSB9DQogICAgICAgIHZhciBjbGFzc2ljID0gQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24oKQ0KICAgICAgICBsZXQgb2xkID0gdHJ5IHJlcXVpcmUoQk1TQ2FyZFJlbmRlcmVyLnJlbmRlcihyZWFkaW5nLCBjb25maWd1cmF0aW9uOiBjbGFzc2ljKSkNCiAgICAgICAgcHJlY29uZGl0aW9uKG9sZC53aWR0aCA9PSA2NDAgJiYgb2xkLmhlaWdodCA9PSAxMjIpDQogICAgICAgIHRyeSBzYXZlKG9sZCwgImNsYXNzaWMiLCBpbjogZGlyZWN0b3J5KQ0KICAgICAgICBwcmludCgiUEFTUzogcHJvZHVjdGlvbiByZW5kZXJlciBwcmVzZXJ2ZXMgY2xhc3NpYyB0d28tbGluZSBkaW1lbnNpb25zIikNCiAgICAgICAgZm9yIHNjZW5lIGluIEFOVEJNU0NhcmRDb25maWd1cmF0aW9uLlNjZW5lLmFsbENhc2VzIHsNCiAgICAgICAgICAgIHZhciBjYXJkID0gY2xhc3NpYzsgY2FyZC5hcHBseShzY2VuZSkNCiAgICAgICAgICAgIGxldCBpbWFnZSA9IHRyeSByZXF1aXJlKEJNU0NhcmRSZW5kZXJlci5yZW5kZXIocmVhZGluZywgY29uZmlndXJhdGlvbjogY2FyZCkpDQogICAgICAgICAgICBwcmVjb25kaXRpb24oaW1hZ2Uud2lkdGggPT0gNjQwICYmIGltYWdlLmhlaWdodCA+PSAxNzYpDQogICAgICAgICAgICAvLyBSZXNlcnZlIGJvdHRvbSBwYWRkaW5nIGZvciBnbHlwaCBkZXNjZW5kZXJzOyBjYXRjaCB0ZXh0IGNsaXBwZWQgYnkgc2hvcnQgc2NlbmUgY2FyZHMuDQogICAgICAgICAgICB2YXIgZWRnZSA9IFtVSW50OF0ocmVwZWF0aW5nOiAwLCBjb3VudDogNjQwICogOCAqIDQpDQogICAgICAgICAgICBDSUNvbnRleHQob3B0aW9uczogWy51c2VTb2Z0d2FyZVJlbmRlcmVyOiB0cnVlXSkucmVuZGVyKENJSW1hZ2UoY2dJbWFnZTogaW1hZ2UpLCB0b0JpdG1hcDogJmVkZ2UsDQogICAgICAgICAgICAgICAgcm93Qnl0ZXM6IDY0MCAqIDQsIGJvdW5kczogQ0dSZWN0KHg6IDAsIHk6IDAsIHdpZHRoOiA2NDAsIGhlaWdodDogOCksIGZvcm1hdDogLlJHQkE4LA0KICAgICAgICAgICAgICAgIGNvbG9yU3BhY2U6IENHQ29sb3JTcGFjZUNyZWF0ZURldmljZVJHQigpKQ0KICAgICAgICAgICAgcHJlY29uZGl0aW9uKHN0cmlkZShmcm9tOiAwLCB0bzogZWRnZS5jb3VudCwgYnk6IDQpLmFsbFNhdGlzZnkgeyBlZGdlWyQwXSA8IDIwICYmIGVkZ2VbJDArMV0gPCAyMCAmJiBlZGdlWyQwKzJdIDwgMjAgfSwgInNjZW5lIHRleHQgcmVhY2hlcyB0aGUgYm90dG9tIGVkZ2UiKQ0KICAgICAgICAgICAgdHJ5IHNhdmUoaW1hZ2UsIHNjZW5lLnJhd1ZhbHVlLCBpbjogZGlyZWN0b3J5KQ0KICAgICAgICAgICAgZm9yICh3aWR0aCwgaGVpZ2h0KSBpbiBbKDQ4MCwyNzIpLCg4NDgsNDgwKSwoMTAyNCw2MDApLCg4MDAsNDgwKSwoMTYwMCw3NzApLCgyMDQ4LDk2OCldIHsNCiAgICAgICAgICAgICAgICBsZXQgYm91bmRzID0gQ0dSZWN0KHg6IDAsIHk6IDAsIHdpZHRoOiB3aWR0aCwgaGVpZ2h0OiBoZWlnaHQpDQogICAgICAgICAgICAgICAgbGV0IGJhY2tncm91bmQgPSBDSUltYWdlKGNvbG9yOiBDSUNvbG9yKHJlZDogMC4wOCwgZ3JlZW46IDAuMTIsIGJsdWU6IDAuMTgpKS5jcm9wcGVkKHRvOiBib3VuZHMpDQogICAgICAgICAgICAgICAgbGV0IGNvbXBvc2VkID0gQk1TVmlkZW9Db21wb3NpdG9yLmNvbXBvc2l0ZShDSUltYWdlKGNnSW1hZ2U6IGltYWdlKSwgY29uZmlndXJhdGlvbjogY2FyZCwgb3ZlcjogYmFja2dyb3VuZCwgaW46IGJvdW5kcykNCiAgICAgICAgICAgICAgICBsZXQgcmVzdWx0ID0gdHJ5IHJlcXVpcmUoQ0lDb250ZXh0KG9wdGlvbnM6IFsudXNlU29mdHdhcmVSZW5kZXJlcjogdHJ1ZV0pLmNyZWF0ZUNHSW1hZ2UoY29tcG9zZWQsIGZyb206IGJvdW5kcykpDQogICAgICAgICAgICAgICAgcHJlY29uZGl0aW9uKHJlc3VsdC53aWR0aCA9PSB3aWR0aCAmJiByZXN1bHQuaGVpZ2h0ID09IGhlaWdodCkNCiAgICAgICAgICAgICAgICBpZiB3aWR0aCA9PSA0ODAgeyB0cnkgc2F2ZShyZXN1bHQsICJuaW5lYm90NDMtIiArIHNjZW5lLnJhd1ZhbHVlLCBpbjogZGlyZWN0b3J5KSB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcHJpbnQoIlBBU1M6IGFsbCB0aHJlZSBzY2VuZSBjYXJkcyByZW5kZXIgdGhyb3VnaCByZWFsIENvcmUgSW1hZ2Ugb24gTmluZWJvdCBhbmQgWkVFSE8gY2FudmFzZXMiKQ0KICAgICAgICB2YXIgZXhwYW5kZWQgPSBBTlRCTVNDYXJkQ29uZmlndXJhdGlvbihzYXZlZEZpZWxkczogQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uRmllbGQuYWxsQ2FzZXMubWFwKFwucmF3VmFsdWUpLCBzdHlsZVJhd1ZhbHVlOiAxKQ0KICAgICAgICBsZXQgZXhwYW5kZWRJbWFnZSA9IHRyeSByZXF1aXJlKEJNU0NhcmRSZW5kZXJlci5yZW5kZXIocmVhZGluZywgY29uZmlndXJhdGlvbjogZXhwYW5kZWQpKQ0KICAgICAgICBwcmVjb25kaXRpb24oZXhwYW5kZWRJbWFnZS5oZWlnaHQgPj0gMzI4KQ0KICAgICAgICB0cnkgc2F2ZShleHBhbmRlZEltYWdlLCAiYWxsLWVpZ2h0LWZpZWxkcyIsIGluOiBkaXJlY3RvcnkpDQogICAgICAgIGV4cGFuZGVkLm1vdmUoLnJlbWFpbmluZywgdG86IDApDQogICAgICAgIHByZWNvbmRpdGlvbihCTVNDYXJkUmVuZGVyZXIucmVuZGVyKHJlYWRpbmcsIGNvbmZpZ3VyYXRpb246IGV4cGFuZGVkKSAhPSBuaWwpDQogICAgICAgIGNsYXNzaWMuc3R5bGUgPSAucHJvbWluZW50DQogICAgICAgIHZhciBzcGFyc2UgPSByZWFkaW5nOyBzcGFyc2UuYXZhaWxhYmxlID0gW107IHNwYXJzZS5yZXBvcnRlZENlbGxEZWx0YSA9IG5pbA0KICAgICAgICBzcGFyc2UgPSBBTlRCTVNSZWFkaW5nKHZvbHRhZ2U6IDAsIGN1cnJlbnQ6IDAsIHBvd2VyOiAwLCBzdGF0ZU9mQ2hhcmdlOiAwLCBzdGF0ZU9mSGVhbHRoOiBuaWwsIHN0YXRlQ29kZTogMCwNCiAgICAgICAgICAgIGNhcGFjaXR5QWg6IDAsIHJlbWFpbmluZ0FoOiAwLCBjZWxsczogW10sIHRlbXBlcmF0dXJlczogW10sIG1vc1RlbXBlcmF0dXJlOiBuaWwsIHByb3RlY3Rpb25CaXRzOiAwLCB3YXJuaW5nQml0czogMCkNCiAgICAgICAgc3BhcnNlLmF2YWlsYWJsZSA9IFtdDQogICAgICAgIHByZWNvbmRpdGlvbihBTlRCTVNDYXJkQ29uZmlndXJhdGlvbi5GaWVsZC5jaGFyZ2UuZGlzcGxheU1ldHJpYyhzcGFyc2UpLnZhbHVlID09ICItLSIpDQogICAgICAgIHByZWNvbmRpdGlvbihBTlRCTVNDYXJkQ29uZmlndXJhdGlvbi5GaWVsZC5wb3dlci5kaXNwbGF5TWV0cmljKHNwYXJzZSkudmFsdWUgPT0gIi0tIikNCiAgICAgICAgcHJlY29uZGl0aW9uKEFOVEJNU0NhcmRDb25maWd1cmF0aW9uLkZpZWxkLmNhcGFjaXR5LmRpc3BsYXlNZXRyaWMocmVhZGluZykudmFsdWUgPT0gIjE3MC4wMCIpDQogICAgICAgIHByZWNvbmRpdGlvbihBTlRCTVNDYXJkQ29uZmlndXJhdGlvbi5GaWVsZC5yZW1haW5pbmcuZGlzcGxheU1ldHJpYyhyZWFkaW5nKS52YWx1ZSA9PSAiMTMxLjkyIikNCiAgICAgICAgcHJlY29uZGl0aW9uKEFOVEJNU0NhcmRDb25maWd1cmF0aW9uLkZpZWxkLmNhcGFjaXR5LmRpc3BsYXlNZXRyaWMoc3BhcnNlKS52YWx1ZSA9PSAiLS0iKQ0KICAgICAgICBwcmVjb25kaXRpb24oQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uRmllbGQucmVtYWluaW5nLmRpc3BsYXlNZXRyaWMoc3BhcnNlKS52YWx1ZSA9PSAiLS0iKQ0KICAgICAgICBwcmVjb25kaXRpb24oQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uRmllbGQuY2hhcmdlLmRpc3BsYXlNZXRyaWMocmVhZGluZykudmFsdWUgPT0gIjc4IikNCiAgICAgICAgdHJ5IHNhdmUodHJ5IHJlcXVpcmUoQk1TQ2FyZFJlbmRlcmVyLnJlbmRlcihzcGFyc2UsIGNvbmZpZ3VyYXRpb246IGNsYXNzaWMpKSwgIm1pc3NpbmctZmllbGRzIiwgaW46IGRpcmVjdG9yeSkNCiAgICAgICAgbGV0IGxlZ2FjeUxvc3MgPSB0cnkgcmVxdWlyZShCTVNDYXJkUmVuZGVyZXIucmVuZGVyKG5pbCwgY29uZmlndXJhdGlvbjogY2xhc3NpYywgc3RhdHVzOiAiQk1TIOaVsOaNruW3sui/h+acnyIpKQ0KICAgICAgICBwcmVjb25kaXRpb24obGVnYWN5TG9zcy5oZWlnaHQgPT0gMTIyKQ0KICAgICAgICBjbGFzc2ljLmxvc3NEaXNwbGF5ID0gLmNvbXBhY3QNCiAgICAgICAgbGV0IGNvbXBhY3QgPSB0cnkgcmVxdWlyZShCTVNDYXJkUmVuZGVyZXIucmVuZGVyKG5pbCwgY29uZmlndXJhdGlvbjogY2xhc3NpYykpDQogICAgICAgIHByZWNvbmRpdGlvbihjb21wYWN0LmhlaWdodCA9PSA2NCkNCiAgICAgICAgdHJ5IHNhdmUoY29tcGFjdCwgImRpc2Nvbm5lY3RlZCIsIGluOiBkaXJlY3RvcnkpDQogICAgICAgIGNsYXNzaWMubG9zc0Rpc3BsYXkgPSAuaGlkZGVuDQogICAgICAgIHByZWNvbmRpdGlvbihCTVNDYXJkUmVuZGVyZXIucmVuZGVyKG5pbCwgY29uZmlndXJhdGlvbjogY2xhc3NpYykgPT0gbmlsKQ0KICAgICAgICBwcmVjb25kaXRpb24oQk1TQ2FyZFJlbmRlcmVyLnJlbmRlcihyZWFkaW5nLCBjb25maWd1cmF0aW9uOiBjbGFzc2ljKSAhPSBuaWwpDQogICAgICAgIHByaW50KCJQQVNTOiBtaXNzaW5nIHZhbHVlcyBzdGF5IHVua25vd247IGRpc2Nvbm5lY3RlZCBjYXJkIHNocmlua3Mgb3IgaGlkZXMgYW5kIGZyZXNoIGRhdGEgcmV0dXJucyIpDQogICAgICAgIC8vIE1vdmUgYSBzb2xpZCBtYXJrZXIgdG8gYSBjdXN0b20gY29vcmRpbmF0ZSBhbmQgdmVyaWZ5IHRoZSBhY3R1YWwgQ29yZSBJbWFnZSByZXN1bHQuDQogICAgICAgIGxldCBib3VuZHMgPSBDR1JlY3QoeDogMCwgeTogMCwgd2lkdGg6IDQ4MCwgaGVpZ2h0OiAyNzIpDQogICAgICAgIGxldCBtYXJrZXIgPSBDSUltYWdlKGNvbG9yOiBDSUNvbG9yKHJlZDogMSwgZ3JlZW46IDAsIGJsdWU6IDApKS5jcm9wcGVkKHRvOiBDR1JlY3QoeDogMCwgeTogMCwgd2lkdGg6IDY0MCwgaGVpZ2h0OiAxNzYpKQ0KICAgICAgICBjbGFzc2ljLmN1c3RvbUFuY2hvciA9IC5pbml0KHg6IDAuMjUsIHk6IDAuNzUpDQogICAgICAgIGxldCBmcmFtZSA9IGNsYXNzaWMub3ZlcmxheUZyYW1lKGluOiBib3VuZHMsIGltYWdlU2l6ZTogbWFya2VyLmV4dGVudC5zaXplKQ0KICAgICAgICBsZXQgY2FudmFzID0gQk1TVmlkZW9Db21wb3NpdG9yLmNvbXBvc2l0ZShtYXJrZXIsIGNvbmZpZ3VyYXRpb246IGNsYXNzaWMsDQogICAgICAgICAgICBvdmVyOiBDSUltYWdlKGNvbG9yOiAuYmxhY2spLmNyb3BwZWQodG86IGJvdW5kcyksIGluOiBib3VuZHMpDQogICAgICAgIHZhciBwaXhlbCA9IFtVSW50OF0ocmVwZWF0aW5nOiAwLCBjb3VudDogNCkNCiAgICAgICAgQ0lDb250ZXh0KG9wdGlvbnM6IFsudXNlU29mdHdhcmVSZW5kZXJlcjogdHJ1ZV0pLnJlbmRlcihjYW52YXMsIHRvQml0bWFwOiAmcGl4ZWwsIHJvd0J5dGVzOiA0LA0KICAgICAgICAgICAgYm91bmRzOiBDR1JlY3QoeDogZnJhbWUubWlkWCwgeTogYm91bmRzLm1heFkgLSBmcmFtZS5taWRZLCB3aWR0aDogMSwgaGVpZ2h0OiAxKSwgZm9ybWF0OiAuUkdCQTgsDQogICAgICAgICAgICBjb2xvclNwYWNlOiBDR0NvbG9yU3BhY2VDcmVhdGVEZXZpY2VSR0IoKSkNCiAgICAgICAgcHJlY29uZGl0aW9uKHBpeGVsWzBdID4gMjQwICYmIHBpeGVsWzFdIDwgMTAgJiYgcGl4ZWxbMl0gPCAxMCkNCiAgICAgICAgcHJpbnQoIlBBU1M6IGN1c3RvbSB0b3AtbGVmdCBwcmV2aWV3IHBsYWNlbWVudCBtYXRjaGVzIGJvdHRvbS1sZWZ0IHZpZGVvIGNvb3JkaW5hdGVzIikNCiAgICB9DQogICAgc3RhdGljIGZ1bmMgcmVxdWlyZTxUPihfIHZhbHVlOiBUPykgdGhyb3dzIC0+IFQgew0KICAgICAgICBndWFyZCBsZXQgdmFsdWUgZWxzZSB7IHRocm93IE5TRXJyb3IoZG9tYWluOiAiQk1TQ2FyZERpc3BsYXlTbW9rZSIsIGNvZGU6IDEpIH07IHJldHVybiB2YWx1ZQ0KICAgIH0NCiAgICBzdGF0aWMgZnVuYyBzYXZlKF8gaW1hZ2U6IENHSW1hZ2UsIF8gbmFtZTogU3RyaW5nLCBpbiBkaXJlY3Rvcnk6IFVSTD8pIHRocm93cyB7DQogICAgICAgIGd1YXJkIGxldCBkaXJlY3RvcnkgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGxldCB1cmwgPSBkaXJlY3RvcnkuYXBwZW5kaW5nUGF0aENvbXBvbmVudChuYW1lICsgIi5wbmciKQ0KICAgICAgICBsZXQgZGVzdGluYXRpb24gPSB0cnkgcmVxdWlyZShDR0ltYWdlRGVzdGluYXRpb25DcmVhdGVXaXRoVVJMKHVybCBhcyBDRlVSTCwgInB1YmxpYy5wbmciIGFzIENGU3RyaW5nLCAxLCBuaWwpKQ0KICAgICAgICBDR0ltYWdlRGVzdGluYXRpb25BZGRJbWFnZShkZXN0aW5hdGlvbiwgaW1hZ2UsIG5pbCkNCiAgICAgICAgcHJlY29uZGl0aW9uKENHSW1hZ2VEZXN0aW5hdGlvbkZpbmFsaXplKGRlc3RpbmF0aW9uKSkNCiAgICB9DQp9DQo=
+import CoreGraphics
+import CoreImage
+import Foundation
+import ImageIO
+
+@main
+struct BMSCardDisplaySmoke {
+    static func main() throws {
+        var reading = ANTBMSReading(voltage: 82.78, current: -12.3, power: -1018, stateOfCharge: 78,
+            stateOfHealth: nil, stateCode: 2, capacityAh: 170, remainingAh: 131.92,
+            cells: [4.100, 4.106], temperatures: [24], mosTemperature: nil, protectionBits: 0, warningBits: 0)
+        reading.family = .ant
+        let directory = CommandLine.arguments.dropFirst().first.map { URL(fileURLWithPath: $0, isDirectory: true) }
+        if let directory { try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true) }
+        var classic = ANTBMSCardConfiguration()
+        let old = try require(BMSCardRenderer.render(reading, configuration: classic))
+        precondition(old.width == 640 && old.height == 122)
+        try save(old, "classic", in: directory)
+        print("PASS: production renderer preserves classic two-line dimensions")
+        for scene in ANTBMSCardConfiguration.Scene.allCases {
+            var card = classic; card.apply(scene)
+            let image = try require(BMSCardRenderer.render(reading, configuration: card))
+            precondition(image.width == 640 && image.height >= 176)
+            // Reserve bottom padding for glyph descenders; catch text clipped by short scene cards.
+            var edge = [UInt8](repeating: 0, count: 640 * 8 * 4)
+            CIContext(options: [.useSoftwareRenderer: true]).render(CIImage(cgImage: image), toBitmap: &edge,
+                rowBytes: 640 * 4, bounds: CGRect(x: 0, y: 0, width: 640, height: 8), format: .RGBA8,
+                colorSpace: CGColorSpaceCreateDeviceRGB())
+            precondition(stride(from: 0, to: edge.count, by: 4).allSatisfy { edge[$0] < 20 && edge[$0+1] < 20 && edge[$0+2] < 20 }, "scene text reaches the bottom edge")
+            try save(image, scene.rawValue, in: directory)
+            for (width, height) in [(480,272),(848,480),(1024,600),(800,480),(1600,770),(2048,968)] {
+                let bounds = CGRect(x: 0, y: 0, width: width, height: height)
+                let background = CIImage(color: CIColor(red: 0.08, green: 0.12, blue: 0.18)).cropped(to: bounds)
+                let composed = BMSVideoCompositor.composite(CIImage(cgImage: image), configuration: card, over: background, in: bounds)
+                let result = try require(CIContext(options: [.useSoftwareRenderer: true]).createCGImage(composed, from: bounds))
+                precondition(result.width == width && result.height == height)
+                if width == 480 { try save(result, "ninebot43-" + scene.rawValue, in: directory) }
+            }
+        }
+        print("PASS: all three scene cards render through real Core Image on Ninebot and ZEEHO canvases")
+        var expanded = ANTBMSCardConfiguration(savedFields: ANTBMSCardConfiguration.Field.allCases.map(\.rawValue), styleRawValue: 1)
+        let expandedImage = try require(BMSCardRenderer.render(reading, configuration: expanded))
+        precondition(expandedImage.height >= 328)
+        try save(expandedImage, "all-eight-fields", in: directory)
+        expanded.move(.remaining, to: 0)
+        precondition(BMSCardRenderer.render(reading, configuration: expanded) != nil)
+        classic.style = .prominent
+        var sparse = reading; sparse.available = []; sparse.reportedCellDelta = nil
+        sparse = ANTBMSReading(voltage: 0, current: 0, power: 0, stateOfCharge: 0, stateOfHealth: nil, stateCode: 0,
+            capacityAh: 0, remainingAh: 0, cells: [], temperatures: [], mosTemperature: nil, protectionBits: 0, warningBits: 0)
+        sparse.available = []
+        precondition(ANTBMSCardConfiguration.Field.charge.displayMetric(sparse).value == "--")
+        precondition(ANTBMSCardConfiguration.Field.power.displayMetric(sparse).value == "--")
+        precondition(ANTBMSCardConfiguration.Field.capacity.displayMetric(reading).value == "170.00")
+        precondition(ANTBMSCardConfiguration.Field.remaining.displayMetric(reading).value == "131.92")
+        precondition(ANTBMSCardConfiguration.Field.capacity.displayMetric(sparse).value == "--")
+        precondition(ANTBMSCardConfiguration.Field.remaining.displayMetric(sparse).value == "--")
+        precondition(ANTBMSCardConfiguration.Field.charge.displayMetric(reading).value == "78")
+        try save(try require(BMSCardRenderer.render(sparse, configuration: classic)), "missing-fields", in: directory)
+        let legacyLoss = try require(BMSCardRenderer.render(nil, configuration: classic, status: "BMS 数据已过期"))
+        precondition(legacyLoss.height == 122)
+        classic.lossDisplay = .compact
+        let compact = try require(BMSCardRenderer.render(nil, configuration: classic))
+        precondition(compact.height == 64)
+        try save(compact, "disconnected", in: directory)
+        classic.lossDisplay = .hidden
+        precondition(BMSCardRenderer.render(nil, configuration: classic) == nil)
+        precondition(BMSCardRenderer.render(reading, configuration: classic) != nil)
+        print("PASS: missing values stay unknown; disconnected card shrinks or hides and fresh data returns")
+        // Move a solid marker to a custom coordinate and verify the actual Core Image result.
+        let bounds = CGRect(x: 0, y: 0, width: 480, height: 272)
+        let marker = CIImage(color: CIColor(red: 1, green: 0, blue: 0)).cropped(to: CGRect(x: 0, y: 0, width: 640, height: 176))
+        classic.customAnchor = .init(x: 0.25, y: 0.75)
+        let frame = classic.overlayFrame(in: bounds, imageSize: marker.extent.size)
+        let canvas = BMSVideoCompositor.composite(marker, configuration: classic,
+            over: CIImage(color: .black).cropped(to: bounds), in: bounds)
+        var pixel = [UInt8](repeating: 0, count: 4)
+        CIContext(options: [.useSoftwareRenderer: true]).render(canvas, toBitmap: &pixel, rowBytes: 4,
+            bounds: CGRect(x: frame.midX, y: bounds.maxY - frame.midY, width: 1, height: 1), format: .RGBA8,
+            colorSpace: CGColorSpaceCreateDeviceRGB())
+        precondition(pixel[0] > 240 && pixel[1] < 10 && pixel[2] < 10)
+        print("PASS: custom top-left preview placement matches bottom-left video coordinates")
+    }
+    static func require<T>(_ value: T?) throws -> T {
+        guard let value else { throw NSError(domain: "BMSCardDisplaySmoke", code: 1) }; return value
+    }
+    static func save(_ image: CGImage, _ name: String, in directory: URL?) throws {
+        guard let directory else { return }
+        let url = directory.appendingPathComponent(name + ".png")
+        let destination = try require(CGImageDestinationCreateWithURL(url as CFURL, "public.png" as CFString, 1, nil))
+        CGImageDestinationAddImage(destination, image, nil)
+        precondition(CGImageDestinationFinalize(destination))
+    }
+}

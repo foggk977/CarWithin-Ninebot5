@@ -1,1 +1,29 @@
-IyEvYmluL2Jhc2gNCnNldCAtZXVvIHBpcGVmYWlsDQpwcm9qZWN0X3Jvb3Q9IiQoY2QgIiQoZGlybmFtZSAiJDAiKS8uLiIgJiYgcHdkKSINCndvcmtfZGlyPSIkKG1rdGVtcCAtZCAvcHJpdmF0ZS90bXAvdGRzLWNhcmtpdC1hdWRpby5YWFhYWFgpIg0KdHJhcCAncm0gLXJmICIkd29ya19kaXIiJyBFWElUDQpweXRob24zIC0gIiR3b3JrX2RpciIgPDwnUFknDQppbXBvcnQgbWF0aCwgc3RydWN0LCBzeXMsIHdhdmUNCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aA0KZm9yIHJhdGUgaW4gKDQ0MTAwLDQ4MDAwKToNCiAgICB3aXRoIHdhdmUub3BlbihzdHIoUGF0aChzeXMuYXJndlsxXSkgLyBmJ3tyYXRlfS53YXYnKSwgJ3diJykgYXMgZjoNCiAgICAgICAgZi5zZXRuY2hhbm5lbHMoMik7IGYuc2V0c2FtcHdpZHRoKDIpOyBmLnNldGZyYW1lcmF0ZShyYXRlKQ0KICAgICAgICBmLndyaXRlZnJhbWVzKGInJy5qb2luKHN0cnVjdC5wYWNrKCc8aGgnLCBpbnQoMTYzODQqbWF0aC5zaW4oMiptYXRoLnBpKjQ0MCppL3JhdGUpKSwgaW50KDgxOTIqbWF0aC5zaW4oMiptYXRoLnBpKjg4MCppL3JhdGUpKSkgZm9yIGkgaW4gcmFuZ2UocmF0ZSkpKQ0KUFkNCmZvciByYXRlIGluIDQ0MTAwIDQ4MDAwOyBkbw0KICBhZmNvbnZlcnQgLWYgYWR0cyAtZCBhYWMgLWIgMTkyMDAwICIkd29ya19kaXIvJHJhdGUud2F2IiAiJHdvcmtfZGlyLyRyYXRlLmFhYyINCmRvbmUNCmV4cG9ydCBDTEFOR19NT0RVTEVfQ0FDSEVfUEFUSD0vcHJpdmF0ZS90bXAvdGRzLWNhcmtpdC1uYXRpdmUtY2FjaGUvY2xhbmcNCnhjcnVuIGNsYW5nIC1jICIkcHJvamVjdF9yb290L1NvdXJjZXMvQ1REU0NhcktpdENyeXB0by9URFNDYXJLaXRDcnlwdG8uYyIgXA0KICAtSSAiJHByb2plY3Rfcm9vdC9Tb3VyY2VzL0NURFNDYXJLaXRDcnlwdG8vaW5jbHVkZSIgLW8gIiR3b3JrX2Rpci9jcnlwdG8ubyINCnhjcnVuIGNsYW5nIC1jICIkcHJvamVjdF9yb290L1NvdXJjZXMvQ1REU0NhcktpdENyeXB0by9ETFNlY3AyNTZrMS5jIiBcDQogIC1JICIkcHJvamVjdF9yb290L1NvdXJjZXMvQ1REU0NhcktpdENyeXB0by9pbmNsdWRlIiAtbyAiJHdvcmtfZGlyL2RsLm8iDQp4Y3J1biBzd2lmdGMgLU8gLXBhcnNlLWFzLWxpYnJhcnkgLXN3aWZ0LXZlcnNpb24gNSBcDQogIC1tb2R1bGUtY2FjaGUtcGF0aCAvcHJpdmF0ZS90bXAvdGRzLWNhcmtpdC1uYXRpdmUtY2FjaGUvc3dpZnQgXA0KICAtaW1wb3J0LW9iamMtaGVhZGVyICIkcHJvamVjdF9yb290L1NvdXJjZXMvQ1REU0NhcktpdENyeXB0by9pbmNsdWRlL1REU0NhcktpdENyeXB0by5oIiBcDQogICIkcHJvamVjdF9yb290Ii9Tb3VyY2VzL1REU0NhcktpdENvcmUvKi5zd2lmdCBcDQogICIkcHJvamVjdF9yb290Ii9Tb3VyY2VzL1REU0NhcktpdENvcmUvVmVuZG9yL0JpZ0ludC8qLnN3aWZ0IFwNCiAgIiRwcm9qZWN0X3Jvb3QvQXBwL0NhclBsYXlBdWRpby5zd2lmdCIgIiRwcm9qZWN0X3Jvb3QvVG9vbHMvQXVkaW9EZWNvZGVTbW9rZS5zd2lmdCIgXA0KICAiJHdvcmtfZGlyL2NyeXB0by5vIiAiJHdvcmtfZGlyL2RsLm8iIC1vICIkd29ya19kaXIvYXVkaW8tdGVzdCINCiIkd29ya19kaXIvYXVkaW8tdGVzdCIgIiR3b3JrX2RpciINCg==
+#!/bin/bash
+set -euo pipefail
+project_root="$(cd "$(dirname "$0")/.." && pwd)"
+work_dir="$(mktemp -d /private/tmp/tds-carkit-audio.XXXXXX)"
+trap 'rm -rf "$work_dir"' EXIT
+python3 - "$work_dir" <<'PY'
+import math, struct, sys, wave
+from pathlib import Path
+for rate in (44100,48000):
+    with wave.open(str(Path(sys.argv[1]) / f'{rate}.wav'), 'wb') as f:
+        f.setnchannels(2); f.setsampwidth(2); f.setframerate(rate)
+        f.writeframes(b''.join(struct.pack('<hh', int(16384*math.sin(2*math.pi*440*i/rate)), int(8192*math.sin(2*math.pi*880*i/rate))) for i in range(rate)))
+PY
+for rate in 44100 48000; do
+  afconvert -f adts -d aac -b 192000 "$work_dir/$rate.wav" "$work_dir/$rate.aac"
+done
+export CLANG_MODULE_CACHE_PATH=/private/tmp/tds-carkit-native-cache/clang
+xcrun clang -c "$project_root/Sources/CTDSCarKitCrypto/TDSCarKitCrypto.c" \
+  -I "$project_root/Sources/CTDSCarKitCrypto/include" -o "$work_dir/crypto.o"
+xcrun clang -c "$project_root/Sources/CTDSCarKitCrypto/DLSecp256k1.c" \
+  -I "$project_root/Sources/CTDSCarKitCrypto/include" -o "$work_dir/dl.o"
+xcrun swiftc -O -parse-as-library -swift-version 5 \
+  -module-cache-path /private/tmp/tds-carkit-native-cache/swift \
+  -import-objc-header "$project_root/Sources/CTDSCarKitCrypto/include/TDSCarKitCrypto.h" \
+  "$project_root"/Sources/TDSCarKitCore/*.swift \
+  "$project_root"/Sources/TDSCarKitCore/Vendor/BigInt/*.swift \
+  "$project_root/App/CarPlayAudio.swift" "$project_root/Tools/AudioDecodeSmoke.swift" \
+  "$work_dir/crypto.o" "$work_dir/dl.o" -o "$work_dir/audio-test"
+"$work_dir/audio-test" "$work_dir"

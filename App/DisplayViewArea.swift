@@ -1,1 +1,143 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIFBhcnQgb2YgdGhlIG91dHB1dCBmcmFtZSB3aGVyZSBDYXJQbGF5IGRyYXdzIGl0cyBpbnRlcmZhY2UsIGdpdmVuIGFzIG1hcmdpbnMgaW4gb3V0cHV0IHBpeGVscy4NCi8vLyBUaGUgcmVzdCBvZiB0aGUgZnJhbWUgc3RheXMgYmxhY2suIFVzZWZ1bCB3aGVuIGFuIGluc3RydW1lbnQgc2hvd3Mgb25seSBwYXJ0IG9mIHRoZSBzdHJlYW0sDQovLy8gZS5nLiBhIGN1c3RvbSBkYXNoYm9hcmQgbGF5b3V0IHRoYXQgY3JvcHMgdGhlIG1pZGRsZSBvZiBhIHdpZGVyIGZyYW1lLg0Kc3RydWN0IERpc3BsYXlWaWV3QXJlYTogRXF1YXRhYmxlIHsNCiAgICB2YXIgbGVmdCA9IDANCiAgICB2YXIgcmlnaHQgPSAwDQogICAgdmFyIHRvcCA9IDANCiAgICB2YXIgYm90dG9tID0gMA0KDQogICAgc3RhdGljIGxldCBmdWxsID0gRGlzcGxheVZpZXdBcmVhKCkNCiAgICAvLy8gQ2FyUGxheSBuZWVkcyBhdCBsZWFzdCAzMjAgcG9pbnRzIG9uIGVhY2ggc2lkZSAoc2VlIHRoZSBUYWlsaW5nIG91dHB1dCk7IGtlZXAgdGhhdCBtdWNoLg0KICAgIHN0YXRpYyBsZXQgbWluaW11bVNpZGUgPSAzMjANCg0KICAgIHZhciBpc0Z1bGw6IEJvb2wgeyBzZWxmID09IC5mdWxsIH0NCg0KICAgIHN0cnVjdCBSZWN0OiBFcXVhdGFibGUgew0KICAgICAgICBsZXQgeDogSW50LCB5OiBJbnQsIHdpZHRoOiBJbnQsIGhlaWdodDogSW50DQogICAgfQ0KDQogICAgLy8vIFRoZSBkcmF3YWJsZSBhcmVhIGluc2lkZSBhIGB3aWR0aGDDl2BoZWlnaHRgIGZyYW1lLiBNYXJnaW5zIGFyZSBjbGFtcGVkIHNvIHRoZSBhcmVhIGtlZXBzDQogICAgLy8vIGF0IGxlYXN0IGBtaW5pbXVtU2lkZWAgKG9yIHRoZSB3aG9sZSBmcmFtZSB3aGVuIGl0IGlzIHNtYWxsZXIpIGFuZCBldmVuIGRpbWVuc2lvbnMuDQogICAgZnVuYyByZWN0KHdpZHRoOiBJbnQsIGhlaWdodDogSW50KSAtPiBSZWN0IHsNCiAgICAgICAgaWYgaXNGdWxsIHsgcmV0dXJuIFJlY3QoeDogMCwgeTogMCwgd2lkdGg6IHdpZHRoLCBoZWlnaHQ6IGhlaWdodCkgfQ0KICAgICAgICBmdW5jIGZpdChfIHN0YXJ0OiBJbnQsIF8gZW5kOiBJbnQsIF8gdG90YWw6IEludCkgLT4gKEludCwgSW50KSB7DQogICAgICAgICAgICBsZXQgcm9vbSA9IG1heCgwLCB0b3RhbCAtIG1pbihTZWxmLm1pbmltdW1TaWRlLCB0b3RhbCkpDQogICAgICAgICAgICBsZXQgc3RhcnQgPSBtaW4obWF4KDAsIHN0YXJ0KSwgcm9vbSkgJiB+MQ0KICAgICAgICAgICAgbGV0IGVuZCA9IG1pbihtYXgoMCwgZW5kKSwgcm9vbSAtIHN0YXJ0KQ0KICAgICAgICAgICAgcmV0dXJuIChzdGFydCwgKHRvdGFsIC0gc3RhcnQgLSBlbmQpICYgfjEpDQogICAgICAgIH0NCiAgICAgICAgbGV0ICh4LCB3KSA9IGZpdChsZWZ0LCByaWdodCwgd2lkdGgpDQogICAgICAgIGxldCAoeSwgaCkgPSBmaXQodG9wLCBib3R0b20sIGhlaWdodCkNCiAgICAgICAgcmV0dXJuIFJlY3QoeDogeCwgeTogeSwgd2lkdGg6IHcsIGhlaWdodDogaCkNCiAgICB9DQoNCiAgICAvLyBQZXJzaXN0ZWQgb3V0cHV0IElEIGZvciB0aGUgODAwWCBIYXJkIGluc3RydW1lbnQsIHdob3NlIG93biBiYXIgY292ZXJzIHRoZSBib3R0b20gMzAgcGl4ZWxzLg0KICAgIHByaXZhdGUgc3RhdGljIGxldCBrb3ZlODAwWEhhcmRPdXRwdXRJRCA9IDQ2DQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBrZXkoXyBvdXRwdXQ6IEludCkgLT4gU3RyaW5nIHsgImNhclBsYXlWaWV3QXJlYS5cKG91dHB1dCkiIH0NCg0KICAgIHN0YXRpYyBmdW5jIGxvYWQob3V0cHV0OiBJbnQsIGRlZmF1bHRzOiBVc2VyRGVmYXVsdHMgPSAuc3RhbmRhcmQpIC0+IERpc3BsYXlWaWV3QXJlYSB7DQogICAgICAgIGd1YXJkIGxldCB2YWx1ZXMgPSBkZWZhdWx0cy5hcnJheShmb3JLZXk6IGtleShvdXRwdXQpKSBhcz8gW0ludF0sIHZhbHVlcy5jb3VudCA9PSA0IGVsc2UgeyByZXR1cm4gb3V0cHV0ID09IGtvdmU4MDBYSGFyZE91dHB1dElEID8gRGlzcGxheVZpZXdBcmVhKGJvdHRvbTogMzApIDogLmZ1bGwgfQ0KICAgICAgICByZXR1cm4gRGlzcGxheVZpZXdBcmVhKGxlZnQ6IHZhbHVlc1swXSwgcmlnaHQ6IHZhbHVlc1sxXSwgdG9wOiB2YWx1ZXNbMl0sIGJvdHRvbTogdmFsdWVzWzNdKQ0KICAgIH0NCg0KICAgIGZ1bmMgc2F2ZShvdXRwdXQ6IEludCwgZGVmYXVsdHM6IFVzZXJEZWZhdWx0cyA9IC5zdGFuZGFyZCkgew0KICAgICAgICBpZiBpc0Z1bGwgJiYgb3V0cHV0ICE9IFNlbGYua292ZTgwMFhIYXJkT3V0cHV0SUQgew0KICAgICAgICAgICAgZGVmYXVsdHMucmVtb3ZlT2JqZWN0KGZvcktleTogU2VsZi5rZXkob3V0cHV0KSkNCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIGRlZmF1bHRzLnNldChbbGVmdCwgcmlnaHQsIHRvcCwgYm90dG9tXSwgZm9yS2V5OiBTZWxmLmtleShvdXRwdXQpKQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQojaWYgY2FuSW1wb3J0KFVJS2l0KQ0KaW1wb3J0IFVJS2l0DQoNCi8vLyBQaXhlbCBtYXJnaW4gd2l0aCBhIHZhbHVlIGxhYmVsIGFuZCBhIHN0ZXBwZXIsIHNpemVkIGZvciBhIHNldHRpbmdzIHJvdyBhY2Nlc3NvcnkuDQpmaW5hbCBjbGFzcyBNYXJnaW5TdGVwcGVyOiBVSUNvbnRyb2wgew0KICAgIHByaXZhdGUgbGV0IHN0ZXBwZXIgPSBVSVN0ZXBwZXIoKQ0KICAgIHByaXZhdGUgbGV0IGxhYmVsID0gVUlMYWJlbCgpDQoNCiAgICB2YXIgdmFsdWU6IEludCB7DQogICAgICAgIGdldCB7IEludChzdGVwcGVyLnZhbHVlKSB9DQogICAgICAgIHNldCB7IHN0ZXBwZXIudmFsdWUgPSBEb3VibGUobmV3VmFsdWUpOyBsYWJlbC50ZXh0ID0gIlwoSW50KHN0ZXBwZXIudmFsdWUpKSBweCIgfQ0KICAgIH0NCg0KICAgIGluaXQobWF4aW11bTogSW50LCBzdGVwOiBJbnQgPSA4KSB7DQogICAgICAgIHN1cGVyLmluaXQoZnJhbWU6IC56ZXJvKQ0KICAgICAgICBzdGVwcGVyLm1pbmltdW1WYWx1ZSA9IDANCiAgICAgICAgc3RlcHBlci5tYXhpbXVtVmFsdWUgPSBEb3VibGUobWF4KDAsIG1heGltdW0pKQ0KICAgICAgICBzdGVwcGVyLnN0ZXBWYWx1ZSA9IERvdWJsZShzdGVwKQ0KICAgICAgICBzdGVwcGVyLmF1dG9yZXBlYXQgPSB0cnVlDQogICAgICAgIGxhYmVsLmZvbnQgPSAubW9ub3NwYWNlZERpZ2l0U3lzdGVtRm9udChvZlNpemU6IFVJRm9udC5wcmVmZXJyZWRGb250KGZvclRleHRTdHlsZTogLmJvZHkpLnBvaW50U2l6ZSwgd2VpZ2h0OiAucmVndWxhcikNCiAgICAgICAgbGFiZWwudGV4dENvbG9yID0gLnNlY29uZGFyeUxhYmVsDQogICAgICAgIGxhYmVsLnRleHRBbGlnbm1lbnQgPSAucmlnaHQNCiAgICAgICAgbGV0IHN0YWNrID0gVUlTdGFja1ZpZXcoYXJyYW5nZWRTdWJ2aWV3czogW2xhYmVsLCBzdGVwcGVyXSkNCiAgICAgICAgc3RhY2suc3BhY2luZyA9IDEwDQogICAgICAgIHN0YWNrLmFsaWdubWVudCA9IC5jZW50ZXINCiAgICAgICAgc3RhY2sudHJhbnNsYXRlc0F1dG9yZXNpemluZ01hc2tJbnRvQ29uc3RyYWludHMgPSBmYWxzZQ0KICAgICAgICBhZGRTdWJ2aWV3KHN0YWNrKQ0KICAgICAgICBOU0xheW91dENvbnN0cmFpbnQuYWN0aXZhdGUoWw0KICAgICAgICAgICAgbGFiZWwud2lkdGhBbmNob3IuY29uc3RyYWludChlcXVhbFRvQ29uc3RhbnQ6IDcyKSwNCiAgICAgICAgICAgIHN0YWNrLmxlYWRpbmdBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiBsZWFkaW5nQW5jaG9yKSwgc3RhY2sudHJhaWxpbmdBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiB0cmFpbGluZ0FuY2hvciksDQogICAgICAgICAgICBzdGFjay50b3BBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiB0b3BBbmNob3IpLCBzdGFjay5ib3R0b21BbmNob3IuY29uc3RyYWludChlcXVhbFRvOiBib3R0b21BbmNob3IpDQogICAgICAgIF0pDQogICAgICAgIHN0ZXBwZXIuYWRkQWN0aW9uKFVJQWN0aW9uIHsgW3Vub3duZWQgc2VsZl0gXyBpbg0KICAgICAgICAgICAgbGFiZWwudGV4dCA9ICJcKHZhbHVlKSBweCINCiAgICAgICAgICAgIHNlbmRBY3Rpb25zKGZvcjogLnZhbHVlQ2hhbmdlZCkNCiAgICAgICAgfSwgZm9yOiAudmFsdWVDaGFuZ2VkKQ0KICAgICAgICB2YWx1ZSA9IDANCiAgICAgICAgLy8gQXMgYSB0YWJsZSBhY2Nlc3NvcnkgdmlldyB0aGUgZnJhbWUgaXMgbm90IG1hbmFnZWQgYnkgQXV0byBMYXlvdXQuDQogICAgICAgIGZyYW1lLnNpemUgPSBzeXN0ZW1MYXlvdXRTaXplRml0dGluZyhVSVZpZXcubGF5b3V0Rml0dGluZ0NvbXByZXNzZWRTaXplKQ0KICAgIH0NCiAgICByZXF1aXJlZCBpbml0Pyhjb2RlcjogTlNDb2RlcikgeyBmYXRhbEVycm9yKCJpbml0KGNvZGVyOikgaXMgbm90IHN1cHBvcnRlZCIpIH0NCg0KICAgIG92ZXJyaWRlIHZhciBpc0VuYWJsZWQ6IEJvb2wgeyBkaWRTZXQgeyBzdGVwcGVyLmlzRW5hYmxlZCA9IGlzRW5hYmxlZCB9IH0NCn0NCg0KLy8vIE91dHB1dCBmcmFtZSAoYmxhY2spIHdpdGggdGhlIENhclBsYXkgYXJlYSAoZ3JlZW4pLCBkcmF3biB0byBzY2FsZS4NCmZpbmFsIGNsYXNzIFZpZXdBcmVhUHJldmlldzogVUlWaWV3IHsNCiAgICBwcml2YXRlIHZhciBmcmFtZVNpemUgPSAod2lkdGg6IDE2LCBoZWlnaHQ6IDkpDQogICAgcHJpdmF0ZSB2YXIgYXJlYSA9IERpc3BsYXlWaWV3QXJlYS5SZWN0KHg6IDAsIHk6IDAsIHdpZHRoOiAxNiwgaGVpZ2h0OiA5KQ0KDQogICAgb3ZlcnJpZGUgaW5pdChmcmFtZTogQ0dSZWN0KSB7DQogICAgICAgIHN1cGVyLmluaXQoZnJhbWU6IGZyYW1lKQ0KICAgICAgICBiYWNrZ3JvdW5kQ29sb3IgPSAuY2xlYXINCiAgICAgICAgaXNBY2Nlc3NpYmlsaXR5RWxlbWVudCA9IHRydWUNCiAgICAgICAgaGVpZ2h0QW5jaG9yLmNvbnN0cmFpbnQoZXF1YWxUb0NvbnN0YW50OiAxNTApLmlzQWN0aXZlID0gdHJ1ZQ0KICAgIH0NCiAgICByZXF1aXJlZCBpbml0Pyhjb2RlcjogTlNDb2RlcikgeyBmYXRhbEVycm9yKCJpbml0KGNvZGVyOikgaXMgbm90IHN1cHBvcnRlZCIpIH0NCg0KICAgIGZ1bmMgdXBkYXRlKHdpZHRoOiBJbnQsIGhlaWdodDogSW50LCBhcmVhOiBEaXNwbGF5Vmlld0FyZWEuUmVjdCkgew0KICAgICAgICBmcmFtZVNpemUgPSAobWF4KDEsIHdpZHRoKSwgbWF4KDEsIGhlaWdodCkpDQogICAgICAgIHNlbGYuYXJlYSA9IGFyZWENCiAgICAgICAgYWNjZXNzaWJpbGl0eUxhYmVsID0gQ1dMKCJDYXJQbGF5IOWMuuWfnyB7MX3Dl3syfe+8jOi+k+WHuueUu+mdoiB7M33Dl3s0fSIsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBbU3RyaW5nKGFyZWEud2lkdGgpLCBTdHJpbmcoYXJlYS5oZWlnaHQpLCBTdHJpbmcod2lkdGgpLCBTdHJpbmcoaGVpZ2h0KV0pDQogICAgICAgIHNldE5lZWRzRGlzcGxheSgpDQogICAgfQ0KDQogICAgb3ZlcnJpZGUgZnVuYyBkcmF3KF8gcmVjdDogQ0dSZWN0KSB7DQogICAgICAgIGxldCBib3VuZHMgPSBzZWxmLmJvdW5kcy5pbnNldEJ5KGR4OiAxNiwgZHk6IDEwKQ0KICAgICAgICBsZXQgc2NhbGUgPSBtaW4oYm91bmRzLndpZHRoIC8gQ0dGbG9hdChmcmFtZVNpemUud2lkdGgpLCBib3VuZHMuaGVpZ2h0IC8gQ0dGbG9hdChmcmFtZVNpemUuaGVpZ2h0KSkNCiAgICAgICAgbGV0IG91dGVyID0gQ0dSZWN0KHg6IGJvdW5kcy5taWRYIC0gQ0dGbG9hdChmcmFtZVNpemUud2lkdGgpICogc2NhbGUgLyAyLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgeTogYm91bmRzLm1pZFkgLSBDR0Zsb2F0KGZyYW1lU2l6ZS5oZWlnaHQpICogc2NhbGUgLyAyLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgd2lkdGg6IENHRmxvYXQoZnJhbWVTaXplLndpZHRoKSAqIHNjYWxlLCBoZWlnaHQ6IENHRmxvYXQoZnJhbWVTaXplLmhlaWdodCkgKiBzY2FsZSkNCiAgICAgICAgVUlDb2xvci5ibGFjay5zZXRGaWxsKCkNCiAgICAgICAgVUlCZXppZXJQYXRoKHJvdW5kZWRSZWN0OiBvdXRlciwgY29ybmVyUmFkaXVzOiA0KS5maWxsKCkNCiAgICAgICAgbGV0IGlubmVyID0gQ0dSZWN0KHg6IG91dGVyLm1pblggKyBDR0Zsb2F0KGFyZWEueCkgKiBzY2FsZSwgeTogb3V0ZXIubWluWSArIENHRmxvYXQoYXJlYS55KSAqIHNjYWxlLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgd2lkdGg6IENHRmxvYXQoYXJlYS53aWR0aCkgKiBzY2FsZSwgaGVpZ2h0OiBDR0Zsb2F0KGFyZWEuaGVpZ2h0KSAqIHNjYWxlKQ0KICAgICAgICBVSUNvbG9yLnN5c3RlbUdyZWVuLndpdGhBbHBoYUNvbXBvbmVudCgwLjM1KS5zZXRGaWxsKCkNCiAgICAgICAgbGV0IHBhdGggPSBVSUJlemllclBhdGgocmVjdDogaW5uZXIpDQogICAgICAgIHBhdGguZmlsbCgpDQogICAgICAgIFVJQ29sb3Iuc3lzdGVtR3JlZW4uc2V0U3Ryb2tlKCkNCiAgICAgICAgcGF0aC5saW5lV2lkdGggPSAxLjUNCiAgICAgICAgcGF0aC5zdHJva2UoKQ0KICAgICAgICBVSUNvbG9yLnNlcGFyYXRvci5zZXRTdHJva2UoKQ0KICAgICAgICBsZXQgYm9yZGVyID0gVUlCZXppZXJQYXRoKHJvdW5kZWRSZWN0OiBvdXRlciwgY29ybmVyUmFkaXVzOiA0KQ0KICAgICAgICBib3JkZXIubGluZVdpZHRoID0gMQ0KICAgICAgICBib3JkZXIuc3Ryb2tlKCkNCiAgICB9DQp9DQojZW5kaWYNCg==
+import Foundation
+
+/// Part of the output frame where CarPlay draws its interface, given as margins in output pixels.
+/// The rest of the frame stays black. Useful when an instrument shows only part of the stream,
+/// e.g. a custom dashboard layout that crops the middle of a wider frame.
+struct DisplayViewArea: Equatable {
+    var left = 0
+    var right = 0
+    var top = 0
+    var bottom = 0
+
+    static let full = DisplayViewArea()
+    /// CarPlay needs at least 320 points on each side (see the Tailing output); keep that much.
+    static let minimumSide = 320
+
+    var isFull: Bool { self == .full }
+
+    struct Rect: Equatable {
+        let x: Int, y: Int, width: Int, height: Int
+    }
+
+    /// The drawable area inside a `width`×`height` frame. Margins are clamped so the area keeps
+    /// at least `minimumSide` (or the whole frame when it is smaller) and even dimensions.
+    func rect(width: Int, height: Int) -> Rect {
+        if isFull { return Rect(x: 0, y: 0, width: width, height: height) }
+        func fit(_ start: Int, _ end: Int, _ total: Int) -> (Int, Int) {
+            let room = max(0, total - min(Self.minimumSide, total))
+            let start = min(max(0, start), room) & ~1
+            let end = min(max(0, end), room - start)
+            return (start, (total - start - end) & ~1)
+        }
+        let (x, w) = fit(left, right, width)
+        let (y, h) = fit(top, bottom, height)
+        return Rect(x: x, y: y, width: w, height: h)
+    }
+
+    // Persisted output ID for the 800X Hard instrument, whose own bar covers the bottom 30 pixels.
+    private static let kove800XHardOutputID = 46
+    private static func key(_ output: Int) -> String { "carPlayViewArea.\(output)" }
+
+    static func load(output: Int, defaults: UserDefaults = .standard) -> DisplayViewArea {
+        guard let values = defaults.array(forKey: key(output)) as? [Int], values.count == 4 else { return output == kove800XHardOutputID ? DisplayViewArea(bottom: 30) : .full }
+        return DisplayViewArea(left: values[0], right: values[1], top: values[2], bottom: values[3])
+    }
+
+    func save(output: Int, defaults: UserDefaults = .standard) {
+        if isFull && output != Self.kove800XHardOutputID {
+            defaults.removeObject(forKey: Self.key(output))
+        } else {
+            defaults.set([left, right, top, bottom], forKey: Self.key(output))
+        }
+    }
+}
+
+#if canImport(UIKit)
+import UIKit
+
+/// Pixel margin with a value label and a stepper, sized for a settings row accessory.
+final class MarginStepper: UIControl {
+    private let stepper = UIStepper()
+    private let label = UILabel()
+
+    var value: Int {
+        get { Int(stepper.value) }
+        set { stepper.value = Double(newValue); label.text = "\(Int(stepper.value)) px" }
+    }
+
+    init(maximum: Int, step: Int = 8) {
+        super.init(frame: .zero)
+        stepper.minimumValue = 0
+        stepper.maximumValue = Double(max(0, maximum))
+        stepper.stepValue = Double(step)
+        stepper.autorepeat = true
+        label.font = .monospacedDigitSystemFont(ofSize: UIFont.preferredFont(forTextStyle: .body).pointSize, weight: .regular)
+        label.textColor = .secondaryLabel
+        label.textAlignment = .right
+        let stack = UIStackView(arrangedSubviews: [label, stepper])
+        stack.spacing = 10
+        stack.alignment = .center
+        stack.translatesAutoresizingMaskIntoConstraints = false
+        addSubview(stack)
+        NSLayoutConstraint.activate([
+            label.widthAnchor.constraint(equalToConstant: 72),
+            stack.leadingAnchor.constraint(equalTo: leadingAnchor), stack.trailingAnchor.constraint(equalTo: trailingAnchor),
+            stack.topAnchor.constraint(equalTo: topAnchor), stack.bottomAnchor.constraint(equalTo: bottomAnchor)
+        ])
+        stepper.addAction(UIAction { [unowned self] _ in
+            label.text = "\(value) px"
+            sendActions(for: .valueChanged)
+        }, for: .valueChanged)
+        value = 0
+        // As a table accessory view the frame is not managed by Auto Layout.
+        frame.size = systemLayoutSizeFitting(UIView.layoutFittingCompressedSize)
+    }
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not supported") }
+
+    override var isEnabled: Bool { didSet { stepper.isEnabled = isEnabled } }
+}
+
+/// Output frame (black) with the CarPlay area (green), drawn to scale.
+final class ViewAreaPreview: UIView {
+    private var frameSize = (width: 16, height: 9)
+    private var area = DisplayViewArea.Rect(x: 0, y: 0, width: 16, height: 9)
+
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        backgroundColor = .clear
+        isAccessibilityElement = true
+        heightAnchor.constraint(equalToConstant: 150).isActive = true
+    }
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not supported") }
+
+    func update(width: Int, height: Int, area: DisplayViewArea.Rect) {
+        frameSize = (max(1, width), max(1, height))
+        self.area = area
+        accessibilityLabel = CWL("CarPlay 区域 {1}×{2}，输出画面 {3}×{4}",
+                                 [String(area.width), String(area.height), String(width), String(height)])
+        setNeedsDisplay()
+    }
+
+    override func draw(_ rect: CGRect) {
+        let bounds = self.bounds.insetBy(dx: 16, dy: 10)
+        let scale = min(bounds.width / CGFloat(frameSize.width), bounds.height / CGFloat(frameSize.height))
+        let outer = CGRect(x: bounds.midX - CGFloat(frameSize.width) * scale / 2,
+                           y: bounds.midY - CGFloat(frameSize.height) * scale / 2,
+                           width: CGFloat(frameSize.width) * scale, height: CGFloat(frameSize.height) * scale)
+        UIColor.black.setFill()
+        UIBezierPath(roundedRect: outer, cornerRadius: 4).fill()
+        let inner = CGRect(x: outer.minX + CGFloat(area.x) * scale, y: outer.minY + CGFloat(area.y) * scale,
+                           width: CGFloat(area.width) * scale, height: CGFloat(area.height) * scale)
+        UIColor.systemGreen.withAlphaComponent(0.35).setFill()
+        let path = UIBezierPath(rect: inner)
+        path.fill()
+        UIColor.systemGreen.setStroke()
+        path.lineWidth = 1.5
+        path.stroke()
+        UIColor.separator.setStroke()
+        let border = UIBezierPath(roundedRect: outer, cornerRadius: 4)
+        border.lineWidth = 1
+        border.stroke()
+    }
+}
+#endif

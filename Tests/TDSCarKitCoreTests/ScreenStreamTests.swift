@@ -1,1 +1,123 @@
-aW1wb3J0IFhDVGVzdA0KaW1wb3J0IENyeXB0b0tpdA0KQHRlc3RhYmxlIGltcG9ydCBURFNDYXJLaXRDb3JlDQoNCmZpbmFsIGNsYXNzIFNjcmVlblN0cmVhbVRlc3RzOiBYQ1Rlc3RDYXNlIHsNCiAgICBwcml2YXRlIGZ1bmMgaGVhZGVyKF8gbGVuZ3RoOiBJbnQsIG9wY29kZTogVUludDgpIC0+IERhdGEgew0KICAgICAgICB2YXIgcmVzdWx0ID0gRGF0YShjb3VudDogMTI4KQ0KICAgICAgICBmb3Igb2Zmc2V0IGluIDAuLjw0IHsgcmVzdWx0W29mZnNldF0gPSBVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IGxlbmd0aCA+PiAob2Zmc2V0ICogOCkpIH0NCiAgICAgICAgcmVzdWx0WzRdID0gb3Bjb2RlOyByZXR1cm4gcmVzdWx0DQogICAgfQ0KICAgIGZ1bmMgdGVzdEZyYWdtZW50ZWRFbmNyeXB0ZWRWaWRlb0FuZENvbmZpZ3VyYXRpb24oKSB0aHJvd3Mgew0KICAgICAgICBsZXQgc2VjcmV0ID0gU3ltbWV0cmljS2V5KHNpemU6IC5iaXRzMjU2KQ0KICAgICAgICBsZXQgY29ubmVjdGlvbklEOiBVSW50NjQgPSAweGYxMjM0NTY3ODlhYmNkZWYNCiAgICAgICAgbGV0IGtleSA9IFBhaXJWZXJpZnkuZGVyaXZlKHNlY3JldCwgc2FsdDogIkRhdGFTdHJlYW0tU2FsdFwoY29ubmVjdGlvbklEKSIsIGluZm86ICJEYXRhU3RyZWFtLU91dHB1dC1FbmNyeXB0aW9uLUtleSIpDQogICAgICAgIGxldCByZWNlaXZlciA9IFNjcmVlblN0cmVhbShzZWNyZXQ6IHNlY3JldCwgY29ubmVjdGlvbklEOiBjb25uZWN0aW9uSUQpDQogICAgICAgIGxldCBjb25maWcgPSBEYXRhKFsxLCAweDY0LCAwLCAweDI4LCAweGZmLCAweGUxLCAwLCAyLCAweDY3LCAweDAxLCAxLCAwLCAyLCAweDY4LCAweDAyXSkNCiAgICAgICAgbGV0IHBsYWluID0gRGF0YShbMCwgMCwgMCwgMywgMHg2NSwgMHg4OCwgMHg5OV0pDQogICAgICAgIGxldCBoZWFkID0gaGVhZGVyKHBsYWluLmNvdW50ICsgMTYsIG9wY29kZTogMCkNCiAgICAgICAgbGV0IGJveCA9IHRyeSBDaGFDaGFQb2x5LnNlYWwocGxhaW4sIHVzaW5nOiBrZXksIG5vbmNlOiAuaW5pdChkYXRhOiBEYXRhKGNvdW50OiAxMikpLCBhdXRoZW50aWNhdGluZzogaGVhZCkNCiAgICAgICAgbGV0IGVtcHR5Q29uZmlndXJhdGlvbiA9IGhlYWRlcigwLCBvcGNvZGU6IDEpDQogICAgICAgIGxldCB3aXJlID0gZW1wdHlDb25maWd1cmF0aW9uICsgaGVhZGVyKGNvbmZpZy5jb3VudCwgb3Bjb2RlOiAxKSArIGNvbmZpZyArIGVtcHR5Q29uZmlndXJhdGlvbiArIGhlYWQgKyBib3guY2lwaGVydGV4dCArIGJveC50YWcNCiAgICAgICAgdmFyIG91dHB1dDogW0RhdGFdID0gW10NCiAgICAgICAgZm9yIG9mZnNldCBpbiBzdHJpZGUoZnJvbTogMCwgdG86IHdpcmUuY291bnQsIGJ5OiAxMykgeyBvdXRwdXQgKz0gdHJ5IHJlY2VpdmVyLmFwcGVuZChEYXRhKHdpcmUuZHJvcEZpcnN0KG9mZnNldCkucHJlZml4KDEzKSkpIH0NCiAgICAgICAgWENUQXNzZXJ0RXF1YWwob3V0cHV0LCBbRGF0YShbMCwwLDAsMSwweDY3LDEsMCwwLDAsMSwweDY4LDJdKSwgRGF0YShbMCwwLDAsMSwweDY1LDB4ODgsMHg5OV0pXSkNCiAgICAgICAgdmFyIGNvcnJ1cHQgPSBoZWFkICsgYm94LmNpcGhlcnRleHQgKyBib3gudGFnOyBjb3JydXB0WzEyOF0gXj0gMQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgcmVjZWl2ZXIuYXBwZW5kKGNvcnJ1cHQpKQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgcmVjZWl2ZXIuYXBwZW5kKERhdGEoKSkpDQogICAgfQ0KICAgIGZ1bmMgdGVzdFJlamVjdHNPdmVyc2l6ZWRGcmFtZUFuZFRydW5jYXRlZEFWQygpIHRocm93cyB7DQogICAgICAgIGxldCByZWNlaXZlciA9IFNjcmVlblN0cmVhbShzZWNyZXQ6IC5pbml0KHNpemU6IC5iaXRzMjU2KSwgY29ubmVjdGlvbklEOiAxKQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgcmVjZWl2ZXIuYXBwZW5kKGhlYWRlcig5ICogMTAyNCAqIDEwMjQsIG9wY29kZTogMCkpKQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgU2NyZWVuU3RyZWFtLmNvbmZpZ3VyYXRpb24oRGF0YShbMSwwLDAsMCwweGZmLDB4ZTEsMCwxMCwweDY3XSkpKQ0KICAgIH0NCiAgICBmdW5jIHRlc3RUQ1BCb3VuZGFyaWVzUGVybWFuZW50bHlSZXRpcmVUaGVQYXJzZXIoKSB0aHJvd3Mgew0KICAgICAgICBmb3IgY3V0IGluIFswLCAxLCAxMjcsIDEyOCwgMTI5XSB7DQogICAgICAgICAgICBsZXQgc3RyZWFtID0gU2NyZWVuU3RyZWFtKHNlY3JldDogLmluaXQoc2l6ZTogLmJpdHMyNTYpLCBjb25uZWN0aW9uSUQ6IDEpDQogICAgICAgICAgICBsZXQgcmVjb3JkID0gaGVhZGVyKDE2LCBvcGNvZGU6IDApICsgRGF0YShjb3VudDogMTYpDQogICAgICAgICAgICBfID0gdHJ5IHN0cmVhbS5hcHBlbmQoRGF0YShyZWNvcmQucHJlZml4KGN1dCkpKQ0KICAgICAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RyZWFtLmZpbmlzaCgpLCBjdXQgPT0gMCA/IC5jb21wbGV0ZSA6IC5wYXJ0aWFsUmVjb3JkKQ0KICAgICAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RyZWFtLmZpbmlzaCgpLCBjdXQgPT0gMCA/IC5jb21wbGV0ZSA6IC5wYXJ0aWFsUmVjb3JkKQ0KICAgICAgICAgICAgWENUQXNzZXJ0VGhyb3dzRXJyb3IodHJ5IHN0cmVhbS5hcHBlbmQoRGF0YShyZWNvcmQuZHJvcEZpcnN0KGN1dCkpKSkNCiAgICAgICAgfQ0KICAgICAgICBsZXQgcmVqZWN0ZWQgPSBTY3JlZW5TdHJlYW0oc2VjcmV0OiAuaW5pdChzaXplOiAuYml0czI1NiksIGNvbm5lY3Rpb25JRDogMikNCiAgICAgICAgWENUQXNzZXJ0VGhyb3dzRXJyb3IodHJ5IHJlamVjdGVkLmFwcGVuZChoZWFkZXIoOSAqIDEwMjQgKiAxMDI0LCBvcGNvZGU6IDApKSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocmVqZWN0ZWQuZmluaXNoKCksIC5yZWplY3RlZCkNCiAgICAgICAgWENUQXNzZXJ0VGhyb3dzRXJyb3IodHJ5IHJlamVjdGVkLmFwcGVuZChEYXRhKCkpKQ0KICAgIH0NCiAgICAvLyBNaW5pbWFsIHBhcmFtZXRlciBzZXRzOiAyLWJ5dGUgSEVWQyBOQUwgaGVhZGVycyAoVlBTIDMyLCBTUFMgMzMsIFBQUyAzNCkuDQogICAgcHJpdmF0ZSBsZXQgdnBzID0gRGF0YShbMHg0MCwgMHgwMSwgMHgwY10pDQogICAgcHJpdmF0ZSBsZXQgc3BzID0gRGF0YShbMHg0MiwgMHgwMSwgMHgwMSwgMHgwMSwgMHg2MCwgMHgwMCwgMHgwMCwgMHgwMCwgMHhiMCwgMHgwMCwgMHgwMCwgMHgwMCwgMHgwMCwgMHgwMCwgMHg1ZCwgMHhhMF0pDQogICAgcHJpdmF0ZSBsZXQgcHBzID0gRGF0YShbMHg0NCwgMHgwMSwgMHhjMV0pDQogICAgcHJpdmF0ZSBmdW5jIGh2Y0MoKSAtPiBEYXRhIHsNCiAgICAgICAgdmFyIHJlY29yZCA9IERhdGEoWzEsIDB4MDEsIDB4NjAsIDAsIDAsIDAsIDB4YjAsIDAsIDAsIDAsIDAsIDAsIDB4NWQsIDB4ZjAsIDAsIDB4ZmMsIDB4ZmQsIDB4ZjgsIDB4ZjgsIDAsIDAsIDB4MGYsIDNdKQ0KICAgICAgICBmb3IgKHR5cGUsIHVuaXQpIGluIFsoVUludDgoMzIpLCB2cHMpLCAoMzMsIHNwcyksICgzNCwgcHBzKV0gew0KICAgICAgICAgICAgcmVjb3JkICs9IFsweDgwIHwgdHlwZSwgMCwgMSwgMCwgVUludDgodW5pdC5jb3VudCldICsgdW5pdA0KICAgICAgICB9DQogICAgICAgIHJldHVybiByZWNvcmQNCiAgICB9DQogICAgZnVuYyB0ZXN0SEVWQ0NvbmZpZ3VyYXRpb25Cb3hBbmRCYXJlUmVjb3JkQmVjb21lQW5uZXhCUGFyYW1ldGVyU2V0cygpIHRocm93cyB7DQogICAgICAgIGxldCBleHBlY3RlZCA9IERhdGEoWzAsIDAsIDAsIDFdKSArIHZwcyArIERhdGEoWzAsIDAsIDAsIDFdKSArIHNwcyArIERhdGEoWzAsIDAsIDAsIDFdKSArIHBwcw0KICAgICAgICBsZXQgYm94ZWQgPSBEYXRhKFswLCAwLCAwLCBVSW50OChodmNDKCkuY291bnQgKyA4KV0pICsgRGF0YSgiaHZjQyIudXRmOCkgKyBodmNDKCkNCiAgICAgICAgZm9yIGJvZHkgaW4gW2JveGVkLCBodmNDKCldIHsNCiAgICAgICAgICAgIGxldCAoY29kZWMsIHVuaXRzKSA9IHRyeSBTY3JlZW5TdHJlYW0uY29uZmlndXJhdGlvbihib2R5KQ0KICAgICAgICAgICAgWENUQXNzZXJ0RXF1YWwoY29kZWMsIC5oMjY1KQ0KICAgICAgICAgICAgWENUQXNzZXJ0RXF1YWwodW5pdHMsIGV4cGVjdGVkKQ0KICAgICAgICB9DQogICAgICAgIHZhciBtaXNzaW5nUFBTID0gaHZjQygpOyBtaXNzaW5nUFBTWzIyXSA9IDINCiAgICAgICAgWENUQXNzZXJ0VGhyb3dzRXJyb3IodHJ5IFNjcmVlblN0cmVhbS5jb25maWd1cmF0aW9uKERhdGEobWlzc2luZ1BQUy5kcm9wTGFzdChwcHMuY291bnQgKyA1KSkpKQ0KICAgIH0NCiAgICBmdW5jIHRlc3RTY3JlZW5TdHJlYW1SZXBvcnRzQ29kZWNGcm9tQ29uZmlndXJhdGlvbigpIHRocm93cyB7DQogICAgICAgIGxldCByZWNlaXZlciA9IFNjcmVlblN0cmVhbShzZWNyZXQ6IC5pbml0KHNpemU6IC5iaXRzMjU2KSwgY29ubmVjdGlvbklEOiAyKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChyZWNlaXZlci5jb2RlYywgLmgyNjQpDQogICAgICAgIF8gPSB0cnkgcmVjZWl2ZXIuYXBwZW5kKGhlYWRlcihodmNDKCkuY291bnQsIG9wY29kZTogMSkgKyBodmNDKCkpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHJlY2VpdmVyLmNvZGVjLCAuaDI2NSkNCiAgICB9DQogICAgZnVuYyB0ZXN0UGFyYW1ldGVyU2V0c0J1aWxkTWF0Y2hpbmdIRVZDUmVjb3JkQW5kQ29kZWNTdHJpbmcoKSB0aHJvd3Mgew0KICAgICAgICB2YXIgc2V0cyA9IFZpZGVvUGFyYW1ldGVyU2V0cyhjb2RlYzogLmgyNjUpDQogICAgICAgIFhDVEFzc2VydFRydWUoc2V0cy5hYnNvcmIodnBzKSk7IFhDVEFzc2VydFRydWUoc2V0cy5hYnNvcmIoc3BzKSk7IFhDVEFzc2VydFRydWUoc2V0cy5hYnNvcmIocHBzKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2Uoc2V0cy5hYnNvcmIocHBzKSkNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShzZXRzLmlzQ29tcGxldGUpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHRyeSBzZXRzLmRlY29kZXJDb25maWd1cmF0aW9uUmVjb3JkKCksIGh2Y0MoKSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwodHJ5IHNldHMuY29kZWNTdHJpbmcoKSwgImh2YzEuMS42Lkw5My5CMCIpDQogICAgICAgIFhDVEFzc2VydFRydWUoVmlkZW9Db2RlYy5oMjY1LmlzUmFuZG9tQWNjZXNzKERhdGEoWzB4MjYsIDB4MDFdKSkpICAgLy8gSURSX1dfUkFETCAoMTkpDQogICAgICAgIFhDVEFzc2VydEZhbHNlKFZpZGVvQ29kZWMuaDI2NS5pc1JhbmRvbUFjY2VzcyhEYXRhKFsweDAyLCAweDAxXSkpKSAgLy8gVFJBSUxfUiAoMSkNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShWaWRlb0NvZGVjLmgyNjQuaXNSYW5kb21BY2Nlc3MoRGF0YShbMHg2NV0pKSkNCiAgICB9DQogICAgZnVuYyB0ZXN0UGFyYW1ldGVyU2V0c0J1aWxkQVZDUmVjb3JkKCkgdGhyb3dzIHsNCiAgICAgICAgdmFyIHNldHMgPSBWaWRlb1BhcmFtZXRlclNldHMoY29kZWM6IC5oMjY0KQ0KICAgICAgICBzZXRzLmFic29yYihEYXRhKFsweDY3LCAweDY0LCAweDAwLCAweDI4LCAweGFjXSkpOyBzZXRzLmFic29yYihEYXRhKFsweDY4LCAweGVlXSkpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHRyeSBzZXRzLmNvZGVjU3RyaW5nKCksICJhdmMxLjY0MDAyOCIpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHRyeSBzZXRzLmRlY29kZXJDb25maWd1cmF0aW9uUmVjb3JkKCksDQogICAgICAgICAgICAgICAgICAgICAgIERhdGEoWzEsIDB4NjQsIDAsIDB4MjgsIDB4ZmYsIDB4ZTEsIDAsIDUsIDB4NjcsIDB4NjQsIDAsIDB4MjgsIDB4YWMsIDEsIDAsIDIsIDB4NjgsIDB4ZWVdKSkNCiAgICB9DQogICAgZnVuYyB0ZXN0Rmlyc3RQaWN0dXJlTmVlZHNQYXJhbWV0ZXJzQW5kQW5BdXRoZW50aWNhdGVkUmFuZG9tQWNjZXNzVW5pdCgpIHRocm93cyB7DQogICAgICAgIGxldCBhdmMgPSBEYXRhKFsxLCAweDY0LCAwLCAweDI4LCAweGZmLCAweGUxLCAwLCAyLCAweDY3LCAxLCAxLCAwLCAyLCAweDY4LCAyXSkNCiAgICAgICAgZm9yIChjb25maWd1cmF0aW9uLCBkZWx0YSwgaW50cmEpIGluIFsoYXZjLCBEYXRhKFsweDQxLCAxXSksIERhdGEoWzB4NjUsIDJdKSksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIChodmNDKCksIERhdGEoWzB4MDIsIDFdKSwgRGF0YShbMHgyNiwgMV0pKV0gew0KICAgICAgICAgICAgbGV0IHNlY3JldCA9IFN5bW1ldHJpY0tleShzaXplOiAuYml0czI1NikNCiAgICAgICAgICAgIGxldCBrZXkgPSBQYWlyVmVyaWZ5LmRlcml2ZShzZWNyZXQsIHNhbHQ6ICJEYXRhU3RyZWFtLVNhbHQ3IiwgaW5mbzogIkRhdGFTdHJlYW0tT3V0cHV0LUVuY3J5cHRpb24tS2V5IikNCiAgICAgICAgICAgIGxldCBzdHJlYW0gPSBTY3JlZW5TdHJlYW0oc2VjcmV0OiBzZWNyZXQsIGNvbm5lY3Rpb25JRDogNykNCiAgICAgICAgICAgIGZ1bmMgYXBwZW5kKF8gdW5pdDogRGF0YSwgY291bnRlcjogVUludDgpIHRocm93cyB7DQogICAgICAgICAgICAgICAgbGV0IHBsYWluID0gdHJ5IEFubmV4Qi5sZW5ndGhQcmVmaXhlZChbdW5pdF0pDQogICAgICAgICAgICAgICAgbGV0IGhlYWQgPSBoZWFkZXIocGxhaW4uY291bnQgKyAxNiwgb3Bjb2RlOiAwKQ0KICAgICAgICAgICAgICAgIHZhciBub25jZSA9IERhdGEoY291bnQ6IDEyKTsgbm9uY2VbNF0gPSBjb3VudGVyDQogICAgICAgICAgICAgICAgbGV0IGJveCA9IHRyeSBDaGFDaGFQb2x5LnNlYWwocGxhaW4sIHVzaW5nOiBrZXksIG5vbmNlOiAuaW5pdChkYXRhOiBub25jZSksIGF1dGhlbnRpY2F0aW5nOiBoZWFkKQ0KICAgICAgICAgICAgICAgIF8gPSB0cnkgc3RyZWFtLmFwcGVuZChoZWFkICsgYm94LmNpcGhlcnRleHQgKyBib3gudGFnKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdHJ5IGFwcGVuZChpbnRyYSwgY291bnRlcjogMCkNCiAgICAgICAgICAgIFhDVEFzc2VydEZhbHNlKHN0cmVhbS5oYXNPcGVuaW5nUGljdHVyZSkNCiAgICAgICAgICAgIF8gPSB0cnkgc3RyZWFtLmFwcGVuZChoZWFkZXIoY29uZmlndXJhdGlvbi5jb3VudCwgb3Bjb2RlOiAxKSArIGNvbmZpZ3VyYXRpb24pDQogICAgICAgICAgICBYQ1RBc3NlcnRGYWxzZShzdHJlYW0uaGFzT3BlbmluZ1BpY3R1cmUpDQogICAgICAgICAgICB0cnkgYXBwZW5kKGRlbHRhLCBjb3VudGVyOiAxKQ0KICAgICAgICAgICAgWENUQXNzZXJ0RmFsc2Uoc3RyZWFtLmhhc09wZW5pbmdQaWN0dXJlKQ0KICAgICAgICAgICAgdHJ5IGFwcGVuZChpbnRyYSwgY291bnRlcjogMikNCiAgICAgICAgICAgIFhDVEFzc2VydFRydWUoc3RyZWFtLmhhc09wZW5pbmdQaWN0dXJlKQ0KICAgICAgICB9DQogICAgfQ0KICAgIGZ1bmMgdGVzdEV2ZW50UGFyc2VyQWNjZXB0c1Jlc3BvbnNlc1dpdGhvdXRUcmVhdGluZ1RoZW1Bc1JlcXVlc3RzKCkgdGhyb3dzIHsNCiAgICAgICAgdmFyIHBhcnNlciA9IFJUU1BQYXJzZXIoYWxsb3dSZXNwb25zZXM6IHRydWUpDQogICAgICAgIGxldCB2YWx1ZXMgPSB0cnkgcGFyc2VyLmFwcGVuZChEYXRhKCJSVFNQLzEuMCAyMDAgT0tcclxuQ29udGVudC1MZW5ndGg6IDBcclxuXHJcblBPU1QgL2NvbW1hbmQgUlRTUC8xLjBcclxuQ29udGVudC1MZW5ndGg6IDBcclxuXHJcbiIudXRmOCkpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHZhbHVlcy5tYXAoXC5tZXRob2QpLCBbIlJUU1AvMS4wIiwgIlBPU1QiXSkNCiAgICB9DQp9DQo=
+import XCTest
+import CryptoKit
+@testable import TDSCarKitCore
+
+final class ScreenStreamTests: XCTestCase {
+    private func header(_ length: Int, opcode: UInt8) -> Data {
+        var result = Data(count: 128)
+        for offset in 0..<4 { result[offset] = UInt8(truncatingIfNeeded: length >> (offset * 8)) }
+        result[4] = opcode; return result
+    }
+    func testFragmentedEncryptedVideoAndConfiguration() throws {
+        let secret = SymmetricKey(size: .bits256)
+        let connectionID: UInt64 = 0xf123456789abcdef
+        let key = PairVerify.derive(secret, salt: "DataStream-Salt\(connectionID)", info: "DataStream-Output-Encryption-Key")
+        let receiver = ScreenStream(secret: secret, connectionID: connectionID)
+        let config = Data([1, 0x64, 0, 0x28, 0xff, 0xe1, 0, 2, 0x67, 0x01, 1, 0, 2, 0x68, 0x02])
+        let plain = Data([0, 0, 0, 3, 0x65, 0x88, 0x99])
+        let head = header(plain.count + 16, opcode: 0)
+        let box = try ChaChaPoly.seal(plain, using: key, nonce: .init(data: Data(count: 12)), authenticating: head)
+        let emptyConfiguration = header(0, opcode: 1)
+        let wire = emptyConfiguration + header(config.count, opcode: 1) + config + emptyConfiguration + head + box.ciphertext + box.tag
+        var output: [Data] = []
+        for offset in stride(from: 0, to: wire.count, by: 13) { output += try receiver.append(Data(wire.dropFirst(offset).prefix(13))) }
+        XCTAssertEqual(output, [Data([0,0,0,1,0x67,1,0,0,0,1,0x68,2]), Data([0,0,0,1,0x65,0x88,0x99])])
+        var corrupt = head + box.ciphertext + box.tag; corrupt[128] ^= 1
+        XCTAssertThrowsError(try receiver.append(corrupt))
+        XCTAssertThrowsError(try receiver.append(Data()))
+    }
+    func testRejectsOversizedFrameAndTruncatedAVC() throws {
+        let receiver = ScreenStream(secret: .init(size: .bits256), connectionID: 1)
+        XCTAssertThrowsError(try receiver.append(header(9 * 1024 * 1024, opcode: 0)))
+        XCTAssertThrowsError(try ScreenStream.configuration(Data([1,0,0,0,0xff,0xe1,0,10,0x67])))
+    }
+    func testTCPBoundariesPermanentlyRetireTheParser() throws {
+        for cut in [0, 1, 127, 128, 129] {
+            let stream = ScreenStream(secret: .init(size: .bits256), connectionID: 1)
+            let record = header(16, opcode: 0) + Data(count: 16)
+            _ = try stream.append(Data(record.prefix(cut)))
+            XCTAssertEqual(stream.finish(), cut == 0 ? .complete : .partialRecord)
+            XCTAssertEqual(stream.finish(), cut == 0 ? .complete : .partialRecord)
+            XCTAssertThrowsError(try stream.append(Data(record.dropFirst(cut))))
+        }
+        let rejected = ScreenStream(secret: .init(size: .bits256), connectionID: 2)
+        XCTAssertThrowsError(try rejected.append(header(9 * 1024 * 1024, opcode: 0)))
+        XCTAssertEqual(rejected.finish(), .rejected)
+        XCTAssertThrowsError(try rejected.append(Data()))
+    }
+    // Minimal parameter sets: 2-byte HEVC NAL headers (VPS 32, SPS 33, PPS 34).
+    private let vps = Data([0x40, 0x01, 0x0c])
+    private let sps = Data([0x42, 0x01, 0x01, 0x01, 0x60, 0x00, 0x00, 0x00, 0xb0, 0x00, 0x00, 0x00, 0x00, 0x00, 0x5d, 0xa0])
+    private let pps = Data([0x44, 0x01, 0xc1])
+    private func hvcC() -> Data {
+        var record = Data([1, 0x01, 0x60, 0, 0, 0, 0xb0, 0, 0, 0, 0, 0, 0x5d, 0xf0, 0, 0xfc, 0xfd, 0xf8, 0xf8, 0, 0, 0x0f, 3])
+        for (type, unit) in [(UInt8(32), vps), (33, sps), (34, pps)] {
+            record += [0x80 | type, 0, 1, 0, UInt8(unit.count)] + unit
+        }
+        return record
+    }
+    func testHEVCConfigurationBoxAndBareRecordBecomeAnnexBParameterSets() throws {
+        let expected = Data([0, 0, 0, 1]) + vps + Data([0, 0, 0, 1]) + sps + Data([0, 0, 0, 1]) + pps
+        let boxed = Data([0, 0, 0, UInt8(hvcC().count + 8)]) + Data("hvcC".utf8) + hvcC()
+        for body in [boxed, hvcC()] {
+            let (codec, units) = try ScreenStream.configuration(body)
+            XCTAssertEqual(codec, .h265)
+            XCTAssertEqual(units, expected)
+        }
+        var missingPPS = hvcC(); missingPPS[22] = 2
+        XCTAssertThrowsError(try ScreenStream.configuration(Data(missingPPS.dropLast(pps.count + 5))))
+    }
+    func testScreenStreamReportsCodecFromConfiguration() throws {
+        let receiver = ScreenStream(secret: .init(size: .bits256), connectionID: 2)
+        XCTAssertEqual(receiver.codec, .h264)
+        _ = try receiver.append(header(hvcC().count, opcode: 1) + hvcC())
+        XCTAssertEqual(receiver.codec, .h265)
+    }
+    func testParameterSetsBuildMatchingHEVCRecordAndCodecString() throws {
+        var sets = VideoParameterSets(codec: .h265)
+        XCTAssertTrue(sets.absorb(vps)); XCTAssertTrue(sets.absorb(sps)); XCTAssertTrue(sets.absorb(pps))
+        XCTAssertFalse(sets.absorb(pps))
+        XCTAssertTrue(sets.isComplete)
+        XCTAssertEqual(try sets.decoderConfigurationRecord(), hvcC())
+        XCTAssertEqual(try sets.codecString(), "hvc1.1.6.L93.B0")
+        XCTAssertTrue(VideoCodec.h265.isRandomAccess(Data([0x26, 0x01])))   // IDR_W_RADL (19)
+        XCTAssertFalse(VideoCodec.h265.isRandomAccess(Data([0x02, 0x01])))  // TRAIL_R (1)
+        XCTAssertTrue(VideoCodec.h264.isRandomAccess(Data([0x65])))
+    }
+    func testParameterSetsBuildAVCRecord() throws {
+        var sets = VideoParameterSets(codec: .h264)
+        sets.absorb(Data([0x67, 0x64, 0x00, 0x28, 0xac])); sets.absorb(Data([0x68, 0xee]))
+        XCTAssertEqual(try sets.codecString(), "avc1.640028")
+        XCTAssertEqual(try sets.decoderConfigurationRecord(),
+                       Data([1, 0x64, 0, 0x28, 0xff, 0xe1, 0, 5, 0x67, 0x64, 0, 0x28, 0xac, 1, 0, 2, 0x68, 0xee]))
+    }
+    func testFirstPictureNeedsParametersAndAnAuthenticatedRandomAccessUnit() throws {
+        let avc = Data([1, 0x64, 0, 0x28, 0xff, 0xe1, 0, 2, 0x67, 1, 1, 0, 2, 0x68, 2])
+        for (configuration, delta, intra) in [(avc, Data([0x41, 1]), Data([0x65, 2])),
+                                               (hvcC(), Data([0x02, 1]), Data([0x26, 1]))] {
+            let secret = SymmetricKey(size: .bits256)
+            let key = PairVerify.derive(secret, salt: "DataStream-Salt7", info: "DataStream-Output-Encryption-Key")
+            let stream = ScreenStream(secret: secret, connectionID: 7)
+            func append(_ unit: Data, counter: UInt8) throws {
+                let plain = try AnnexB.lengthPrefixed([unit])
+                let head = header(plain.count + 16, opcode: 0)
+                var nonce = Data(count: 12); nonce[4] = counter
+                let box = try ChaChaPoly.seal(plain, using: key, nonce: .init(data: nonce), authenticating: head)
+                _ = try stream.append(head + box.ciphertext + box.tag)
+            }
+            try append(intra, counter: 0)
+            XCTAssertFalse(stream.hasOpeningPicture)
+            _ = try stream.append(header(configuration.count, opcode: 1) + configuration)
+            XCTAssertFalse(stream.hasOpeningPicture)
+            try append(delta, counter: 1)
+            XCTAssertFalse(stream.hasOpeningPicture)
+            try append(intra, counter: 2)
+            XCTAssertTrue(stream.hasOpeningPicture)
+        }
+    }
+    func testEventParserAcceptsResponsesWithoutTreatingThemAsRequests() throws {
+        var parser = RTSPParser(allowResponses: true)
+        let values = try parser.append(Data("RTSP/1.0 200 OK\r\nContent-Length: 0\r\n\r\nPOST /command RTSP/1.0\r\nContent-Length: 0\r\n\r\n".utf8))
+        XCTAssertEqual(values.map(\.method), ["RTSP/1.0", "POST"])
+    }
+}

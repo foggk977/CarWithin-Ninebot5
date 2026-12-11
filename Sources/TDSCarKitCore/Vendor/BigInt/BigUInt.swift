@@ -1,1 +1,386 @@
-Ly8NCi8vICBCaWdVSW50LnN3aWZ0DQovLyAgQmlnSW50DQovLw0KLy8gIENyZWF0ZWQgYnkgS8Ohcm9seSBMxZFyZW50ZXkgb24gMjAxNS0xMi0yNi4NCi8vICBDb3B5cmlnaHQgwqkgMjAxNi0yMDE3IEvDoXJvbHkgTMWRcmVudGV5Lg0KLy8NCg0KLy8vIEFuIGFyYml0YXJ5IHByZWNpc2lvbiB1bnNpZ25lZCBpbnRlZ2VyIHR5cGUsIGFsc28ga25vd24gYXMgYSAiYmlnIGludGVnZXIiLg0KLy8vDQovLy8gT3BlcmF0aW9ucyBvbiBiaWcgaW50ZWdlcnMgbmV2ZXIgb3ZlcmZsb3csIGJ1dCB0aGV5IG1heSB0YWtlIGEgbG9uZyB0aW1lIHRvIGV4ZWN1dGUuDQovLy8gVGhlIGFtb3VudCBvZiBtZW1vcnkgKGFuZCBhZGRyZXNzIHNwYWNlKSBhdmFpbGFibGUgaXMgdGhlIG9ubHkgY29uc3RyYWludCB0byB0aGUgbWFnbml0dWRlIG9mIHRoZXNlIG51bWJlcnMuDQovLy8NCi8vLyBUaGlzIHBhcnRpY3VsYXIgYmlnIGludGVnZXIgdHlwZSB1c2VzIGJhc2UtMl42NCBkaWdpdHMgdG8gcmVwcmVzZW50IGludGVnZXJzOyB5b3UgY2FuIHRoaW5rIG9mIGl0IGFzIGEgd3JhcHBlcg0KLy8vIGFyb3VuZCBgQXJyYXk8VUludDY0PmAuIChJbiBmYWN0LCBgQmlnVUludGAgb25seSB1c2VzIGFuIGFycmF5IGlmIHRoZXJlIGFyZSBtb3JlIHRoYW4gdHdvIGRpZ2l0cy4pDQpwdWJsaWMgc3RydWN0IEJpZ1VJbnQ6IFVuc2lnbmVkSW50ZWdlciwgU2VuZGFibGUgew0KICAgIC8vLyBUaGUgdHlwZSByZXByZXNlbnRpbmcgYSBkaWdpdCBpbiBgQmlnVUludGAncyB1bmRlcmx5aW5nIG51bWJlciBzeXN0ZW0uDQogICAgcHVibGljIHR5cGVhbGlhcyBXb3JkID0gVUludA0KDQogICAgLy8vIFRoZSBzdG9yYWdlIHZhcmlhbnRzIG9mIGEgYEJpZ1VJbnRgLg0KICAgIGVudW0gS2luZCB7DQogICAgICAgIC8vLyBWYWx1ZSBjb25zaXN0cyBvZiB0aGUgdHdvIHNwZWNpZmllZCB3b3JkcyAobG93IGFuZCBoaWdoKS4gRWl0aGVyIG9yIGJvdGggd29yZHMgbWF5IGJlIHplcm8uDQogICAgICAgIGNhc2UgaW5saW5lKFdvcmQsIFdvcmQpDQogICAgICAgIC8vLyBXb3JkcyBhcmUgc3RvcmVkIGluIGEgc2xpY2Ugb2YgdGhlIHN0b3JhZ2UgYXJyYXkuDQogICAgICAgIGNhc2Ugc2xpY2UoZnJvbTogSW50LCB0bzogSW50KQ0KICAgICAgICAvLy8gV29yZHMgYXJlIHN0b3JlZCBpbiB0aGUgc3RvcmFnZSBhcnJheS4NCiAgICAgICAgY2FzZSBhcnJheQ0KICAgIH0NCg0KICAgIGZpbGVwcml2YXRlKHNldCkgdmFyIGtpbmQ6IEtpbmQgLy8gSW50ZXJuYWwgZm9yIHRlc3Rpbmcgb25seQ0KICAgIGZpbGVwcml2YXRlKHNldCkgdmFyIHN0b3JhZ2U6IFtXb3JkXSAvLyBJbnRlcm5hbCBmb3IgdGVzdGluZyBvbmx5OyBzdG9yZWQgc2VwYXJhdGVseSB0byBwcmV2ZW50IENPVyBjb3BpZXMNCg0KICAgIC8vLyBJbml0aWFsaXplcyBhIG5ldyBCaWdVSW50IHdpdGggdmFsdWUgMC4NCiAgICBwdWJsaWMgaW5pdCgpIHsNCiAgICAgICAgc2VsZi5raW5kID0gLmlubGluZSgwLCAwKQ0KICAgICAgICBzZWxmLnN0b3JhZ2UgPSBbXQ0KICAgIH0NCg0KICAgIGludGVybmFsIGluaXQod29yZDogV29yZCkgew0KICAgICAgICBzZWxmLmtpbmQgPSAuaW5saW5lKHdvcmQsIDApDQogICAgICAgIHNlbGYuc3RvcmFnZSA9IFtdDQogICAgfQ0KDQogICAgaW50ZXJuYWwgaW5pdChsb3c6IFdvcmQsIGhpZ2g6IFdvcmQpIHsNCiAgICAgICAgc2VsZi5raW5kID0gLmlubGluZShsb3csIGhpZ2gpDQogICAgICAgIHNlbGYuc3RvcmFnZSA9IFtdDQogICAgfQ0KDQogICAgLy8vIEluaXRpYWxpemVzIGEgbmV3IEJpZ1VJbnQgd2l0aCB0aGUgc3BlY2lmaWVkIGRpZ2l0cy4gVGhlIGRpZ2l0cyBhcmUgb3JkZXJlZCBmcm9tIGxlYXN0IHRvIG1vc3Qgc2lnbmlmaWNhbnQuDQogICAgcHVibGljIGluaXQod29yZHM6IFtXb3JkXSkgew0KICAgICAgICBzZWxmLmtpbmQgPSAuYXJyYXkNCiAgICAgICAgc2VsZi5zdG9yYWdlID0gd29yZHMNCiAgICAgICAgbm9ybWFsaXplKCkNCiAgICB9DQoNCiAgICBpbnRlcm5hbCBpbml0KHdvcmRzOiBbV29yZF0sIGZyb20gc3RhcnRJbmRleDogSW50LCB0byBlbmRJbmRleDogSW50KSB7DQogICAgICAgIHNlbGYua2luZCA9IC5zbGljZShmcm9tOiBzdGFydEluZGV4LCB0bzogZW5kSW5kZXgpDQogICAgICAgIHNlbGYuc3RvcmFnZSA9IHdvcmRzDQogICAgICAgIG5vcm1hbGl6ZSgpDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnVUludCB7DQogICAgcHVibGljIHN0YXRpYyB2YXIgaXNTaWduZWQ6IEJvb2wgew0KICAgICAgICByZXR1cm4gZmFsc2UNCiAgICB9DQoNCiAgICAvLy8gUmV0dXJuIHRydWUgaWZmIHRoaXMgaW50ZWdlciBpcyB6ZXJvLg0KICAgIC8vLw0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oMSkNCiAgICBwdWJsaWMgdmFyIGlzWmVybzogQm9vbCB7DQogICAgICAgIHN3aXRjaCBraW5kIHsNCiAgICAgICAgY2FzZSAuaW5saW5lKDAsIDApOiByZXR1cm4gdHJ1ZQ0KICAgICAgICBjYXNlIC5hcnJheTogcmV0dXJuIHN0b3JhZ2UuaXNFbXB0eQ0KICAgICAgICBkZWZhdWx0Og0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLy8gUmV0dXJucyBgMWAgaWYgdGhpcyB2YWx1ZSBpcywgcG9zaXRpdmU7IG90aGVyd2lzZSwgYDBgLg0KICAgIC8vLw0KICAgIC8vLyAtIFJldHVybnM6IFRoZSBzaWduIG9mIHRoaXMgbnVtYmVyLCBleHByZXNzZWQgYXMgYW4gaW50ZWdlciBvZiB0aGUgc2FtZSB0eXBlLg0KICAgIHB1YmxpYyBmdW5jIHNpZ251bSgpIC0+IEJpZ1VJbnQgew0KICAgICAgICByZXR1cm4gaXNaZXJvID8gMCA6IDENCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBCaWdVSW50IHsNCiAgICBtdXRhdGluZyBmdW5jIGVuc3VyZUFycmF5KCkgew0KICAgICAgICBzd2l0Y2gga2luZCB7DQogICAgICAgIGNhc2UgbGV0IC5pbmxpbmUodzAsIHcxKToNCiAgICAgICAgICAgIGtpbmQgPSAuYXJyYXkNCiAgICAgICAgICAgIHN0b3JhZ2UgPSB3MSAhPSAwID8gW3cwLCB3MV0NCiAgICAgICAgICAgICAgICA6IHcwICE9IDAgPyBbdzBdDQogICAgICAgICAgICAgICAgOiBbXQ0KICAgICAgICBjYXNlIGxldCAuc2xpY2UoZnJvbTogc3RhcnQsIHRvOiBlbmQpOg0KICAgICAgICAgICAga2luZCA9IC5hcnJheQ0KICAgICAgICAgICAgc3RvcmFnZSA9IEFycmF5KHN0b3JhZ2Vbc3RhcnQgLi48IGVuZF0pDQogICAgICAgIGNhc2UgLmFycmF5Og0KICAgICAgICAgICAgYnJlYWsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHZhciBjYXBhY2l0eTogSW50IHsNCiAgICAgICAgZ3VhcmQgY2FzZSAuYXJyYXkgPSBraW5kIGVsc2UgeyByZXR1cm4gMCB9DQogICAgICAgIHJldHVybiBzdG9yYWdlLmNhcGFjaXR5DQogICAgfQ0KDQogICAgbXV0YXRpbmcgZnVuYyByZXNlcnZlQ2FwYWNpdHkoXyBtaW5pbXVtQ2FwYWNpdHk6IEludCkgew0KICAgICAgICBzd2l0Y2gga2luZCB7DQogICAgICAgIGNhc2UgbGV0IC5pbmxpbmUodzAsIHcxKToNCiAgICAgICAgICAgIGtpbmQgPSAuYXJyYXkNCiAgICAgICAgICAgIHN0b3JhZ2UucmVzZXJ2ZUNhcGFjaXR5KG1pbmltdW1DYXBhY2l0eSkNCiAgICAgICAgICAgIGlmIHcxICE9IDAgew0KICAgICAgICAgICAgICAgIHN0b3JhZ2UuYXBwZW5kKHcwKQ0KICAgICAgICAgICAgICAgIHN0b3JhZ2UuYXBwZW5kKHcxKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgZWxzZSBpZiB3MCAhPSAwIHsNCiAgICAgICAgICAgICAgICBzdG9yYWdlLmFwcGVuZCh3MCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgY2FzZSBsZXQgLnNsaWNlKGZyb206IHN0YXJ0LCB0bzogZW5kKToNCiAgICAgICAgICAgIGtpbmQgPSAuYXJyYXkNCiAgICAgICAgICAgIHZhciB3b3JkczogW1dvcmRdID0gW10NCiAgICAgICAgICAgIHdvcmRzLnJlc2VydmVDYXBhY2l0eShTd2lmdC5tYXgoZW5kIC0gc3RhcnQsIG1pbmltdW1DYXBhY2l0eSkpDQogICAgICAgICAgICB3b3Jkcy5hcHBlbmQoY29udGVudHNPZjogc3RvcmFnZVtzdGFydCAuLjwgZW5kXSkNCiAgICAgICAgICAgIHN0b3JhZ2UgPSB3b3Jkcw0KICAgICAgICBjYXNlIC5hcnJheToNCiAgICAgICAgICAgIHN0b3JhZ2UucmVzZXJ2ZUNhcGFjaXR5KG1pbmltdW1DYXBhY2l0eSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8vLyBHZXRzIHJpZCBvZiBsZWFkaW5nIHplcm8gZGlnaXRzIGluIHRoZSBkaWdpdCBhcnJheSBhbmQgY29udmVydHMgc2xpY2VzIGludG8gaW5saW5lIGRpZ2l0cyB3aGVuIHBvc3NpYmxlLg0KICAgIGludGVybmFsIG11dGF0aW5nIGZ1bmMgbm9ybWFsaXplKCkgew0KICAgICAgICBzd2l0Y2gga2luZCB7DQogICAgICAgIGNhc2UgLnNsaWNlKGZyb206IGxldCBzdGFydCwgdG86IHZhciBlbmQpOg0KICAgICAgICAgICAgYXNzZXJ0KHN0YXJ0ID49IDAgJiYgZW5kIDw9IHN0b3JhZ2UuY291bnQgJiYgc3RhcnQgPD0gZW5kKQ0KICAgICAgICAgICAgd2hpbGUgc3RhcnQgPCBlbmQsIHN0b3JhZ2VbZW5kIC0gMV0gPT0gMCB7DQogICAgICAgICAgICAgICAgZW5kIC09IDENCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHN3aXRjaCBlbmQgLSBzdGFydCB7DQogICAgICAgICAgICBjYXNlIDA6DQogICAgICAgICAgICAgICAga2luZCA9IC5pbmxpbmUoMCwgMCkNCiAgICAgICAgICAgICAgICBzdG9yYWdlID0gW10NCiAgICAgICAgICAgIGNhc2UgMToNCiAgICAgICAgICAgICAgICBraW5kID0gLmlubGluZShzdG9yYWdlW3N0YXJ0XSwgMCkNCiAgICAgICAgICAgICAgICBzdG9yYWdlID0gW10NCiAgICAgICAgICAgIGNhc2UgMjoNCiAgICAgICAgICAgICAgICBraW5kID0gLmlubGluZShzdG9yYWdlW3N0YXJ0XSwgc3RvcmFnZVtzdGFydCArIDFdKQ0KICAgICAgICAgICAgICAgIHN0b3JhZ2UgPSBbXQ0KICAgICAgICAgICAgY2FzZSBzdG9yYWdlLmNvdW50Og0KICAgICAgICAgICAgICAgIGFzc2VydChzdGFydCA9PSAwKQ0KICAgICAgICAgICAgICAgIGtpbmQgPSAuYXJyYXkNCiAgICAgICAgICAgIGRlZmF1bHQ6DQogICAgICAgICAgICAgICAga2luZCA9IC5zbGljZShmcm9tOiBzdGFydCwgdG86IGVuZCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgY2FzZSAuYXJyYXkgd2hlcmUgc3RvcmFnZS5sYXN0ID09IDA6DQogICAgICAgICAgICB3aGlsZSBzdG9yYWdlLmxhc3QgPT0gMCB7DQogICAgICAgICAgICAgICAgc3RvcmFnZS5yZW1vdmVMYXN0KCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgZGVmYXVsdDoNCiAgICAgICAgICAgIGJyZWFrDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLy8gU2V0IHRoaXMgaW50ZWdlciB0byAwIHdpdGhvdXQgcmVsZWFzaW5nIGFsbG9jYXRlZCBzdG9yYWdlIGNhcGFjaXR5IChpZiBhbnkpLg0KICAgIG11dGF0aW5nIGZ1bmMgY2xlYXIoKSB7DQogICAgICAgIHNlbGYubG9hZCgwKQ0KICAgIH0NCg0KICAgIC8vLyBTZXQgdGhpcyBpbnRlZ2VyIHRvIGB2YWx1ZWAgYnkgY29weWluZyBpdHMgZGlnaXRzIHdpdGhvdXQgcmVsZWFzaW5nIGFsbG9jYXRlZCBzdG9yYWdlIGNhcGFjaXR5IChpZiBhbnkpLg0KICAgIG11dGF0aW5nIGZ1bmMgbG9hZChfIHZhbHVlOiBCaWdVSW50KSB7DQogICAgICAgIHN3aXRjaCBraW5kIHsNCiAgICAgICAgY2FzZSAuaW5saW5lLCAuc2xpY2U6DQogICAgICAgICAgICBzZWxmID0gdmFsdWUNCiAgICAgICAgY2FzZSAuYXJyYXk6DQogICAgICAgICAgICBzZWxmLnN0b3JhZ2UucmVtb3ZlQWxsKGtlZXBpbmdDYXBhY2l0eTogdHJ1ZSkNCiAgICAgICAgICAgIHNlbGYuc3RvcmFnZS5hcHBlbmQoY29udGVudHNPZjogdmFsdWUud29yZHMpDQogICAgICAgIH0NCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBCaWdVSW50IHsNCiAgICAvL01BUks6IENvbGxlY3Rpb24tbGlrZSBtZW1iZXJzDQoNCiAgICAvLy8gVGhlIG51bWJlciBvZiBkaWdpdHMgaW4gdGhpcyBpbnRlZ2VyLCBleGNsdWRpbmcgbGVhZGluZyB6ZXJvIGRpZ2l0cy4NCiAgICB2YXIgY291bnQ6IEludCB7DQogICAgICAgIHN3aXRjaCBraW5kIHsNCiAgICAgICAgY2FzZSBsZXQgLmlubGluZSh3MCwgdzEpOg0KICAgICAgICAgICAgcmV0dXJuIHcxICE9IDAgPyAyDQogICAgICAgICAgICAgICAgOiB3MCAhPSAwID8gMQ0KICAgICAgICAgICAgICAgIDogMA0KICAgICAgICBjYXNlIGxldCAuc2xpY2UoZnJvbTogc3RhcnQsIHRvOiBlbmQpOg0KICAgICAgICAgICAgcmV0dXJuIGVuZCAtIHN0YXJ0DQogICAgICAgIGNhc2UgLmFycmF5Og0KICAgICAgICAgICAgcmV0dXJuIHN0b3JhZ2UuY291bnQNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8vLyBHZXQgb3Igc2V0IGEgZGlnaXQgYXQgYSBnaXZlbiBpbmRleC4NCiAgICAvLy8NCiAgICAvLy8gLSBOb3RlOiBVbmxpa2UgYSBub3JtYWwgY29sbGVjdGlvbiwgaXQgaXMgT0sgZm9yIHRoZSBpbmRleCB0byBiZSBncmVhdGVyIHRoYW4gb3IgZXF1YWwgdG8gYGVuZEluZGV4YC4NCiAgICAvLy8gICBUaGUgc3Vic2NyaXB0aW5nIGdldHRlciByZXR1cm5zIHplcm8gZm9yIGluZGV4ZXMgYmV5b25kIHRoZSBtb3N0IHNpZ25pZmljYW50IGRpZ2l0Lg0KICAgIC8vLyAgIFNldHRpbmcgdGhlc2UgZXh0ZW5kZWQgZGlnaXRzIGF1dG9tYXRpY2FsbHkgYXBwZW5kcyBuZXcgZWxlbWVudHMgdG8gdGhlIHVuZGVybHlpbmcgZGlnaXQgYXJyYXkuDQogICAgLy8vIC0gUmVxdWlyZXM6IGluZGV4ID49IDANCiAgICAvLy8gLSBDb21wbGV4aXR5OiBUaGUgZ2V0dGVyIGlzIE8oMSkuIFRoZSBzZXR0ZXIgaXMgTygxKSBpZiB0aGUgY29uZGl0aW9ucyBiZWxvdyBhcmUgdHJ1ZTsgb3RoZXJ3aXNlIGl0J3MgTyhjb3VudCkuDQogICAgLy8vICAgIC0gVGhlIGludGVnZXIncyBzdG9yYWdlIGlzIG5vdCBzaGFyZWQgd2l0aCBhbm90aGVyIGludGVnZXINCiAgICAvLy8gICAgLSBUaGUgaW50ZWdlciB3YXNuJ3QgY3JlYXRlZCBhcyBhIHNsaWNlIG9mIGFub3RoZXIgaW50ZWdlcg0KICAgIC8vLyAgICAtIGBpbmRleCA8IGNvdW50YA0KICAgIHN1YnNjcmlwdChfIGluZGV4OiBJbnQpIC0+IFdvcmQgew0KICAgICAgICBnZXQgew0KICAgICAgICAgICAgcHJlY29uZGl0aW9uKGluZGV4ID49IDApDQogICAgICAgICAgICBzd2l0Y2ggKGtpbmQsIGluZGV4KSB7DQogICAgICAgICAgICBjYXNlICguaW5saW5lKGxldCB3MCwgXyksIDApOiByZXR1cm4gdzANCiAgICAgICAgICAgIGNhc2UgKC5pbmxpbmUoXywgbGV0IHcxKSwgMSk6IHJldHVybiB3MQ0KICAgICAgICAgICAgY2FzZSAoLnNsaWNlKGZyb206IGxldCBzdGFydCwgdG86IGxldCBlbmQpLCBfKSB3aGVyZSBpbmRleCA8IGVuZCAtIHN0YXJ0Og0KICAgICAgICAgICAgICAgIHJldHVybiBzdG9yYWdlW3N0YXJ0ICsgaW5kZXhdDQogICAgICAgICAgICBjYXNlICguYXJyYXksIF8pIHdoZXJlIGluZGV4IDwgc3RvcmFnZS5jb3VudDoNCiAgICAgICAgICAgICAgICByZXR1cm4gc3RvcmFnZVtpbmRleF0NCiAgICAgICAgICAgIGRlZmF1bHQ6DQogICAgICAgICAgICAgICAgcmV0dXJuIDANCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBzZXQod29yZCkgew0KICAgICAgICAgICAgcHJlY29uZGl0aW9uKGluZGV4ID49IDApDQogICAgICAgICAgICBzd2l0Y2ggKGtpbmQsIGluZGV4KSB7DQogICAgICAgICAgICBjYXNlIGxldCAoLmlubGluZShfLCB3MSksIDApOg0KICAgICAgICAgICAgICAgIGtpbmQgPSAuaW5saW5lKHdvcmQsIHcxKQ0KICAgICAgICAgICAgY2FzZSBsZXQgKC5pbmxpbmUodzAsIF8pLCAxKToNCiAgICAgICAgICAgICAgICBraW5kID0gLmlubGluZSh3MCwgd29yZCkNCiAgICAgICAgICAgIGNhc2UgbGV0ICguc2xpY2UoZnJvbTogc3RhcnQsIHRvOiBlbmQpLCBfKSB3aGVyZSBpbmRleCA8IGVuZCAtIHN0YXJ0Og0KICAgICAgICAgICAgICAgIHJlcGxhY2UoYXQ6IGluZGV4LCB3aXRoOiB3b3JkKQ0KICAgICAgICAgICAgY2FzZSAoLmFycmF5LCBfKSB3aGVyZSBpbmRleCA8IHN0b3JhZ2UuY291bnQ6DQogICAgICAgICAgICAgICAgcmVwbGFjZShhdDogaW5kZXgsIHdpdGg6IHdvcmQpDQogICAgICAgICAgICBkZWZhdWx0Og0KICAgICAgICAgICAgICAgIGV4dGVuZChhdDogaW5kZXgsIHdpdGg6IHdvcmQpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIG11dGF0aW5nIGZ1bmMgcmVwbGFjZShhdCBpbmRleDogSW50LCB3aXRoIHdvcmQ6IFdvcmQpIHsNCiAgICAgICAgZW5zdXJlQXJyYXkoKQ0KICAgICAgICBwcmVjb25kaXRpb24oaW5kZXggPCBzdG9yYWdlLmNvdW50KQ0KICAgICAgICBzdG9yYWdlW2luZGV4XSA9IHdvcmQNCiAgICAgICAgaWYgd29yZCA9PSAwLCBpbmRleCA9PSBzdG9yYWdlLmNvdW50IC0gMSB7DQogICAgICAgICAgICBub3JtYWxpemUoKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBtdXRhdGluZyBmdW5jIGV4dGVuZChhdCBpbmRleDogSW50LCB3aXRoIHdvcmQ6IFdvcmQpIHsNCiAgICAgICAgZ3VhcmQgd29yZCAhPSAwIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICByZXNlcnZlQ2FwYWNpdHkoaW5kZXggKyAxKQ0KICAgICAgICBwcmVjb25kaXRpb24oaW5kZXggPj0gc3RvcmFnZS5jb3VudCkNCiAgICAgICAgc3RvcmFnZS5hcHBlbmQoY29udGVudHNPZjogcmVwZWF0RWxlbWVudCgwLCBjb3VudDogaW5kZXggLSBzdG9yYWdlLmNvdW50KSkNCiAgICAgICAgc3RvcmFnZS5hcHBlbmQod29yZCkNCiAgICB9DQoNCiAgICAvLy8gUmV0dXJucyBhbiBpbnRlZ2VyIGJ1aWx0IGZyb20gdGhlIGRpZ2l0cyBvZiB0aGlzIGludGVnZXIgaW4gdGhlIGdpdmVuIHJhbmdlLg0KICAgIGludGVybmFsIGZ1bmMgZXh0cmFjdChfIGJvdW5kczogUmFuZ2U8SW50PikgLT4gQmlnVUludCB7DQogICAgICAgIHN3aXRjaCBraW5kIHsNCiAgICAgICAgY2FzZSBsZXQgLmlubGluZSh3MCwgdzEpOg0KICAgICAgICAgICAgbGV0IGJvdW5kcyA9IGJvdW5kcy5jbGFtcGVkKHRvOiAwIC4uPCAyKQ0KICAgICAgICAgICAgaWYgYm91bmRzID09IDAgLi48IDIgew0KICAgICAgICAgICAgICAgIHJldHVybiBCaWdVSW50KGxvdzogdzAsIGhpZ2g6IHcxKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgZWxzZSBpZiBib3VuZHMgPT0gMCAuLjwgMSB7DQogICAgICAgICAgICAgICAgcmV0dXJuIEJpZ1VJbnQod29yZDogdzApDQogICAgICAgICAgICB9DQogICAgICAgICAgICBlbHNlIGlmIGJvdW5kcyA9PSAxIC4uPCAyIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gQmlnVUludCh3b3JkOiB3MSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGVsc2Ugew0KICAgICAgICAgICAgICAgIHJldHVybiBCaWdVSW50KCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgY2FzZSBsZXQgLnNsaWNlKGZyb206IHN0YXJ0LCB0bzogZW5kKToNCiAgICAgICAgICAgIGxldCBzID0gU3dpZnQubWluKGVuZCwgc3RhcnQgKyBTd2lmdC5tYXgoYm91bmRzLmxvd2VyQm91bmQsIDApKQ0KICAgICAgICAgICAgbGV0IGUgPSBTd2lmdC5tYXgocywgKGJvdW5kcy51cHBlckJvdW5kID4gZW5kIC0gc3RhcnQgPyBlbmQgOiBzdGFydCArIGJvdW5kcy51cHBlckJvdW5kKSkNCiAgICAgICAgICAgIHJldHVybiBCaWdVSW50KHdvcmRzOiBzdG9yYWdlLCBmcm9tOiBzLCB0bzogZSkNCiAgICAgICAgY2FzZSAuYXJyYXk6DQogICAgICAgICAgICBsZXQgYiA9IGJvdW5kcy5jbGFtcGVkKHRvOiBzdG9yYWdlLnN0YXJ0SW5kZXggLi48IHN0b3JhZ2UuZW5kSW5kZXgpDQogICAgICAgICAgICByZXR1cm4gQmlnVUludCh3b3Jkczogc3RvcmFnZSwgZnJvbTogYi5sb3dlckJvdW5kLCB0bzogYi51cHBlckJvdW5kKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgaW50ZXJuYWwgZnVuYyBleHRyYWN0PEJvdW5kczogUmFuZ2VFeHByZXNzaW9uPihfIGJvdW5kczogQm91bmRzKSAtPiBCaWdVSW50IHdoZXJlIEJvdW5kcy5Cb3VuZCA9PSBJbnQgew0KICAgICAgICByZXR1cm4gc2VsZi5leHRyYWN0KGJvdW5kcy5yZWxhdGl2ZSh0bzogMCAuLjwgSW50Lm1heCkpDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnVUludCB7DQogICAgaW50ZXJuYWwgbXV0YXRpbmcgZnVuYyBzaGlmdFJpZ2h0KGJ5V29yZHMgYW1vdW50OiBJbnQpIHsNCiAgICAgICAgYXNzZXJ0KGFtb3VudCA+PSAwKQ0KICAgICAgICBndWFyZCBhbW91bnQgPiAwIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBzd2l0Y2gga2luZCB7DQogICAgICAgIGNhc2UgbGV0IC5pbmxpbmUoXywgdzEpIHdoZXJlIGFtb3VudCA9PSAxOg0KICAgICAgICAgICAga2luZCA9IC5pbmxpbmUodzEsIDApDQogICAgICAgIGNhc2UgLmlubGluZShfLCBfKToNCiAgICAgICAgICAgIGtpbmQgPSAuaW5saW5lKDAsIDApDQogICAgICAgIGNhc2UgbGV0IC5zbGljZShmcm9tOiBzdGFydCwgdG86IGVuZCk6DQogICAgICAgICAgICBsZXQgcyA9IHN0YXJ0ICsgYW1vdW50DQogICAgICAgICAgICBpZiBzID49IGVuZCB7DQogICAgICAgICAgICAgICAga2luZCA9IC5pbmxpbmUoMCwgMCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGVsc2Ugew0KICAgICAgICAgICAgICAgIGtpbmQgPSAuc2xpY2UoZnJvbTogcywgdG86IGVuZCkNCiAgICAgICAgICAgICAgICBub3JtYWxpemUoKQ0KICAgICAgICAgICAgfQ0KICAgICAgICBjYXNlIC5hcnJheToNCiAgICAgICAgICAgIGlmIGFtb3VudCA+PSBzdG9yYWdlLmNvdW50IHsNCiAgICAgICAgICAgICAgICBzdG9yYWdlLnJlbW92ZUFsbChrZWVwaW5nQ2FwYWNpdHk6IHRydWUpDQogICAgICAgICAgICB9DQogICAgICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgICAgICBzdG9yYWdlLnJlbW92ZUZpcnN0KGFtb3VudCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGludGVybmFsIG11dGF0aW5nIGZ1bmMgc2hpZnRMZWZ0KGJ5V29yZHMgYW1vdW50OiBJbnQpIHsNCiAgICAgICAgYXNzZXJ0KGFtb3VudCA+PSAwKQ0KICAgICAgICBndWFyZCBhbW91bnQgPiAwIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBndWFyZCAhaXNaZXJvIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBzd2l0Y2gga2luZCB7DQogICAgICAgIGNhc2UgbGV0IC5pbmxpbmUodzAsIDApIHdoZXJlIGFtb3VudCA9PSAxOg0KICAgICAgICAgICAga2luZCA9IC5pbmxpbmUoMCwgdzApDQogICAgICAgIGNhc2UgbGV0IC5pbmxpbmUodzAsIHcxKToNCiAgICAgICAgICAgIGxldCBjID0gKHcxID09IDAgPyAxIDogMikNCiAgICAgICAgICAgIHN0b3JhZ2UucmVzZXJ2ZUNhcGFjaXR5KGFtb3VudCArIGMpDQogICAgICAgICAgICBzdG9yYWdlLmFwcGVuZChjb250ZW50c09mOiByZXBlYXRFbGVtZW50KDAsIGNvdW50OiBhbW91bnQpKQ0KICAgICAgICAgICAgc3RvcmFnZS5hcHBlbmQodzApDQogICAgICAgICAgICBpZiB3MSAhPSAwIHsNCiAgICAgICAgICAgICAgICBzdG9yYWdlLmFwcGVuZCh3MSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGtpbmQgPSAuYXJyYXkNCiAgICAgICAgY2FzZSBsZXQgLnNsaWNlKGZyb206IHN0YXJ0LCB0bzogZW5kKToNCiAgICAgICAgICAgIHZhciB3b3JkczogW1dvcmRdID0gW10NCiAgICAgICAgICAgIHdvcmRzLnJlc2VydmVDYXBhY2l0eShhbW91bnQgKyBjb3VudCkNCiAgICAgICAgICAgIHdvcmRzLmFwcGVuZChjb250ZW50c09mOiByZXBlYXRFbGVtZW50KDAsIGNvdW50OiBhbW91bnQpKQ0KICAgICAgICAgICAgd29yZHMuYXBwZW5kKGNvbnRlbnRzT2Y6IHN0b3JhZ2Vbc3RhcnQgLi48IGVuZF0pDQogICAgICAgICAgICBzdG9yYWdlID0gd29yZHMNCiAgICAgICAgICAgIGtpbmQgPSAuYXJyYXkNCiAgICAgICAgY2FzZSAuYXJyYXk6DQogICAgICAgICAgICBzdG9yYWdlLmluc2VydChjb250ZW50c09mOiByZXBlYXRFbGVtZW50KDAsIGNvdW50OiBhbW91bnQpLCBhdDogMCkNCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIEJpZ1VJbnQgew0KICAgIC8vTUFSSzogTG93IGFuZCBIaWdoDQogICAgDQogICAgLy8vIFNwbGl0IHRoaXMgaW50ZWdlciBpbnRvIGEgaGlnaC1vcmRlciBhbmQgYSBsb3ctb3JkZXIgcGFydC4NCiAgICAvLy8NCiAgICAvLy8gLSBSZXF1aXJlczogY291bnQgPiAxDQogICAgLy8vIC0gUmV0dXJuczogYChsb3csIGhpZ2gpYCBzdWNoIHRoYXQgDQogICAgLy8vICAgLSBgc2VsZiA9PSBsb3cuYWRkKGhpZ2gsIHNoaWZ0ZWRCeTogbWlkZGxlSW5kZXgpYA0KICAgIC8vLyAgIC0gYGhpZ2gud2lkdGggPD0gZmxvb3Iod2lkdGggLyAyKWANCiAgICAvLy8gICAtIGBsb3cud2lkdGggPD0gY2VpbCh3aWR0aCAvIDIpYA0KICAgIC8vLyAtIENvbXBsZXhpdHk6IFR5cGljYWxseSBPKDEpLCBidXQgTyhjb3VudCkgaW4gdGhlIHdvcnN0IGNhc2UsIGJlY2F1c2UgaGlnaC1vcmRlciB6ZXJvIGRpZ2l0cyBuZWVkIHRvIGJlIHJlbW92ZWQgYWZ0ZXIgdGhlIHNwbGl0Lg0KICAgIGludGVybmFsIHZhciBzcGxpdDogKGhpZ2g6IEJpZ1VJbnQsIGxvdzogQmlnVUludCkgew0KICAgICAgICBwcmVjb25kaXRpb24oY291bnQgPiAxKQ0KICAgICAgICBsZXQgbWlkID0gbWlkZGxlSW5kZXgNCiAgICAgICAgcmV0dXJuIChzZWxmLmV4dHJhY3QobWlkLi4uKSwgc2VsZi5leHRyYWN0KC4uPG1pZCkpDQogICAgfQ0KDQogICAgLy8vIEluZGV4IG9mIHRoZSBkaWdpdCBhdCB0aGUgbWlkZGxlIG9mIHRoaXMgaW50ZWdlci4NCiAgICAvLy8NCiAgICAvLy8gLSBSZXR1cm5zOiBUaGUgaW5kZXggb2YgdGhlIGRpZ2l0IHRoYXQgaXMgbGVhc3Qgc2lnbmlmaWNhbnQgaW4gYHNlbGYuaGlnaGAuDQogICAgaW50ZXJuYWwgdmFyIG1pZGRsZUluZGV4OiBJbnQgew0KICAgICAgICByZXR1cm4gKGNvdW50ICsgMSkgLyAyDQogICAgfQ0KDQogICAgLy8vIFRoZSBsb3ctb3JkZXIgaGFsZiBvZiB0aGlzIEJpZ1VJbnQuDQogICAgLy8vDQogICAgLy8vIC0gUmV0dXJuczogYHNlbGZbMCAuLjwgbWlkZGxlSW5kZXhdYA0KICAgIC8vLyAtIFJlcXVpcmVzOiBjb3VudCA+IDENCiAgICBpbnRlcm5hbCB2YXIgbG93OiBCaWdVSW50IHsNCiAgICAgICAgcmV0dXJuIHNlbGYuZXh0cmFjdCgwIC4uPCBtaWRkbGVJbmRleCkNCiAgICB9DQoNCiAgICAvLy8gVGhlIGhpZ2gtb3JkZXIgaGFsZiBvZiB0aGlzIEJpZ1VJbnQuDQogICAgLy8vDQogICAgLy8vIC0gUmV0dXJuczogYHNlbGZbbWlkZGxlSW5kZXggLi48IGNvdW50XWANCiAgICAvLy8gLSBSZXF1aXJlczogY291bnQgPiAxDQogICAgaW50ZXJuYWwgdmFyIGhpZ2g6IEJpZ1VJbnQgew0KICAgICAgICByZXR1cm4gc2VsZi5leHRyYWN0KG1pZGRsZUluZGV4IC4uPCBjb3VudCkNCiAgICB9DQp9DQoNCg==
+//
+//  BigUInt.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2015-12-26.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+/// An arbitary precision unsigned integer type, also known as a "big integer".
+///
+/// Operations on big integers never overflow, but they may take a long time to execute.
+/// The amount of memory (and address space) available is the only constraint to the magnitude of these numbers.
+///
+/// This particular big integer type uses base-2^64 digits to represent integers; you can think of it as a wrapper
+/// around `Array<UInt64>`. (In fact, `BigUInt` only uses an array if there are more than two digits.)
+public struct BigUInt: UnsignedInteger, Sendable {
+    /// The type representing a digit in `BigUInt`'s underlying number system.
+    public typealias Word = UInt
+
+    /// The storage variants of a `BigUInt`.
+    enum Kind {
+        /// Value consists of the two specified words (low and high). Either or both words may be zero.
+        case inline(Word, Word)
+        /// Words are stored in a slice of the storage array.
+        case slice(from: Int, to: Int)
+        /// Words are stored in the storage array.
+        case array
+    }
+
+    fileprivate(set) var kind: Kind // Internal for testing only
+    fileprivate(set) var storage: [Word] // Internal for testing only; stored separately to prevent COW copies
+
+    /// Initializes a new BigUInt with value 0.
+    public init() {
+        self.kind = .inline(0, 0)
+        self.storage = []
+    }
+
+    internal init(word: Word) {
+        self.kind = .inline(word, 0)
+        self.storage = []
+    }
+
+    internal init(low: Word, high: Word) {
+        self.kind = .inline(low, high)
+        self.storage = []
+    }
+
+    /// Initializes a new BigUInt with the specified digits. The digits are ordered from least to most significant.
+    public init(words: [Word]) {
+        self.kind = .array
+        self.storage = words
+        normalize()
+    }
+
+    internal init(words: [Word], from startIndex: Int, to endIndex: Int) {
+        self.kind = .slice(from: startIndex, to: endIndex)
+        self.storage = words
+        normalize()
+    }
+}
+
+extension BigUInt {
+    public static var isSigned: Bool {
+        return false
+    }
+
+    /// Return true iff this integer is zero.
+    ///
+    /// - Complexity: O(1)
+    public var isZero: Bool {
+        switch kind {
+        case .inline(0, 0): return true
+        case .array: return storage.isEmpty
+        default:
+            return false
+        }
+    }
+
+    /// Returns `1` if this value is, positive; otherwise, `0`.
+    ///
+    /// - Returns: The sign of this number, expressed as an integer of the same type.
+    public func signum() -> BigUInt {
+        return isZero ? 0 : 1
+    }
+}
+
+extension BigUInt {
+    mutating func ensureArray() {
+        switch kind {
+        case let .inline(w0, w1):
+            kind = .array
+            storage = w1 != 0 ? [w0, w1]
+                : w0 != 0 ? [w0]
+                : []
+        case let .slice(from: start, to: end):
+            kind = .array
+            storage = Array(storage[start ..< end])
+        case .array:
+            break
+        }
+    }
+
+    var capacity: Int {
+        guard case .array = kind else { return 0 }
+        return storage.capacity
+    }
+
+    mutating func reserveCapacity(_ minimumCapacity: Int) {
+        switch kind {
+        case let .inline(w0, w1):
+            kind = .array
+            storage.reserveCapacity(minimumCapacity)
+            if w1 != 0 {
+                storage.append(w0)
+                storage.append(w1)
+            }
+            else if w0 != 0 {
+                storage.append(w0)
+            }
+        case let .slice(from: start, to: end):
+            kind = .array
+            var words: [Word] = []
+            words.reserveCapacity(Swift.max(end - start, minimumCapacity))
+            words.append(contentsOf: storage[start ..< end])
+            storage = words
+        case .array:
+            storage.reserveCapacity(minimumCapacity)
+        }
+    }
+
+    /// Gets rid of leading zero digits in the digit array and converts slices into inline digits when possible.
+    internal mutating func normalize() {
+        switch kind {
+        case .slice(from: let start, to: var end):
+            assert(start >= 0 && end <= storage.count && start <= end)
+            while start < end, storage[end - 1] == 0 {
+                end -= 1
+            }
+            switch end - start {
+            case 0:
+                kind = .inline(0, 0)
+                storage = []
+            case 1:
+                kind = .inline(storage[start], 0)
+                storage = []
+            case 2:
+                kind = .inline(storage[start], storage[start + 1])
+                storage = []
+            case storage.count:
+                assert(start == 0)
+                kind = .array
+            default:
+                kind = .slice(from: start, to: end)
+            }
+        case .array where storage.last == 0:
+            while storage.last == 0 {
+                storage.removeLast()
+            }
+        default:
+            break
+        }
+    }
+
+    /// Set this integer to 0 without releasing allocated storage capacity (if any).
+    mutating func clear() {
+        self.load(0)
+    }
+
+    /// Set this integer to `value` by copying its digits without releasing allocated storage capacity (if any).
+    mutating func load(_ value: BigUInt) {
+        switch kind {
+        case .inline, .slice:
+            self = value
+        case .array:
+            self.storage.removeAll(keepingCapacity: true)
+            self.storage.append(contentsOf: value.words)
+        }
+    }
+}
+
+extension BigUInt {
+    //MARK: Collection-like members
+
+    /// The number of digits in this integer, excluding leading zero digits.
+    var count: Int {
+        switch kind {
+        case let .inline(w0, w1):
+            return w1 != 0 ? 2
+                : w0 != 0 ? 1
+                : 0
+        case let .slice(from: start, to: end):
+            return end - start
+        case .array:
+            return storage.count
+        }
+    }
+
+    /// Get or set a digit at a given index.
+    ///
+    /// - Note: Unlike a normal collection, it is OK for the index to be greater than or equal to `endIndex`.
+    ///   The subscripting getter returns zero for indexes beyond the most significant digit.
+    ///   Setting these extended digits automatically appends new elements to the underlying digit array.
+    /// - Requires: index >= 0
+    /// - Complexity: The getter is O(1). The setter is O(1) if the conditions below are true; otherwise it's O(count).
+    ///    - The integer's storage is not shared with another integer
+    ///    - The integer wasn't created as a slice of another integer
+    ///    - `index < count`
+    subscript(_ index: Int) -> Word {
+        get {
+            precondition(index >= 0)
+            switch (kind, index) {
+            case (.inline(let w0, _), 0): return w0
+            case (.inline(_, let w1), 1): return w1
+            case (.slice(from: let start, to: let end), _) where index < end - start:
+                return storage[start + index]
+            case (.array, _) where index < storage.count:
+                return storage[index]
+            default:
+                return 0
+            }
+        }
+        set(word) {
+            precondition(index >= 0)
+            switch (kind, index) {
+            case let (.inline(_, w1), 0):
+                kind = .inline(word, w1)
+            case let (.inline(w0, _), 1):
+                kind = .inline(w0, word)
+            case let (.slice(from: start, to: end), _) where index < end - start:
+                replace(at: index, with: word)
+            case (.array, _) where index < storage.count:
+                replace(at: index, with: word)
+            default:
+                extend(at: index, with: word)
+            }
+        }
+    }
+
+    private mutating func replace(at index: Int, with word: Word) {
+        ensureArray()
+        precondition(index < storage.count)
+        storage[index] = word
+        if word == 0, index == storage.count - 1 {
+            normalize()
+        }
+    }
+
+    private mutating func extend(at index: Int, with word: Word) {
+        guard word != 0 else { return }
+        reserveCapacity(index + 1)
+        precondition(index >= storage.count)
+        storage.append(contentsOf: repeatElement(0, count: index - storage.count))
+        storage.append(word)
+    }
+
+    /// Returns an integer built from the digits of this integer in the given range.
+    internal func extract(_ bounds: Range<Int>) -> BigUInt {
+        switch kind {
+        case let .inline(w0, w1):
+            let bounds = bounds.clamped(to: 0 ..< 2)
+            if bounds == 0 ..< 2 {
+                return BigUInt(low: w0, high: w1)
+            }
+            else if bounds == 0 ..< 1 {
+                return BigUInt(word: w0)
+            }
+            else if bounds == 1 ..< 2 {
+                return BigUInt(word: w1)
+            }
+            else {
+                return BigUInt()
+            }
+        case let .slice(from: start, to: end):
+            let s = Swift.min(end, start + Swift.max(bounds.lowerBound, 0))
+            let e = Swift.max(s, (bounds.upperBound > end - start ? end : start + bounds.upperBound))
+            return BigUInt(words: storage, from: s, to: e)
+        case .array:
+            let b = bounds.clamped(to: storage.startIndex ..< storage.endIndex)
+            return BigUInt(words: storage, from: b.lowerBound, to: b.upperBound)
+        }
+    }
+
+    internal func extract<Bounds: RangeExpression>(_ bounds: Bounds) -> BigUInt where Bounds.Bound == Int {
+        return self.extract(bounds.relative(to: 0 ..< Int.max))
+    }
+}
+
+extension BigUInt {
+    internal mutating func shiftRight(byWords amount: Int) {
+        assert(amount >= 0)
+        guard amount > 0 else { return }
+        switch kind {
+        case let .inline(_, w1) where amount == 1:
+            kind = .inline(w1, 0)
+        case .inline(_, _):
+            kind = .inline(0, 0)
+        case let .slice(from: start, to: end):
+            let s = start + amount
+            if s >= end {
+                kind = .inline(0, 0)
+            }
+            else {
+                kind = .slice(from: s, to: end)
+                normalize()
+            }
+        case .array:
+            if amount >= storage.count {
+                storage.removeAll(keepingCapacity: true)
+            }
+            else {
+                storage.removeFirst(amount)
+            }
+        }
+    }
+
+    internal mutating func shiftLeft(byWords amount: Int) {
+        assert(amount >= 0)
+        guard amount > 0 else { return }
+        guard !isZero else { return }
+        switch kind {
+        case let .inline(w0, 0) where amount == 1:
+            kind = .inline(0, w0)
+        case let .inline(w0, w1):
+            let c = (w1 == 0 ? 1 : 2)
+            storage.reserveCapacity(amount + c)
+            storage.append(contentsOf: repeatElement(0, count: amount))
+            storage.append(w0)
+            if w1 != 0 {
+                storage.append(w1)
+            }
+            kind = .array
+        case let .slice(from: start, to: end):
+            var words: [Word] = []
+            words.reserveCapacity(amount + count)
+            words.append(contentsOf: repeatElement(0, count: amount))
+            words.append(contentsOf: storage[start ..< end])
+            storage = words
+            kind = .array
+        case .array:
+            storage.insert(contentsOf: repeatElement(0, count: amount), at: 0)
+        }
+    }
+}
+
+extension BigUInt {
+    //MARK: Low and High
+    
+    /// Split this integer into a high-order and a low-order part.
+    ///
+    /// - Requires: count > 1
+    /// - Returns: `(low, high)` such that 
+    ///   - `self == low.add(high, shiftedBy: middleIndex)`
+    ///   - `high.width <= floor(width / 2)`
+    ///   - `low.width <= ceil(width / 2)`
+    /// - Complexity: Typically O(1), but O(count) in the worst case, because high-order zero digits need to be removed after the split.
+    internal var split: (high: BigUInt, low: BigUInt) {
+        precondition(count > 1)
+        let mid = middleIndex
+        return (self.extract(mid...), self.extract(..<mid))
+    }
+
+    /// Index of the digit at the middle of this integer.
+    ///
+    /// - Returns: The index of the digit that is least significant in `self.high`.
+    internal var middleIndex: Int {
+        return (count + 1) / 2
+    }
+
+    /// The low-order half of this BigUInt.
+    ///
+    /// - Returns: `self[0 ..< middleIndex]`
+    /// - Requires: count > 1
+    internal var low: BigUInt {
+        return self.extract(0 ..< middleIndex)
+    }
+
+    /// The high-order half of this BigUInt.
+    ///
+    /// - Returns: `self[middleIndex ..< count]`
+    /// - Requires: count > 1
+    internal var high: BigUInt {
+        return self.extract(middleIndex ..< count)
+    }
+}
+

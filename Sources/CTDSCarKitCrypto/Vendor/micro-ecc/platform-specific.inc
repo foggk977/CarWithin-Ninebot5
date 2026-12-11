@@ -1,1 +1,94 @@
-LyogQ29weXJpZ2h0IDIwMTUsIEtlbm5ldGggTWFjS2F5LiBMaWNlbnNlZCB1bmRlciB0aGUgQlNEIDItY2xhdXNlIGxpY2Vuc2UuICovDQoNCiNpZm5kZWYgX1VFQ0NfUExBVEZPUk1fU1BFQ0lGSUNfSF8NCiNkZWZpbmUgX1VFQ0NfUExBVEZPUk1fU1BFQ0lGSUNfSF8NCg0KI2luY2x1ZGUgInR5cGVzLmgiDQoNCiNpZiAoZGVmaW5lZChfV0lOMzIpIHx8IGRlZmluZWQoX1dJTjY0KSkNCi8qIFdpbmRvd3MgKi8NCg0KLy8gdXNlIHByYWdtYSBzeW50YXggdG8gcHJldmVudCB0d2Vha2luZyB0aGUgbGlua2VyIHNjcmlwdCBmb3IgZ2V0dGluZyBDcnlwdFhZWiBmdW5jdGlvbg0KI3ByYWdtYSBjb21tZW50KGxpYiwgImNyeXB0MzIubGliIikNCiNwcmFnbWEgY29tbWVudChsaWIsICJhZHZhcGkzMi5saWIiKQ0KDQojZGVmaW5lIFdJTjMyX0xFQU5fQU5EX01FQU4NCiNpbmNsdWRlIDx3aW5kb3dzLmg+DQojaW5jbHVkZSA8d2luY3J5cHQuaD4NCg0Kc3RhdGljIGludCBkZWZhdWx0X1JORyh1aW50OF90ICpkZXN0LCB1bnNpZ25lZCBzaXplKSB7DQogICAgSENSWVBUUFJPViBwcm92Ow0KICAgIGlmICghQ3J5cHRBY3F1aXJlQ29udGV4dCgmcHJvdiwgTlVMTCwgTlVMTCwgUFJPVl9SU0FfRlVMTCwgQ1JZUFRfVkVSSUZZQ09OVEVYVCkpIHsNCiAgICAgICAgcmV0dXJuIDA7DQogICAgfQ0KDQogICAgQ3J5cHRHZW5SYW5kb20ocHJvdiwgc2l6ZSwgKEJZVEUgKilkZXN0KTsNCiAgICBDcnlwdFJlbGVhc2VDb250ZXh0KHByb3YsIDApOw0KICAgIHJldHVybiAxOw0KfQ0KI2RlZmluZSBkZWZhdWx0X1JOR19kZWZpbmVkIDENCg0KI2VsaWYgZGVmaW5lZCh1bml4KSB8fCBkZWZpbmVkKF9fbGludXhfXykgfHwgZGVmaW5lZChfX3VuaXhfXykgfHwgZGVmaW5lZChfX3VuaXgpIHx8IFwNCiAgICAoZGVmaW5lZChfX0FQUExFX18pICYmIGRlZmluZWQoX19NQUNIX18pKSB8fCBkZWZpbmVkKHVFQ0NfUE9TSVgpDQoNCi8qIFNvbWUgUE9TSVgtbGlrZSBzeXN0ZW0gd2l0aCAvZGV2L3VyYW5kb20gb3IgL2Rldi9yYW5kb20uICovDQojaW5jbHVkZSA8c3lzL3R5cGVzLmg+DQojaW5jbHVkZSA8ZmNudGwuaD4NCiNpbmNsdWRlIDx1bmlzdGQuaD4NCg0KI2lmbmRlZiBPX0NMT0VYRUMNCiAgICAjZGVmaW5lIE9fQ0xPRVhFQyAwDQojZW5kaWYNCg0Kc3RhdGljIGludCBkZWZhdWx0X1JORyh1aW50OF90ICpkZXN0LCB1bnNpZ25lZCBzaXplKSB7DQogICAgaW50IGZkID0gb3BlbigiL2Rldi91cmFuZG9tIiwgT19SRE9OTFkgfCBPX0NMT0VYRUMpOw0KICAgIGlmIChmZCA9PSAtMSkgew0KICAgICAgICBmZCA9IG9wZW4oIi9kZXYvcmFuZG9tIiwgT19SRE9OTFkgfCBPX0NMT0VYRUMpOw0KICAgICAgICBpZiAoZmQgPT0gLTEpIHsNCiAgICAgICAgICAgIHJldHVybiAwOw0KICAgICAgICB9DQogICAgfQ0KICAgIA0KICAgIGNoYXIgKnB0ciA9IChjaGFyICopZGVzdDsNCiAgICBzaXplX3QgbGVmdCA9IHNpemU7DQogICAgd2hpbGUgKGxlZnQgPiAwKSB7DQogICAgICAgIHNzaXplX3QgYnl0ZXNfcmVhZCA9IHJlYWQoZmQsIHB0ciwgbGVmdCk7DQogICAgICAgIGlmIChieXRlc19yZWFkIDw9IDApIHsgLy8gcmVhZCBmYWlsZWQNCiAgICAgICAgICAgIGNsb3NlKGZkKTsNCiAgICAgICAgICAgIHJldHVybiAwOw0KICAgICAgICB9DQogICAgICAgIGxlZnQgLT0gYnl0ZXNfcmVhZDsNCiAgICAgICAgcHRyICs9IGJ5dGVzX3JlYWQ7DQogICAgfQ0KICAgIA0KICAgIGNsb3NlKGZkKTsNCiAgICByZXR1cm4gMTsNCn0NCiNkZWZpbmUgZGVmYXVsdF9STkdfZGVmaW5lZCAxDQoNCiNlbGlmIGRlZmluZWQoUklPVF9WRVJTSU9OKQ0KDQojaW5jbHVkZSA8cmFuZG9tLmg+DQoNCnN0YXRpYyBpbnQgZGVmYXVsdF9STkcodWludDhfdCAqZGVzdCwgdW5zaWduZWQgc2l6ZSkgew0KICAgIHJhbmRvbV9ieXRlcyhkZXN0LCBzaXplKTsNCiAgICByZXR1cm4gMTsNCn0NCiNkZWZpbmUgZGVmYXVsdF9STkdfZGVmaW5lZCAxDQoNCiNlbGlmIGRlZmluZWQoTlJGNTJfU0VSSUVTKQ0KDQojaW5jbHVkZSAiYXBwX2Vycm9yLmgiDQojaW5jbHVkZSAibnJmX2NyeXB0b19ybmcuaCINCg0Kc3RhdGljIGludCBkZWZhdWx0X1JORyh1aW50OF90ICpkZXN0LCB1bnNpZ25lZCBzaXplKSANCnsNCiAgICAvLyBtYWtlIHN1cmUgdG8gY2FsbCBucmZfY3J5cHRvX2luaXQgYW5kIG5yZl9jcnlwdG9fcm5nX2luaXQgZmlyc3QNCiAgICByZXRfY29kZV90IHJldF9jb2RlID0gbnJmX2NyeXB0b19ybmdfdmVjdG9yX2dlbmVyYXRlKGRlc3QsIHNpemUpOw0KICAgIHJldHVybiAocmV0X2NvZGUgPT0gTlJGX1NVQ0NFU1MpID8gMSA6IDA7DQp9DQojZGVmaW5lIGRlZmF1bHRfUk5HX2RlZmluZWQgMQ0KDQojZW5kaWYgLyogcGxhdGZvcm0gKi8NCg0KI2VuZGlmIC8qIF9VRUNDX1BMQVRGT1JNX1NQRUNJRklDX0hfICovDQo=
+/* Copyright 2015, Kenneth MacKay. Licensed under the BSD 2-clause license. */
+
+#ifndef _UECC_PLATFORM_SPECIFIC_H_
+#define _UECC_PLATFORM_SPECIFIC_H_
+
+#include "types.h"
+
+#if (defined(_WIN32) || defined(_WIN64))
+/* Windows */
+
+// use pragma syntax to prevent tweaking the linker script for getting CryptXYZ function
+#pragma comment(lib, "crypt32.lib")
+#pragma comment(lib, "advapi32.lib")
+
+#define WIN32_LEAN_AND_MEAN
+#include <windows.h>
+#include <wincrypt.h>
+
+static int default_RNG(uint8_t *dest, unsigned size) {
+    HCRYPTPROV prov;
+    if (!CryptAcquireContext(&prov, NULL, NULL, PROV_RSA_FULL, CRYPT_VERIFYCONTEXT)) {
+        return 0;
+    }
+
+    CryptGenRandom(prov, size, (BYTE *)dest);
+    CryptReleaseContext(prov, 0);
+    return 1;
+}
+#define default_RNG_defined 1
+
+#elif defined(unix) || defined(__linux__) || defined(__unix__) || defined(__unix) || \
+    (defined(__APPLE__) && defined(__MACH__)) || defined(uECC_POSIX)
+
+/* Some POSIX-like system with /dev/urandom or /dev/random. */
+#include <sys/types.h>
+#include <fcntl.h>
+#include <unistd.h>
+
+#ifndef O_CLOEXEC
+    #define O_CLOEXEC 0
+#endif
+
+static int default_RNG(uint8_t *dest, unsigned size) {
+    int fd = open("/dev/urandom", O_RDONLY | O_CLOEXEC);
+    if (fd == -1) {
+        fd = open("/dev/random", O_RDONLY | O_CLOEXEC);
+        if (fd == -1) {
+            return 0;
+        }
+    }
+    
+    char *ptr = (char *)dest;
+    size_t left = size;
+    while (left > 0) {
+        ssize_t bytes_read = read(fd, ptr, left);
+        if (bytes_read <= 0) { // read failed
+            close(fd);
+            return 0;
+        }
+        left -= bytes_read;
+        ptr += bytes_read;
+    }
+    
+    close(fd);
+    return 1;
+}
+#define default_RNG_defined 1
+
+#elif defined(RIOT_VERSION)
+
+#include <random.h>
+
+static int default_RNG(uint8_t *dest, unsigned size) {
+    random_bytes(dest, size);
+    return 1;
+}
+#define default_RNG_defined 1
+
+#elif defined(NRF52_SERIES)
+
+#include "app_error.h"
+#include "nrf_crypto_rng.h"
+
+static int default_RNG(uint8_t *dest, unsigned size) 
+{
+    // make sure to call nrf_crypto_init and nrf_crypto_rng_init first
+    ret_code_t ret_code = nrf_crypto_rng_vector_generate(dest, size);
+    return (ret_code == NRF_SUCCESS) ? 1 : 0;
+}
+#define default_RNG_defined 1
+
+#endif /* platform */
+
+#endif /* _UECC_PLATFORM_SPECIFIC_H_ */

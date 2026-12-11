@@ -1,1 +1,1 @@
-W+eugOS9k+S4reaWh+ivtOaYjuivt+ingSBSRUFETUUubWRdKFJFQURNRS5tZCkNCg==
+[简体中文说明请见 README.md](README.md)

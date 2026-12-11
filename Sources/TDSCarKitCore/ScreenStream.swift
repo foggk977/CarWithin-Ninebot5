@@ -1,1 +1,140 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEdQTC0zLjAtb3ItbGF0ZXINCi8vIEFpclBsYXkgc2NyZWVuIGZyYW1pbmcgYWRhcHRlZCBmcm9tIFBsYXlQb3J0IFNjcmVlblN0cmVhbS5rdC4NCmltcG9ydCBGb3VuZGF0aW9uDQppbXBvcnQgQ3J5cHRvS2l0DQoNCnB1YmxpYyBmaW5hbCBjbGFzcyBTY3JlZW5TdHJlYW0gew0KICAgIHByaXZhdGUgbGV0IGtleTogU3ltbWV0cmljS2V5DQogICAgcHJpdmF0ZSB2YXIgYnVmZmVyID0gRGF0YSgpDQogICAgcHJpdmF0ZSB2YXIgY291bnRlcjogVUludDY0ID0gMA0KICAgIHB1YmxpYyBlbnVtIEVuZCB7IGNhc2UgY29tcGxldGUsIHBhcnRpYWxSZWNvcmQsIHJlamVjdGVkIH0NCiAgICBwcml2YXRlIHZhciBlbmQ6IEVuZD8NCiAgICBwcml2YXRlIGxldCB0cmFja3NPcGVuaW5nUGljdHVyZTogQm9vbA0KICAgIHByaXZhdGUgdmFyIG9wZW5pbmdQYXJhbWV0ZXJzID0gVmlkZW9QYXJhbWV0ZXJTZXRzKGNvZGVjOiAuaDI2NCkNCiAgICBwdWJsaWMgcHJpdmF0ZShzZXQpIHZhciBoYXNPcGVuaW5nUGljdHVyZSA9IGZhbHNlDQogICAgLy8vIENvZGVjIGFubm91bmNlZCBieSB0aGUgbW9zdCByZWNlbnQgY29uZmlndXJhdGlvbiByZWNvcmQuIEguMjY0IHVudGlsIG9uZSBhcnJpdmVzLg0KICAgIHB1YmxpYyBwcml2YXRlKHNldCkgdmFyIGNvZGVjOiBWaWRlb0NvZGVjID0gLmgyNjQNCiAgICBwdWJsaWMgaW5pdChzZWNyZXQ6IFN5bW1ldHJpY0tleSwgY29ubmVjdGlvbklEOiBVSW50NjQsIHRyYWNrc09wZW5pbmdQaWN0dXJlOiBCb29sID0gdHJ1ZSkgew0KICAgICAgICBzZWxmLnRyYWNrc09wZW5pbmdQaWN0dXJlID0gdHJhY2tzT3BlbmluZ1BpY3R1cmUNCiAgICAgICAga2V5ID0gUGFpclZlcmlmeS5kZXJpdmUoc2VjcmV0LCBzYWx0OiAiRGF0YVN0cmVhbS1TYWx0XChjb25uZWN0aW9uSUQpIiwgaW5mbzogIkRhdGFTdHJlYW0tT3V0cHV0LUVuY3J5cHRpb24tS2V5IikNCiAgICB9DQogICAgLy8vIEVhY2ggcmV0dXJuZWQgYWNjZXNzIHVuaXQgaXMgQW5uZXgtQiwgaW5jbHVkaW5nIHBhcmFtZXRlci1zZXQgY29uZmlndXJhdGlvbiB1bml0cy4NCiAgICBwdWJsaWMgZnVuYyBhcHBlbmQoXyBieXRlczogRGF0YSkgdGhyb3dzIC0+IFtEYXRhXSB7DQogICAgICAgIGd1YXJkIGVuZCA9PSBuaWwgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKENXTCgi6KeG6aKR5rWB5bey5YWz6ZetIikpIH0NCiAgICAgICAgZG8gew0KICAgICAgICAgICAgZ3VhcmQgYnVmZmVyLmNvdW50ICsgYnl0ZXMuY291bnQgPD0gOCAqIDEwMjQgKiAxMDI0ICsgMTI4ICsgNjU1MzYgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubGltaXRFeGNlZWRlZChDV0woIuinhumikee8k+WGsuWMuiIpKSB9DQogICAgICAgICAgICBidWZmZXIuYXBwZW5kKGJ5dGVzKTsgdmFyIHJlc3VsdDogW0RhdGFdID0gW10NCiAgICAgICAgICAgIHdoaWxlIGJ1ZmZlci5jb3VudCA+PSAxMjggew0KICAgICAgICAgICAgICAgIGxldCBsZW5ndGggPSAoMC4uPDQpLnJlZHVjZSgwKSB7ICQwIHwgKEludChidWZmZXIuYnl0ZSgkMSkpIDw8ICgkMSAqIDgpKSB9DQogICAgICAgICAgICAgICAgZ3VhcmQgbGVuZ3RoIDw9IDggKiAxMDI0ICogMTAyNCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5saW1pdEV4Y2VlZGVkKENXTCgi6KeG6aKR5binIikpIH0NCiAgICAgICAgICAgICAgICBndWFyZCBidWZmZXIuY291bnQgPj0gMTI4ICsgbGVuZ3RoIGVsc2UgeyBicmVhayB9DQogICAgICAgICAgICAgICAgbGV0IGhlYWRlciA9IERhdGEoYnVmZmVyLnByZWZpeCgxMjgpKSwgYm9keSA9IERhdGEoYnVmZmVyLmRyb3BGaXJzdCgxMjgpLnByZWZpeChsZW5ndGgpKQ0KICAgICAgICAgICAgICAgIGJ1ZmZlciA9IERhdGEoYnVmZmVyLmRyb3BGaXJzdCgxMjggKyBsZW5ndGgpKQ0KICAgICAgICAgICAgICAgIHN3aXRjaCBoZWFkZXIuYnl0ZSg0KSB7DQogICAgICAgICAgICAgICAgY2FzZSAwOg0KICAgICAgICAgICAgICAgICAgICBndWFyZCBib2R5LmNvdW50ID49IDE2LCBjb3VudGVyIDwgVUludDY0Lm1heCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoQ1dMKCLliqDlr4bop4bpopHluKciKSkgfQ0KICAgICAgICAgICAgICAgICAgICB2YXIgbm9uY2UgPSBEYXRhKGNvdW50OiA0KQ0KICAgICAgICAgICAgICAgICAgICBmb3Igc2hpZnQgaW4gc3RyaWRlKGZyb206IDAsIHRocm91Z2g6IDU2LCBieTogOCkgeyBub25jZS5hcHBlbmQoVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiBjb3VudGVyID4+IHNoaWZ0KSkgfQ0KICAgICAgICAgICAgICAgICAgICBsZXQgYm94ID0gdHJ5IENoYUNoYVBvbHkuU2VhbGVkQm94KG5vbmNlOiAuaW5pdChkYXRhOiBub25jZSksIGNpcGhlcnRleHQ6IGJvZHkuZHJvcExhc3QoMTYpLCB0YWc6IGJvZHkuc3VmZml4KDE2KSkNCiAgICAgICAgICAgICAgICAgICAgbGV0IHBsYWluID0gdHJ5IENoYUNoYVBvbHkub3Blbihib3gsIHVzaW5nOiBrZXksIGF1dGhlbnRpY2F0aW5nOiBoZWFkZXIpDQogICAgICAgICAgICAgICAgICAgIGxldCBwaWN0dXJlID0gdHJ5IFNlbGYuYW5uZXhCKHBsYWluKQ0KICAgICAgICAgICAgICAgICAgICBjb3VudGVyICs9IDENCiAgICAgICAgICAgICAgICAgICAgaWYgdHJhY2tzT3BlbmluZ1BpY3R1cmUgJiYgIWhhc09wZW5pbmdQaWN0dXJlLCAhcGljdHVyZS5pc0VtcHR5IHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGxldCB1bml0cyA9IHRyeSBBbm5leEIudW5pdHMoaW46IHBpY3R1cmUpDQogICAgICAgICAgICAgICAgICAgICAgICBmb3IgdW5pdCBpbiB1bml0cyB7IG9wZW5pbmdQYXJhbWV0ZXJzLmFic29yYih1bml0KSB9DQogICAgICAgICAgICAgICAgICAgICAgICBoYXNPcGVuaW5nUGljdHVyZSA9IG9wZW5pbmdQYXJhbWV0ZXJzLmlzQ29tcGxldGUgJiYgdW5pdHMuY29udGFpbnMod2hlcmU6IGNvZGVjLmlzUmFuZG9tQWNjZXNzKQ0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgaGFzT3BlbmluZ1BpY3R1cmUgeyBvcGVuaW5nUGFyYW1ldGVycyA9IFZpZGVvUGFyYW1ldGVyU2V0cyhjb2RlYzogY29kZWMpIH0NCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICByZXN1bHQuYXBwZW5kKHBpY3R1cmUpDQogICAgICAgICAgICAgICAgY2FzZSAxOg0KICAgICAgICAgICAgICAgICAgICAvLyBpT1MgY2FuIHNlbmQgYSBoZWFkZXItb25seSBjb25maWd1cmF0aW9uIHJlY29yZCBiZWZvcmUgdGhlIG5leHQNCiAgICAgICAgICAgICAgICAgICAgLy8gcmVhbCBjb2RlYyBjb25maWd1cmF0aW9uLiBLZWVwIHRoZSBwcmV2aW91cyBjb2RlYyBhbmQgc3RyZWFtIG9wZW4uDQogICAgICAgICAgICAgICAgICAgIGd1YXJkICFib2R5LmlzRW1wdHkgZWxzZSB7IGNvbnRpbnVlIH0NCiAgICAgICAgICAgICAgICAgICAgbGV0IHBhcnNlZDogKFZpZGVvQ29kZWMsIERhdGEpDQogICAgICAgICAgICAgICAgICAgIGRvIHsgcGFyc2VkID0gdHJ5IFNlbGYuY29uZmlndXJhdGlvbihib2R5KSB9DQogICAgICAgICAgICAgICAgICAgIGNhdGNoIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIC8vIFBhcmFtZXRlciBzZXRzIGFyZSBwdWJsaWMgc3RyZWFtIG1ldGFkYXRhOyB0aGUgcHJlZml4IGlkZW50aWZpZXMgdGhlIHJlY29yZCBsYXlvdXQuDQogICAgICAgICAgICAgICAgICAgICAgICBsZXQgcHJlZml4ID0gYm9keS5wcmVmaXgoMjQpLm1hcCB7IFN0cmluZyhmb3JtYXQ6ICIlMDJ4IiwgJDApIH0uam9pbmVkKCkNCiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKENXTCgiezF977yI6YWN572u6K6w5b2VIHsyfSDlrZfoioLvvJp7M33vvIkiLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKSwgU3RyaW5nKGRlc2NyaWJpbmc6IGJvZHkuY291bnQpLCBTdHJpbmcoZGVzY3JpYmluZzogcHJlZml4KV0pKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIHNlbGYuY29kZWMgPSBwYXJzZWQuMA0KICAgICAgICAgICAgICAgICAgICBpZiB0cmFja3NPcGVuaW5nUGljdHVyZSAmJiAhaGFzT3BlbmluZ1BpY3R1cmUgew0KICAgICAgICAgICAgICAgICAgICAgICAgb3BlbmluZ1BhcmFtZXRlcnMgPSBWaWRlb1BhcmFtZXRlclNldHMoY29kZWM6IGNvZGVjKQ0KICAgICAgICAgICAgICAgICAgICAgICAgZm9yIHVuaXQgaW4gdHJ5IEFubmV4Qi51bml0cyhpbjogcGFyc2VkLjEpIHsgb3BlbmluZ1BhcmFtZXRlcnMuYWJzb3JiKHVuaXQpIH0NCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICByZXN1bHQuYXBwZW5kKHBhcnNlZC4xKQ0KICAgICAgICAgICAgICAgIGRlZmF1bHQ6IGJyZWFrIC8vIFRpbWluZy9leHRlbnNpb24gcmVjb3JkcyBoYXZlIG5vIHBpY3R1cmUgZGF0YS4NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gcmVzdWx0DQogICAgICAgIH0gY2F0Y2ggeyBlbmQgPSAucmVqZWN0ZWQ7IGJ1ZmZlciA9IERhdGEoKTsgdGhyb3cgZXJyb3IgfQ0KICAgIH0NCiAgICAvLy8gQSBUQ1AgYm91bmRhcnkgbmV2ZXIgc3VwcGxpZXMgYSByZWNvcmQgb2Zmc2V0IG9yIGEgbmV3IG5vbmNlLg0KICAgIEBkaXNjYXJkYWJsZVJlc3VsdCBwdWJsaWMgZnVuYyBmaW5pc2goKSAtPiBFbmQgew0KICAgICAgICBpZiBsZXQgZW5kIHsgcmV0dXJuIGVuZCB9DQogICAgICAgIGxldCByZWFzb246IEVuZCA9IGJ1ZmZlci5pc0VtcHR5ID8gLmNvbXBsZXRlIDogLnBhcnRpYWxSZWNvcmQNCiAgICAgICAgZW5kID0gcmVhc29uDQogICAgICAgIGJ1ZmZlciA9IERhdGEoKQ0KICAgICAgICByZXR1cm4gcmVhc29uDQogICAgfQ0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgYW5uZXhCKF8gZGF0YTogRGF0YSkgdGhyb3dzIC0+IERhdGEgew0KICAgICAgICBpZiBkYXRhLnN0YXJ0cyh3aXRoOiBbMCwgMCwgMCwgMV0pIHsgXyA9IHRyeSBBbm5leEIudW5pdHMoaW46IGRhdGEpOyByZXR1cm4gZGF0YSB9DQogICAgICAgIHZhciBvZmZzZXQgPSAwLCBvdXRwdXQgPSBEYXRhKCkNCiAgICAgICAgd2hpbGUgb2Zmc2V0IDwgZGF0YS5jb3VudCB7DQogICAgICAgICAgICBndWFyZCBvZmZzZXQgKyA0IDw9IGRhdGEuY291bnQgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKENXTCgi6KeG6aKRIE5BTCDplb/luqYiKSkgfQ0KICAgICAgICAgICAgbGV0IGxlbmd0aCA9IEludChkYXRhLmJlMzIob2Zmc2V0KSk7IG9mZnNldCArPSA0DQogICAgICAgICAgICBndWFyZCBsZW5ndGggPiAwLCBsZW5ndGggPD0gZGF0YS5jb3VudCAtIG9mZnNldCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoQ1dMKCLop4bpopEgTkFMIOWGheWuuSIpKSB9DQogICAgICAgICAgICBvdXRwdXQuYXBwZW5kKGNvbnRlbnRzT2Y6IFswLCAwLCAwLCAxXSk7IG91dHB1dC5hcHBlbmQoZGF0YS5kcm9wRmlyc3Qob2Zmc2V0KS5wcmVmaXgobGVuZ3RoKSk7IG9mZnNldCArPSBsZW5ndGgNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gb3V0cHV0DQogICAgfQ0KICAgIC8vLyBDb252ZXJ0cyBhbiBhdmNDIG9yIGh2Y0MgcmVjb3JkLCBvcHRpb25hbGx5IGluc2lkZSBpdHMgTVA0IGJveCwgdG8gQW5uZXgtQiBwYXJhbWV0ZXIgc2V0cy4NCiAgICBzdGF0aWMgZnVuYyBjb25maWd1cmF0aW9uKF8gYm9keTogRGF0YSkgdGhyb3dzIC0+IChWaWRlb0NvZGVjLCBEYXRhKSB7DQogICAgICAgIGlmIGxldCBtYXJrZXIgPSBib2R5LnJhbmdlKG9mOiBEYXRhKCJodmNDIi51dGY4KSkgew0KICAgICAgICAgICAgcmV0dXJuICguaDI2NSwgdHJ5IGhldmNDb25maWd1cmF0aW9uKERhdGEoYm9keVttYXJrZXIudXBwZXJCb3VuZC4uLl0pKSkNCiAgICAgICAgfQ0KICAgICAgICBpZiBsZXQgbWFya2VyID0gYm9keS5yYW5nZShvZjogRGF0YSgiYXZjQyIudXRmOCkpIHsNCiAgICAgICAgICAgIHJldHVybiAoLmgyNjQsIHRyeSBhdmNDb25maWd1cmF0aW9uKERhdGEoYm9keVttYXJrZXIudXBwZXJCb3VuZC4uLl0pKSkNCiAgICAgICAgfQ0KICAgICAgICAvLyBBIGJhcmUgQVZDIHJlY29yZCBjYXJyaWVzIGFuIFNQUyAodHlwZSA3KSByaWdodCBhZnRlciBpdHMgOC1ieXRlIGhlYWRlci4NCiAgICAgICAgbGV0IGxvb2tzQVZDID0gYm9keS5jb3VudCA+PSA5ICYmIGJvZHkuYnl0ZSg1KSAmIDB4MWYgPj0gMSAmJiBib2R5LmJ5dGUoOCkgJiAweDFmID09IDcNCiAgICAgICAgcmV0dXJuIGxvb2tzQVZDID8gKC5oMjY0LCB0cnkgYXZjQ29uZmlndXJhdGlvbihib2R5KSkgOiAoLmgyNjUsIHRyeSBoZXZjQ29uZmlndXJhdGlvbihib2R5KSkNCiAgICB9DQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBhdmNDb25maWd1cmF0aW9uKF8gZGF0YTogRGF0YSkgdGhyb3dzIC0+IERhdGEgew0KICAgICAgICBndWFyZCBkYXRhLmNvdW50ID49IDcsIGRhdGEuYnl0ZSgwKSA9PSAxLCBkYXRhLmJ5dGUoNCkgJiAzID09IDMgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKENXTCgi5LiN5pSv5oyB55qEIEFWQyDphY3nva4iKSkgfQ0KICAgICAgICB2YXIgb2Zmc2V0ID0gNiwgb3V0cHV0ID0gRGF0YSgpDQogICAgICAgIGZ1bmMgcmVhZFVuaXRzKF8gY291bnQ6IEludCkgdGhyb3dzIHsNCiAgICAgICAgICAgIGd1YXJkIGNvdW50ID4gMCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoQ1dMKCLnvLrlsJEgSC4yNjQg5Y+C5pWw6ZuGIikpIH0NCiAgICAgICAgICAgIGZvciBfIGluIDAuLjxjb3VudCB7DQogICAgICAgICAgICAgICAgZ3VhcmQgb2Zmc2V0ICsgMiA8PSBkYXRhLmNvdW50IGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIkFWQyDlj4LmlbDplb/luqYiKSkgfQ0KICAgICAgICAgICAgICAgIGxldCBsZW5ndGggPSBJbnQoZGF0YS5iZTE2KG9mZnNldCkpOyBvZmZzZXQgKz0gMg0KICAgICAgICAgICAgICAgIGd1YXJkIGxlbmd0aCA+IDAsIGxlbmd0aCA8PSBkYXRhLmNvdW50IC0gb2Zmc2V0IGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIkFWQyDlj4LmlbDlhoXlrrkiKSkgfQ0KICAgICAgICAgICAgICAgIG91dHB1dC5hcHBlbmQoY29udGVudHNPZjogWzAsIDAsIDAsIDFdKTsgb3V0cHV0LmFwcGVuZChkYXRhLmRyb3BGaXJzdChvZmZzZXQpLnByZWZpeChsZW5ndGgpKTsgb2Zmc2V0ICs9IGxlbmd0aA0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIHRyeSByZWFkVW5pdHMoSW50KGRhdGEuYnl0ZSg1KSAmIDMxKSkNCiAgICAgICAgZ3VhcmQgb2Zmc2V0IDwgZGF0YS5jb3VudCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoQ1dMKCLnvLrlsJEgQVZDIFBQUyDmlbDph48iKSkgfQ0KICAgICAgICBsZXQgY291bnQgPSBJbnQoZGF0YS5ieXRlKG9mZnNldCkpOyBvZmZzZXQgKz0gMTsgdHJ5IHJlYWRVbml0cyhjb3VudCkNCiAgICAgICAgcmV0dXJuIG91dHB1dA0KICAgIH0NCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIGhldmNDb25maWd1cmF0aW9uKF8gZGF0YTogRGF0YSkgdGhyb3dzIC0+IERhdGEgew0KICAgICAgICBndWFyZCBkYXRhLmNvdW50ID49IDIzLCBkYXRhLmJ5dGUoMCkgPT0gMSwgZGF0YS5ieXRlKDIxKSAmIDMgPT0gMyBlbHNlIHsNCiAgICAgICAgICAgIHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKENXTCgi5LiN5pSv5oyB55qEIEhFVkMg6YWN572uIikpDQogICAgICAgIH0NCiAgICAgICAgdmFyIG9mZnNldCA9IDIzLCBvdXRwdXQgPSBEYXRhKCksIHR5cGVzID0gU2V0PFVJbnQ4PigpDQogICAgICAgIGZvciBfIGluIDAuLjxJbnQoZGF0YS5ieXRlKDIyKSkgew0KICAgICAgICAgICAgZ3VhcmQgb2Zmc2V0ICsgMyA8PSBkYXRhLmNvdW50IGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIkhFVkMg5Y+C5pWw5pWw57uEIikpIH0NCiAgICAgICAgICAgIGxldCB0eXBlID0gZGF0YS5ieXRlKG9mZnNldCkgJiAweDNmDQogICAgICAgICAgICBsZXQgY291bnQgPSBJbnQoZGF0YS5iZTE2KG9mZnNldCArIDEpKTsgb2Zmc2V0ICs9IDMNCiAgICAgICAgICAgIGZvciBfIGluIDAuLjxjb3VudCB7DQogICAgICAgICAgICAgICAgZ3VhcmQgb2Zmc2V0ICsgMiA8PSBkYXRhLmNvdW50IGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIkhFVkMg5Y+C5pWw6ZW/5bqmIikpIH0NCiAgICAgICAgICAgICAgICBsZXQgbGVuZ3RoID0gSW50KGRhdGEuYmUxNihvZmZzZXQpKTsgb2Zmc2V0ICs9IDINCiAgICAgICAgICAgICAgICBndWFyZCBsZW5ndGggPiAwLCBsZW5ndGggPD0gZGF0YS5jb3VudCAtIG9mZnNldCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoQ1dMKCJIRVZDIOWPguaVsOWGheWuuSIpKSB9DQogICAgICAgICAgICAgICAgb3V0cHV0LmFwcGVuZChjb250ZW50c09mOiBbMCwgMCwgMCwgMV0pOyBvdXRwdXQuYXBwZW5kKGRhdGEuZHJvcEZpcnN0KG9mZnNldCkucHJlZml4KGxlbmd0aCkpOyBvZmZzZXQgKz0gbGVuZ3RoDQogICAgICAgICAgICAgICAgdHlwZXMuaW5zZXJ0KHR5cGUpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgdHlwZXMuaXNTdXBlcnNldChvZjogWzMyLCAzMywgMzRdKSBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoQ1dMKCLnvLrlsJEgSEVWQyBWUFMvU1BTL1BQUyIpKSB9DQogICAgICAgIHJldHVybiBvdXRwdXQNCiAgICB9DQp9DQo=
+// SPDX-License-Identifier: GPL-3.0-or-later
+// AirPlay screen framing adapted from PlayPort ScreenStream.kt.
+import Foundation
+import CryptoKit
+
+public final class ScreenStream {
+    private let key: SymmetricKey
+    private var buffer = Data()
+    private var counter: UInt64 = 0
+    public enum End { case complete, partialRecord, rejected }
+    private var end: End?
+    private let tracksOpeningPicture: Bool
+    private var openingParameters = VideoParameterSets(codec: .h264)
+    public private(set) var hasOpeningPicture = false
+    /// Codec announced by the most recent configuration record. H.264 until one arrives.
+    public private(set) var codec: VideoCodec = .h264
+    public init(secret: SymmetricKey, connectionID: UInt64, tracksOpeningPicture: Bool = true) {
+        self.tracksOpeningPicture = tracksOpeningPicture
+        key = PairVerify.derive(secret, salt: "DataStream-Salt\(connectionID)", info: "DataStream-Output-Encryption-Key")
+    }
+    /// Each returned access unit is Annex-B, including parameter-set configuration units.
+    public func append(_ bytes: Data) throws -> [Data] {
+        guard end == nil else { throw ProtocolError.malformed(CWL("视频流已关闭")) }
+        do {
+            guard buffer.count + bytes.count <= 8 * 1024 * 1024 + 128 + 65536 else { throw ProtocolError.limitExceeded(CWL("视频缓冲区")) }
+            buffer.append(bytes); var result: [Data] = []
+            while buffer.count >= 128 {
+                let length = (0..<4).reduce(0) { $0 | (Int(buffer.byte($1)) << ($1 * 8)) }
+                guard length <= 8 * 1024 * 1024 else { throw ProtocolError.limitExceeded(CWL("视频帧")) }
+                guard buffer.count >= 128 + length else { break }
+                let header = Data(buffer.prefix(128)), body = Data(buffer.dropFirst(128).prefix(length))
+                buffer = Data(buffer.dropFirst(128 + length))
+                switch header.byte(4) {
+                case 0:
+                    guard body.count >= 16, counter < UInt64.max else { throw ProtocolError.malformed(CWL("加密视频帧")) }
+                    var nonce = Data(count: 4)
+                    for shift in stride(from: 0, through: 56, by: 8) { nonce.append(UInt8(truncatingIfNeeded: counter >> shift)) }
+                    let box = try ChaChaPoly.SealedBox(nonce: .init(data: nonce), ciphertext: body.dropLast(16), tag: body.suffix(16))
+                    let plain = try ChaChaPoly.open(box, using: key, authenticating: header)
+                    let picture = try Self.annexB(plain)
+                    counter += 1
+                    if tracksOpeningPicture && !hasOpeningPicture, !picture.isEmpty {
+                        let units = try AnnexB.units(in: picture)
+                        for unit in units { openingParameters.absorb(unit) }
+                        hasOpeningPicture = openingParameters.isComplete && units.contains(where: codec.isRandomAccess)
+                        if hasOpeningPicture { openingParameters = VideoParameterSets(codec: codec) }
+                    }
+                    result.append(picture)
+                case 1:
+                    // iOS can send a header-only configuration record before the next
+                    // real codec configuration. Keep the previous codec and stream open.
+                    guard !body.isEmpty else { continue }
+                    let parsed: (VideoCodec, Data)
+                    do { parsed = try Self.configuration(body) }
+                    catch {
+                        // Parameter sets are public stream metadata; the prefix identifies the record layout.
+                        let prefix = body.prefix(24).map { String(format: "%02x", $0) }.joined()
+                        throw ProtocolError.malformed(CWL("{1}（配置记录 {2} 字节：{3}）", [String(describing: error.localizedDescription), String(describing: body.count), String(describing: prefix)]))
+                    }
+                    self.codec = parsed.0
+                    if tracksOpeningPicture && !hasOpeningPicture {
+                        openingParameters = VideoParameterSets(codec: codec)
+                        for unit in try AnnexB.units(in: parsed.1) { openingParameters.absorb(unit) }
+                    }
+                    result.append(parsed.1)
+                default: break // Timing/extension records have no picture data.
+                }
+            }
+            return result
+        } catch { end = .rejected; buffer = Data(); throw error }
+    }
+    /// A TCP boundary never supplies a record offset or a new nonce.
+    @discardableResult public func finish() -> End {
+        if let end { return end }
+        let reason: End = buffer.isEmpty ? .complete : .partialRecord
+        end = reason
+        buffer = Data()
+        return reason
+    }
+    private static func annexB(_ data: Data) throws -> Data {
+        if data.starts(with: [0, 0, 0, 1]) { _ = try AnnexB.units(in: data); return data }
+        var offset = 0, output = Data()
+        while offset < data.count {
+            guard offset + 4 <= data.count else { throw ProtocolError.malformed(CWL("视频 NAL 长度")) }
+            let length = Int(data.be32(offset)); offset += 4
+            guard length > 0, length <= data.count - offset else { throw ProtocolError.malformed(CWL("视频 NAL 内容")) }
+            output.append(contentsOf: [0, 0, 0, 1]); output.append(data.dropFirst(offset).prefix(length)); offset += length
+        }
+        return output
+    }
+    /// Converts an avcC or hvcC record, optionally inside its MP4 box, to Annex-B parameter sets.
+    static func configuration(_ body: Data) throws -> (VideoCodec, Data) {
+        if let marker = body.range(of: Data("hvcC".utf8)) {
+            return (.h265, try hevcConfiguration(Data(body[marker.upperBound...])))
+        }
+        if let marker = body.range(of: Data("avcC".utf8)) {
+            return (.h264, try avcConfiguration(Data(body[marker.upperBound...])))
+        }
+        // A bare AVC record carries an SPS (type 7) right after its 8-byte header.
+        let looksAVC = body.count >= 9 && body.byte(5) & 0x1f >= 1 && body.byte(8) & 0x1f == 7
+        return looksAVC ? (.h264, try avcConfiguration(body)) : (.h265, try hevcConfiguration(body))
+    }
+    private static func avcConfiguration(_ data: Data) throws -> Data {
+        guard data.count >= 7, data.byte(0) == 1, data.byte(4) & 3 == 3 else { throw ProtocolError.malformed(CWL("不支持的 AVC 配置")) }
+        var offset = 6, output = Data()
+        func readUnits(_ count: Int) throws {
+            guard count > 0 else { throw ProtocolError.malformed(CWL("缺少 H.264 参数集")) }
+            for _ in 0..<count {
+                guard offset + 2 <= data.count else { throw ProtocolError.malformed(CWL("AVC 参数长度")) }
+                let length = Int(data.be16(offset)); offset += 2
+                guard length > 0, length <= data.count - offset else { throw ProtocolError.malformed(CWL("AVC 参数内容")) }
+                output.append(contentsOf: [0, 0, 0, 1]); output.append(data.dropFirst(offset).prefix(length)); offset += length
+            }
+        }
+        try readUnits(Int(data.byte(5) & 31))
+        guard offset < data.count else { throw ProtocolError.malformed(CWL("缺少 AVC PPS 数量")) }
+        let count = Int(data.byte(offset)); offset += 1; try readUnits(count)
+        return output
+    }
+    private static func hevcConfiguration(_ data: Data) throws -> Data {
+        guard data.count >= 23, data.byte(0) == 1, data.byte(21) & 3 == 3 else {
+            throw ProtocolError.malformed(CWL("不支持的 HEVC 配置"))
+        }
+        var offset = 23, output = Data(), types = Set<UInt8>()
+        for _ in 0..<Int(data.byte(22)) {
+            guard offset + 3 <= data.count else { throw ProtocolError.malformed(CWL("HEVC 参数数组")) }
+            let type = data.byte(offset) & 0x3f
+            let count = Int(data.be16(offset + 1)); offset += 3
+            for _ in 0..<count {
+                guard offset + 2 <= data.count else { throw ProtocolError.malformed(CWL("HEVC 参数长度")) }
+                let length = Int(data.be16(offset)); offset += 2
+                guard length > 0, length <= data.count - offset else { throw ProtocolError.malformed(CWL("HEVC 参数内容")) }
+                output.append(contentsOf: [0, 0, 0, 1]); output.append(data.dropFirst(offset).prefix(length)); offset += length
+                types.insert(type)
+            }
+        }
+        guard types.isSuperset(of: [32, 33, 34]) else { throw ProtocolError.malformed(CWL("缺少 HEVC VPS/SPS/PPS")) }
+        return output
+    }
+}

@@ -1,1 +1,165 @@
-Ly8NCi8vICBNdWx0aXBsaWNhdGlvbi5zd2lmdA0KLy8gIEJpZ0ludA0KLy8NCi8vICBDcmVhdGVkIGJ5IEvDoXJvbHkgTMWRcmVudGV5IG9uIDIwMTYtMDEtMDMuDQovLyAgQ29weXJpZ2h0IMKpIDIwMTYtMjAxNyBLw6Fyb2x5IEzFkXJlbnRleS4NCi8vDQoNCmV4dGVuc2lvbiBCaWdVSW50IHsNCg0KICAgIC8vTUFSSzogTXVsdGlwbGljYXRpb24NCg0KICAgIC8vLyBNdWx0aXBseSB0aGlzIGJpZyBpbnRlZ2VyIGJ5IGEgc2luZ2xlIHdvcmQsIGFuZCBzdG9yZSB0aGUgcmVzdWx0IGluIHBsYWNlIG9mIHRoZSBvcmlnaW5hbCBiaWcgaW50ZWdlci4NCiAgICAvLy8NCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50KQ0KICAgIHB1YmxpYyBtdXRhdGluZyBmdW5jIG11bHRpcGx5KGJ5V29yZCB5OiBXb3JkKSB7DQogICAgICAgIGd1YXJkIHkgIT0gMCBlbHNlIHsgc2VsZiA9IDA7IHJldHVybiB9DQogICAgICAgIGd1YXJkIHkgIT0gMSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgdmFyIGNhcnJ5OiBXb3JkID0gMA0KICAgICAgICBsZXQgYyA9IHNlbGYuY291bnQNCiAgICAgICAgZm9yIGkgaW4gMCAuLjwgYyB7DQogICAgICAgICAgICBsZXQgKGgsIGwpID0gc2VsZltpXS5tdWx0aXBsaWVkRnVsbFdpZHRoKGJ5OiB5KQ0KICAgICAgICAgICAgbGV0IChsb3csIG8pID0gbC5hZGRpbmdSZXBvcnRpbmdPdmVyZmxvdyhjYXJyeSkNCiAgICAgICAgICAgIHNlbGZbaV0gPSBsb3cNCiAgICAgICAgICAgIGNhcnJ5ID0gKG8gPyBoICsgMSA6IGgpDQogICAgICAgIH0NCiAgICAgICAgc2VsZltjXSA9IGNhcnJ5DQogICAgfQ0KDQogICAgLy8vIE11bHRpcGx5IHRoaXMgYmlnIGludGVnZXIgYnkgYSBzaW5nbGUgV29yZCwgYW5kIHJldHVybiB0aGUgcmVzdWx0Lg0KICAgIC8vLw0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oY291bnQpDQogICAgcHVibGljIGZ1bmMgbXVsdGlwbGllZChieVdvcmQgeTogV29yZCkgLT4gQmlnVUludCB7DQogICAgICAgIHZhciByID0gc2VsZg0KICAgICAgICByLm11bHRpcGx5KGJ5V29yZDogeSkNCiAgICAgICAgcmV0dXJuIHINCiAgICB9DQoNCiAgICAvLy8gTXVsdGlwbHkgYHhgIGJ5IGB5YCwgYW5kIGFkZCB0aGUgcmVzdWx0IHRvIHRoaXMgaW50ZWdlciwgb3B0aW9uYWxseSBzaGlmdGVkIGBzaGlmdGAgd29yZHMgdG8gdGhlIGxlZnQuDQogICAgLy8vDQogICAgLy8vIC0gTm90ZTogVGhpcyBpcyB0aGUgZnVzZWQgbXVsdGlwbHkvc2hpZnQvYWRkIG9wZXJhdGlvbjsgaXQgaXMgbW9yZSBlZmZpY2llbnQgdGhhbiBkb2luZyB0aGUgY29tcG9uZW50cw0KICAgIC8vLyAgIGluZGl2aWR1YWxseS4gKFRoZSBmdXNlZCBvcGVyYXRpb24gZG9lc24ndCBuZWVkIHRvIGFsbG9jYXRlIHNwYWNlIGZvciB0ZW1wb3JhcnkgYmlnIGludGVnZXJzLikNCiAgICAvLy8gICBgc2VsZmAgaXMgc2V0IHRvIGBzZWxmICsgKHggKiB5KSA8PCAoc2hpZnQgKiAyXldvcmQuYml0V2lkdGgpYA0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oY291bnQpDQogICAgcHVibGljIG11dGF0aW5nIGZ1bmMgbXVsdGlwbHlBbmRBZGQoXyB4OiBCaWdVSW50LCBfIHk6IFdvcmQsIHNoaWZ0ZWRCeSBzaGlmdDogSW50ID0gMCkgew0KICAgICAgICBwcmVjb25kaXRpb24oc2hpZnQgPj0gMCkNCiAgICAgICAgZ3VhcmQgeSAhPSAwICYmIHguY291bnQgPiAwIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBndWFyZCB5ICE9IDEgZWxzZSB7IHNlbGYuYWRkKHgsIHNoaWZ0ZWRCeTogc2hpZnQpOyByZXR1cm4gfQ0KICAgICAgICB2YXIgbXVsQ2Fycnk6IFdvcmQgPSAwDQogICAgICAgIHZhciBhZGRDYXJyeSA9IGZhbHNlDQogICAgICAgIGxldCB4YyA9IHguY291bnQNCiAgICAgICAgdmFyIHhpID0gMA0KICAgICAgICB3aGlsZSB4aSA8IHhjIHx8IGFkZENhcnJ5IHx8IG11bENhcnJ5ID4gMCB7DQogICAgICAgICAgICBsZXQgKGgsIGwpID0geFt4aV0ubXVsdGlwbGllZEZ1bGxXaWR0aChieTogeSkNCiAgICAgICAgICAgIGxldCAobG93LCBvKSA9IGwuYWRkaW5nUmVwb3J0aW5nT3ZlcmZsb3cobXVsQ2FycnkpDQogICAgICAgICAgICBtdWxDYXJyeSA9IChvID8gaCArIDEgOiBoKQ0KDQogICAgICAgICAgICBsZXQgYWkgPSBzaGlmdCArIHhpDQogICAgICAgICAgICBsZXQgKHN1bTEsIHNvMSkgPSBzZWxmW2FpXS5hZGRpbmdSZXBvcnRpbmdPdmVyZmxvdyhsb3cpDQogICAgICAgICAgICBpZiBhZGRDYXJyeSB7DQogICAgICAgICAgICAgICAgbGV0IChzdW0yLCBzbzIpID0gc3VtMS5hZGRpbmdSZXBvcnRpbmdPdmVyZmxvdygxKQ0KICAgICAgICAgICAgICAgIHNlbGZbYWldID0gc3VtMg0KICAgICAgICAgICAgICAgIGFkZENhcnJ5ID0gc28xIHx8IHNvMg0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgZWxzZSB7DQogICAgICAgICAgICAgICAgc2VsZlthaV0gPSBzdW0xDQogICAgICAgICAgICAgICAgYWRkQ2FycnkgPSBzbzENCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHhpICs9IDENCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8vLyBNdWx0aXBseSB0aGlzIGludGVnZXIgYnkgYHlgIGFuZCByZXR1cm4gdGhlIHJlc3VsdC4NCiAgICAvLy8NCiAgICAvLy8gLSBOb3RlOiBUaGlzIHVzZXMgdGhlIG5haXZlIE8obl4yKSBtdWx0aXBsaWNhdGlvbiBhbGdvcml0aG0gdW5sZXNzIGJvdGggYXJndW1lbnRzIGhhdmUgbW9yZSB0aGFuDQogICAgLy8vICAgYEJpZ1VJbnQuZGlyZWN0TXVsdGlwbGljYXRpb25MaW1pdGAgd29yZHMuDQogICAgLy8vIC0gQ29tcGxleGl0eTogTyhuXmxvZzIoMykpDQogICAgcHVibGljIGZ1bmMgbXVsdGlwbGllZChieSB5OiBCaWdVSW50KSAtPiBCaWdVSW50IHsNCiAgICAgICAgLy8gVGhpcyBtZXRob2QgaXMgbW9zdGx5IGRlZmluZWQgZm9yIHN5bW1ldHJ5IHdpdGggdGhlIHJlc3Qgb2YgdGhlIGFyaXRobWV0aWMgb3BlcmF0aW9ucy4NCiAgICAgICAgcmV0dXJuIHNlbGYgKiB5DQogICAgfQ0KDQogICAgLy8vIE11bHRpcGxpY2F0aW9uIHN3aXRjaGVzIHRvIGFuIGFzeW1wdG90aWNhbGx5IGJldHRlciByZWN1cnNpdmUgYWxnb3JpdGhtIHdoZW4gYXJndW1lbnRzIGhhdmUgbW9yZSB3b3JkcyB0aGFuIHRoaXMgbGltaXQuDQogICAgcHVibGljIHN0YXRpYyBsZXQgZGlyZWN0TXVsdGlwbGljYXRpb25MaW1pdDogSW50ID0gMTAyNA0KDQogICAgLy8vIE11bHRpcGx5IGBhYCBieSBgYmAgYW5kIHJldHVybiB0aGUgcmVzdWx0Lg0KICAgIC8vLw0KICAgIC8vLyAtIE5vdGU6IFRoaXMgdXNlcyB0aGUgbmFpdmUgTyhuXjIpIG11bHRpcGxpY2F0aW9uIGFsZ29yaXRobSB1bmxlc3MgYm90aCBhcmd1bWVudHMgaGF2ZSBtb3JlIHRoYW4NCiAgICAvLy8gICBgQmlnVUludC5kaXJlY3RNdWx0aXBsaWNhdGlvbkxpbWl0YCB3b3Jkcy4NCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKG5ebG9nMigzKSkNCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgKih4OiBCaWdVSW50LCB5OiBCaWdVSW50KSAtPiBCaWdVSW50IHsNCiAgICAgICAgbGV0IHhjID0geC5jb3VudA0KICAgICAgICBsZXQgeWMgPSB5LmNvdW50DQogICAgICAgIGlmIHhjID09IDAgeyByZXR1cm4gQmlnVUludCgpIH0NCiAgICAgICAgaWYgeWMgPT0gMCB7IHJldHVybiBCaWdVSW50KCkgfQ0KICAgICAgICBpZiB5YyA9PSAxIHsgcmV0dXJuIHgubXVsdGlwbGllZChieVdvcmQ6IHlbMF0pIH0NCiAgICAgICAgaWYgeGMgPT0gMSB7IHJldHVybiB5Lm11bHRpcGxpZWQoYnlXb3JkOiB4WzBdKSB9DQoNCiAgICAgICAgaWYgU3dpZnQubWluKHhjLCB5YykgPD0gQmlnVUludC5kaXJlY3RNdWx0aXBsaWNhdGlvbkxpbWl0IHsNCiAgICAgICAgICAgIC8vIExvbmcgbXVsdGlwbGljYXRpb24uDQogICAgICAgICAgICBsZXQgbGVmdCA9ICh4YyA8IHljID8geSA6IHgpDQogICAgICAgICAgICBsZXQgcmlnaHQgPSAoeGMgPCB5YyA/IHggOiB5KQ0KICAgICAgICAgICAgdmFyIHJlc3VsdCA9IEJpZ1VJbnQoKQ0KICAgICAgICAgICAgZm9yIGkgaW4gKDAgLi48IHJpZ2h0LmNvdW50KS5yZXZlcnNlZCgpIHsNCiAgICAgICAgICAgICAgICByZXN1bHQubXVsdGlwbHlBbmRBZGQobGVmdCwgcmlnaHRbaV0sIHNoaWZ0ZWRCeTogaSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHJldHVybiByZXN1bHQNCiAgICAgICAgfQ0KDQogICAgICAgIGlmIHljIDwgeGMgew0KICAgICAgICAgICAgbGV0ICh4aCwgeGwpID0geC5zcGxpdA0KICAgICAgICAgICAgdmFyIHIgPSB4bCAqIHkNCiAgICAgICAgICAgIHIuYWRkKHhoICogeSwgc2hpZnRlZEJ5OiB4Lm1pZGRsZUluZGV4KQ0KICAgICAgICAgICAgcmV0dXJuIHINCiAgICAgICAgfQ0KICAgICAgICBlbHNlIGlmIHhjIDwgeWMgew0KICAgICAgICAgICAgbGV0ICh5aCwgeWwpID0geS5zcGxpdA0KICAgICAgICAgICAgdmFyIHIgPSB5bCAqIHgNCiAgICAgICAgICAgIHIuYWRkKHloICogeCwgc2hpZnRlZEJ5OiB5Lm1pZGRsZUluZGV4KQ0KICAgICAgICAgICAgcmV0dXJuIHINCiAgICAgICAgfQ0KDQogICAgICAgIGxldCBzaGlmdCA9IHgubWlkZGxlSW5kZXgNCg0KICAgICAgICAvLyBLYXJhdHN1YmEgbXVsdGlwbGljYXRpb246DQogICAgICAgIC8vIHggKiB5ID0gPGEsYj4gKiA8YyxkPiA9IDxhYywgYWMgKyBiZCAtIChhLWIpKGMtZCksIGJkPiAoaWdub3JpbmcgY2FycnkpDQogICAgICAgIGxldCAoYSwgYikgPSB4LnNwbGl0DQogICAgICAgIGxldCAoYywgZCkgPSB5LnNwbGl0DQoNCiAgICAgICAgbGV0IGhpZ2ggPSBhICogYw0KICAgICAgICBsZXQgbG93ID0gYiAqIGQNCiAgICAgICAgbGV0IHhwID0gYSA+PSBiDQogICAgICAgIGxldCB5cCA9IGMgPj0gZA0KICAgICAgICBsZXQgeG0gPSAoeHAgPyBhIC0gYiA6IGIgLSBhKQ0KICAgICAgICBsZXQgeW0gPSAoeXAgPyBjIC0gZCA6IGQgLSBjKQ0KICAgICAgICBsZXQgbSA9IHhtICogeW0NCg0KICAgICAgICB2YXIgciA9IGxvdw0KICAgICAgICByLmFkZChoaWdoLCBzaGlmdGVkQnk6IDIgKiBzaGlmdCkNCiAgICAgICAgci5hZGQobG93LCBzaGlmdGVkQnk6IHNoaWZ0KQ0KICAgICAgICByLmFkZChoaWdoLCBzaGlmdGVkQnk6IHNoaWZ0KQ0KICAgICAgICBpZiB4cCA9PSB5cCB7DQogICAgICAgICAgICByLnN1YnRyYWN0KG0sIHNoaWZ0ZWRCeTogc2hpZnQpDQogICAgICAgIH0NCiAgICAgICAgZWxzZSB7DQogICAgICAgICAgICByLmFkZChtLCBzaGlmdGVkQnk6IHNoaWZ0KQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiByDQogICAgfQ0KDQogICAgLy8vIE11bHRpcGx5IGBhYCBieSBgYmAgYW5kIHN0b3JlIHRoZSByZXN1bHQgaW4gYGFgLg0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyAqPShhOiBpbm91dCBCaWdVSW50LCBiOiBCaWdVSW50KSB7DQogICAgICAgIGEgPSBhICogYg0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIEJpZ0ludCB7DQogICAgLy8vIE11bHRpcGx5IGBhYCB3aXRoIGBiYCBhbmQgcmV0dXJuIHRoZSByZXN1bHQuDQogICAgcHVibGljIHN0YXRpYyBmdW5jICooYTogQmlnSW50LCBiOiBCaWdJbnQpIC0+IEJpZ0ludCB7DQogICAgICAgIHJldHVybiBCaWdJbnQoc2lnbjogYS5zaWduID09IGIuc2lnbiA/IC5wbHVzIDogLm1pbnVzLCBtYWduaXR1ZGU6IGEubWFnbml0dWRlICogYi5tYWduaXR1ZGUpDQogICAgfQ0KDQogICAgLy8vIE11bHRpcGx5IGBhYCB3aXRoIGBiYCBpbiBwbGFjZS4NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgKj0oYTogaW5vdXQgQmlnSW50LCBiOiBCaWdJbnQpIHsgYSA9IGEgKiBiIH0NCn0NCg==
+//
+//  Multiplication.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2016-01-03.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+extension BigUInt {
+
+    //MARK: Multiplication
+
+    /// Multiply this big integer by a single word, and store the result in place of the original big integer.
+    ///
+    /// - Complexity: O(count)
+    public mutating func multiply(byWord y: Word) {
+        guard y != 0 else { self = 0; return }
+        guard y != 1 else { return }
+        var carry: Word = 0
+        let c = self.count
+        for i in 0 ..< c {
+            let (h, l) = self[i].multipliedFullWidth(by: y)
+            let (low, o) = l.addingReportingOverflow(carry)
+            self[i] = low
+            carry = (o ? h + 1 : h)
+        }
+        self[c] = carry
+    }
+
+    /// Multiply this big integer by a single Word, and return the result.
+    ///
+    /// - Complexity: O(count)
+    public func multiplied(byWord y: Word) -> BigUInt {
+        var r = self
+        r.multiply(byWord: y)
+        return r
+    }
+
+    /// Multiply `x` by `y`, and add the result to this integer, optionally shifted `shift` words to the left.
+    ///
+    /// - Note: This is the fused multiply/shift/add operation; it is more efficient than doing the components
+    ///   individually. (The fused operation doesn't need to allocate space for temporary big integers.)
+    ///   `self` is set to `self + (x * y) << (shift * 2^Word.bitWidth)`
+    /// - Complexity: O(count)
+    public mutating func multiplyAndAdd(_ x: BigUInt, _ y: Word, shiftedBy shift: Int = 0) {
+        precondition(shift >= 0)
+        guard y != 0 && x.count > 0 else { return }
+        guard y != 1 else { self.add(x, shiftedBy: shift); return }
+        var mulCarry: Word = 0
+        var addCarry = false
+        let xc = x.count
+        var xi = 0
+        while xi < xc || addCarry || mulCarry > 0 {
+            let (h, l) = x[xi].multipliedFullWidth(by: y)
+            let (low, o) = l.addingReportingOverflow(mulCarry)
+            mulCarry = (o ? h + 1 : h)
+
+            let ai = shift + xi
+            let (sum1, so1) = self[ai].addingReportingOverflow(low)
+            if addCarry {
+                let (sum2, so2) = sum1.addingReportingOverflow(1)
+                self[ai] = sum2
+                addCarry = so1 || so2
+            }
+            else {
+                self[ai] = sum1
+                addCarry = so1
+            }
+            xi += 1
+        }
+    }
+
+    /// Multiply this integer by `y` and return the result.
+    ///
+    /// - Note: This uses the naive O(n^2) multiplication algorithm unless both arguments have more than
+    ///   `BigUInt.directMultiplicationLimit` words.
+    /// - Complexity: O(n^log2(3))
+    public func multiplied(by y: BigUInt) -> BigUInt {
+        // This method is mostly defined for symmetry with the rest of the arithmetic operations.
+        return self * y
+    }
+
+    /// Multiplication switches to an asymptotically better recursive algorithm when arguments have more words than this limit.
+    public static let directMultiplicationLimit: Int = 1024
+
+    /// Multiply `a` by `b` and return the result.
+    ///
+    /// - Note: This uses the naive O(n^2) multiplication algorithm unless both arguments have more than
+    ///   `BigUInt.directMultiplicationLimit` words.
+    /// - Complexity: O(n^log2(3))
+    public static func *(x: BigUInt, y: BigUInt) -> BigUInt {
+        let xc = x.count
+        let yc = y.count
+        if xc == 0 { return BigUInt() }
+        if yc == 0 { return BigUInt() }
+        if yc == 1 { return x.multiplied(byWord: y[0]) }
+        if xc == 1 { return y.multiplied(byWord: x[0]) }
+
+        if Swift.min(xc, yc) <= BigUInt.directMultiplicationLimit {
+            // Long multiplication.
+            let left = (xc < yc ? y : x)
+            let right = (xc < yc ? x : y)
+            var result = BigUInt()
+            for i in (0 ..< right.count).reversed() {
+                result.multiplyAndAdd(left, right[i], shiftedBy: i)
+            }
+            return result
+        }
+
+        if yc < xc {
+            let (xh, xl) = x.split
+            var r = xl * y
+            r.add(xh * y, shiftedBy: x.middleIndex)
+            return r
+        }
+        else if xc < yc {
+            let (yh, yl) = y.split
+            var r = yl * x
+            r.add(yh * x, shiftedBy: y.middleIndex)
+            return r
+        }
+
+        let shift = x.middleIndex
+
+        // Karatsuba multiplication:
+        // x * y = <a,b> * <c,d> = <ac, ac + bd - (a-b)(c-d), bd> (ignoring carry)
+        let (a, b) = x.split
+        let (c, d) = y.split
+
+        let high = a * c
+        let low = b * d
+        let xp = a >= b
+        let yp = c >= d
+        let xm = (xp ? a - b : b - a)
+        let ym = (yp ? c - d : d - c)
+        let m = xm * ym
+
+        var r = low
+        r.add(high, shiftedBy: 2 * shift)
+        r.add(low, shiftedBy: shift)
+        r.add(high, shiftedBy: shift)
+        if xp == yp {
+            r.subtract(m, shiftedBy: shift)
+        }
+        else {
+            r.add(m, shiftedBy: shift)
+        }
+        return r
+    }
+
+    /// Multiply `a` by `b` and store the result in `a`.
+    public static func *=(a: inout BigUInt, b: BigUInt) {
+        a = a * b
+    }
+}
+
+extension BigInt {
+    /// Multiply `a` with `b` and return the result.
+    public static func *(a: BigInt, b: BigInt) -> BigInt {
+        return BigInt(sign: a.sign == b.sign ? .plus : .minus, magnitude: a.magnitude * b.magnitude)
+    }
+
+    /// Multiply `a` with `b` in place.
+    public static func *=(a: inout BigInt, b: BigInt) { a = a * b }
+}

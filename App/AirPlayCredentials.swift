@@ -1,1 +1,116 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBDcnlwdG9LaXQNCmltcG9ydCBTZWN1cml0eQ0KDQovLy8gUGVyc2lzdCBwYXNzd29yZHMgaW4gS2V5Y2hhaW4gd2hlbiBhdmFpbGFibGU7IGFuIGVudGl0bGVtZW50IGZhbGxiYWNrIHN0YXlzIGluIHByb2Nlc3MgbWVtb3J5Lg0KZW51bSBXaUZpQ3JlZGVudGlhbHMgew0KICAgIC8vIFNvbWUgc2lkZWxvYWRpbmcgc2lnbmF0dXJlcyBjYW5ub3QgYWNjZXNzIEtleWNoYWluLiBLZWVwIG9ubHkgdGhlIGN1cnJlbnQgcHJvY2VzcydzDQogICAgLy8gV2ktRmkgcGFzc3dvcmQgaW4gbWVtb3J5IGluIHRoYXQgY2FzZTsgbmV2ZXIgd3JpdGUgYSBwbGFpbnRleHQgZmFsbGJhY2sgdG8gZGVmYXVsdHMuDQogICAgcHJpdmF0ZSBzdGF0aWMgbGV0IHRlbXBvcmFyeUxvY2sgPSBOU0xvY2soKQ0KICAgIHByaXZhdGUgc3RhdGljIHZhciB0ZW1wb3JhcnlQYXNzd29yZHM6IFtTdHJpbmc6IFN0cmluZ10gPSBbOl0NCg0KICAgIHN0YXRpYyBmdW5jIGlzVGVtcG9yYXJ5KGZvciBzc2lkOiBTdHJpbmcpIC0+IEJvb2wgew0KICAgICAgICB0ZW1wb3JhcnlMb2NrLmxvY2soKTsgZGVmZXIgeyB0ZW1wb3JhcnlMb2NrLnVubG9jaygpIH0NCiAgICAgICAgcmV0dXJuIHRlbXBvcmFyeVBhc3N3b3Jkc1tzc2lkXSAhPSBuaWwNCiAgICB9DQoNCiAgICBzdGF0aWMgbGV0IHRlbXBvcmFyeU5vdGljZSA9IENXTCgi5b2T5YmN562+5ZCN5peg5rOV6K6/6Zeu6ZKl5YyZ5Liy77yILTM0MDE477yJ44CC5a+G56CB5LuF5Zyo5pys5qyhIEFwcCDov5DooYzmnJ/pl7Tkv53nlZnvvIxBcHAg6YeN5paw5ZCv5Yqo5ZCO6ZyA6YeN5paw6L6T5YWl44CC6Iul6KaB6ZW/5pyf5L+d5a2Y77yM6K+35L2/55So5YW35pyJ6ZKl5YyZ5Liy6K6/6Zeu5p2D6ZmQ55qE5pyJ5pWI562+5ZCN6YeN5paw5a6J6KOF44CCIikNCg0KICAgIHN0YXRpYyBmdW5jIHNhdmVkTWVzc2FnZShmb3Igc3NpZDogU3RyaW5nKSAtPiBTdHJpbmcgew0KICAgICAgICBpc1RlbXBvcmFyeShmb3I6IHNzaWQpID8gdGVtcG9yYXJ5Tm90aWNlIDogQ1dMKCJXaS1GaSDlr4bnoIHlt7Lkv53lrZjliLAgS2V5Y2hhaW4iKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgcXVlcnkoXyBzc2lkOiBTdHJpbmcpIC0+IFtTdHJpbmc6IEFueV0gew0KICAgICAgICBba1NlY0NsYXNzIGFzIFN0cmluZzoga1NlY0NsYXNzR2VuZXJpY1Bhc3N3b3JkLA0KICAgICAgICAga1NlY0F0dHJTZXJ2aWNlIGFzIFN0cmluZzogImxvY2FsLnRkcy5jYXJraXQud2lmaSIsDQogICAgICAgICBrU2VjQXR0ckFjY291bnQgYXMgU3RyaW5nOiBzc2lkXQ0KICAgIH0NCiAgICBzdGF0aWMgZnVuYyBwYXNzd29yZChmb3Igc3NpZDogU3RyaW5nKSB0aHJvd3MgLT4gU3RyaW5nPyB7DQogICAgICAgIGd1YXJkICFzc2lkLmlzRW1wdHkgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICB0ZW1wb3JhcnlMb2NrLmxvY2soKQ0KICAgICAgICBsZXQgdGVtcG9yYXJ5ID0gdGVtcG9yYXJ5UGFzc3dvcmRzW3NzaWRdDQogICAgICAgIHRlbXBvcmFyeUxvY2sudW5sb2NrKCkNCiAgICAgICAgaWYgbGV0IHRlbXBvcmFyeSB7IHJldHVybiB0ZW1wb3JhcnkgfQ0KICAgICAgICB2YXIgbG9va3VwID0gcXVlcnkoc3NpZCk7IGxvb2t1cFtrU2VjUmV0dXJuRGF0YSBhcyBTdHJpbmddID0gdHJ1ZQ0KICAgICAgICB2YXIgcmVzdWx0OiBDRlR5cGVSZWY/DQogICAgICAgIGxldCBzdGF0dXMgPSBTZWNJdGVtQ29weU1hdGNoaW5nKGxvb2t1cCBhcyBDRkRpY3Rpb25hcnksICZyZXN1bHQpDQogICAgICAgIGlmIHN0YXR1cyA9PSBlcnJTZWNJdGVtTm90Rm91bmQgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgZ3VhcmQgc3RhdHVzID09IGVyclNlY1N1Y2Nlc3MsIGxldCBkYXRhID0gcmVzdWx0IGFzPyBEYXRhLA0KICAgICAgICAgICAgICBsZXQgcGFzc3dvcmQgPSBTdHJpbmcoZGF0YTogZGF0YSwgZW5jb2Rpbmc6IC51dGY4KSBlbHNlIHsNCiAgICAgICAgICAgIHRocm93IE5TRXJyb3IoZG9tYWluOiBOU09TU3RhdHVzRXJyb3JEb21haW4sIGNvZGU6IEludChzdGF0dXMpKQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBwYXNzd29yZA0KICAgIH0NCiAgICBzdGF0aWMgZnVuYyBzYXZlKF8gcGFzc3dvcmQ6IFN0cmluZywgZm9yIHNzaWQ6IFN0cmluZykgdGhyb3dzIHsNCiAgICAgICAgbGV0IGF0dHJpYnV0ZXM6IFtTdHJpbmc6IEFueV0gPSBba1NlY1ZhbHVlRGF0YSBhcyBTdHJpbmc6IERhdGEocGFzc3dvcmQudXRmOCksDQogICAgICAgICAgICBrU2VjQXR0ckFjY2Vzc2libGUgYXMgU3RyaW5nOiBrU2VjQXR0ckFjY2Vzc2libGVXaGVuVW5sb2NrZWRUaGlzRGV2aWNlT25seV0NCiAgICAgICAgdmFyIHN0YXR1cyA9IFNlY0l0ZW1VcGRhdGUocXVlcnkoc3NpZCkgYXMgQ0ZEaWN0aW9uYXJ5LCBhdHRyaWJ1dGVzIGFzIENGRGljdGlvbmFyeSkNCiAgICAgICAgaWYgc3RhdHVzID09IGVyclNlY0l0ZW1Ob3RGb3VuZCB7DQogICAgICAgICAgICBzdGF0dXMgPSBTZWNJdGVtQWRkKHF1ZXJ5KHNzaWQpLm1lcmdpbmcoYXR0cmlidXRlcykgeyBfLCB2YWx1ZSBpbiB2YWx1ZSB9IGFzIENGRGljdGlvbmFyeSwgbmlsKQ0KICAgICAgICB9DQogICAgICAgIGd1YXJkIHN0YXR1cyA9PSBlcnJTZWNTdWNjZXNzIHx8IHN0YXR1cyA9PSBlcnJTZWNNaXNzaW5nRW50aXRsZW1lbnQgZWxzZSB7DQogICAgICAgICAgICB0aHJvdyBOU0Vycm9yKGRvbWFpbjogTlNPU1N0YXR1c0Vycm9yRG9tYWluLCBjb2RlOiBJbnQoc3RhdHVzKSkNCiAgICAgICAgfQ0KICAgICAgICB0ZW1wb3JhcnlMb2NrLmxvY2soKTsgZGVmZXIgeyB0ZW1wb3JhcnlMb2NrLnVubG9jaygpIH0NCiAgICAgICAgaWYgc3RhdHVzID09IGVyclNlY01pc3NpbmdFbnRpdGxlbWVudCB7IHRlbXBvcmFyeVBhc3N3b3Jkc1tzc2lkXSA9IHBhc3N3b3JkIH0NCiAgICAgICAgZWxzZSB7IHRlbXBvcmFyeVBhc3N3b3Jkcy5yZW1vdmVWYWx1ZShmb3JLZXk6IHNzaWQpIH0NCiAgICB9DQogICAgc3RhdGljIGZ1bmMgZm9yZ2V0KF8gc3NpZDogU3RyaW5nKSB0aHJvd3Mgew0KICAgICAgICBsZXQgc3RhdHVzID0gU2VjSXRlbURlbGV0ZShxdWVyeShzc2lkKSBhcyBDRkRpY3Rpb25hcnkpDQogICAgICAgIGd1YXJkIHN0YXR1cyA9PSBlcnJTZWNTdWNjZXNzIHx8IHN0YXR1cyA9PSBlcnJTZWNJdGVtTm90Rm91bmQgZWxzZSB7DQogICAgICAgICAgICB0aHJvdyBOU0Vycm9yKGRvbWFpbjogTlNPU1N0YXR1c0Vycm9yRG9tYWluLCBjb2RlOiBJbnQoc3RhdHVzKSkNCiAgICAgICAgfQ0KICAgICAgICB0ZW1wb3JhcnlMb2NrLmxvY2soKTsgZGVmZXIgeyB0ZW1wb3JhcnlMb2NrLnVubG9jaygpIH0NCiAgICAgICAgdGVtcG9yYXJ5UGFzc3dvcmRzLnJlbW92ZVZhbHVlKGZvcktleTogc3NpZCkNCiAgICB9DQp9DQoNCi8vLyBQZXJzaXN0ZW50IHJlY2VpdmVyIGtleSwgaW5kZXBlbmRlbnQgb2YgdGhlIGFjY2Vzc29yeSBjZXJ0aWZpY2F0ZSBpZGVudGl0eS4NCmZpbmFsIGNsYXNzIEFpclBsYXlDcmVkZW50aWFscyB7DQogICAgbGV0IHNpZ25pbmdLZXk6IEN1cnZlMjU1MTkuU2lnbmluZy5Qcml2YXRlS2V5DQogICAgbGV0IGlkZW50aWZpZXI6IFN0cmluZw0KICAgIHByaXZhdGUgZnVuYyBwYWlyaW5nUXVlcnkoXyBpZGVudGlmaWVyOiBTdHJpbmcpIC0+IFtTdHJpbmc6IEFueV0gew0KICAgICAgICBsZXQgYWNjb3VudCA9IFNIQTI1Ni5oYXNoKGRhdGE6IERhdGEoaWRlbnRpZmllci51dGY4KSkubWFwIHsgU3RyaW5nKGZvcm1hdDogIiUwMngiLCAkMCkgfS5qb2luZWQoKQ0KICAgICAgICByZXR1cm4gW2tTZWNDbGFzcyBhcyBTdHJpbmc6IGtTZWNDbGFzc0dlbmVyaWNQYXNzd29yZCwNCiAgICAgICAgICAgICAgICBrU2VjQXR0clNlcnZpY2UgYXMgU3RyaW5nOiAibG9jYWwudGRzLmNhcmtpdC5jb250cm9sbGVycyIsIGtTZWNBdHRyQWNjb3VudCBhcyBTdHJpbmc6IGFjY291bnRdDQogICAgfQ0KICAgIGZ1bmMgY29udHJvbGxlcihfIGlkZW50aWZpZXI6IFN0cmluZykgdGhyb3dzIC0+IEN1cnZlMjU1MTkuU2lnbmluZy5QdWJsaWNLZXk/IHsNCiAgICAgICAgdmFyIHF1ZXJ5ID0gcGFpcmluZ1F1ZXJ5KGlkZW50aWZpZXIpOyBxdWVyeVtrU2VjUmV0dXJuRGF0YSBhcyBTdHJpbmddID0gdHJ1ZQ0KICAgICAgICB2YXIgcmVzdWx0OiBDRlR5cGVSZWY/DQogICAgICAgIGxldCBzdGF0dXMgPSBTZWNJdGVtQ29weU1hdGNoaW5nKHF1ZXJ5IGFzIENGRGljdGlvbmFyeSwgJnJlc3VsdCkNCiAgICAgICAgaWYgc3RhdHVzID09IGVyclNlY0l0ZW1Ob3RGb3VuZCB7IHJldHVybiBuaWwgfQ0KICAgICAgICBndWFyZCBzdGF0dXMgPT0gZXJyU2VjU3VjY2VzcywgbGV0IGRhdGEgPSByZXN1bHQgYXM/IERhdGEgZWxzZSB7DQogICAgICAgICAgICB0aHJvdyBOU0Vycm9yKGRvbWFpbjogTlNPU1N0YXR1c0Vycm9yRG9tYWluLCBjb2RlOiBJbnQoc3RhdHVzKSkNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gdHJ5IEN1cnZlMjU1MTkuU2lnbmluZy5QdWJsaWNLZXkocmF3UmVwcmVzZW50YXRpb246IGRhdGEpDQogICAgfQ0KICAgIGZ1bmMgc2F2ZUNvbnRyb2xsZXIoXyBpZGVudGlmaWVyOiBTdHJpbmcsIGtleTogRGF0YSkgdGhyb3dzIHsNCiAgICAgICAgaWYgbGV0IGV4aXN0aW5nID0gdHJ5IGNvbnRyb2xsZXIoaWRlbnRpZmllcikgew0KICAgICAgICAgICAgZ3VhcmQgZXhpc3RpbmcucmF3UmVwcmVzZW50YXRpb24gPT0ga2V5IGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIuW3sumFjeWvueaOp+WItuerr+eahOWvhumSpeWPkeeUn+WPmOWMliIpKSB9DQogICAgICAgICAgICByZXR1cm4NCiAgICAgICAgfQ0KICAgICAgICB2YXIgaXRlbSA9IHBhaXJpbmdRdWVyeShpZGVudGlmaWVyKTsgaXRlbVtrU2VjVmFsdWVEYXRhIGFzIFN0cmluZ10gPSBrZXkNCiAgICAgICAgaXRlbVtrU2VjQXR0ckFjY2Vzc2libGUgYXMgU3RyaW5nXSA9IGtTZWNBdHRyQWNjZXNzaWJsZUFmdGVyRmlyc3RVbmxvY2tUaGlzRGV2aWNlT25seQ0KICAgICAgICBsZXQgc3RhdHVzID0gU2VjSXRlbUFkZChpdGVtIGFzIENGRGljdGlvbmFyeSwgbmlsKQ0KICAgICAgICBndWFyZCBzdGF0dXMgPT0gZXJyU2VjU3VjY2VzcyBlbHNlIHsgdGhyb3cgTlNFcnJvcihkb21haW46IE5TT1NTdGF0dXNFcnJvckRvbWFpbiwgY29kZTogSW50KHN0YXR1cykpIH0NCiAgICB9DQogICAgaW5pdCgpIHRocm93cyB7DQogICAgICAgIGxldCBxdWVyeTogW1N0cmluZzogQW55XSA9IFtrU2VjQ2xhc3MgYXMgU3RyaW5nOiBrU2VjQ2xhc3NHZW5lcmljUGFzc3dvcmQsDQogICAgICAgICAgICBrU2VjQXR0clNlcnZpY2UgYXMgU3RyaW5nOiAibG9jYWwudGRzLmNhcmtpdC5haXJwbGF5Iiwga1NlY0F0dHJBY2NvdW50IGFzIFN0cmluZzogImlkZW50aXR5Il0NCiAgICAgICAgdmFyIGxvb2t1cCA9IHF1ZXJ5OyBsb29rdXBba1NlY1JldHVybkRhdGEgYXMgU3RyaW5nXSA9IHRydWUNCiAgICAgICAgdmFyIHJlc3VsdDogQ0ZUeXBlUmVmPw0KICAgICAgICBsZXQgc3RhdHVzID0gU2VjSXRlbUNvcHlNYXRjaGluZyhsb29rdXAgYXMgQ0ZEaWN0aW9uYXJ5LCAmcmVzdWx0KQ0KICAgICAgICBpZiBzdGF0dXMgPT0gZXJyU2VjU3VjY2VzcywgbGV0IGRhdGEgPSByZXN1bHQgYXM/IERhdGEgew0KICAgICAgICAgICAgbGV0IHZhbHVlcyA9IHRyeSBQcm9wZXJ0eUxpc3RTZXJpYWxpemF0aW9uLnByb3BlcnR5TGlzdChmcm9tOiBkYXRhLCBmb3JtYXQ6IG5pbCkgYXM/IFtTdHJpbmc6IEFueV0NCiAgICAgICAgICAgIGd1YXJkIGxldCBrZXkgPSB2YWx1ZXM/WyJrZXkiXSBhcz8gRGF0YSwgbGV0IGlkID0gdmFsdWVzP1siaWQiXSBhcz8gU3RyaW5nIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIuW3suWtmOWCqOeahCBBaXJQbGF5IOi6q+S7veaXoOaViCIpKSB9DQogICAgICAgICAgICBzaWduaW5nS2V5ID0gdHJ5IEN1cnZlMjU1MTkuU2lnbmluZy5Qcml2YXRlS2V5KHJhd1JlcHJlc2VudGF0aW9uOiBrZXkpOyBpZGVudGlmaWVyID0gaWQNCiAgICAgICAgfSBlbHNlIGlmIHN0YXR1cyA9PSBlcnJTZWNJdGVtTm90Rm91bmQgew0KICAgICAgICAgICAgc2lnbmluZ0tleSA9IEN1cnZlMjU1MTkuU2lnbmluZy5Qcml2YXRlS2V5KCk7IGlkZW50aWZpZXIgPSBVVUlEKCkudXVpZFN0cmluZw0KICAgICAgICAgICAgbGV0IGRhdGEgPSB0cnkgUHJvcGVydHlMaXN0U2VyaWFsaXphdGlvbi5kYXRhKGZyb21Qcm9wZXJ0eUxpc3Q6IFsia2V5Ijogc2lnbmluZ0tleS5yYXdSZXByZXNlbnRhdGlvbiwgImlkIjogaWRlbnRpZmllcl0sIGZvcm1hdDogLmJpbmFyeSwgb3B0aW9uczogMCkNCiAgICAgICAgICAgIHZhciBpdGVtID0gcXVlcnk7IGl0ZW1ba1NlY1ZhbHVlRGF0YSBhcyBTdHJpbmddID0gZGF0YQ0KICAgICAgICAgICAgaXRlbVtrU2VjQXR0ckFjY2Vzc2libGUgYXMgU3RyaW5nXSA9IGtTZWNBdHRyQWNjZXNzaWJsZUFmdGVyRmlyc3RVbmxvY2tUaGlzRGV2aWNlT25seQ0KICAgICAgICAgICAgbGV0IHN0b3JlZCA9IFNlY0l0ZW1BZGQoaXRlbSBhcyBDRkRpY3Rpb25hcnksIG5pbCkNCiAgICAgICAgICAgIGd1YXJkIHN0b3JlZCA9PSBlcnJTZWNTdWNjZXNzIGVsc2UgeyB0aHJvdyBOU0Vycm9yKGRvbWFpbjogTlNPU1N0YXR1c0Vycm9yRG9tYWluLCBjb2RlOiBJbnQoc3RvcmVkKSkgfQ0KICAgICAgICB9IGVsc2UgeyB0aHJvdyBOU0Vycm9yKGRvbWFpbjogTlNPU1N0YXR1c0Vycm9yRG9tYWluLCBjb2RlOiBJbnQoc3RhdHVzKSkgfQ0KICAgIH0NCn0NCg==
+import Foundation
+import CryptoKit
+import Security
+
+/// Persist passwords in Keychain when available; an entitlement fallback stays in process memory.
+enum WiFiCredentials {
+    // Some sideloading signatures cannot access Keychain. Keep only the current process's
+    // Wi-Fi password in memory in that case; never write a plaintext fallback to defaults.
+    private static let temporaryLock = NSLock()
+    private static var temporaryPasswords: [String: String] = [:]
+
+    static func isTemporary(for ssid: String) -> Bool {
+        temporaryLock.lock(); defer { temporaryLock.unlock() }
+        return temporaryPasswords[ssid] != nil
+    }
+
+    static let temporaryNotice = CWL("当前签名无法访问钥匙串（-34018）。密码仅在本次 App 运行期间保留，App 重新启动后需重新输入。若要长期保存，请使用具有钥匙串访问权限的有效签名重新安装。")
+
+    static func savedMessage(for ssid: String) -> String {
+        isTemporary(for: ssid) ? temporaryNotice : CWL("Wi-Fi 密码已保存到 Keychain")
+    }
+
+    private static func query(_ ssid: String) -> [String: Any] {
+        [kSecClass as String: kSecClassGenericPassword,
+         kSecAttrService as String: "local.tds.carkit.wifi",
+         kSecAttrAccount as String: ssid]
+    }
+    static func password(for ssid: String) throws -> String? {
+        guard !ssid.isEmpty else { return nil }
+        temporaryLock.lock()
+        let temporary = temporaryPasswords[ssid]
+        temporaryLock.unlock()
+        if let temporary { return temporary }
+        var lookup = query(ssid); lookup[kSecReturnData as String] = true
+        var result: CFTypeRef?
+        let status = SecItemCopyMatching(lookup as CFDictionary, &result)
+        if status == errSecItemNotFound { return nil }
+        guard status == errSecSuccess, let data = result as? Data,
+              let password = String(data: data, encoding: .utf8) else {
+            throw NSError(domain: NSOSStatusErrorDomain, code: Int(status))
+        }
+        return password
+    }
+    static func save(_ password: String, for ssid: String) throws {
+        let attributes: [String: Any] = [kSecValueData as String: Data(password.utf8),
+            kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly]
+        var status = SecItemUpdate(query(ssid) as CFDictionary, attributes as CFDictionary)
+        if status == errSecItemNotFound {
+            status = SecItemAdd(query(ssid).merging(attributes) { _, value in value } as CFDictionary, nil)
+        }
+        guard status == errSecSuccess || status == errSecMissingEntitlement else {
+            throw NSError(domain: NSOSStatusErrorDomain, code: Int(status))
+        }
+        temporaryLock.lock(); defer { temporaryLock.unlock() }
+        if status == errSecMissingEntitlement { temporaryPasswords[ssid] = password }
+        else { temporaryPasswords.removeValue(forKey: ssid) }
+    }
+    static func forget(_ ssid: String) throws {
+        let status = SecItemDelete(query(ssid) as CFDictionary)
+        guard status == errSecSuccess || status == errSecItemNotFound else {
+            throw NSError(domain: NSOSStatusErrorDomain, code: Int(status))
+        }
+        temporaryLock.lock(); defer { temporaryLock.unlock() }
+        temporaryPasswords.removeValue(forKey: ssid)
+    }
+}
+
+/// Persistent receiver key, independent of the accessory certificate identity.
+final class AirPlayCredentials {
+    let signingKey: Curve25519.Signing.PrivateKey
+    let identifier: String
+    private func pairingQuery(_ identifier: String) -> [String: Any] {
+        let account = SHA256.hash(data: Data(identifier.utf8)).map { String(format: "%02x", $0) }.joined()
+        return [kSecClass as String: kSecClassGenericPassword,
+                kSecAttrService as String: "local.tds.carkit.controllers", kSecAttrAccount as String: account]
+    }
+    func controller(_ identifier: String) throws -> Curve25519.Signing.PublicKey? {
+        var query = pairingQuery(identifier); query[kSecReturnData as String] = true
+        var result: CFTypeRef?
+        let status = SecItemCopyMatching(query as CFDictionary, &result)
+        if status == errSecItemNotFound { return nil }
+        guard status == errSecSuccess, let data = result as? Data else {
+            throw NSError(domain: NSOSStatusErrorDomain, code: Int(status))
+        }
+        return try Curve25519.Signing.PublicKey(rawRepresentation: data)
+    }
+    func saveController(_ identifier: String, key: Data) throws {
+        if let existing = try controller(identifier) {
+            guard existing.rawRepresentation == key else { throw ProtocolError.malformed(CWL("已配对控制端的密钥发生变化")) }
+            return
+        }
+        var item = pairingQuery(identifier); item[kSecValueData as String] = key
+        item[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
+        let status = SecItemAdd(item as CFDictionary, nil)
+        guard status == errSecSuccess else { throw NSError(domain: NSOSStatusErrorDomain, code: Int(status)) }
+    }
+    init() throws {
+        let query: [String: Any] = [kSecClass as String: kSecClassGenericPassword,
+            kSecAttrService as String: "local.tds.carkit.airplay", kSecAttrAccount as String: "identity"]
+        var lookup = query; lookup[kSecReturnData as String] = true
+        var result: CFTypeRef?
+        let status = SecItemCopyMatching(lookup as CFDictionary, &result)
+        if status == errSecSuccess, let data = result as? Data {
+            let values = try PropertyListSerialization.propertyList(from: data, format: nil) as? [String: Any]
+            guard let key = values?["key"] as? Data, let id = values?["id"] as? String else { throw ProtocolError.malformed(CWL("已存储的 AirPlay 身份无效")) }
+            signingKey = try Curve25519.Signing.PrivateKey(rawRepresentation: key); identifier = id
+        } else if status == errSecItemNotFound {
+            signingKey = Curve25519.Signing.PrivateKey(); identifier = UUID().uuidString
+            let data = try PropertyListSerialization.data(fromPropertyList: ["key": signingKey.rawRepresentation, "id": identifier], format: .binary, options: 0)
+            var item = query; item[kSecValueData as String] = data
+            item[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
+            let stored = SecItemAdd(item as CFDictionary, nil)
+            guard stored == errSecSuccess else { throw NSError(domain: NSOSStatusErrorDomain, code: Int(stored)) }
+        } else { throw NSError(domain: NSOSStatusErrorDomain, code: Int(status)) }
+    }
+}

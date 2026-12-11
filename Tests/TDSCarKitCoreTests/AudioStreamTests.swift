@@ -1,1 +1,76 @@
-aW1wb3J0IFhDVGVzdA0KaW1wb3J0IENyeXB0b0tpdA0KQHRlc3RhYmxlIGltcG9ydCBURFNDYXJLaXRDb3JlDQoNCmZpbmFsIGNsYXNzIEF1ZGlvU3RyZWFtVGVzdHM6IFhDVGVzdENhc2Ugew0KICAgIHByaXZhdGUgZnVuYyBwYWNrZXQoXyBrZXk6IFN5bW1ldHJpY0tleSwgbm9uY2UgY291bnRlcjogVUludDY0LCBwYXlsb2FkOiBEYXRhKSB0aHJvd3MgLT4gRGF0YSB7DQogICAgICAgIGxldCBoZWFkZXIgPSBEYXRhKFsweDgwLCA5NiwgMCwgMSwgMCwgMCwgNCwgMCwgMCwgMCwgMCwgMF0pDQogICAgICAgIGxldCBub25jZSA9IERhdGEoc3RyaWRlKGZyb206IDAsIHRocm91Z2g6IDU2LCBieTogOCkubWFwIHsgVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiBjb3VudGVyID4+ICQwKSB9KQ0KICAgICAgICBsZXQgYm94ID0gdHJ5IENoYUNoYVBvbHkuc2VhbChwYXlsb2FkLCB1c2luZzoga2V5LCBub25jZTogLmluaXQoZGF0YTogRGF0YShjb3VudDogNCkgKyBub25jZSksIGF1dGhlbnRpY2F0aW5nOiBoZWFkZXIuc3VmZml4KDgpKQ0KICAgICAgICByZXR1cm4gaGVhZGVyICsgYm94LmNpcGhlcnRleHQgKyBib3gudGFnICsgbm9uY2UNCiAgICB9DQogICAgZnVuYyB0ZXN0QXVkaW9EZWNyeXB0c0FuZEFsbG93c1Jlb3JkZXJpbmdCdXRSZWplY3RzUmVwbGF5KCkgdGhyb3dzIHsNCiAgICAgICAgbGV0IHNlY3JldCA9IFN5bW1ldHJpY0tleShzaXplOiAuYml0czI1NiksIGNvbm5lY3Rpb246IFVJbnQ2NCA9IDEyMzQNCiAgICAgICAgbGV0IGtleSA9IFBhaXJWZXJpZnkuZGVyaXZlKHNlY3JldCwgc2FsdDogIkRhdGFTdHJlYW0tU2FsdFwoY29ubmVjdGlvbikiLCBpbmZvOiAiRGF0YVN0cmVhbS1PdXRwdXQtRW5jcnlwdGlvbi1LZXkiKQ0KICAgICAgICBsZXQgcmVjZWl2ZXIgPSBBdWRpb1N0cmVhbShzZWNyZXQ6IHNlY3JldCwgY29ubmVjdGlvbklEOiBjb25uZWN0aW9uKQ0KICAgICAgICBsZXQgcGNtID0gRGF0YShbMHg3ZiwgMHhmZiwgMHg4MCwgMCwgMCwgMF0pDQogICAgICAgIGxldCBmaXJzdCA9IHRyeSBwYWNrZXQoa2V5LCBub25jZTogMiwgcGF5bG9hZDogcGNtKQ0KICAgICAgICBsZXQgZGVjb2RlZCA9IHRyeSByZWNlaXZlci5yZWNlaXZlKGZpcnN0KQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChkZWNvZGVkLnRpbWVzdGFtcCwgMTAyNCk7IFhDVEFzc2VydEVxdWFsKGRlY29kZWQuc2FtcGxlcywgcGNtKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbCh0cnkgcmVjZWl2ZXIucmVjZWl2ZShwYWNrZXQoa2V5LCBub25jZTogMSwgcGF5bG9hZDogcGNtKSkuc2FtcGxlcywgcGNtKQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgcmVjZWl2ZXIucmVjZWl2ZShmaXJzdCkpDQogICAgICAgIF8gPSB0cnkgcmVjZWl2ZXIucmVjZWl2ZShwYWNrZXQoa2V5LCBub25jZTogODAsIHBheWxvYWQ6IHBjbSkpDQogICAgICAgIFhDVEFzc2VydFRocm93c0Vycm9yKHRyeSByZWNlaXZlci5yZWNlaXZlKHBhY2tldChrZXksIG5vbmNlOiAzLCBwYXlsb2FkOiBwY20pKSkNCiAgICB9DQogICAgZnVuYyB0ZXN0QmFkVGFnRG9lc05vdEFkdmFuY2VSZXBsYXlXaW5kb3coKSB0aHJvd3Mgew0KICAgICAgICBsZXQgc2VjcmV0ID0gU3ltbWV0cmljS2V5KHNpemU6IC5iaXRzMjU2KQ0KICAgICAgICBsZXQga2V5ID0gUGFpclZlcmlmeS5kZXJpdmUoc2VjcmV0LCBzYWx0OiAiRGF0YVN0cmVhbS1TYWx0MSIsIGluZm86ICJEYXRhU3RyZWFtLU91dHB1dC1FbmNyeXB0aW9uLUtleSIpDQogICAgICAgIGxldCByZWNlaXZlciA9IEF1ZGlvU3RyZWFtKHNlY3JldDogc2VjcmV0LCBjb25uZWN0aW9uSUQ6IDEpDQogICAgICAgIGxldCB2YWxpZCA9IHRyeSBwYWNrZXQoa2V5LCBub25jZTogMCwgcGF5bG9hZDogRGF0YShbMCwgMF0pKQ0KICAgICAgICB2YXIgYmFkID0gdmFsaWQ7IGJhZFsxMl0gXj0gMQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgcmVjZWl2ZXIucmVjZWl2ZShiYWQpKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbCh0cnkgcmVjZWl2ZXIucmVjZWl2ZSh2YWxpZCkuc2FtcGxlcywgRGF0YShbMCwgMF0pKQ0KICAgIH0NCiAgICBmdW5jIHRlc3RNaWNyb3Bob25lVXBsaW5rVXNlc0lucHV0S2V5QW5kVW5pcXVlQ291bnRlcnMoKSB0aHJvd3Mgew0KICAgICAgICBsZXQgc2VjcmV0ID0gU3ltbWV0cmljS2V5KHNpemU6IC5iaXRzMjU2KQ0KICAgICAgICBsZXQgc2VuZGVyID0gTWljcm9waG9uZVBhY2tldGl6ZXIoc2VjcmV0OiBzZWNyZXQsIGNvbm5lY3Rpb25JRDogNDIpDQogICAgICAgIGxldCBrZXkgPSBQYWlyVmVyaWZ5LmRlcml2ZShzZWNyZXQsIHNhbHQ6ICJEYXRhU3RyZWFtLVNhbHQ0MiIsIGluZm86ICJEYXRhU3RyZWFtLUlucHV0LUVuY3J5cHRpb24tS2V5IikNCiAgICAgICAgbGV0IHBjbSA9IERhdGEoWzB4N2YsMHhmZiwweDgwLDBdKQ0KICAgICAgICBmb3IgaW5kZXggaW4gMC4uPDIgew0KICAgICAgICAgICAgbGV0IHdpcmUgPSB0cnkgc2VuZGVyLnNlYWwocGNtLCBmcmFtZXM6IDIpDQogICAgICAgICAgICBYQ1RBc3NlcnRFcXVhbCh3aXJlLnByZWZpeCg0KSwgRGF0YShbMHg4MCwxMDAsMCxVSW50OChpbmRleCldKSkNCiAgICAgICAgICAgIFhDVEFzc2VydEVxdWFsKHdpcmVbN10sIFVJbnQ4KGluZGV4ICogMikpDQogICAgICAgICAgICBsZXQgbm9uY2UgPSBEYXRhKHdpcmUuc3VmZml4KDgpKTsgWENUQXNzZXJ0RXF1YWwobm9uY2UuZmlyc3QsIFVJbnQ4KGluZGV4KSkNCiAgICAgICAgICAgIGxldCBzZWFsZWQgPSB0cnkgQ2hhQ2hhUG9seS5TZWFsZWRCb3gobm9uY2U6IC5pbml0KGRhdGE6IERhdGEoY291bnQ6IDQpICsgbm9uY2UpLA0KICAgICAgICAgICAgICAgIGNpcGhlcnRleHQ6IHdpcmUuZHJvcEZpcnN0KDEyKS5kcm9wTGFzdCgyNCksIHRhZzogd2lyZS5kcm9wTGFzdCg4KS5zdWZmaXgoMTYpKQ0KICAgICAgICAgICAgWENUQXNzZXJ0RXF1YWwodHJ5IENoYUNoYVBvbHkub3BlbihzZWFsZWQsIHVzaW5nOiBrZXksIGF1dGhlbnRpY2F0aW5nOiB3aXJlLnN1YmRhdGEoaW46IDQuLjwxMikpLCBwY20pDQogICAgICAgICAgICBsZXQgd3JvbmdEaXJlY3Rpb24gPSBBdWRpb1N0cmVhbShzZWNyZXQ6IHNlY3JldCwgY29ubmVjdGlvbklEOiA0MikNCiAgICAgICAgICAgIFhDVEFzc2VydFRocm93c0Vycm9yKHRyeSB3cm9uZ0RpcmVjdGlvbi5yZWNlaXZlKHdpcmUpKQ0KICAgICAgICB9DQogICAgfQ0KICAgIGZ1bmMgdGVzdFJlY2VpdmVyTXVzaWNGb3JtYXRzKCkgdGhyb3dzIHsNCiAgICAgICAgZm9yIChiaXRzLCByYXRlKSBpbiBbKFVJbnQ2NCgweDQwMDAwMCksIDQ0MTAwKSwgKFVJbnQ2NCgweDgwMDAwMCksIDQ4MDAwKV0gew0KICAgICAgICAgICAgbGV0IGZvcm1hdCA9IHRyeSBSZWNlaXZlckF1ZGlvRm9ybWF0KGJpdHM6IGJpdHMpDQogICAgICAgICAgICBYQ1RBc3NlcnRUcnVlKGZvcm1hdC5pc0FBQyk7IFhDVEFzc2VydEVxdWFsKGZvcm1hdC5zYW1wbGVSYXRlLCByYXRlKTsgWENUQXNzZXJ0RXF1YWwoZm9ybWF0LmNoYW5uZWxzLCAyKQ0KICAgICAgICB9DQogICAgICAgIFhDVEFzc2VydEZhbHNlKHRyeSBSZWNlaXZlckF1ZGlvRm9ybWF0KGJpdHM6IDB4ODAwMCkuaXNBQUMpDQogICAgICAgIFhDVEFzc2VydFRocm93c0Vycm9yKHRyeSBSZWNlaXZlckF1ZGlvRm9ybWF0KGJpdHM6IDB4YzAwMDAwKSkNCiAgICB9DQogICAgZnVuYyB0ZXN0V2lyZWxlc3NWb2ljZUZvcm1hdHMoKSB0aHJvd3Mgew0KICAgICAgICBmb3IgKGJpdHMsIHJhdGUpIGluIFsoVUludDY0KDB4MTAwMDAwMDApLCAxNjAwMCksIChVSW50NjQoMHgyMDAwMDAwMCksIDI0MDAwKSwgKFVJbnQ2NCgweDQwMDAwMDAwKSwgNDgwMDApXSB7DQogICAgICAgICAgICBsZXQgZm9ybWF0ID0gdHJ5IFJlY2VpdmVyQXVkaW9Gb3JtYXQoYml0czogYml0cykNCiAgICAgICAgICAgIFhDVEFzc2VydFRydWUoZm9ybWF0LmlzT3B1cyk7IFhDVEFzc2VydEZhbHNlKGZvcm1hdC5pc0FBQykNCiAgICAgICAgICAgIFhDVEFzc2VydEVxdWFsKGZvcm1hdC5zYW1wbGVSYXRlLCByYXRlKTsgWENUQXNzZXJ0RXF1YWwoZm9ybWF0LmNoYW5uZWxzLCAxKQ0KICAgICAgICB9DQogICAgICAgIFhDVEFzc2VydFRocm93c0Vycm9yKHRyeSBSZWNlaXZlckF1ZGlvRm9ybWF0KGJpdHM6IDB4NzAwMDAwMDApKQ0KICAgICAgICAvLyBDb21wcmVzc2VkIHBhY2tldHMgbmVlZCBub3QgYmUgYW4gZXZlbiBudW1iZXIgb2YgYnl0ZXMuDQogICAgICAgIGxldCBzZW5kZXIgPSBNaWNyb3Bob25lUGFja2V0aXplcihzZWNyZXQ6IFN5bW1ldHJpY0tleShzaXplOiAuYml0czI1NiksIGNvbm5lY3Rpb25JRDogOSkNCiAgICAgICAgWENUQXNzZXJ0Tm9UaHJvdyh0cnkgc2VuZGVyLnNlYWwoRGF0YShbMSwgMiwgM10pLCBmcmFtZXM6IDQ4MCkpDQogICAgfQ0KICAgIGZ1bmMgdGVzdFBDTU5lZ290aWF0aW9uUmVqZWN0c1VuaW1wbGVtZW50ZWRDb21wcmVzc2VkRm9ybWF0cygpIHRocm93cyB7DQogICAgICAgIGxldCBzdGVyZW8gPSB0cnkgUENNRm9ybWF0KGJpdHM6IDB4ODAwMCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RlcmVvLnNhbXBsZVJhdGUsIDQ4MDAwKTsgWENUQXNzZXJ0RXF1YWwoc3RlcmVvLmNoYW5uZWxzLCAyKQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgUENNRm9ybWF0KGJpdHM6IDB4NDAwMDAwKSkNCiAgICAgICAgWENUQXNzZXJ0VGhyb3dzRXJyb3IodHJ5IFBDTUZvcm1hdChiaXRzOiAwKSkNCiAgICB9DQp9DQo=
+import XCTest
+import CryptoKit
+@testable import TDSCarKitCore
+
+final class AudioStreamTests: XCTestCase {
+    private func packet(_ key: SymmetricKey, nonce counter: UInt64, payload: Data) throws -> Data {
+        let header = Data([0x80, 96, 0, 1, 0, 0, 4, 0, 0, 0, 0, 0])
+        let nonce = Data(stride(from: 0, through: 56, by: 8).map { UInt8(truncatingIfNeeded: counter >> $0) })
+        let box = try ChaChaPoly.seal(payload, using: key, nonce: .init(data: Data(count: 4) + nonce), authenticating: header.suffix(8))
+        return header + box.ciphertext + box.tag + nonce
+    }
+    func testAudioDecryptsAndAllowsReorderingButRejectsReplay() throws {
+        let secret = SymmetricKey(size: .bits256), connection: UInt64 = 1234
+        let key = PairVerify.derive(secret, salt: "DataStream-Salt\(connection)", info: "DataStream-Output-Encryption-Key")
+        let receiver = AudioStream(secret: secret, connectionID: connection)
+        let pcm = Data([0x7f, 0xff, 0x80, 0, 0, 0])
+        let first = try packet(key, nonce: 2, payload: pcm)
+        let decoded = try receiver.receive(first)
+        XCTAssertEqual(decoded.timestamp, 1024); XCTAssertEqual(decoded.samples, pcm)
+        XCTAssertEqual(try receiver.receive(packet(key, nonce: 1, payload: pcm)).samples, pcm)
+        XCTAssertThrowsError(try receiver.receive(first))
+        _ = try receiver.receive(packet(key, nonce: 80, payload: pcm))
+        XCTAssertThrowsError(try receiver.receive(packet(key, nonce: 3, payload: pcm)))
+    }
+    func testBadTagDoesNotAdvanceReplayWindow() throws {
+        let secret = SymmetricKey(size: .bits256)
+        let key = PairVerify.derive(secret, salt: "DataStream-Salt1", info: "DataStream-Output-Encryption-Key")
+        let receiver = AudioStream(secret: secret, connectionID: 1)
+        let valid = try packet(key, nonce: 0, payload: Data([0, 0]))
+        var bad = valid; bad[12] ^= 1
+        XCTAssertThrowsError(try receiver.receive(bad))
+        XCTAssertEqual(try receiver.receive(valid).samples, Data([0, 0]))
+    }
+    func testMicrophoneUplinkUsesInputKeyAndUniqueCounters() throws {
+        let secret = SymmetricKey(size: .bits256)
+        let sender = MicrophonePacketizer(secret: secret, connectionID: 42)
+        let key = PairVerify.derive(secret, salt: "DataStream-Salt42", info: "DataStream-Input-Encryption-Key")
+        let pcm = Data([0x7f,0xff,0x80,0])
+        for index in 0..<2 {
+            let wire = try sender.seal(pcm, frames: 2)
+            XCTAssertEqual(wire.prefix(4), Data([0x80,100,0,UInt8(index)]))
+            XCTAssertEqual(wire[7], UInt8(index * 2))
+            let nonce = Data(wire.suffix(8)); XCTAssertEqual(nonce.first, UInt8(index))
+            let sealed = try ChaChaPoly.SealedBox(nonce: .init(data: Data(count: 4) + nonce),
+                ciphertext: wire.dropFirst(12).dropLast(24), tag: wire.dropLast(8).suffix(16))
+            XCTAssertEqual(try ChaChaPoly.open(sealed, using: key, authenticating: wire.subdata(in: 4..<12)), pcm)
+            let wrongDirection = AudioStream(secret: secret, connectionID: 42)
+            XCTAssertThrowsError(try wrongDirection.receive(wire))
+        }
+    }
+    func testReceiverMusicFormats() throws {
+        for (bits, rate) in [(UInt64(0x400000), 44100), (UInt64(0x800000), 48000)] {
+            let format = try ReceiverAudioFormat(bits: bits)
+            XCTAssertTrue(format.isAAC); XCTAssertEqual(format.sampleRate, rate); XCTAssertEqual(format.channels, 2)
+        }
+        XCTAssertFalse(try ReceiverAudioFormat(bits: 0x8000).isAAC)
+        XCTAssertThrowsError(try ReceiverAudioFormat(bits: 0xc00000))
+    }
+    func testWirelessVoiceFormats() throws {
+        for (bits, rate) in [(UInt64(0x10000000), 16000), (UInt64(0x20000000), 24000), (UInt64(0x40000000), 48000)] {
+            let format = try ReceiverAudioFormat(bits: bits)
+            XCTAssertTrue(format.isOpus); XCTAssertFalse(format.isAAC)
+            XCTAssertEqual(format.sampleRate, rate); XCTAssertEqual(format.channels, 1)
+        }
+        XCTAssertThrowsError(try ReceiverAudioFormat(bits: 0x70000000))
+        // Compressed packets need not be an even number of bytes.
+        let sender = MicrophonePacketizer(secret: SymmetricKey(size: .bits256), connectionID: 9)
+        XCTAssertNoThrow(try sender.seal(Data([1, 2, 3]), frames: 480))
+    }
+    func testPCMNegotiationRejectsUnimplementedCompressedFormats() throws {
+        let stereo = try PCMFormat(bits: 0x8000)
+        XCTAssertEqual(stereo.sampleRate, 48000); XCTAssertEqual(stereo.channels, 2)
+        XCTAssertThrowsError(try PCMFormat(bits: 0x400000))
+        XCTAssertThrowsError(try PCMFormat(bits: 0))
+    }
+}

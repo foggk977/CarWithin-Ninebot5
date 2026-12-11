@@ -1,1 +1,375 @@
-Ly8NCi8vICBEaXZpc2lvbi5zd2lmdA0KLy8gIEJpZ0ludA0KLy8NCi8vICBDcmVhdGVkIGJ5IEvDoXJvbHkgTMWRcmVudGV5IG9uIDIwMTYtMDEtMDMuDQovLyAgQ29weXJpZ2h0IMKpIDIwMTYtMjAxNyBLw6Fyb2x5IEzFkXJlbnRleS4NCi8vDQoNCi8vTUFSSzogRnVsbC13aWR0aCBtdWx0aXBsaWNhdGlvbiBhbmQgZGl2aXNpb24NCg0KLy8gVE9ETzogUmV0dXJuIHRvIGB3aGVyZSBNYWduaXR1ZGUgPT0gU2VsZmAgd2hlbiBTUi0xMzQ5MSBpcyByZXNvbHZlZA0KZXh0ZW5zaW9uIEZpeGVkV2lkdGhJbnRlZ2VyIHsNCiAgICBwcml2YXRlIHZhciBoYWxmU2hpZnQ6IFNlbGYgew0KICAgICAgICByZXR1cm4gU2VsZihTZWxmLmJpdFdpZHRoIC8gMikNCg0KICAgIH0NCiAgICBwcml2YXRlIHZhciBoaWdoOiBTZWxmIHsNCiAgICAgICAgcmV0dXJuIHNlbGYgJj4+IGhhbGZTaGlmdA0KICAgIH0NCg0KICAgIHByaXZhdGUgdmFyIGxvdzogU2VsZiB7DQogICAgICAgIGxldCBtYXNrOiBTZWxmID0gMSAmPDwgaGFsZlNoaWZ0IC0gMQ0KICAgICAgICByZXR1cm4gc2VsZiAmIG1hc2sNCiAgICB9DQoNCiAgICBwcml2YXRlIHZhciB1cHNoaWZ0ZWQ6IFNlbGYgew0KICAgICAgICByZXR1cm4gc2VsZiAmPDwgaGFsZlNoaWZ0DQogICAgfQ0KDQogICAgcHJpdmF0ZSB2YXIgc3BsaXQ6IChoaWdoOiBTZWxmLCBsb3c6IFNlbGYpIHsNCiAgICAgICAgcmV0dXJuIChzZWxmLmhpZ2gsIHNlbGYubG93KQ0KICAgIH0NCg0KICAgIHByaXZhdGUgaW5pdChfIHZhbHVlOiAoaGlnaDogU2VsZiwgbG93OiBTZWxmKSkgew0KICAgICAgICBzZWxmID0gdmFsdWUuaGlnaC51cHNoaWZ0ZWQgKyB2YWx1ZS5sb3cNCiAgICB9DQoNCiAgICAvLy8gRGl2aWRlIHRoZSBkb3VibGUtd2lkdGggaW50ZWdlciBgZGl2aWRlbmRgIGJ5IGBzZWxmYCBhbmQgcmV0dXJuIHRoZSBxdW90aWVudCBhbmQgcmVtYWluZGVyLg0KICAgIC8vLw0KICAgIC8vLyAtIFJlcXVpcmVzOiBgZGl2aWRlbmQuaGlnaCA8IHNlbGZgLCBzbyB0aGF0IHRoZSByZXN1bHQgd2lsbCBmaXQgaW4gYSBzaW5nbGUgZGlnaXQuDQogICAgLy8vIC0gQ29tcGxleGl0eTogTygxKSB3aXRoIDIgZGl2aXNpb25zLCA2IG11bHRpcGxpY2F0aW9ucyBhbmQgfjEyIG9yIHNvIGFkZGl0aW9ucy9zdWJ0cmFjdGlvbnMuDQogICAgaW50ZXJuYWwgZnVuYyBmYXN0RGl2aWRpbmdGdWxsV2lkdGgoXyBkaXZpZGVuZDogKGhpZ2g6IFNlbGYsIGxvdzogU2VsZi5NYWduaXR1ZGUpKSAtPiAocXVvdGllbnQ6IFNlbGYsIHJlbWFpbmRlcjogU2VsZikgew0KICAgICAgICAvLyBEaXZpc2lvbiBpcyBjb21wbGljYXRlZDsgZG9pbmcgaXQgd2l0aCBzaW5nbGUtZGlnaXQgb3BlcmF0aW9ucyBpcyBtYWRkZW5pbmdseSBjb21wbGljYXRlZC4NCiAgICAgICAgLy8gVGhpcyBpcyBhIFN3aWZ0IGFkYXB0YXRpb24gZm9yICJkaXZsdTIiIGluIEhhY2tlcidzIERlbGlnaHQsDQogICAgICAgIC8vIHdoaWNoIGlzIGluIHR1cm4gYSBDIGFkYXB0YXRpb24gb2YgS251dGgncyBBbGdvcml0aG0gRCAoVEFPQ1Agdm9sIDIsIDQuMy4xKS4NCiAgICAgICAgcHJlY29uZGl0aW9uKGRpdmlkZW5kLmhpZ2ggPCBzZWxmKQ0KDQogICAgICAgIC8vIFRoaXMgcmVwbGFjZXMgdGhlIGltcGxlbWVudGF0aW9uIGluIHN0ZGxpYiwgd2hpY2ggaXMgbXVjaCBzbG93ZXIuDQogICAgICAgIC8vIEZJWE1FOiBTcGVlZCB1cCBzdGRsaWIuIEl0IHNob3VsZCB1c2UgZnVsbC13aWR0aCBpZGl2IG9uIEludGVsIHByb2Nlc3NvcnMsIGFuZA0KICAgICAgICAvLyBmYWxsIGJhY2sgdG8gYSByZWFzb25hYmx5IGZhc3QgYWxnb3JpdGhtIGVsc2V3aGVyZS4NCg0KICAgICAgICAvLyBUaGUgdHJpY2sgaGVyZSBpcyB0aGF0IHdlJ3JlIGFjdHVhbGx5IGltcGxlbWVudGluZyBhIDQvMiBsb25nIGRpdmlzaW9uIHVzaW5nIGhhbGYtd29yZHMsDQogICAgICAgIC8vIHdpdGggdGhlIGxvbmcgZGl2aXNpb24gbG9vcCB1bnJvbGxlZCBpbnRvIHR3byAzLzIgaGFsZi13b3JkIGRpdmlzaW9ucy4NCiAgICAgICAgLy8gTHVja2lseSwgMy8yIGhhbGYtd29yZCBkaXZpc2lvbiBjYW4gYmUgYXBwcm94aW1hdGVkIGJ5IGEgc2luZ2xlIGZ1bGwtd29yZCBkaXZpc2lvbiBvcGVyYXRpb24NCiAgICAgICAgLy8gdGhhdCwgd2hlbiB0aGUgZGl2aXNvciBpcyBub3JtYWxpemVkLCBkaWZmZXJzIGZyb20gdGhlIGNvcnJlY3QgcmVzdWx0IGJ5IGF0IG1vc3QgMi4NCg0KICAgICAgICAvLy8gRmluZCB0aGUgaGFsZi13b3JkIHF1b3RpZW50IGluIGB1IC8gdm5gLCB3aGljaCBtdXN0IGJlIG5vcm1hbGl6ZWQuDQogICAgICAgIC8vLyBgdWAgY29udGFpbnMgdGhyZWUgaGFsZi13b3JkcyBpbiB0aGUgdHdvIGhhbHZlcyBvZiBgdS5oaWdoYCBhbmQgdGhlIGxvd2VyIGhhbGYgb2YNCiAgICAgICAgLy8vIGB1Lmxvd2AuIChUaGUgd2VpcmQgZGlzdHJpYnV0aW9uIG1ha2VzIGZvciBhIHNsaWdodGx5IGJldHRlciBmaXQgd2l0aCB0aGUgaW5wdXQuKQ0KICAgICAgICAvLy8gYHZuYCBjb250YWlucyB0aGUgbm9ybWFsaXplZCBkaXZpc29yLCBjb25zaXN0aW5nIG9mIHR3byBoYWxmLXdvcmRzLg0KICAgICAgICAvLy8NCiAgICAgICAgLy8vIC0gUmVxdWlyZXM6IHUuaGlnaCA8IHZuICYmIHUubG93LmhpZ2ggPT0gMCAmJiB2bi5sZWFkaW5nWmVyb0JpdENvdW50ID09IDANCiAgICAgICAgZnVuYyBxdW90aWVudChkaXZpZGluZyB1OiAoaGlnaDogU2VsZiwgbG93OiBTZWxmKSwgYnkgdm46IFNlbGYpIC0+IFNlbGYgew0KICAgICAgICAgICAgbGV0ICh2bjEsIHZuMCkgPSB2bi5zcGxpdA0KICAgICAgICAgICAgLy8gR2V0IGFwcHJveGltYXRlIHF1b3RpZW50Lg0KICAgICAgICAgICAgbGV0IChxLCByKSA9IHUuaGlnaC5xdW90aWVudEFuZFJlbWFpbmRlcihkaXZpZGluZ0J5OiB2bjEpDQogICAgICAgICAgICBsZXQgcCA9IHEgKiB2bjANCiAgICAgICAgICAgIC8vIHEgaXMgb2Z0ZW4gYWxyZWFkeSBjb3JyZWN0LCBidXQgc29tZXRpbWVzIHRoZSBhcHByb3hpbWF0aW9uIG92ZXJzaG9vdHMgYnkgYXQgbW9zdCAyLg0KICAgICAgICAgICAgLy8gVGhlIGNvZGUgdGhhdCBmb2xsb3dzIGNoZWNrcyBmb3IgdGhpcyB3aGlsZSBiZWluZyBjYXJlZnVsIHRvIG9ubHkgcGVyZm9ybSBzaW5nbGUtZGlnaXQgb3BlcmF0aW9ucy4NCiAgICAgICAgICAgIGlmIHEuaGlnaCA9PSAwICYmIHAgPD0gci51cHNoaWZ0ZWQgKyB1LmxvdyB7IHJldHVybiBxIH0NCiAgICAgICAgICAgIGxldCByMiA9IHIgKyB2bjENCiAgICAgICAgICAgIGlmIHIyLmhpZ2ggIT0gMCB7IHJldHVybiBxIC0gMSB9DQogICAgICAgICAgICBpZiAocSAtIDEpLmhpZ2ggPT0gMCAmJiBwIC0gdm4wIDw9IHIyLnVwc2hpZnRlZCArIHUubG93IHsgcmV0dXJuIHEgLSAxIH0NCiAgICAgICAgICAgIC8vYXNzZXJ0KChyICsgMiAqIHZuMSkuaGlnaCAhPSAwIHx8IHAgLSAyICogdm4wIDw9IChyICsgMiAqIHZuMSkudXBzaGlmdGVkICsgdS5sb3cpDQogICAgICAgICAgICByZXR1cm4gcSAtIDINCiAgICAgICAgfQ0KICAgICAgICAvLy8gRGl2aWRlIDMgaGFsZi1kaWdpdHMgYnkgMiBoYWxmLWRpZ2l0cyB0byBnZXQgYSBoYWxmLWRpZ2l0IHF1b3RpZW50IGFuZCBhIGZ1bGwtZGlnaXQgcmVtYWluZGVyLg0KICAgICAgICAvLy8NCiAgICAgICAgLy8vIC0gUmVxdWlyZXM6IHUuaGlnaCA8IHYgJiYgdS5sb3cuaGlnaCA9PSAwICYmIHZuLndpZHRoID0gd2lkdGgoRGlnaXQpDQogICAgICAgIGZ1bmMgcXVvdGllbnRBbmRSZW1haW5kZXIoZGl2aWRpbmcgdTogKGhpZ2g6IFNlbGYsIGxvdzogU2VsZiksIGJ5IHY6IFNlbGYpIC0+IChxdW90aWVudDogU2VsZiwgcmVtYWluZGVyOiBTZWxmKSB7DQogICAgICAgICAgICBsZXQgcSA9IHF1b3RpZW50KGRpdmlkaW5nOiB1LCBieTogdikNCiAgICAgICAgICAgIC8vIE5vdGUgdGhhdCBgdWgubG93YCBtYXNrcyBvZmYgYSBjb3VwbGUgb2YgYml0cywgYW5kIGBxICogdmAgYW5kIHRoZQ0KICAgICAgICAgICAgLy8gc3VidHJhY3Rpb24gYXJlIGxpa2VseSB0byBvdmVyZmxvdy4gRGVzcGl0ZSB0aGlzLCB0aGUgZW5kIHJlc3VsdCAocmVtYWluZGVyKSB3aWxsDQogICAgICAgICAgICAvLyBzdGlsbCBiZSBjb3JyZWN0IGFuZCBpdCB3aWxsIGZpdCBpbnNpZGUgYSBzaW5nbGUgKGZ1bGwpIERpZ2l0Lg0KICAgICAgICAgICAgbGV0IHIgPSBTZWxmKHUpICYtIHEgJiogdg0KICAgICAgICAgICAgYXNzZXJ0KHIgPCB2KQ0KICAgICAgICAgICAgcmV0dXJuIChxLCByKQ0KICAgICAgICB9DQoNCiAgICAgICAgLy8gTm9ybWFsaXplIHRoZSBkaXZpZGVuZCBhbmQgdGhlIGRpdmlzb3IgKHNlbGYpIHN1Y2ggdGhhdCB0aGUgZGl2aXNvciBoYXMgbm8gbGVhZGluZyB6ZXJvZXMuDQogICAgICAgIGxldCB6ID0gU2VsZihzZWxmLmxlYWRpbmdaZXJvQml0Q291bnQpDQogICAgICAgIGxldCB3ID0gU2VsZihTZWxmLmJpdFdpZHRoKSAtIHoNCiAgICAgICAgbGV0IHZuID0gc2VsZiA8PCB6DQoNCiAgICAgICAgbGV0IHVuMzIgPSAoeiA9PSAwID8gZGl2aWRlbmQuaGlnaCA6IChkaXZpZGVuZC5oaWdoICY8PCB6KSB8ICgoZGl2aWRlbmQubG93IGFzISBTZWxmKSAmPj4gdykpIC8vIE5vIGJpdHMgYXJlIGxvc3QNCiAgICAgICAgbGV0IHVuMTAgPSBkaXZpZGVuZC5sb3cgJjw8IHoNCiAgICAgICAgbGV0ICh1bjEsIHVuMCkgPSB1bjEwLnNwbGl0DQoNCiAgICAgICAgLy8gRGl2aWRlIGAodW4zMix1bjEwKWAgYnkgYHZuYCwgc3BsaXR0aW5nIHRoZSBmdWxsIDQvMiBkaXZpc2lvbiBpbnRvIHR3byAzLzIgb25lcy4NCiAgICAgICAgbGV0IChxMSwgdW4yMSkgPSBxdW90aWVudEFuZFJlbWFpbmRlcihkaXZpZGluZzogKHVuMzIsICh1bjEgYXMhIFNlbGYpKSwgYnk6IHZuKQ0KICAgICAgICBsZXQgKHEwLCBybikgPSBxdW90aWVudEFuZFJlbWFpbmRlcihkaXZpZGluZzogKHVuMjEsICh1bjAgYXMhIFNlbGYpKSwgYnk6IHZuKQ0KDQogICAgICAgIC8vIFVuZG8gbm9ybWFsaXphdGlvbiBvZiB0aGUgcmVtYWluZGVyIGFuZCBjb21iaW5lIHRoZSB0d28gaGFsdmVzIG9mIHRoZSBxdW90aWVudC4NCiAgICAgICAgbGV0IG1vZCA9IHJuID4+IHoNCiAgICAgICAgbGV0IGRpdiA9IFNlbGYoKHExLCBxMCkpDQogICAgICAgIHJldHVybiAoZGl2LCBtb2QpDQogICAgfQ0KDQogICAgLy8vIFJldHVybiB0aGUgcXVvdGllbnQgb2YgdGhlIDMvMi13b3JkIGRpdmlzaW9uIGB4L3lgIGFzIGEgc2luZ2xlIHdvcmQuDQogICAgLy8vDQogICAgLy8vIC0gUmVxdWlyZXM6ICh4LjAsIHguMSkgPD0geSAmJiB5LjAuaGlnaCAhPSAwDQogICAgLy8vIC0gUmV0dXJuczogVGhlIGV4YWN0IHZhbHVlIHdoZW4gaXQgZml0cyBpbiBhIHNpbmdsZSB3b3JkLCBvdGhlcndpc2UgYFNlbGZgLg0KICAgIHN0YXRpYyBmdW5jIGFwcHJveGltYXRlUXVvdGllbnQoZGl2aWRpbmcgeDogKFNlbGYsIFNlbGYsIFNlbGYpLCBieSB5OiAoU2VsZiwgU2VsZikpIC0+IFNlbGYgew0KICAgICAgICAvLyBTdGFydCB3aXRoIHEgPSAoeC4wLCB4LjEpIC8geS4wLCAob3IgV29yZC5tYXggb24gb3ZlcmZsb3cpDQogICAgICAgIHZhciBxOiBTZWxmDQogICAgICAgIHZhciByOiBTZWxmDQogICAgICAgIGlmIHguMCA9PSB5LjAgew0KICAgICAgICAgICAgcSA9IFNlbGYubWF4DQogICAgICAgICAgICBsZXQgKHMsIG8pID0geC4wLmFkZGluZ1JlcG9ydGluZ092ZXJmbG93KHguMSkNCiAgICAgICAgICAgIGlmIG8geyByZXR1cm4gcSB9DQogICAgICAgICAgICByID0gcw0KICAgICAgICB9DQogICAgICAgIGVsc2Ugew0KICAgICAgICAgICAgKHEsIHIpID0geS4wLmZhc3REaXZpZGluZ0Z1bGxXaWR0aCgoeC4wLCAoeC4xIGFzISBNYWduaXR1ZGUpKSkNCiAgICAgICAgfQ0KICAgICAgICAvLyBOb3cgcmVmaW5lIHEgYnkgY29uc2lkZXJpbmcgeC4yIGFuZCB5LjEuDQogICAgICAgIC8vIE5vdGUgdGhhdCBzaW5jZSB5IGlzIG5vcm1hbGl6ZWQsIHEgKiB5IC0geCBpcyBiZXR3ZWVuIDAgYW5kIDIuDQogICAgICAgIGxldCAocGgsIHBsKSA9IHEubXVsdGlwbGllZEZ1bGxXaWR0aChieTogeS4xKQ0KICAgICAgICBpZiBwaCA8IHIgfHwgKHBoID09IHIgJiYgcGwgPD0geC4yKSB7IHJldHVybiBxIH0NCg0KICAgICAgICBsZXQgKHIxLCBybykgPSByLmFkZGluZ1JlcG9ydGluZ092ZXJmbG93KHkuMCkNCiAgICAgICAgaWYgcm8geyByZXR1cm4gcSAtIDEgfQ0KDQogICAgICAgIGxldCAocGwxLCBzbykgPSBwbC5zdWJ0cmFjdGluZ1JlcG9ydGluZ092ZXJmbG93KCh5LjEgYXMhIE1hZ25pdHVkZSkpDQogICAgICAgIGxldCBwaDEgPSAoc28gPyBwaCAtIDEgOiBwaCkNCg0KICAgICAgICBpZiBwaDEgPCByMSB8fCAocGgxID09IHIxICYmIHBsMSA8PSB4LjIpIHsgcmV0dXJuIHEgLSAxIH0NCiAgICAgICAgcmV0dXJuIHEgLSAyDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnVUludCB7DQogICAgLy9NQVJLOiBEaXZpc2lvbg0KDQogICAgLy8vIERpdmlkZSB0aGlzIGludGVnZXIgYnkgdGhlIHdvcmQgYHlgLCBsZWF2aW5nIHRoZSBxdW90aWVudCBpbiBpdHMgcGxhY2UgYW5kIHJldHVybmluZyB0aGUgcmVtYWluZGVyLg0KICAgIC8vLw0KICAgIC8vLyAtIFJlcXVpcmVzOiB5ID4gMA0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oY291bnQpDQogICAgaW50ZXJuYWwgbXV0YXRpbmcgZnVuYyBkaXZpZGUoYnlXb3JkIHk6IFdvcmQpIC0+IFdvcmQgew0KICAgICAgICBwcmVjb25kaXRpb24oeSA+IDApDQogICAgICAgIGlmIHkgPT0gMSB7IHJldHVybiAwIH0NCiAgICAgICAgDQogICAgICAgIHZhciByZW1haW5kZXI6IFdvcmQgPSAwDQogICAgICAgIGZvciBpIGluICgwIC4uPCBjb3VudCkucmV2ZXJzZWQoKSB7DQogICAgICAgICAgICBsZXQgdSA9IHNlbGZbaV0NCiAgICAgICAgICAgIChzZWxmW2ldLCByZW1haW5kZXIpID0geS5mYXN0RGl2aWRpbmdGdWxsV2lkdGgoKHJlbWFpbmRlciwgdSkpDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHJlbWFpbmRlcg0KICAgIH0NCg0KICAgIC8vLyBEaXZpZGUgdGhpcyBpbnRlZ2VyIGJ5IHRoZSB3b3JkIGB5YCBhbmQgcmV0dXJuIHRoZSByZXN1bHRpbmcgcXVvdGllbnQgYW5kIHJlbWFpbmRlci4NCiAgICAvLy8NCiAgICAvLy8gLSBSZXF1aXJlczogeSA+IDANCiAgICAvLy8gLSBSZXR1cm5zOiAocXVvdGllbnQsIHJlbWFpbmRlcikgd2hlcmUgcXVvdGllbnQgPSBmbG9vcih4L3kpLCByZW1haW5kZXIgPSB4IC0gcXVvdGllbnQgKiB5DQogICAgLy8vIC0gQ29tcGxleGl0eTogTyh4LmNvdW50KQ0KICAgIGludGVybmFsIGZ1bmMgcXVvdGllbnRBbmRSZW1haW5kZXIoZGl2aWRpbmdCeVdvcmQgeTogV29yZCkgLT4gKHF1b3RpZW50OiBCaWdVSW50LCByZW1haW5kZXI6IFdvcmQpIHsNCiAgICAgICAgdmFyIGRpdiA9IHNlbGYNCiAgICAgICAgbGV0IG1vZCA9IGRpdi5kaXZpZGUoYnlXb3JkOiB5KQ0KICAgICAgICByZXR1cm4gKGRpdiwgbW9kKQ0KICAgIH0NCg0KICAgIC8vLyBEaXZpZGUgYHhgIGJ5IGB5YCwgcHV0dGluZyB0aGUgcXVvdGllbnQgaW4gYHhgIGFuZCB0aGUgcmVtYWluZGVyIGluIGB5YC4NCiAgICAvLy8gUmV1c2luZyBpbnRlZ2VycyBsaWtlIHRoaXMgcmVkdWNlcyB0aGUgbnVtYmVyIG9mIGFsbG9jYXRpb25zIGR1cmluZyB0aGUgY2FsY3VsYXRpb24uDQogICAgc3RhdGljIGZ1bmMgZGl2aWRlKF8geDogaW5vdXQgQmlnVUludCwgYnkgeTogaW5vdXQgQmlnVUludCkgew0KICAgICAgICAvLyBUaGlzIGlzIGEgU3dpZnQgYWRhcHRhdGlvbiBvZiAiZGl2bW51IiBmcm9tIEhhY2tlcidzIERlbGlnaHQsIHdoaWNoIGlzIGluDQogICAgICAgIC8vIHR1cm4gYSBDIGFkYXB0YXRpb24gb2YgS251dGgncyBBbGdvcml0aG0gRCAoVEFPQ1Agdm9sIDIsIDQuMy4xKS4NCg0KICAgICAgICBwcmVjb25kaXRpb24oIXkuaXNaZXJvKQ0KDQogICAgICAgIC8vIEZpcnN0LCBsZXQncyB0YWtlIGNhcmUgb2YgdGhlIGVhc3kgY2FzZXMuDQogICAgICAgIGlmIHggPCB5IHsNCiAgICAgICAgICAgICh4LCB5KSA9ICgwLCB4KQ0KICAgICAgICAgICAgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgaWYgeS5jb3VudCA9PSAxIHsNCiAgICAgICAgICAgIC8vIFRoZSBzaW5nbGUtd29yZCBjYXNlIHJlZHVjZXMgdG8gYSBzaW1wbGVyIGxvb3AuDQogICAgICAgICAgICB5ID0gQmlnVUludCh4LmRpdmlkZShieVdvcmQ6IHlbMF0pKQ0KICAgICAgICAgICAgcmV0dXJuDQogICAgICAgIH0NCg0KICAgICAgICAvLyBJbiB0aGUgaGFyZCBjYXNlcywgd2Ugd2lsbCBwZXJmb3JtIHRoZSBsb25nIGRpdmlzaW9uIGFsZ29yaXRobSB3ZSBsZWFybmVkIGluIHNjaG9vbC4NCiAgICAgICAgLy8gSXQgd29ya3MgYnkgc3VjY2Vzc2l2ZWx5IGNhbGN1bGF0aW5nIHRoZSBzaW5nbGUtd29yZCBxdW90aWVudCBvZiB0aGUgdG9wIHkuY291bnQgKyAxDQogICAgICAgIC8vIHdvcmRzIG9mIHggZGl2aWRlZCBieSB5LCByZXBsYWNpbmcgdGhlIHRvcCBvZiB4IHdpdGggdGhlIHJlbWFpbmRlciwgYW5kIHJlcGVhdGluZw0KICAgICAgICAvLyB0aGUgcHJvY2VzcyBvbmUgd29yZCBsb3dlci4NCiAgICAgICAgLy8NCiAgICAgICAgLy8gVGhlIHRyaWNreSBwYXJ0IGlzIHRoYXQgdGhlIGFsZ29yaXRobSBuZWVkcyB0byBiZSBhYmxlIHRvIGRvIG4rMS9uIHdvcmQgZGl2aXNpb25zLA0KICAgICAgICAvLyBidXQgd2Ugb25seSBoYXZlIGEgcHJpbWl0aXZlIGZvciBkaXZpZGluZyB0d28gd29yZHMgYnkgYSBzaW5nbGUNCiAgICAgICAgLy8gd29yZC4gKFJlbWVtYmVyIHRoYXQgdGhpcyBzdGVwIGlzIGFsc28gdHJpY2t5IHdoZW4gd2UgZG8gaXQgb24gcGFwZXIhKQ0KICAgICAgICAvLw0KICAgICAgICAvLyBUaGUgc29sdXRpb24gaXMgdGhhdCB0aGUgbG9uZyBkaXZpc2lvbiBjYW4gYmUgYXBwcm94aW1hdGVkIGJ5IGEgc2luZ2xlIGZ1bGwgZGl2aXNpb24NCiAgICAgICAgLy8gdXNpbmcganVzdCB0aGUgbW9zdCBzaWduaWZpY2FudCB3b3Jkcy4gV2UgY2FuIHRoZW4gdXNlIG11bHRpcGxpY2F0aW9ucyBhbmQNCiAgICAgICAgLy8gc3VidHJhY3Rpb25zIHRvIHJlZmluZSB0aGUgYXBwcm94aW1hdGlvbiB1bnRpbCB3ZSBnZXQgdGhlIGNvcnJlY3QgcXVvdGllbnQgd29yZC4NCiAgICAgICAgLy8NCiAgICAgICAgLy8gV2UgY291bGQgZG8gdGhpcyBieSBkb2luZyBhIHNpbXBsZSAyLzEgZnVsbCBkaXZpc2lvbiwgYnV0IEtudXRoIGdvZXMgb25lIHN0ZXAgZnVydGhlciwNCiAgICAgICAgLy8gYW5kIGltcGxlbWVudHMgYSAzLzIgZGl2aXNpb24uIFRoaXMgcmVzdWx0cyBpbiBhbiBleGFjdCBhcHByb3hpbWF0aW9uIGluIHRoZQ0KICAgICAgICAvLyB2YXN0IG1ham9yaXR5IG9mIGNhc2VzLCBlbGltaW5hdGluZyBhbiBleHRyYSBzdWJ0cmFjdGlvbiBvdmVyIGJpZyBpbnRlZ2Vycy4NCiAgICAgICAgLy8NCiAgICAgICAgLy8gVGhlIGZ1bmN0aW9uIGBhcHByb3hpbWF0ZVF1b3RpZW50YCBhYm92ZSBpbXBsZW1lbnRzIEtudXRoJ3MgMy8yIGRpdmlzaW9uIGFsZ29yaXRobS4NCiAgICAgICAgLy8gSXQgcmVxdWlyZXMgdGhhdCB0aGUgZGl2aXNvcidzIG1vc3Qgc2lnbmlmaWNhbnQgd29yZCBpcyBsYXJnZXIgdGhhbg0KICAgICAgICAvLyBXb3JkLm1heCAvIDIuIFRoaXMgZW5zdXJlcyB0aGF0IHRoZSBhcHByb3hpbWF0aW9uIGhhcyB0aW55IGVycm9yIGJvdW5kcywNCiAgICAgICAgLy8gd2hpY2ggaXMgd2hhdCBtYWtlcyB0aGlzIGVudGlyZSBhcHByb2FjaCB2aWFibGUuDQogICAgICAgIC8vIFRvIHNhdGlzZnkgdGhpcyByZXF1aXJlbWVudCwgd2Ugd2lsbCBub3JtYWxpemUgdGhlIGRpdmlzaW9uIGJ5IG11bHRpcGx5aW5nDQogICAgICAgIC8vIGJvdGggdGhlIGRpdmlzb3IgYW5kIHRoZSBkaXZpZGVuZCBieSB0aGUgc2FtZSAoc21hbGwpIGZhY3Rvci4NCiAgICAgICAgbGV0IHogPSB5LmxlYWRpbmdaZXJvQml0Q291bnQNCiAgICAgICAgeSA8PD0geg0KICAgICAgICB4IDw8PSB6IC8vIFdlJ2xsIGNhbGN1bGF0ZSB0aGUgcmVtYWluZGVyIGluIHRoZSBub3JtYWxpemVkIGRpdmlkZW5kLg0KICAgICAgICB2YXIgcXVvdGllbnQgPSBCaWdVSW50KCkNCiAgICAgICAgYXNzZXJ0KHkubGVhZGluZ1plcm9CaXRDb3VudCA9PSAwKQ0KDQogICAgICAgIC8vIFdlJ3JlIHJlYWR5IHRvIHN0YXJ0IHRoZSBsb25nIGRpdmlzaW9uIQ0KICAgICAgICBsZXQgZGMgPSB5LmNvdW50DQogICAgICAgIGxldCBkMSA9IHlbZGMgLSAxXQ0KICAgICAgICBsZXQgZDAgPSB5W2RjIC0gMl0NCiAgICAgICAgdmFyIHByb2R1Y3Q6IEJpZ1VJbnQgPSAwDQogICAgICAgIGZvciBqIGluIChkYyAuLi4geC5jb3VudCkucmV2ZXJzZWQoKSB7DQogICAgICAgICAgICAvLyBBcHByb3hpbWF0ZSBkaXZpZGluZyB0aGUgdG9wIGRjKzEgd29yZHMgb2YgYHJlbWFpbmRlcmAgdXNpbmcgdGhlIHRvcG1vc3QgMy8yIHdvcmRzLg0KICAgICAgICAgICAgbGV0IHIyID0geFtqXQ0KICAgICAgICAgICAgbGV0IHIxID0geFtqIC0gMV0NCiAgICAgICAgICAgIGxldCByMCA9IHhbaiAtIDJdDQogICAgICAgICAgICBsZXQgcSA9IFdvcmQuYXBwcm94aW1hdGVRdW90aWVudChkaXZpZGluZzogKHIyLCByMSwgcjApLCBieTogKGQxLCBkMCkpDQoNCiAgICAgICAgICAgIC8vIE11bHRpcGx5IHRoZSBlbnRpcmUgZGl2aXNvciB3aXRoIGBxYCBhbmQgc3VidHJhY3QgdGhlIHJlc3VsdCBmcm9tIHJlbWFpbmRlci4NCiAgICAgICAgICAgIC8vIE5vcm1hbGl6YXRpb24gZW5zdXJlcyB0aGUgMy8yIHF1b3RpZW50IHdpbGwgZWl0aGVyIGJlIGV4YWN0IGZvciB0aGUgZnVsbCBkaXZpc2lvbiwgb3INCiAgICAgICAgICAgIC8vIGl0IG1heSBvdmVyc2hvb3QgYnkgYXQgbW9zdCAxLCBpbiB3aGljaCBjYXNlIHRoZSBwcm9kdWN0IHdpbGwgYmUgZ3JlYXRlcg0KICAgICAgICAgICAgLy8gdGhhbiB0aGUgcmVtYWluZGVyLg0KICAgICAgICAgICAgcHJvZHVjdC5sb2FkKHkpDQogICAgICAgICAgICBwcm9kdWN0Lm11bHRpcGx5KGJ5V29yZDogcSkNCiAgICAgICAgICAgIGlmIHByb2R1Y3QgPD0geC5leHRyYWN0KGogLSBkYyAuLjwgaiArIDEpIHsNCiAgICAgICAgICAgICAgICB4LnN1YnRyYWN0KHByb2R1Y3QsIHNoaWZ0ZWRCeTogaiAtIGRjKQ0KICAgICAgICAgICAgICAgIHF1b3RpZW50W2ogLSBkY10gPSBxDQogICAgICAgICAgICB9DQogICAgICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgICAgICAvLyBUaGlzIGNhc2UgaXMgZXh0cmVtZWx5IHJhcmUgLS0gaXQgaGFzIGEgcHJvYmFiaWxpdHkgb2YgMS8yXihXb3JkLmJpdFdpZHRoIC0gMSkuDQogICAgICAgICAgICAgICAgeC5hZGQoeSwgc2hpZnRlZEJ5OiBqIC0gZGMpDQogICAgICAgICAgICAgICAgeC5zdWJ0cmFjdChwcm9kdWN0LCBzaGlmdGVkQnk6IGogLSBkYykNCiAgICAgICAgICAgICAgICBxdW90aWVudFtqIC0gZGNdID0gcSAtIDENCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICAvLyBUaGUgcmVtYWluZGVyJ3Mgbm9ybWFsaXphdGlvbiBuZWVkcyB0byBiZSB1bmRvbmUsIGJ1dCBvdGhlcndpc2Ugd2UncmUgZG9uZS4NCiAgICAgICAgeCA+Pj0geg0KICAgICAgICB5ID0geA0KICAgICAgICB4ID0gcXVvdGllbnQNCiAgICB9DQoNCiAgICAvLy8gRGl2aWRlIGB4YCBieSBgeWAsIHB1dHRpbmcgdGhlIHJlbWFpbmRlciBpbiBgeGAuDQogICAgbXV0YXRpbmcgZnVuYyBmb3JtUmVtYWluZGVyKGRpdmlkaW5nQnkgeTogQmlnVUludCwgbm9ybWFsaXplZEJ5IHNoaWZ0OiBJbnQpIHsNCiAgICAgICAgcHJlY29uZGl0aW9uKCF5LmlzWmVybykNCiAgICAgICAgYXNzZXJ0KHkubGVhZGluZ1plcm9CaXRDb3VudCA9PSAwKQ0KICAgICAgICBpZiB5LmNvdW50ID09IDEgew0KICAgICAgICAgICAgbGV0IHJlbWFpbmRlciA9IHNlbGYuZGl2aWRlKGJ5V29yZDogeVswXSA+PiBzaGlmdCkNCiAgICAgICAgICAgIHNlbGYubG9hZChCaWdVSW50KHJlbWFpbmRlcikpDQogICAgICAgICAgICByZXR1cm4NCiAgICAgICAgfQ0KICAgICAgICBzZWxmIDw8PSBzaGlmdA0KICAgICAgICBpZiBzZWxmID49IHkgew0KICAgICAgICAgICAgbGV0IGRjID0geS5jb3VudA0KICAgICAgICAgICAgbGV0IGQxID0geVtkYyAtIDFdDQogICAgICAgICAgICBsZXQgZDAgPSB5W2RjIC0gMl0NCiAgICAgICAgICAgIHZhciBwcm9kdWN0OiBCaWdVSW50ID0gMA0KICAgICAgICAgICAgZm9yIGogaW4gKGRjIC4uLiBzZWxmLmNvdW50KS5yZXZlcnNlZCgpIHsNCiAgICAgICAgICAgICAgICBsZXQgcjIgPSBzZWxmW2pdDQogICAgICAgICAgICAgICAgbGV0IHIxID0gc2VsZltqIC0gMV0NCiAgICAgICAgICAgICAgICBsZXQgcjAgPSBzZWxmW2ogLSAyXQ0KICAgICAgICAgICAgICAgIGxldCBxID0gV29yZC5hcHByb3hpbWF0ZVF1b3RpZW50KGRpdmlkaW5nOiAocjIsIHIxLCByMCksIGJ5OiAoZDEsIGQwKSkNCiAgICAgICAgICAgICAgICBwcm9kdWN0LmxvYWQoeSkNCiAgICAgICAgICAgICAgICBwcm9kdWN0Lm11bHRpcGx5KGJ5V29yZDogcSkNCiAgICAgICAgICAgICAgICBpZiBwcm9kdWN0IDw9IHNlbGYuZXh0cmFjdChqIC0gZGMgLi48IGogKyAxKSB7DQogICAgICAgICAgICAgICAgICAgIHNlbGYuc3VidHJhY3QocHJvZHVjdCwgc2hpZnRlZEJ5OiBqIC0gZGMpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICBzZWxmLmFkZCh5LCBzaGlmdGVkQnk6IGogLSBkYykNCiAgICAgICAgICAgICAgICAgICAgc2VsZi5zdWJ0cmFjdChwcm9kdWN0LCBzaGlmdGVkQnk6IGogLSBkYykNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgc2VsZiA+Pj0gc2hpZnQNCiAgICB9DQoNCg0KICAgIC8vLyBEaXZpZGUgdGhpcyBpbnRlZ2VyIGJ5IGB5YCBhbmQgcmV0dXJuIHRoZSByZXN1bHRpbmcgcXVvdGllbnQgYW5kIHJlbWFpbmRlci4NCiAgICAvLy8NCiAgICAvLy8gLSBSZXF1aXJlczogYHkgPiAwYA0KICAgIC8vLyAtIFJldHVybnM6IGAocXVvdGllbnQsIHJlbWFpbmRlcilgIHdoZXJlIGBxdW90aWVudCA9IGZsb29yKHNlbGYveSlgLCBgcmVtYWluZGVyID0gc2VsZiAtIHF1b3RpZW50ICogeWANCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50XjIpDQogICAgcHVibGljIGZ1bmMgcXVvdGllbnRBbmRSZW1haW5kZXIoZGl2aWRpbmdCeSB5OiBCaWdVSW50KSAtPiAocXVvdGllbnQ6IEJpZ1VJbnQsIHJlbWFpbmRlcjogQmlnVUludCkgew0KICAgICAgICB2YXIgeCA9IHNlbGYNCiAgICAgICAgdmFyIHkgPSB5DQogICAgICAgIEJpZ1VJbnQuZGl2aWRlKCZ4LCBieTogJnkpDQogICAgICAgIHJldHVybiAoeCwgeSkNCiAgICB9DQoNCiAgICAvLy8gRGl2aWRlIGB4YCBieSBgeWAgYW5kIHJldHVybiB0aGUgcXVvdGllbnQuDQogICAgLy8vDQogICAgLy8vIC0gTm90ZTogVXNlIGBkaXZpZGVkKGJ5OilgIGlmIHlvdSBhbHNvIG5lZWQgdGhlIHJlbWFpbmRlci4NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgLyh4OiBCaWdVSW50LCB5OiBCaWdVSW50KSAtPiBCaWdVSW50IHsNCiAgICAgICAgcmV0dXJuIHgucXVvdGllbnRBbmRSZW1haW5kZXIoZGl2aWRpbmdCeTogeSkucXVvdGllbnQNCiAgICB9DQoNCiAgICAvLy8gRGl2aWRlIGB4YCBieSBgeWAgYW5kIHJldHVybiB0aGUgcmVtYWluZGVyLg0KICAgIC8vLw0KICAgIC8vLyAtIE5vdGU6IFVzZSBgZGl2aWRlZChieTopYCBpZiB5b3UgYWxzbyBuZWVkIHRoZSByZW1haW5kZXIuDQogICAgcHVibGljIHN0YXRpYyBmdW5jICUoeDogQmlnVUludCwgeTogQmlnVUludCkgLT4gQmlnVUludCB7DQogICAgICAgIHZhciB4ID0geA0KICAgICAgICBsZXQgc2hpZnQgPSB5LmxlYWRpbmdaZXJvQml0Q291bnQNCiAgICAgICAgeC5mb3JtUmVtYWluZGVyKGRpdmlkaW5nQnk6IHkgPDwgc2hpZnQsIG5vcm1hbGl6ZWRCeTogc2hpZnQpDQogICAgICAgIHJldHVybiB4DQogICAgfQ0KDQogICAgLy8vIERpdmlkZSBgeGAgYnkgYHlgIGFuZCBzdG9yZSB0aGUgcXVvdGllbnQgaW4gYHhgLg0KICAgIC8vLw0KICAgIC8vLyAtIE5vdGU6IFVzZSBgZGl2aWRlZChieTopYCBpZiB5b3UgYWxzbyBuZWVkIHRoZSByZW1haW5kZXIuDQogICAgcHVibGljIHN0YXRpYyBmdW5jIC89KHg6IGlub3V0IEJpZ1VJbnQsIHk6IEJpZ1VJbnQpIHsNCiAgICAgICAgdmFyIHkgPSB5DQogICAgICAgIEJpZ1VJbnQuZGl2aWRlKCZ4LCBieTogJnkpDQogICAgfQ0KDQogICAgLy8vIERpdmlkZSBgeGAgYnkgYHlgIGFuZCBzdG9yZSB0aGUgcmVtYWluZGVyIGluIGB4YC4NCiAgICAvLy8NCiAgICAvLy8gLSBOb3RlOiBVc2UgYGRpdmlkZWQoYnk6KWAgaWYgeW91IGFsc28gbmVlZCB0aGUgcmVtYWluZGVyLg0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyAlPSh4OiBpbm91dCBCaWdVSW50LCB5OiBCaWdVSW50KSB7DQogICAgICAgIGxldCBzaGlmdCA9IHkubGVhZGluZ1plcm9CaXRDb3VudA0KICAgICAgICB4LmZvcm1SZW1haW5kZXIoZGl2aWRpbmdCeTogeSA8PCBzaGlmdCwgbm9ybWFsaXplZEJ5OiBzaGlmdCkNCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBCaWdJbnQgew0KICAgIC8vLyBEaXZpZGUgdGhpcyBpbnRlZ2VyIGJ5IGB5YCBhbmQgcmV0dXJuIHRoZSByZXN1bHRpbmcgcXVvdGllbnQgYW5kIHJlbWFpbmRlci4NCiAgICAvLy8NCiAgICAvLy8gLSBSZXF1aXJlczogYHkgPiAwYA0KICAgIC8vLyAtIFJldHVybnM6IGAocXVvdGllbnQsIHJlbWFpbmRlcilgIHdoZXJlIGBxdW90aWVudCA9IGZsb29yKHNlbGYveSlgLCBgcmVtYWluZGVyID0gc2VsZiAtIHF1b3RpZW50ICogeWANCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50XjIpDQogICAgcHVibGljIGZ1bmMgcXVvdGllbnRBbmRSZW1haW5kZXIoZGl2aWRpbmdCeSB5OiBCaWdJbnQpIC0+IChxdW90aWVudDogQmlnSW50LCByZW1haW5kZXI6IEJpZ0ludCkgew0KICAgICAgICB2YXIgYSA9IHNlbGYubWFnbml0dWRlDQogICAgICAgIHZhciBiID0geS5tYWduaXR1ZGUNCiAgICAgICAgQmlnVUludC5kaXZpZGUoJmEsIGJ5OiAmYikNCiAgICAgICAgcmV0dXJuIChCaWdJbnQoc2lnbjogc2VsZi5zaWduID09IHkuc2lnbiA/IC5wbHVzIDogLm1pbnVzLCBtYWduaXR1ZGU6IGEpLA0KICAgICAgICAgICAgICAgIEJpZ0ludChzaWduOiBzZWxmLnNpZ24sIG1hZ25pdHVkZTogYikpDQogICAgfQ0KDQogICAgLy8vIERpdmlkZSBgYWAgYnkgYGJgIGFuZCByZXR1cm4gdGhlIHF1b3RpZW50LiBUcmFwcyBpZiBgYmAgaXMgemVyby4NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgLyhhOiBCaWdJbnQsIGI6IEJpZ0ludCkgLT4gQmlnSW50IHsNCiAgICAgICAgcmV0dXJuIEJpZ0ludChzaWduOiBhLnNpZ24gPT0gYi5zaWduID8gLnBsdXMgOiAubWludXMsIG1hZ25pdHVkZTogYS5tYWduaXR1ZGUgLyBiLm1hZ25pdHVkZSkNCiAgICB9DQoNCiAgICAvLy8gRGl2aWRlIGBhYCBieSBgYmAgYW5kIHJldHVybiB0aGUgcmVtYWluZGVyLiBUaGUgcmVzdWx0IGhhcyB0aGUgc2FtZSBzaWduIGFzIGBhYC4NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgJShhOiBCaWdJbnQsIGI6IEJpZ0ludCkgLT4gQmlnSW50IHsNCiAgICAgICAgcmV0dXJuIEJpZ0ludChzaWduOiBhLnNpZ24sIG1hZ25pdHVkZTogYS5tYWduaXR1ZGUgJSBiLm1hZ25pdHVkZSkNCiAgICB9DQoNCiAgICAvLy8gUmV0dXJuIHRoZSByZXN1bHQgb2YgYGFgIG1vZCBgYmAuIFRoZSByZXN1bHQgaXMgYWx3YXlzIGEgbm9ubmVnYXRpdmUgaW50ZWdlciB0aGF0IGlzIGxlc3MgdGhhbiB0aGUgYWJzb2x1dGUgdmFsdWUgb2YgYGJgLg0KICAgIHB1YmxpYyBmdW5jIG1vZHVsdXMoXyBtb2Q6IEJpZ0ludCkgLT4gQmlnSW50IHsNCiAgICAgICAgbGV0IHJlbWFpbmRlciA9IHNlbGYubWFnbml0dWRlICUgbW9kLm1hZ25pdHVkZQ0KICAgICAgICByZXR1cm4gQmlnSW50KA0KICAgICAgICAgICAgc2VsZi5zaWduID09IC5taW51cyAmJiAhcmVtYWluZGVyLmlzWmVybw0KICAgICAgICAgICAgICAgID8gbW9kLm1hZ25pdHVkZSAtIHJlbWFpbmRlcg0KICAgICAgICAgICAgICAgIDogcmVtYWluZGVyKQ0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIEJpZ0ludCB7DQogICAgLy8vIERpdmlkZSBgYWAgYnkgYGJgIHN0b3JpbmcgdGhlIHF1b3RpZW50IGluIGBhYC4NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgLz0oYTogaW5vdXQgQmlnSW50LCBiOiBCaWdJbnQpIHsgYSA9IGEgLyBiIH0NCiAgICAvLy8gRGl2aWRlIGBhYCBieSBgYmAgc3RvcmluZyB0aGUgcmVtYWluZGVyIGluIGBhYC4NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgJT0oYTogaW5vdXQgQmlnSW50LCBiOiBCaWdJbnQpIHsgYSA9IGEgJSBiIH0NCn0NCg==
+//
+//  Division.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2016-01-03.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+//MARK: Full-width multiplication and division
+
+// TODO: Return to `where Magnitude == Self` when SR-13491 is resolved
+extension FixedWidthInteger {
+    private var halfShift: Self {
+        return Self(Self.bitWidth / 2)
+
+    }
+    private var high: Self {
+        return self &>> halfShift
+    }
+
+    private var low: Self {
+        let mask: Self = 1 &<< halfShift - 1
+        return self & mask
+    }
+
+    private var upshifted: Self {
+        return self &<< halfShift
+    }
+
+    private var split: (high: Self, low: Self) {
+        return (self.high, self.low)
+    }
+
+    private init(_ value: (high: Self, low: Self)) {
+        self = value.high.upshifted + value.low
+    }
+
+    /// Divide the double-width integer `dividend` by `self` and return the quotient and remainder.
+    ///
+    /// - Requires: `dividend.high < self`, so that the result will fit in a single digit.
+    /// - Complexity: O(1) with 2 divisions, 6 multiplications and ~12 or so additions/subtractions.
+    internal func fastDividingFullWidth(_ dividend: (high: Self, low: Self.Magnitude)) -> (quotient: Self, remainder: Self) {
+        // Division is complicated; doing it with single-digit operations is maddeningly complicated.
+        // This is a Swift adaptation for "divlu2" in Hacker's Delight,
+        // which is in turn a C adaptation of Knuth's Algorithm D (TAOCP vol 2, 4.3.1).
+        precondition(dividend.high < self)
+
+        // This replaces the implementation in stdlib, which is much slower.
+        // FIXME: Speed up stdlib. It should use full-width idiv on Intel processors, and
+        // fall back to a reasonably fast algorithm elsewhere.
+
+        // The trick here is that we're actually implementing a 4/2 long division using half-words,
+        // with the long division loop unrolled into two 3/2 half-word divisions.
+        // Luckily, 3/2 half-word division can be approximated by a single full-word division operation
+        // that, when the divisor is normalized, differs from the correct result by at most 2.
+
+        /// Find the half-word quotient in `u / vn`, which must be normalized.
+        /// `u` contains three half-words in the two halves of `u.high` and the lower half of
+        /// `u.low`. (The weird distribution makes for a slightly better fit with the input.)
+        /// `vn` contains the normalized divisor, consisting of two half-words.
+        ///
+        /// - Requires: u.high < vn && u.low.high == 0 && vn.leadingZeroBitCount == 0
+        func quotient(dividing u: (high: Self, low: Self), by vn: Self) -> Self {
+            let (vn1, vn0) = vn.split
+            // Get approximate quotient.
+            let (q, r) = u.high.quotientAndRemainder(dividingBy: vn1)
+            let p = q * vn0
+            // q is often already correct, but sometimes the approximation overshoots by at most 2.
+            // The code that follows checks for this while being careful to only perform single-digit operations.
+            if q.high == 0 && p <= r.upshifted + u.low { return q }
+            let r2 = r + vn1
+            if r2.high != 0 { return q - 1 }
+            if (q - 1).high == 0 && p - vn0 <= r2.upshifted + u.low { return q - 1 }
+            //assert((r + 2 * vn1).high != 0 || p - 2 * vn0 <= (r + 2 * vn1).upshifted + u.low)
+            return q - 2
+        }
+        /// Divide 3 half-digits by 2 half-digits to get a half-digit quotient and a full-digit remainder.
+        ///
+        /// - Requires: u.high < v && u.low.high == 0 && vn.width = width(Digit)
+        func quotientAndRemainder(dividing u: (high: Self, low: Self), by v: Self) -> (quotient: Self, remainder: Self) {
+            let q = quotient(dividing: u, by: v)
+            // Note that `uh.low` masks off a couple of bits, and `q * v` and the
+            // subtraction are likely to overflow. Despite this, the end result (remainder) will
+            // still be correct and it will fit inside a single (full) Digit.
+            let r = Self(u) &- q &* v
+            assert(r < v)
+            return (q, r)
+        }
+
+        // Normalize the dividend and the divisor (self) such that the divisor has no leading zeroes.
+        let z = Self(self.leadingZeroBitCount)
+        let w = Self(Self.bitWidth) - z
+        let vn = self << z
+
+        let un32 = (z == 0 ? dividend.high : (dividend.high &<< z) | ((dividend.low as! Self) &>> w)) // No bits are lost
+        let un10 = dividend.low &<< z
+        let (un1, un0) = un10.split
+
+        // Divide `(un32,un10)` by `vn`, splitting the full 4/2 division into two 3/2 ones.
+        let (q1, un21) = quotientAndRemainder(dividing: (un32, (un1 as! Self)), by: vn)
+        let (q0, rn) = quotientAndRemainder(dividing: (un21, (un0 as! Self)), by: vn)
+
+        // Undo normalization of the remainder and combine the two halves of the quotient.
+        let mod = rn >> z
+        let div = Self((q1, q0))
+        return (div, mod)
+    }
+
+    /// Return the quotient of the 3/2-word division `x/y` as a single word.
+    ///
+    /// - Requires: (x.0, x.1) <= y && y.0.high != 0
+    /// - Returns: The exact value when it fits in a single word, otherwise `Self`.
+    static func approximateQuotient(dividing x: (Self, Self, Self), by y: (Self, Self)) -> Self {
+        // Start with q = (x.0, x.1) / y.0, (or Word.max on overflow)
+        var q: Self
+        var r: Self
+        if x.0 == y.0 {
+            q = Self.max
+            let (s, o) = x.0.addingReportingOverflow(x.1)
+            if o { return q }
+            r = s
+        }
+        else {
+            (q, r) = y.0.fastDividingFullWidth((x.0, (x.1 as! Magnitude)))
+        }
+        // Now refine q by considering x.2 and y.1.
+        // Note that since y is normalized, q * y - x is between 0 and 2.
+        let (ph, pl) = q.multipliedFullWidth(by: y.1)
+        if ph < r || (ph == r && pl <= x.2) { return q }
+
+        let (r1, ro) = r.addingReportingOverflow(y.0)
+        if ro { return q - 1 }
+
+        let (pl1, so) = pl.subtractingReportingOverflow((y.1 as! Magnitude))
+        let ph1 = (so ? ph - 1 : ph)
+
+        if ph1 < r1 || (ph1 == r1 && pl1 <= x.2) { return q - 1 }
+        return q - 2
+    }
+}
+
+extension BigUInt {
+    //MARK: Division
+
+    /// Divide this integer by the word `y`, leaving the quotient in its place and returning the remainder.
+    ///
+    /// - Requires: y > 0
+    /// - Complexity: O(count)
+    internal mutating func divide(byWord y: Word) -> Word {
+        precondition(y > 0)
+        if y == 1 { return 0 }
+        
+        var remainder: Word = 0
+        for i in (0 ..< count).reversed() {
+            let u = self[i]
+            (self[i], remainder) = y.fastDividingFullWidth((remainder, u))
+        }
+        return remainder
+    }
+
+    /// Divide this integer by the word `y` and return the resulting quotient and remainder.
+    ///
+    /// - Requires: y > 0
+    /// - Returns: (quotient, remainder) where quotient = floor(x/y), remainder = x - quotient * y
+    /// - Complexity: O(x.count)
+    internal func quotientAndRemainder(dividingByWord y: Word) -> (quotient: BigUInt, remainder: Word) {
+        var div = self
+        let mod = div.divide(byWord: y)
+        return (div, mod)
+    }
+
+    /// Divide `x` by `y`, putting the quotient in `x` and the remainder in `y`.
+    /// Reusing integers like this reduces the number of allocations during the calculation.
+    static func divide(_ x: inout BigUInt, by y: inout BigUInt) {
+        // This is a Swift adaptation of "divmnu" from Hacker's Delight, which is in
+        // turn a C adaptation of Knuth's Algorithm D (TAOCP vol 2, 4.3.1).
+
+        precondition(!y.isZero)
+
+        // First, let's take care of the easy cases.
+        if x < y {
+            (x, y) = (0, x)
+            return
+        }
+        if y.count == 1 {
+            // The single-word case reduces to a simpler loop.
+            y = BigUInt(x.divide(byWord: y[0]))
+            return
+        }
+
+        // In the hard cases, we will perform the long division algorithm we learned in school.
+        // It works by successively calculating the single-word quotient of the top y.count + 1
+        // words of x divided by y, replacing the top of x with the remainder, and repeating
+        // the process one word lower.
+        //
+        // The tricky part is that the algorithm needs to be able to do n+1/n word divisions,
+        // but we only have a primitive for dividing two words by a single
+        // word. (Remember that this step is also tricky when we do it on paper!)
+        //
+        // The solution is that the long division can be approximated by a single full division
+        // using just the most significant words. We can then use multiplications and
+        // subtractions to refine the approximation until we get the correct quotient word.
+        //
+        // We could do this by doing a simple 2/1 full division, but Knuth goes one step further,
+        // and implements a 3/2 division. This results in an exact approximation in the
+        // vast majority of cases, eliminating an extra subtraction over big integers.
+        //
+        // The function `approximateQuotient` above implements Knuth's 3/2 division algorithm.
+        // It requires that the divisor's most significant word is larger than
+        // Word.max / 2. This ensures that the approximation has tiny error bounds,
+        // which is what makes this entire approach viable.
+        // To satisfy this requirement, we will normalize the division by multiplying
+        // both the divisor and the dividend by the same (small) factor.
+        let z = y.leadingZeroBitCount
+        y <<= z
+        x <<= z // We'll calculate the remainder in the normalized dividend.
+        var quotient = BigUInt()
+        assert(y.leadingZeroBitCount == 0)
+
+        // We're ready to start the long division!
+        let dc = y.count
+        let d1 = y[dc - 1]
+        let d0 = y[dc - 2]
+        var product: BigUInt = 0
+        for j in (dc ... x.count).reversed() {
+            // Approximate dividing the top dc+1 words of `remainder` using the topmost 3/2 words.
+            let r2 = x[j]
+            let r1 = x[j - 1]
+            let r0 = x[j - 2]
+            let q = Word.approximateQuotient(dividing: (r2, r1, r0), by: (d1, d0))
+
+            // Multiply the entire divisor with `q` and subtract the result from remainder.
+            // Normalization ensures the 3/2 quotient will either be exact for the full division, or
+            // it may overshoot by at most 1, in which case the product will be greater
+            // than the remainder.
+            product.load(y)
+            product.multiply(byWord: q)
+            if product <= x.extract(j - dc ..< j + 1) {
+                x.subtract(product, shiftedBy: j - dc)
+                quotient[j - dc] = q
+            }
+            else {
+                // This case is extremely rare -- it has a probability of 1/2^(Word.bitWidth - 1).
+                x.add(y, shiftedBy: j - dc)
+                x.subtract(product, shiftedBy: j - dc)
+                quotient[j - dc] = q - 1
+            }
+        }
+        // The remainder's normalization needs to be undone, but otherwise we're done.
+        x >>= z
+        y = x
+        x = quotient
+    }
+
+    /// Divide `x` by `y`, putting the remainder in `x`.
+    mutating func formRemainder(dividingBy y: BigUInt, normalizedBy shift: Int) {
+        precondition(!y.isZero)
+        assert(y.leadingZeroBitCount == 0)
+        if y.count == 1 {
+            let remainder = self.divide(byWord: y[0] >> shift)
+            self.load(BigUInt(remainder))
+            return
+        }
+        self <<= shift
+        if self >= y {
+            let dc = y.count
+            let d1 = y[dc - 1]
+            let d0 = y[dc - 2]
+            var product: BigUInt = 0
+            for j in (dc ... self.count).reversed() {
+                let r2 = self[j]
+                let r1 = self[j - 1]
+                let r0 = self[j - 2]
+                let q = Word.approximateQuotient(dividing: (r2, r1, r0), by: (d1, d0))
+                product.load(y)
+                product.multiply(byWord: q)
+                if product <= self.extract(j - dc ..< j + 1) {
+                    self.subtract(product, shiftedBy: j - dc)
+                }
+                else {
+                    self.add(y, shiftedBy: j - dc)
+                    self.subtract(product, shiftedBy: j - dc)
+                }
+            }
+        }
+        self >>= shift
+    }
+
+
+    /// Divide this integer by `y` and return the resulting quotient and remainder.
+    ///
+    /// - Requires: `y > 0`
+    /// - Returns: `(quotient, remainder)` where `quotient = floor(self/y)`, `remainder = self - quotient * y`
+    /// - Complexity: O(count^2)
+    public func quotientAndRemainder(dividingBy y: BigUInt) -> (quotient: BigUInt, remainder: BigUInt) {
+        var x = self
+        var y = y
+        BigUInt.divide(&x, by: &y)
+        return (x, y)
+    }
+
+    /// Divide `x` by `y` and return the quotient.
+    ///
+    /// - Note: Use `divided(by:)` if you also need the remainder.
+    public static func /(x: BigUInt, y: BigUInt) -> BigUInt {
+        return x.quotientAndRemainder(dividingBy: y).quotient
+    }
+
+    /// Divide `x` by `y` and return the remainder.
+    ///
+    /// - Note: Use `divided(by:)` if you also need the remainder.
+    public static func %(x: BigUInt, y: BigUInt) -> BigUInt {
+        var x = x
+        let shift = y.leadingZeroBitCount
+        x.formRemainder(dividingBy: y << shift, normalizedBy: shift)
+        return x
+    }
+
+    /// Divide `x` by `y` and store the quotient in `x`.
+    ///
+    /// - Note: Use `divided(by:)` if you also need the remainder.
+    public static func /=(x: inout BigUInt, y: BigUInt) {
+        var y = y
+        BigUInt.divide(&x, by: &y)
+    }
+
+    /// Divide `x` by `y` and store the remainder in `x`.
+    ///
+    /// - Note: Use `divided(by:)` if you also need the remainder.
+    public static func %=(x: inout BigUInt, y: BigUInt) {
+        let shift = y.leadingZeroBitCount
+        x.formRemainder(dividingBy: y << shift, normalizedBy: shift)
+    }
+}
+
+extension BigInt {
+    /// Divide this integer by `y` and return the resulting quotient and remainder.
+    ///
+    /// - Requires: `y > 0`
+    /// - Returns: `(quotient, remainder)` where `quotient = floor(self/y)`, `remainder = self - quotient * y`
+    /// - Complexity: O(count^2)
+    public func quotientAndRemainder(dividingBy y: BigInt) -> (quotient: BigInt, remainder: BigInt) {
+        var a = self.magnitude
+        var b = y.magnitude
+        BigUInt.divide(&a, by: &b)
+        return (BigInt(sign: self.sign == y.sign ? .plus : .minus, magnitude: a),
+                BigInt(sign: self.sign, magnitude: b))
+    }
+
+    /// Divide `a` by `b` and return the quotient. Traps if `b` is zero.
+    public static func /(a: BigInt, b: BigInt) -> BigInt {
+        return BigInt(sign: a.sign == b.sign ? .plus : .minus, magnitude: a.magnitude / b.magnitude)
+    }
+
+    /// Divide `a` by `b` and return the remainder. The result has the same sign as `a`.
+    public static func %(a: BigInt, b: BigInt) -> BigInt {
+        return BigInt(sign: a.sign, magnitude: a.magnitude % b.magnitude)
+    }
+
+    /// Return the result of `a` mod `b`. The result is always a nonnegative integer that is less than the absolute value of `b`.
+    public func modulus(_ mod: BigInt) -> BigInt {
+        let remainder = self.magnitude % mod.magnitude
+        return BigInt(
+            self.sign == .minus && !remainder.isZero
+                ? mod.magnitude - remainder
+                : remainder)
+    }
+}
+
+extension BigInt {
+    /// Divide `a` by `b` storing the quotient in `a`.
+    public static func /=(a: inout BigInt, b: BigInt) { a = a / b }
+    /// Divide `a` by `b` storing the remainder in `a`.
+    public static func %=(a: inout BigInt, b: BigInt) { a = a % b }
+}

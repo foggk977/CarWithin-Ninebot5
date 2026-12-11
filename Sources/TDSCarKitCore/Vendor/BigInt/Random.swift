@@ -1,1 +1,101 @@
-Ly8NCi8vICBSYW5kb20uc3dpZnQNCi8vICBCaWdJbnQNCi8vDQovLyAgQ3JlYXRlZCBieSBLw6Fyb2x5IEzFkXJlbnRleSBvbiAyMDE2LTAxLTA0Lg0KLy8gIENvcHlyaWdodCDCqSAyMDE2LTIwMTcgS8Ohcm9seSBMxZFyZW50ZXkuDQovLw0KDQpleHRlbnNpb24gQmlnVUludCB7DQogICAgLy8vIENyZWF0ZSBhIGJpZyB1bnNpZ25lZCBpbnRlZ2VyIGNvbnNpc3Rpbmcgb2YgYHdpZHRoYCB1bmlmb3JtbHkgZGlzdHJpYnV0ZWQgcmFuZG9tIGJpdHMuDQogICAgLy8vDQogICAgLy8vIC0gUGFyYW1ldGVyIHdpZHRoOiBUaGUgbWF4aW11bSBudW1iZXIgb2Ygb25lIGJpdHMgaW4gdGhlIHJlc3VsdC4NCiAgICAvLy8gLSBQYXJhbWV0ZXIgZ2VuZXJhdG9yOiBUaGUgc291cmNlIG9mIHJhbmRvbW5lc3MuDQogICAgLy8vIC0gUmV0dXJuczogQSBiaWcgdW5zaWduZWQgaW50ZWdlciBsZXNzIHRoYW4gYDEgPDwgd2lkdGhgLg0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyByYW5kb21JbnRlZ2VyPFJORzogUmFuZG9tTnVtYmVyR2VuZXJhdG9yPih3aXRoTWF4aW11bVdpZHRoIHdpZHRoOiBJbnQsIHVzaW5nIGdlbmVyYXRvcjogaW5vdXQgUk5HKSAtPiBCaWdVSW50IHsNCiAgICAgICAgdmFyIHJlc3VsdCA9IEJpZ1VJbnQuemVybw0KICAgICAgICB2YXIgYml0c0xlZnQgPSB3aWR0aA0KICAgICAgICB2YXIgaSA9IDANCiAgICAgICAgbGV0IHdvcmRzTmVlZGVkID0gKHdpZHRoICsgV29yZC5iaXRXaWR0aCAtIDEpIC8gV29yZC5iaXRXaWR0aA0KICAgICAgICBpZiB3b3Jkc05lZWRlZCA+IDIgew0KICAgICAgICAgICAgcmVzdWx0LnJlc2VydmVDYXBhY2l0eSh3b3Jkc05lZWRlZCkNCiAgICAgICAgfQ0KICAgICAgICB3aGlsZSBiaXRzTGVmdCA+PSBXb3JkLmJpdFdpZHRoIHsNCiAgICAgICAgICAgIHJlc3VsdFtpXSA9IGdlbmVyYXRvci5uZXh0KCkNCiAgICAgICAgICAgIGkgKz0gMQ0KICAgICAgICAgICAgYml0c0xlZnQgLT0gV29yZC5iaXRXaWR0aA0KICAgICAgICB9DQogICAgICAgIGlmIGJpdHNMZWZ0ID4gMCB7DQogICAgICAgICAgICBsZXQgbWFzazogV29yZCA9ICgxIDw8IGJpdHNMZWZ0KSAtIDENCiAgICAgICAgICAgIHJlc3VsdFtpXSA9IChnZW5lcmF0b3IubmV4dCgpIGFzIFdvcmQpICYgbWFzaw0KICAgICAgICB9DQogICAgICAgIHJldHVybiByZXN1bHQNCiAgICB9DQoNCiAgICAvLy8gQ3JlYXRlIGEgYmlnIHVuc2lnbmVkIGludGVnZXIgY29uc2lzdGluZyBvZiBgd2lkdGhgIHVuaWZvcm1seSBkaXN0cmlidXRlZCByYW5kb20gYml0cy4NCiAgICAvLy8NCiAgICAvLy8gLSBOb3RlOiBJIHVzZSBhIGBTeXN0ZW1SYW5kb21HZW5lcmF0b3JHZW5lcmF0b3JgIGFzIHRoZSBzb3VyY2Ugb2YgcmFuZG9tbmVzcy4NCiAgICAvLy8NCiAgICAvLy8gLSBQYXJhbWV0ZXIgd2lkdGg6IFRoZSBtYXhpbXVtIG51bWJlciBvZiBvbmUgYml0cyBpbiB0aGUgcmVzdWx0Lg0KICAgIC8vLyAtIFJldHVybnM6IEEgYmlnIHVuc2lnbmVkIGludGVnZXIgbGVzcyB0aGFuIGAxIDw8IHdpZHRoYC4NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgcmFuZG9tSW50ZWdlcih3aXRoTWF4aW11bVdpZHRoIHdpZHRoOiBJbnQpIC0+IEJpZ1VJbnQgew0KICAgICAgICB2YXIgcm5nID0gU3lzdGVtUmFuZG9tTnVtYmVyR2VuZXJhdG9yKCkNCiAgICAgICAgcmV0dXJuIHJhbmRvbUludGVnZXIod2l0aE1heGltdW1XaWR0aDogd2lkdGgsIHVzaW5nOiAmcm5nKQ0KICAgIH0NCg0KICAgIC8vLyBDcmVhdGUgYSBiaWcgdW5zaWduZWQgaW50ZWdlciBjb25zaXN0aW5nIG9mIGB3aWR0aC0xYCB1bmlmb3JtbHkgZGlzdHJpYnV0ZWQgcmFuZG9tIGJpdHMgZm9sbG93ZWQgYnkgYSBvbmUgYml0Lg0KICAgIC8vLw0KICAgIC8vLyAtIE5vdGU6IElmIGB3aWR0aGAgaXMgemVybywgdGhlIHJlc3VsdCBpcyB6ZXJvLg0KICAgIC8vLw0KICAgIC8vLyAtIFBhcmFtZXRlciB3aWR0aDogVGhlIG51bWJlciBvZiBiaXRzIHJlcXVpcmVkIHRvIHJlcHJlc2VudCB0aGUgYW5zd2VyLg0KICAgIC8vLyAtIFBhcmFtZXRlciBnZW5lcmF0b3I6IFRoZSBzb3VyY2Ugb2YgcmFuZG9tbmVzcy4NCiAgICAvLy8gLSBSZXR1cm5zOiBBIHJhbmRvbSBiaWcgdW5zaWduZWQgaW50ZWdlciB3aG9zZSB3aWR0aCBpcyBgd2lkdGhgLg0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyByYW5kb21JbnRlZ2VyPFJORzogUmFuZG9tTnVtYmVyR2VuZXJhdG9yPih3aXRoRXhhY3RXaWR0aCB3aWR0aDogSW50LCB1c2luZyBnZW5lcmF0b3I6IGlub3V0IFJORykgLT4gQmlnVUludCB7DQogICAgICAgIC8vIHdpZHRoID09IDAgLT4gcmV0dXJuIDAgYmVjYXVzZSB0aGVyZSBpcyBubyByb29tIGZvciBhIG9uZSBiaXQuDQogICAgICAgIC8vIHdpZHRoID09IDEgLT4gcmV0dXJuIDEgYmVjYXVzZSB0aGVyZSBpcyBubyByb29tIGZvciBhbnkgcmFuZG9tIGJpdHMuDQogICAgICAgIGd1YXJkIHdpZHRoID4gMSBlbHNlIHsgcmV0dXJuIEJpZ1VJbnQod2lkdGgpIH0NCiAgICAgICAgdmFyIHJlc3VsdCA9IHJhbmRvbUludGVnZXIod2l0aE1heGltdW1XaWR0aDogd2lkdGggLSAxLCB1c2luZzogJmdlbmVyYXRvcikNCiAgICAgICAgcmVzdWx0Wyh3aWR0aCAtIDEpIC8gV29yZC5iaXRXaWR0aF0gfD0gMSA8PCBXb3JkKCh3aWR0aCAtIDEpICUgV29yZC5iaXRXaWR0aCkNCiAgICAgICAgcmV0dXJuIHJlc3VsdA0KICAgIH0NCg0KICAgIC8vLyBDcmVhdGUgYSBiaWcgdW5zaWduZWQgaW50ZWdlciBjb25zaXN0aW5nIG9mIGB3aWR0aC0xYCB1bmlmb3JtbHkgZGlzdHJpYnV0ZWQgcmFuZG9tIGJpdHMgZm9sbG93ZWQgYnkgYSBvbmUgYml0Lg0KICAgIC8vLw0KICAgIC8vLyAtIE5vdGU6IElmIGB3aWR0aGAgaXMgemVybywgdGhlIHJlc3VsdCBpcyB6ZXJvLg0KICAgIC8vLyAtIE5vdGU6IEkgdXNlIGEgYFN5c3RlbVJhbmRvbUdlbmVyYXRvckdlbmVyYXRvcmAgYXMgdGhlIHNvdXJjZSBvZiByYW5kb21uZXNzLg0KICAgIC8vLw0KICAgIC8vLyAtIFJldHVybnM6IEEgcmFuZG9tIGJpZyB1bnNpZ25lZCBpbnRlZ2VyIHdob3NlIHdpZHRoIGlzIGB3aWR0aGAuDQogICAgcHVibGljIHN0YXRpYyBmdW5jIHJhbmRvbUludGVnZXIod2l0aEV4YWN0V2lkdGggd2lkdGg6IEludCkgLT4gQmlnVUludCB7DQogICAgICAgIHZhciBybmcgPSBTeXN0ZW1SYW5kb21OdW1iZXJHZW5lcmF0b3IoKQ0KICAgICAgICByZXR1cm4gcmFuZG9tSW50ZWdlcih3aXRoRXhhY3RXaWR0aDogd2lkdGgsIHVzaW5nOiAmcm5nKQ0KICAgIH0NCg0KICAgIC8vLyBDcmVhdGUgYSB1bmlmb3JtbHkgZGlzdHJpYnV0ZWQgcmFuZG9tIHVuc2lnbmVkIGludGVnZXIgdGhhdCdzIGxlc3MgdGhhbiB0aGUgc3BlY2lmaWVkIGxpbWl0Lg0KICAgIC8vLw0KICAgIC8vLyAtIFByZWNvbmRpdGlvbjogYGxpbWl0ID4gMGAuDQogICAgLy8vDQogICAgLy8vIC0gUGFyYW1ldGVyIGxpbWl0OiBUaGUgdXBwZXIgYm91bmQgb24gdGhlIHJlc3VsdC4NCiAgICAvLy8gLSBQYXJhbWV0ZXIgZ2VuZXJhdG9yOiBUaGUgc291cmNlIG9mIHJhbmRvbW5lc3MuDQogICAgLy8vIC0gUmV0dXJuczogQSByYW5kb20gYmlnIHVuc2lnbmVkIGludGVnZXIgdGhhdCBpcyBsZXNzIHRoYW4gYGxpbWl0YC4NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgcmFuZG9tSW50ZWdlcjxSTkc6IFJhbmRvbU51bWJlckdlbmVyYXRvcj4obGVzc1RoYW4gbGltaXQ6IEJpZ1VJbnQsIHVzaW5nIGdlbmVyYXRvcjogaW5vdXQgUk5HKSAtPiBCaWdVSW50IHsNCiAgICAgICAgcHJlY29uZGl0aW9uKGxpbWl0ID4gMCwgIlwoI2Z1bmN0aW9uKTogMCBpcyBub3QgYSB2YWxpZCBsaW1pdCIpDQogICAgICAgIGxldCB3aWR0aCA9IGxpbWl0LmJpdFdpZHRoDQogICAgICAgIHZhciByYW5kb20gPSByYW5kb21JbnRlZ2VyKHdpdGhNYXhpbXVtV2lkdGg6IHdpZHRoLCB1c2luZzogJmdlbmVyYXRvcikNCiAgICAgICAgd2hpbGUgcmFuZG9tID49IGxpbWl0IHsNCiAgICAgICAgICAgIHJhbmRvbSA9IHJhbmRvbUludGVnZXIod2l0aE1heGltdW1XaWR0aDogd2lkdGgsIHVzaW5nOiAmZ2VuZXJhdG9yKQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiByYW5kb20NCiAgICB9DQoNCiAgICAvLy8gQ3JlYXRlIGEgdW5pZm9ybWx5IGRpc3RyaWJ1dGVkIHJhbmRvbSB1bnNpZ25lZCBpbnRlZ2VyIHRoYXQncyBsZXNzIHRoYW4gdGhlIHNwZWNpZmllZCBsaW1pdC4NCiAgICAvLy8NCiAgICAvLy8gLSBQcmVjb25kaXRpb246IGBsaW1pdCA+IDBgLg0KICAgIC8vLyAtIE5vdGU6IEkgdXNlIGEgYFN5c3RlbVJhbmRvbUdlbmVyYXRvckdlbmVyYXRvcmAgYXMgdGhlIHNvdXJjZSBvZiByYW5kb21uZXNzLg0KICAgIC8vLw0KICAgIC8vLyAtIFBhcmFtZXRlciBsaW1pdDogVGhlIHVwcGVyIGJvdW5kIG9uIHRoZSByZXN1bHQuDQogICAgLy8vIC0gUmV0dXJuczogQSByYW5kb20gYmlnIHVuc2lnbmVkIGludGVnZXIgdGhhdCBpcyBsZXNzIHRoYW4gYGxpbWl0YC4NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgcmFuZG9tSW50ZWdlcihsZXNzVGhhbiBsaW1pdDogQmlnVUludCkgLT4gQmlnVUludCB7DQogICAgICAgIHZhciBybmcgPSBTeXN0ZW1SYW5kb21OdW1iZXJHZW5lcmF0b3IoKQ0KICAgICAgICByZXR1cm4gcmFuZG9tSW50ZWdlcihsZXNzVGhhbjogbGltaXQsIHVzaW5nOiAmcm5nKQ0KICAgIH0NCn0NCg==
+//
+//  Random.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2016-01-04.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+extension BigUInt {
+    /// Create a big unsigned integer consisting of `width` uniformly distributed random bits.
+    ///
+    /// - Parameter width: The maximum number of one bits in the result.
+    /// - Parameter generator: The source of randomness.
+    /// - Returns: A big unsigned integer less than `1 << width`.
+    public static func randomInteger<RNG: RandomNumberGenerator>(withMaximumWidth width: Int, using generator: inout RNG) -> BigUInt {
+        var result = BigUInt.zero
+        var bitsLeft = width
+        var i = 0
+        let wordsNeeded = (width + Word.bitWidth - 1) / Word.bitWidth
+        if wordsNeeded > 2 {
+            result.reserveCapacity(wordsNeeded)
+        }
+        while bitsLeft >= Word.bitWidth {
+            result[i] = generator.next()
+            i += 1
+            bitsLeft -= Word.bitWidth
+        }
+        if bitsLeft > 0 {
+            let mask: Word = (1 << bitsLeft) - 1
+            result[i] = (generator.next() as Word) & mask
+        }
+        return result
+    }
+
+    /// Create a big unsigned integer consisting of `width` uniformly distributed random bits.
+    ///
+    /// - Note: I use a `SystemRandomGeneratorGenerator` as the source of randomness.
+    ///
+    /// - Parameter width: The maximum number of one bits in the result.
+    /// - Returns: A big unsigned integer less than `1 << width`.
+    public static func randomInteger(withMaximumWidth width: Int) -> BigUInt {
+        var rng = SystemRandomNumberGenerator()
+        return randomInteger(withMaximumWidth: width, using: &rng)
+    }
+
+    /// Create a big unsigned integer consisting of `width-1` uniformly distributed random bits followed by a one bit.
+    ///
+    /// - Note: If `width` is zero, the result is zero.
+    ///
+    /// - Parameter width: The number of bits required to represent the answer.
+    /// - Parameter generator: The source of randomness.
+    /// - Returns: A random big unsigned integer whose width is `width`.
+    public static func randomInteger<RNG: RandomNumberGenerator>(withExactWidth width: Int, using generator: inout RNG) -> BigUInt {
+        // width == 0 -> return 0 because there is no room for a one bit.
+        // width == 1 -> return 1 because there is no room for any random bits.
+        guard width > 1 else { return BigUInt(width) }
+        var result = randomInteger(withMaximumWidth: width - 1, using: &generator)
+        result[(width - 1) / Word.bitWidth] |= 1 << Word((width - 1) % Word.bitWidth)
+        return result
+    }
+
+    /// Create a big unsigned integer consisting of `width-1` uniformly distributed random bits followed by a one bit.
+    ///
+    /// - Note: If `width` is zero, the result is zero.
+    /// - Note: I use a `SystemRandomGeneratorGenerator` as the source of randomness.
+    ///
+    /// - Returns: A random big unsigned integer whose width is `width`.
+    public static func randomInteger(withExactWidth width: Int) -> BigUInt {
+        var rng = SystemRandomNumberGenerator()
+        return randomInteger(withExactWidth: width, using: &rng)
+    }
+
+    /// Create a uniformly distributed random unsigned integer that's less than the specified limit.
+    ///
+    /// - Precondition: `limit > 0`.
+    ///
+    /// - Parameter limit: The upper bound on the result.
+    /// - Parameter generator: The source of randomness.
+    /// - Returns: A random big unsigned integer that is less than `limit`.
+    public static func randomInteger<RNG: RandomNumberGenerator>(lessThan limit: BigUInt, using generator: inout RNG) -> BigUInt {
+        precondition(limit > 0, "\(#function): 0 is not a valid limit")
+        let width = limit.bitWidth
+        var random = randomInteger(withMaximumWidth: width, using: &generator)
+        while random >= limit {
+            random = randomInteger(withMaximumWidth: width, using: &generator)
+        }
+        return random
+    }
+
+    /// Create a uniformly distributed random unsigned integer that's less than the specified limit.
+    ///
+    /// - Precondition: `limit > 0`.
+    /// - Note: I use a `SystemRandomGeneratorGenerator` as the source of randomness.
+    ///
+    /// - Parameter limit: The upper bound on the result.
+    /// - Returns: A random big unsigned integer that is less than `limit`.
+    public static func randomInteger(lessThan limit: BigUInt) -> BigUInt {
+        var rng = SystemRandomNumberGenerator()
+        return randomInteger(lessThan: limit, using: &rng)
+    }
+}

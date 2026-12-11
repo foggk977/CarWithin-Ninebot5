@@ -1,1 +1,366 @@
-aW1wb3J0IEFWRm91bmRhdGlvbg0KaW1wb3J0IEFWS2l0DQppbXBvcnQgVUlLaXQNCg0KLy8vIENvb3JkaW5hdGVzIHN5c3RlbSBQaWN0dXJlIGluIFBpY3R1cmUgZm9yIHRoZSBsaXZlIENhclBsYXkgc2FtcGxlLWJ1ZmZlciBsYXllci4NCi8vLyBQaVAgaXMgaW50ZW50aW9uYWxseSB2aWV3LW9ubHk7IFVJS2l0IGNhbm5vdCByZWNlaXZlIGFyYml0cmFyeSB0b3VjaGVzIGluc2lkZSB0aGUgc3lzdGVtIFBpUCB3aW5kb3cuDQpmaW5hbCBjbGFzcyBDYXJQbGF5UGljdHVyZUluUGljdHVyZTogTlNPYmplY3Qgew0KICAgIHByaXZhdGUgbGV0IHN1cmZhY2U6IEgyNjRTdXJmYWNlDQogICAgcHJpdmF0ZSB2YXIgY29udHJvbGxlcjogQVZQaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcj8NCiAgICBwcml2YXRlIHZhciBwb3NzaWJsZU9ic2VydmF0aW9uOiBOU0tleVZhbHVlT2JzZXJ2YXRpb24/DQogICAgcHJpdmF0ZSB2YXIgc3RhcnREZWFkbGluZTogRGlzcGF0Y2hXb3JrSXRlbT8NCiAgICBwcml2YXRlIHZhciBzdG9wRmFsbGJhY2s6IERpc3BhdGNoV29ya0l0ZW0/DQogICAgcHJpdmF0ZSB2YXIgc3RvcENvbXBsZXRpb25zOiBbKCkgLT4gVm9pZF0gPSBbXQ0KICAgIHByaXZhdGUgdmFyIHN0b3BQZW5kaW5nID0gZmFsc2UNCiAgICBwcml2YXRlIHZhciByZXN0b3JlQWZ0ZXJTdG9wID0gZmFsc2UNCiAgICBwcml2YXRlIHZhciBwcmVzZW50ZWRTb3VyY2UgPSBmYWxzZQ0KICAgIHByaXZhdGUgdmFyIHdhaXRpbmdGb3JSZWFkaW5lc3MgPSBmYWxzZQ0KICAgIHByaXZhdGUgdmFyIGF3YWl0aW5nU3lzdGVtU3RhcnQgPSBmYWxzZQ0KICAgIHByaXZhdGUgdmFyIGFjY2VwdHNTdGFydHMgPSB0cnVlDQogICAgcHJpdmF0ZSB2YXIgYXV0b1dhbnRlZCA9IGZhbHNlDQogICAgLy8vIFNldCBhZnRlciBhIHNlc3Npb24gZW5kcyBvciBhIHN0YXJ0IGZhaWxzLiBUaGUgY29udHJvbGxlciBhbmQgaXRzIGNvbnRlbnQgc291cmNlIGFyZQ0KICAgIC8vLyByZWJ1aWx0IG9uIHRoZSBuZXh0IHN0YXJ0OyByZXVzaW5nIGEgY29udHJvbGxlciBhZnRlciB0aGUgc2FtcGxlLWJ1ZmZlciBsYXllciB3YXMgZmx1c2hlZCwNCiAgICAvLy8gcmUtcGFyZW50ZWQgb3IgbGVmdCBpbmFjdGl2ZSBpcyB3aGF0IG1ha2VzIGEgc2Vjb25kIFBpUCBzdGFydCBzaWxlbnRseSBmYWlsLg0KICAgIHByaXZhdGUgdmFyIG5lZWRzUmVidWlsZCA9IGZhbHNlDQogICAgcHJpdmF0ZShzZXQpIHZhciBpc1N0YXJ0aW5nID0gZmFsc2UNCiAgICB2YXIgaXNBY3RpdmU6IEJvb2wgeyBjb250cm9sbGVyPy5pc1BpY3R1cmVJblBpY3R1cmVBY3RpdmUgPT0gdHJ1ZSB9DQogICAgdmFyIGNhbktlZXBTZXNzaW9uSW5CYWNrZ3JvdW5kOiBCb29sIHsgaXNTdGFydGluZyB8fCBpc0FjdGl2ZSB8fCBhd2FpdGluZ1N5c3RlbVN0YXJ0IH0NCiAgICB2YXIgb25Mb2c6ICgoU3RyaW5nKSAtPiBWb2lkKT8NCiAgICB2YXIgb25GYWlsdXJlOiAoKCkgLT4gVm9pZCk/DQogICAgdmFyIG9uU3RvcHBlZDogKCgpIC0+IFZvaWQpPw0KICAgIHZhciBvblJlc3RvcmU6ICgoKSAtPiBWb2lkKT8NCg0KICAgIGluaXQoc3VyZmFjZTogSDI2NFN1cmZhY2UpIHsNCiAgICAgICAgc2VsZi5zdXJmYWNlID0gc3VyZmFjZQ0KICAgICAgICBzdXBlci5pbml0KCkNCiAgICAgICAgaWYgI2F2YWlsYWJsZShpT1MgMTcuNCwgKikgew0KICAgICAgICAgICAgTm90aWZpY2F0aW9uQ2VudGVyLmRlZmF1bHQuYWRkT2JzZXJ2ZXIoc2VsZiwgc2VsZWN0b3I6ICNzZWxlY3Rvcihzb3VyY2VSZWFkaW5lc3NDaGFuZ2VkKF86KSksDQogICAgICAgICAgICAgICAgbmFtZTogLkFWU2FtcGxlQnVmZmVyRGlzcGxheUxheWVyUmVhZHlGb3JEaXNwbGF5RGlkQ2hhbmdlLCBvYmplY3Q6IG5pbCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGRlaW5pdCB7DQogICAgICAgIE5vdGlmaWNhdGlvbkNlbnRlci5kZWZhdWx0LnJlbW92ZU9ic2VydmVyKHNlbGYpDQogICAgICAgIHN0b3BGYWxsYmFjaz8uY2FuY2VsKCkNCiAgICAgICAgaWYgY29udHJvbGxlcj8uaXNQaWN0dXJlSW5QaWN0dXJlQWN0aXZlID09IHRydWUgeyBjb250cm9sbGVyPy5zdG9wUGljdHVyZUluUGljdHVyZSgpIH0NCiAgICAgICAgY29udHJvbGxlcj8uZGVsZWdhdGUgPSBuaWwNCiAgICAgICAgY29udHJvbGxlcj8uY29udGVudFNvdXJjZSA9IG5pbA0KICAgICAgICBjb250cm9sbGVyID0gbmlsDQogICAgfQ0KDQogICAgQG9iamMgcHJpdmF0ZSBmdW5jIHNvdXJjZVJlYWRpbmVzc0NoYW5nZWQoXyBub3RlOiBOb3RpZmljYXRpb24pIHsNCiAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jIHsgW3dlYWsgc2VsZl0gaW4NCiAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmLCBub3RlLm9iamVjdCBhcz8gQVZTYW1wbGVCdWZmZXJEaXNwbGF5TGF5ZXIgPT09IHNlbGYuc3VyZmFjZS5waWN0dXJlSW5QaWN0dXJlTGF5ZXIgZWxzZSB7IHJldHVybiB9DQogICAgICAgICAgICBzZWxmLmNvbnRyb2xsZXI/LmludmFsaWRhdGVQbGF5YmFja1N0YXRlKCkNCiAgICAgICAgICAgIHNlbGYuc291cmNlTWF5QmVSZWFkeSgpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLy8gQ2FsbGVkIHdoZW4gdGhlIHNhbXBsZS1idWZmZXIgbGF5ZXIgc3RhcnRzIHJlY2VpdmluZyBjb250ZW50IGFnYWluLiBBVktpdCBjYWNoZXMgdGhlDQogICAgLy8vIHBsYXlhYmxlIHRpbWUgcmFuZ2U7IHdpdGhvdXQgdGhpcyBhIFBpUCB3aW5kb3cgY2FuIHN0YXkgb24gYSBsb2FkaW5nIGluZGljYXRvci4NCiAgICBmdW5jIGNvbnRlbnREaWRDaGFuZ2UoKSB7DQogICAgICAgIGd1YXJkIGxldCBjb250cm9sbGVyLCBjb250cm9sbGVyLmlzUGljdHVyZUluUGljdHVyZUFjdGl2ZSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgY29udHJvbGxlci5pbnZhbGlkYXRlUGxheWJhY2tTdGF0ZSgpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIG1ha2VDb250cm9sbGVyKCkgLT4gQVZQaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcj8gew0KICAgICAgICBndWFyZCBBVlBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyLmlzUGljdHVyZUluUGljdHVyZVN1cHBvcnRlZCgpIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgLy8gVGhlIGF1ZGlvIHNlc3Npb24gbXVzdCBiZSBhY3RpdmUgYmVmb3JlIEFWS2l0IGNyZWF0ZXMgdGhlIGNvbnRyb2xsZXIgb24gc2V2ZXJhbCBpT1MNCiAgICAgICAgLy8gcmVsZWFzZXM7IGNyZWF0aW5nIGl0IGluIHZpZXdEaWRMb2FkIChiZWZvcmUgYW55IHBsYXliYWNrKSBtYWRlIFBpUCB1bnJlbGlhYmxlLg0KICAgICAgICBsZXQgc291cmNlID0gQVZQaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlci5Db250ZW50U291cmNlKA0KICAgICAgICAgICAgc2FtcGxlQnVmZmVyRGlzcGxheUxheWVyOiBzdXJmYWNlLnBpY3R1cmVJblBpY3R1cmVMYXllciwNCiAgICAgICAgICAgIHBsYXliYWNrRGVsZWdhdGU6IHNlbGYpDQogICAgICAgIGxldCBjb250cm9sbGVyID0gQVZQaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcihjb250ZW50U291cmNlOiBzb3VyY2UpDQogICAgICAgIGNvbnRyb2xsZXIuZGVsZWdhdGUgPSBzZWxmDQogICAgICAgIGNvbnRyb2xsZXIucmVxdWlyZXNMaW5lYXJQbGF5YmFjayA9IHRydWUNCiAgICAgICAgY29udHJvbGxlci5jYW5TdGFydFBpY3R1cmVJblBpY3R1cmVBdXRvbWF0aWNhbGx5RnJvbUlubGluZSA9IGF1dG9XYW50ZWQNCiAgICAgICAgcG9zc2libGVPYnNlcnZhdGlvbiA9IGNvbnRyb2xsZXIub2JzZXJ2ZShcLmlzUGljdHVyZUluUGljdHVyZVBvc3NpYmxlLCBvcHRpb25zOiBbLm5ld10pIHsgW3dlYWsgc2VsZl0gXywgXyBpbg0KICAgICAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jIHsgW3dlYWsgc2VsZl0gaW4NCiAgICAgICAgICAgICAgICBndWFyZCBsZXQgc2VsZiBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgICAgICBzZWxmLmNvbnRyb2xsZXI/LmludmFsaWRhdGVQbGF5YmFja1N0YXRlKCkNCiAgICAgICAgICAgICAgICBzZWxmLnNvdXJjZU1heUJlUmVhZHkoKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBjb250cm9sbGVyDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIGVuc3VyZUNvbnRyb2xsZXIoKSAtPiBBVlBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyPyB7DQogICAgICAgIGlmIG5lZWRzUmVidWlsZCB7DQogICAgICAgICAgICBndWFyZCBjb250cm9sbGVyPy5pc1BpY3R1cmVJblBpY3R1cmVBY3RpdmUgIT0gdHJ1ZSBlbHNlIHsgcmV0dXJuIGNvbnRyb2xsZXIgfQ0KICAgICAgICAgICAgZGlzY2FyZENvbnRyb2xsZXIoKQ0KICAgICAgICAgICAgbmVlZHNSZWJ1aWxkID0gZmFsc2UNCiAgICAgICAgfQ0KICAgICAgICBpZiBjb250cm9sbGVyID09IG5pbCB7IGNvbnRyb2xsZXIgPSBtYWtlQ29udHJvbGxlcigpIH0NCiAgICAgICAgcmV0dXJuIGNvbnRyb2xsZXINCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgZGlzY2FyZENvbnRyb2xsZXIoKSB7DQogICAgICAgIHBvc3NpYmxlT2JzZXJ2YXRpb24gPSBuaWwNCiAgICAgICAgZ3VhcmQgbGV0IGNvbnRyb2xsZXIgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGNvbnRyb2xsZXIuZGVsZWdhdGUgPSBuaWwNCiAgICAgICAgY29udHJvbGxlci5jb250ZW50U291cmNlID0gbmlsDQogICAgICAgIHNlbGYuY29udHJvbGxlciA9IG5pbA0KICAgIH0NCg0KICAgIGZ1bmMgc2V0QXV0b21hdGljKF8gZW5hYmxlZDogQm9vbCkgew0KICAgICAgICBhdXRvV2FudGVkID0gZW5hYmxlZA0KICAgICAgICBpZiBlbmFibGVkICYmICFzdG9wUGVuZGluZyB7IGFjY2VwdHNTdGFydHMgPSB0cnVlIH0NCiAgICAgICAgaWYgZW5hYmxlZCB7DQogICAgICAgICAgICBndWFyZCAhc3RvcFBlbmRpbmcsIGxldCBjb250cm9sbGVyID0gZW5zdXJlQ29udHJvbGxlcigpIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgcHJlcGFyZUF1ZGlvU2Vzc2lvbigpDQogICAgICAgICAgICBjb250cm9sbGVyLmNhblN0YXJ0UGljdHVyZUluUGljdHVyZUF1dG9tYXRpY2FsbHlGcm9tSW5saW5lID0gdHJ1ZQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgY29udHJvbGxlcj8uY2FuU3RhcnRQaWN0dXJlSW5QaWN0dXJlQXV0b21hdGljYWxseUZyb21JbmxpbmUgPSBmYWxzZQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8vIGlPUyBvd25zIHRoZSBIb21lIGdlc3R1cmUgdHJhbnNpdGlvbi4gQWxsb3cgaXRzIGRlbGVnYXRlIGNhbGxiYWNrcyB0byBhcnJpdmUgYmVmb3JlDQogICAgLy8vIGRlY2lkaW5nIHdoZXRoZXIgYSBzZXNzaW9uIHdpdGhvdXQgc2lsZW50IGF1ZGlvIGNhbiBzdXJ2aXZlIGluIHRoZSBiYWNrZ3JvdW5kLg0KICAgIGZ1bmMgYXdhaXRBdXRvbWF0aWNTdGFydCgpIHsNCiAgICAgICAgZ3VhcmQgIXN0b3BQZW5kaW5nLCBhdXRvV2FudGVkLCBlbnN1cmVDb250cm9sbGVyKCkgIT0gbmlsLA0KICAgICAgICAgICAgICAhaXNTdGFydGluZywgIWlzQWN0aXZlLCAhYXdhaXRpbmdTeXN0ZW1TdGFydCBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgd2FpdGluZ0ZvclJlYWRpbmVzcyA9IGZhbHNlDQogICAgICAgIGF3YWl0aW5nU3lzdGVtU3RhcnQgPSB0cnVlDQogICAgICAgIHNldFN0YXJ0RGVhZGxpbmUoYWZ0ZXI6IDQsIG1lc3NhZ2U6IENXTCgiaU9TIOacquiHquWKqOW8gOWQr+eUu+S4reeUu++8jOivt+ajgOafpeezu+e7n+eahOiHquWKqOeUu+S4reeUu+iuvue9riIpKQ0KICAgIH0NCg0KICAgIGZ1bmMgcmV0dXJuZWRUb0ZvcmVncm91bmQoKSB7DQogICAgICAgIGd1YXJkIGF3YWl0aW5nU3lzdGVtU3RhcnQgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGF3YWl0aW5nU3lzdGVtU3RhcnQgPSBmYWxzZQ0KICAgICAgICBjYW5jZWxTdGFydERlYWRsaW5lKCkNCiAgICB9DQoNCiAgICBmdW5jIGNhbmNlbFBlbmRpbmdTdGFydCgpIHsNCiAgICAgICAgLy8gRG8gbm90IGludGVycnVwdCBhIHN0YXJ0IHRoYXQgQVZLaXQgaGFzIGFscmVhZHkgYmVndW47IGl0cyBkZWxlZ2F0ZSBjYWxsYmFja3Mgb3duIHRoYXQNCiAgICAgICAgLy8gc3RhdGUuIENsZWFyIGJvdGggcHJlLXN0YXJ0IHdhaXRzIChpbmNsdWRpbmcgYSBwZW5kaW5nIGF1dG9tYXRpYyBzdGFydCkuDQogICAgICAgIGd1YXJkICFpc1N0YXJ0aW5nLCB3YWl0aW5nRm9yUmVhZGluZXNzIHx8IGF3YWl0aW5nU3lzdGVtU3RhcnQgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGNsZWFyU3RhcnRTdGF0ZSgpDQogICAgfQ0KDQogICAgQGRpc2NhcmRhYmxlUmVzdWx0DQogICAgZnVuYyBzdGFydCgpIC0+IEJvb2wgew0KICAgICAgICBndWFyZCAhc3RvcFBlbmRpbmcgZWxzZSB7IHJldHVybiBmYWxzZSB9DQogICAgICAgIGd1YXJkIGxldCBjb250cm9sbGVyID0gZW5zdXJlQ29udHJvbGxlcigpIGVsc2Ugew0KICAgICAgICAgICAgb25Mb2c/KENXTCgi5b2T5YmN6K6+5aSH5LiN5pSv5oyB57O757uf55S75Lit55S7IikpDQogICAgICAgICAgICByZXR1cm4gZmFsc2UNCiAgICAgICAgfQ0KICAgICAgICBndWFyZCAhaXNBY3RpdmUsICFpc1N0YXJ0aW5nLCAhd2FpdGluZ0ZvclJlYWRpbmVzcywgIWF3YWl0aW5nU3lzdGVtU3RhcnQgZWxzZSB7DQogICAgICAgICAgICBvbkxvZz8oQ1dMKCLnlLvkuK3nlLvlkK/liqjooqvlv73nlaXvvJrmtLvliqg9ezF977yM5ZCv5Yqo5LitPXsyfe+8jOetieW+heWwsee7qj17M33vvIznrYnlvoXns7vnu589ezR9IiwgW1N0cmluZyhkZXNjcmliaW5nOiBpc0FjdGl2ZSksIFN0cmluZyhkZXNjcmliaW5nOiBpc1N0YXJ0aW5nKSwgU3RyaW5nKGRlc2NyaWJpbmc6IHdhaXRpbmdGb3JSZWFkaW5lc3MpLCBTdHJpbmcoZGVzY3JpYmluZzogYXdhaXRpbmdTeXN0ZW1TdGFydCldKSkNCiAgICAgICAgICAgIHJldHVybiB0cnVlDQogICAgICAgIH0NCiAgICAgICAgb25Mb2c/KENXTCgi6K+35rGC55S75Lit55S777ya5Zu+5bGC5bCx57uqPXsxfe+8jOezu+e7n+WFgeiuuD17Mn3vvIxBcHA9ezN9IiwgW1N0cmluZyhkZXNjcmliaW5nOiBzdXJmYWNlLmlzUmVhZHlGb3JQaWN0dXJlSW5QaWN0dXJlKSwgU3RyaW5nKGRlc2NyaWJpbmc6IGNvbnRyb2xsZXIuaXNQaWN0dXJlSW5QaWN0dXJlUG9zc2libGUpLCBTdHJpbmcoZGVzY3JpYmluZzogVUlBcHBsaWNhdGlvbi5zaGFyZWQuYXBwbGljYXRpb25TdGF0ZS5yYXdWYWx1ZSldKSkNCiAgICAgICAgYWNjZXB0c1N0YXJ0cyA9IHRydWUNCiAgICAgICAgcHJlcGFyZUF1ZGlvU2Vzc2lvbigpDQogICAgICAgIHdhaXRpbmdGb3JSZWFkaW5lc3MgPSB0cnVlDQogICAgICAgIHNldFN0YXJ0RGVhZGxpbmUoYWZ0ZXI6IDYsIG1lc3NhZ2U6IENXTCgi55S75Lit55S75pyq5bCx57uq77ya57O757uf5bCa5pyq5YWB6K645ZCv5Yqo5oiW6aaW5bin5pyq5riy5p+TIikpDQogICAgICAgIHNvdXJjZU1heUJlUmVhZHkoKQ0KICAgICAgICByZXR1cm4gdHJ1ZQ0KICAgIH0NCg0KICAgIGZ1bmMgc291cmNlTWF5QmVSZWFkeSgpIHsNCiAgICAgICAgZ3VhcmQgd2FpdGluZ0ZvclJlYWRpbmVzcywgbGV0IGNvbnRyb2xsZXIsIHN1cmZhY2UuaXNSZWFkeUZvclBpY3R1cmVJblBpY3R1cmUsDQogICAgICAgICAgICAgIGNvbnRyb2xsZXIuaXNQaWN0dXJlSW5QaWN0dXJlUG9zc2libGUsIFVJQXBwbGljYXRpb24uc2hhcmVkLmFwcGxpY2F0aW9uU3RhdGUgPT0gLmFjdGl2ZSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgd2FpdGluZ0ZvclJlYWRpbmVzcyA9IGZhbHNlDQogICAgICAgIGlzU3RhcnRpbmcgPSB0cnVlDQogICAgICAgIHNldFN0YXJ0RGVhZGxpbmUoYWZ0ZXI6IDQsIG1lc3NhZ2U6IENXTCgi57O757uf55S75Lit55S7IDQg56eS5YaF5rKh5pyJ5ZCv5YqoIikpDQogICAgICAgIGNvbnRyb2xsZXIuc3RhcnRQaWN0dXJlSW5QaWN0dXJlKCkNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgcHJlcGFyZUF1ZGlvU2Vzc2lvbigpIHsNCiAgICAgICAgI2lmIG9zKGlPUykNCiAgICAgICAgZG8gew0KICAgICAgICAgICAgbGV0IHNlc3Npb24gPSBBVkF1ZGlvU2Vzc2lvbi5zaGFyZWRJbnN0YW5jZSgpDQogICAgICAgICAgICBpZiBzZXNzaW9uLmNhdGVnb3J5ICE9IC5wbGF5YmFjayAmJiBzZXNzaW9uLmNhdGVnb3J5ICE9IC5wbGF5QW5kUmVjb3JkIHsNCiAgICAgICAgICAgICAgICB0cnkgc2Vzc2lvbi5zZXRDYXRlZ29yeSgucGxheWJhY2ssIG1vZGU6IC5kZWZhdWx0LCBvcHRpb25zOiBbLm1peFdpdGhPdGhlcnNdKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdHJ5IHNlc3Npb24uc2V0QWN0aXZlKHRydWUpDQogICAgICAgIH0gY2F0Y2ggew0KICAgICAgICAgICAgb25Mb2c/KENXTCgi55S75Lit55S76Z+z6aKR5Lya6K+d5YeG5aSH5aSx6LSl77yaezF9IiwgW1N0cmluZyhkZXNjcmliaW5nOiBlcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbildKSkNCiAgICAgICAgfQ0KICAgICAgICAjZW5kaWYNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgc2V0U3RhcnREZWFkbGluZShhZnRlciBkZWxheTogVGltZUludGVydmFsLCBtZXNzYWdlOiBTdHJpbmcpIHsNCiAgICAgICAgY2FuY2VsU3RhcnREZWFkbGluZSgpDQogICAgICAgIGxldCB3b3JrID0gRGlzcGF0Y2hXb3JrSXRlbSB7IFt3ZWFrIHNlbGZdIGluDQogICAgICAgICAgICBndWFyZCBsZXQgc2VsZiwgIXNlbGYuaXNBY3RpdmUgZWxzZSB7IHJldHVybiB9DQogICAgICAgICAgICBsZXQgd2FzU3RhcnRpbmcgPSBzZWxmLmlzU3RhcnRpbmcNCiAgICAgICAgICAgIHNlbGYuY2xlYXJTdGFydFN0YXRlKCkNCiAgICAgICAgICAgIC8vIFRoZSBjb250cm9sbGVyIG5ldmVyIHByb2R1Y2VkIGEgZGVsZWdhdGUgY2FsbGJhY2suIFJlYnVpbGQgaXQgbmV4dCB0aW1lIGluc3RlYWQgb2YNCiAgICAgICAgICAgIC8vIHJldHJ5aW5nIHRoZSBzYW1lIHBvc3NpYmx5LXN0YWxlIGNvbnRlbnQgc291cmNlLg0KICAgICAgICAgICAgaWYgd2FzU3RhcnRpbmcgeyBzZWxmLm5lZWRzUmVidWlsZCA9IHRydWUgfQ0KICAgICAgICAgICAgc2VsZi5vbkxvZz8obWVzc2FnZSkNCiAgICAgICAgICAgIHNlbGYub25GYWlsdXJlPygpDQogICAgICAgIH0NCiAgICAgICAgc3RhcnREZWFkbGluZSA9IHdvcmsNCiAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jQWZ0ZXIoZGVhZGxpbmU6IC5ub3coKSArIGRlbGF5LCBleGVjdXRlOiB3b3JrKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuYyBjYW5jZWxTdGFydERlYWRsaW5lKCkgew0KICAgICAgICBzdGFydERlYWRsaW5lPy5jYW5jZWwoKQ0KICAgICAgICBzdGFydERlYWRsaW5lID0gbmlsDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIGNsZWFyU3RhcnRTdGF0ZSgpIHsNCiAgICAgICAgd2FpdGluZ0ZvclJlYWRpbmVzcyA9IGZhbHNlDQogICAgICAgIGF3YWl0aW5nU3lzdGVtU3RhcnQgPSBmYWxzZQ0KICAgICAgICBpc1N0YXJ0aW5nID0gZmFsc2UNCiAgICAgICAgY2FuY2VsU3RhcnREZWFkbGluZSgpDQogICAgfQ0KDQogICAgZnVuYyBzdG9wKCkgew0KICAgICAgICBzdG9wKGNvbXBsZXRpb246IHt9KQ0KICAgIH0NCg0KICAgIC8vLyBTdG9wIFBpUC4gVGhlIGNvbXBsZXRpb24gcnVucyBhZnRlciBBVktpdCdzIGRpZFN0b3AgKG9yIGFmdGVyIGEgYm91bmRlZCBmYWxsYmFjayksIHNvIHRoZQ0KICAgIC8vLyBjYWxsZXIgY2FuIHNhZmVseSBmbHVzaC9yZS1wYXJlbnQgdGhlIHNhbXBsZS1idWZmZXIgbGF5ZXIgd2l0aG91dCByYWNpbmcgQVZLaXQuDQogICAgZnVuYyBzdG9wKGNvbXBsZXRpb246IEBlc2NhcGluZyAoKSAtPiBWb2lkKSB7DQogICAgICAgIG9uTG9nPyhDV0woIuWBnOatoueUu+S4reeUu++8mua0u+WKqD17MX3vvIzlkK/liqjkuK09ezJ977yM562J5b6F5bCx57uqPXszfe+8jOetieW+heezu+e7nz17NH0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGlzQWN0aXZlKSwgU3RyaW5nKGRlc2NyaWJpbmc6IGlzU3RhcnRpbmcpLCBTdHJpbmcoZGVzY3JpYmluZzogd2FpdGluZ0ZvclJlYWRpbmVzcyksIFN0cmluZyhkZXNjcmliaW5nOiBhd2FpdGluZ1N5c3RlbVN0YXJ0KV0pKQ0KICAgICAgICBhY2NlcHRzU3RhcnRzID0gZmFsc2UNCiAgICAgICAgYXV0b1dhbnRlZCA9IGZhbHNlDQogICAgICAgIC8vIEEgc3RhcnQgbWF5IGJlIGluIGZsaWdodCBldmVuIHRob3VnaCBpc1BpY3R1cmVJblBpY3R1cmVBY3RpdmUgaXMgc3RpbGwgZmFsc2UuIEFzayBBVktpdA0KICAgICAgICAvLyB0byBzdG9wIGl0IGFuZCB3YWl0IGZvciBkaWRTdG9wL2ZhbGxiYWNrIGluc3RlYWQgb2YgZGV0YWNoaW5nIHRoZSBjb250ZW50IHNvdXJjZSB1bmRlciBpdC4NCiAgICAgICAgaWYgc3RvcFBlbmRpbmcgew0KICAgICAgICAgICAgc3RvcENvbXBsZXRpb25zLmFwcGVuZChjb21wbGV0aW9uKQ0KICAgICAgICAgICAgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgbGV0IHdhc1N0YXJ0aW5nID0gaXNTdGFydGluZyB8fCBhd2FpdGluZ1N5c3RlbVN0YXJ0DQogICAgICAgIGNsZWFyU3RhcnRTdGF0ZSgpDQogICAgICAgIGd1YXJkIGxldCBjb250cm9sbGVyIGVsc2Ugew0KICAgICAgICAgICAgY29tcGxldGlvbigpDQogICAgICAgICAgICByZXR1cm4NCiAgICAgICAgfQ0KICAgICAgICBjb250cm9sbGVyLmNhblN0YXJ0UGljdHVyZUluUGljdHVyZUF1dG9tYXRpY2FsbHlGcm9tSW5saW5lID0gZmFsc2UNCiAgICAgICAgZ3VhcmQgY29udHJvbGxlci5pc1BpY3R1cmVJblBpY3R1cmVBY3RpdmUgfHwgd2FzU3RhcnRpbmcgZWxzZSB7DQogICAgICAgICAgICBkaXNjYXJkQ29udHJvbGxlcigpDQogICAgICAgICAgICBjb21wbGV0aW9uKCkNCiAgICAgICAgICAgIHJldHVybg0KICAgICAgICB9DQogICAgICAgIHN0b3BQZW5kaW5nID0gdHJ1ZQ0KICAgICAgICBzdG9wQ29tcGxldGlvbnMuYXBwZW5kKGNvbXBsZXRpb24pDQogICAgICAgIGxldCB3b3JrID0gRGlzcGF0Y2hXb3JrSXRlbSB7IFt3ZWFrIHNlbGYsIHdlYWsgY29udHJvbGxlcl0gaW4NCiAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmLCBsZXQgY29udHJvbGxlciwgc2VsZi5jb250cm9sbGVyID09PSBjb250cm9sbGVyLCBzZWxmLnN0b3BQZW5kaW5nIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgc2VsZi5maW5pc2hTdG9wKCkNCiAgICAgICAgfQ0KICAgICAgICBzdG9wRmFsbGJhY2sgPSB3b3JrDQogICAgICAgIERpc3BhdGNoUXVldWUubWFpbi5hc3luY0FmdGVyKGRlYWRsaW5lOiAubm93KCkgKyAxLjUsIGV4ZWN1dGU6IHdvcmspDQogICAgICAgIGNvbnRyb2xsZXIuc3RvcFBpY3R1cmVJblBpY3R1cmUoKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuYyBmaW5pc2hTdG9wKCkgew0KICAgICAgICBjbGVhclN0YXJ0U3RhdGUoKQ0KICAgICAgICBuZWVkc1JlYnVpbGQgPSB0cnVlDQogICAgICAgIHN0b3BQZW5kaW5nID0gZmFsc2UNCiAgICAgICAgc3RvcEZhbGxiYWNrPy5jYW5jZWwoKQ0KICAgICAgICBzdG9wRmFsbGJhY2sgPSBuaWwNCiAgICAgICAgbGV0IGNvbXBsZXRpb25zID0gc3RvcENvbXBsZXRpb25zDQogICAgICAgIHN0b3BDb21wbGV0aW9ucy5yZW1vdmVBbGwoKQ0KICAgICAgICBkaXNjYXJkQ29udHJvbGxlcigpDQogICAgICAgIGlmIHByZXNlbnRlZFNvdXJjZSB7DQogICAgICAgICAgICBwcmVzZW50ZWRTb3VyY2UgPSBmYWxzZQ0KICAgICAgICAgICAgc3VyZmFjZS5yZXBsYWNlUGljdHVyZUluUGljdHVyZUxheWVyKCkNCiAgICAgICAgICAgIG9uTG9nPygi55S75Lit55S75YWz6Zet5ZCO5bey6YeN5bu65pys5py65pi+56S65bGCIikNCiAgICAgICAgfQ0KICAgICAgICBsZXQgc2hvdWxkUmVzdG9yZSA9IHJlc3RvcmVBZnRlclN0b3ANCiAgICAgICAgcmVzdG9yZUFmdGVyU3RvcCA9IGZhbHNlDQogICAgICAgIGlmIHNob3VsZFJlc3RvcmUgeyBvblJlc3RvcmU/KCkgfQ0KICAgICAgICBjb21wbGV0aW9ucy5mb3JFYWNoIHsgJDAoKSB9DQogICAgICAgIGlmIGF1dG9XYW50ZWQgew0KICAgICAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jIHsgW3dlYWsgc2VsZl0gaW4NCiAgICAgICAgICAgICAgICBndWFyZCBsZXQgc2VsZiwgc2VsZi5hdXRvV2FudGVkLCAhc2VsZi5zdG9wUGVuZGluZyBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgICAgICBzZWxmLnNldEF1dG9tYXRpYyh0cnVlKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQp9DQoNCmV4dGVuc2lvbiBDYXJQbGF5UGljdHVyZUluUGljdHVyZTogQVZQaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlckRlbGVnYXRlIHsNCiAgICBmdW5jIHBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyV2lsbFN0YXJ0UGljdHVyZUluUGljdHVyZShfIHBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyOiBBVlBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyKSB7DQogICAgICAgIGd1YXJkIGNvbnRyb2xsZXIgPT09IHBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyLCBhY2NlcHRzU3RhcnRzIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICB3YWl0aW5nRm9yUmVhZGluZXNzID0gZmFsc2UNCiAgICAgICAgYXdhaXRpbmdTeXN0ZW1TdGFydCA9IGZhbHNlDQogICAgICAgIGlzU3RhcnRpbmcgPSB0cnVlDQogICAgICAgIHNldFN0YXJ0RGVhZGxpbmUoYWZ0ZXI6IDQsIG1lc3NhZ2U6IENXTCgi57O757uf55S75Lit55S7IDQg56eS5YaF5rKh5pyJ5ZCv5YqoIikpDQogICAgfQ0KDQogICAgZnVuYyBwaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlckRpZFN0YXJ0UGljdHVyZUluUGljdHVyZShfIHBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyOiBBVlBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyKSB7DQogICAgICAgIGd1YXJkIGNvbnRyb2xsZXIgPT09IHBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBwcmVzZW50ZWRTb3VyY2UgPSB0cnVlDQogICAgICAgIGNsZWFyU3RhcnRTdGF0ZSgpDQogICAgICAgIGd1YXJkIGFjY2VwdHNTdGFydHMgZWxzZSB7DQogICAgICAgICAgICBuZWVkc1JlYnVpbGQgPSB0cnVlDQogICAgICAgICAgICBwaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlci5zdG9wUGljdHVyZUluUGljdHVyZSgpDQogICAgICAgICAgICByZXR1cm4NCiAgICAgICAgfQ0KICAgICAgICBvbkxvZz8oQ1dMKCLns7vnu5/nlLvkuK3nlLvlt7LlvIDlkK8iKSkNCiAgICB9DQoNCiAgICBmdW5jIHBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyKF8gcGljdHVyZUluUGljdHVyZUNvbnRyb2xsZXI6IEFWUGljdHVyZUluUGljdHVyZUNvbnRyb2xsZXIsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmYWlsZWRUb1N0YXJ0UGljdHVyZUluUGljdHVyZVdpdGhFcnJvciBlcnJvcjogRXJyb3IpIHsNCiAgICAgICAgZ3VhcmQgY29udHJvbGxlciA9PT0gcGljdHVyZUluUGljdHVyZUNvbnRyb2xsZXIgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGlmIHN0b3BQZW5kaW5nIHsNCiAgICAgICAgICAgIGZpbmlzaFN0b3AoKQ0KICAgICAgICAgICAgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgY2xlYXJTdGFydFN0YXRlKCkNCiAgICAgICAgbmVlZHNSZWJ1aWxkID0gdHJ1ZQ0KICAgICAgICBndWFyZCBhY2NlcHRzU3RhcnRzIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBvbkxvZz8oQ1dMKCLns7vnu5/nlLvkuK3nlLvlkK/liqjlpLHotKXvvJp7MX0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKV0pKQ0KICAgICAgICBvbkZhaWx1cmU/KCkNCiAgICB9DQoNCiAgICBmdW5jIHBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyV2lsbFN0b3BQaWN0dXJlSW5QaWN0dXJlKF8gcGljdHVyZUluUGljdHVyZUNvbnRyb2xsZXI6IEFWUGljdHVyZUluUGljdHVyZUNvbnRyb2xsZXIpIHsNCiAgICAgICAgb25Mb2c/KENXTCgi57O757uf55S75Lit55S75Y2z5bCG5YWz6Zet77ya5rS75YqoPXsxfe+8jOWbvuWxguWwsee7qj17Mn3vvIxBcHA9ezN977yM5ZCv5Yqo5LitPXs0fSIsIFtTdHJpbmcoZGVzY3JpYmluZzogcGljdHVyZUluUGljdHVyZUNvbnRyb2xsZXIuaXNQaWN0dXJlSW5QaWN0dXJlQWN0aXZlKSwgU3RyaW5nKGRlc2NyaWJpbmc6IHN1cmZhY2UuaXNSZWFkeUZvclBpY3R1cmVJblBpY3R1cmUpLCBTdHJpbmcoZGVzY3JpYmluZzogVUlBcHBsaWNhdGlvbi5zaGFyZWQuYXBwbGljYXRpb25TdGF0ZS5yYXdWYWx1ZSksIFN0cmluZyhkZXNjcmliaW5nOiBpc1N0YXJ0aW5nKV0pKQ0KICAgIH0NCg0KICAgIGZ1bmMgcGljdHVyZUluUGljdHVyZUNvbnRyb2xsZXJEaWRTdG9wUGljdHVyZUluUGljdHVyZShfIHBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyOiBBVlBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyKSB7DQogICAgICAgIGd1YXJkIGNvbnRyb2xsZXIgPT09IHBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBsZXQgd2FzT3VyU3RvcCA9IHN0b3BQZW5kaW5nDQogICAgICAgIGZpbmlzaFN0b3AoKQ0KICAgICAgICBndWFyZCAhd2FzT3VyU3RvcCBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgb25Mb2c/KENXTCgi57O757uf55S75Lit55S75bey5YWz6ZetIikpDQogICAgICAgIG9uU3RvcHBlZD8oKQ0KICAgIH0NCg0KICAgIGZ1bmMgcGljdHVyZUluUGljdHVyZUNvbnRyb2xsZXIoXyBwaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcjogQVZQaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlciwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlc3RvcmVVc2VySW50ZXJmYWNlRm9yUGljdHVyZUluUGljdHVyZVN0b3BXaXRoQ29tcGxldGlvbkhhbmRsZXIgY29tcGxldGlvbkhhbmRsZXI6IEBlc2NhcGluZyAoQm9vbCkgLT4gVm9pZCkgew0KICAgICAgICBndWFyZCBjb250cm9sbGVyID09PSBwaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlciBlbHNlIHsNCiAgICAgICAgICAgIGNvbXBsZXRpb25IYW5kbGVyKGZhbHNlKQ0KICAgICAgICAgICAgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgaWYgaXNBY3RpdmUgew0KICAgICAgICAgICAgcmVzdG9yZUFmdGVyU3RvcCA9IHRydWUNCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIG9uUmVzdG9yZT8oKQ0KICAgICAgICB9DQogICAgICAgIGNvbXBsZXRpb25IYW5kbGVyKHRydWUpDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQ2FyUGxheVBpY3R1cmVJblBpY3R1cmU6IEFWUGljdHVyZUluUGljdHVyZVNhbXBsZUJ1ZmZlclBsYXliYWNrRGVsZWdhdGUgew0KICAgIGZ1bmMgcGljdHVyZUluUGljdHVyZUNvbnRyb2xsZXIoXyBwaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcjogQVZQaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlciwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNldFBsYXlpbmcgcGxheWluZzogQm9vbCkgew0KICAgICAgICAvLyBDYXJQbGF5IGlzIGEgbGl2ZSBzdHJlYW0gYW5kIGNhbm5vdCBiZSBwYXVzZWQgaW5kZXBlbmRlbnRseS4NCiAgICB9DQoNCiAgICBmdW5jIHBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyVGltZVJhbmdlRm9yUGxheWJhY2soXyBwaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcjogQVZQaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcikgLT4gQ01UaW1lUmFuZ2Ugew0KICAgICAgICAvLyBDYXJQbGF5IGlzIGEgbGl2ZSBzdHJlYW0uIERvIG5vdCByZXR1cm4gLmludmFsaWQgaGVyZTogQVZLaXQgcXVlcmllcyB0aGlzIHdoaWxlIHRoZSBQaVANCiAgICAgICAgLy8gd2luZG93IGlzIG9wZW5pbmcsIGFuZCB0aGUgaW5saW5lIGxheWVyIGJyaWVmbHkgcmVwb3J0cyAibm90IHJlYWR5IiBhcyBQaVAgdGFrZXMgaXQgb3Zlci4NCiAgICAgICAgLy8gUmV0dXJuaW5nIC5pbnZhbGlkIGluIHRoYXQgd2luZG93IG1ha2VzIEFWS2l0IG9wZW4gYW5kIGltbWVkaWF0ZWx5IGNsb3NlIHRoZSBQaVAgd2luZG93Lg0KICAgICAgICByZXR1cm4gQ01UaW1lUmFuZ2Uoc3RhcnQ6IC5uZWdhdGl2ZUluZmluaXR5LCBkdXJhdGlvbjogLnBvc2l0aXZlSW5maW5pdHkpDQogICAgfQ0KDQogICAgZnVuYyBwaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcklzUGxheWJhY2tQYXVzZWQoXyBwaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcjogQVZQaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcikgLT4gQm9vbCB7DQogICAgICAgIGZhbHNlDQogICAgfQ0KDQogICAgZnVuYyBwaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcihfIHBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyOiBBVlBpY3R1cmVJblBpY3R1cmVDb250cm9sbGVyLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZGlkVHJhbnNpdGlvblRvUmVuZGVyU2l6ZSBuZXdSZW5kZXJTaXplOiBDTVZpZGVvRGltZW5zaW9ucykge30NCg0KICAgIGZ1bmMgcGljdHVyZUluUGljdHVyZUNvbnRyb2xsZXIoXyBwaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlcjogQVZQaWN0dXJlSW5QaWN0dXJlQ29udHJvbGxlciwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNraXBCeUludGVydmFsIHNraXBJbnRlcnZhbDogQ01UaW1lLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29tcGxldGlvbiBjb21wbGV0aW9uSGFuZGxlcjogQGVzY2FwaW5nICgpIC0+IFZvaWQpIHsNCiAgICAgICAgY29tcGxldGlvbkhhbmRsZXIoKQ0KICAgIH0NCn0NCg==
+import AVFoundation
+import AVKit
+import UIKit
+
+/// Coordinates system Picture in Picture for the live CarPlay sample-buffer layer.
+/// PiP is intentionally view-only; UIKit cannot receive arbitrary touches inside the system PiP window.
+final class CarPlayPictureInPicture: NSObject {
+    private let surface: H264Surface
+    private var controller: AVPictureInPictureController?
+    private var possibleObservation: NSKeyValueObservation?
+    private var startDeadline: DispatchWorkItem?
+    private var stopFallback: DispatchWorkItem?
+    private var stopCompletions: [() -> Void] = []
+    private var stopPending = false
+    private var restoreAfterStop = false
+    private var presentedSource = false
+    private var waitingForReadiness = false
+    private var awaitingSystemStart = false
+    private var acceptsStarts = true
+    private var autoWanted = false
+    /// Set after a session ends or a start fails. The controller and its content source are
+    /// rebuilt on the next start; reusing a controller after the sample-buffer layer was flushed,
+    /// re-parented or left inactive is what makes a second PiP start silently fail.
+    private var needsRebuild = false
+    private(set) var isStarting = false
+    var isActive: Bool { controller?.isPictureInPictureActive == true }
+    var canKeepSessionInBackground: Bool { isStarting || isActive || awaitingSystemStart }
+    var onLog: ((String) -> Void)?
+    var onFailure: (() -> Void)?
+    var onStopped: (() -> Void)?
+    var onRestore: (() -> Void)?
+
+    init(surface: H264Surface) {
+        self.surface = surface
+        super.init()
+        if #available(iOS 17.4, *) {
+            NotificationCenter.default.addObserver(self, selector: #selector(sourceReadinessChanged(_:)),
+                name: .AVSampleBufferDisplayLayerReadyForDisplayDidChange, object: nil)
+        }
+    }
+
+    deinit {
+        NotificationCenter.default.removeObserver(self)
+        stopFallback?.cancel()
+        if controller?.isPictureInPictureActive == true { controller?.stopPictureInPicture() }
+        controller?.delegate = nil
+        controller?.contentSource = nil
+        controller = nil
+    }
+
+    @objc private func sourceReadinessChanged(_ note: Notification) {
+        DispatchQueue.main.async { [weak self] in
+            guard let self, note.object as? AVSampleBufferDisplayLayer === self.surface.pictureInPictureLayer else { return }
+            self.controller?.invalidatePlaybackState()
+            self.sourceMayBeReady()
+        }
+    }
+
+    /// Called when the sample-buffer layer starts receiving content again. AVKit caches the
+    /// playable time range; without this a PiP window can stay on a loading indicator.
+    func contentDidChange() {
+        guard let controller, controller.isPictureInPictureActive else { return }
+        controller.invalidatePlaybackState()
+    }
+
+    private func makeController() -> AVPictureInPictureController? {
+        guard AVPictureInPictureController.isPictureInPictureSupported() else { return nil }
+        // The audio session must be active before AVKit creates the controller on several iOS
+        // releases; creating it in viewDidLoad (before any playback) made PiP unreliable.
+        let source = AVPictureInPictureController.ContentSource(
+            sampleBufferDisplayLayer: surface.pictureInPictureLayer,
+            playbackDelegate: self)
+        let controller = AVPictureInPictureController(contentSource: source)
+        controller.delegate = self
+        controller.requiresLinearPlayback = true
+        controller.canStartPictureInPictureAutomaticallyFromInline = autoWanted
+        possibleObservation = controller.observe(\.isPictureInPicturePossible, options: [.new]) { [weak self] _, _ in
+            DispatchQueue.main.async { [weak self] in
+                guard let self else { return }
+                self.controller?.invalidatePlaybackState()
+                self.sourceMayBeReady()
+            }
+        }
+        return controller
+    }
+
+    private func ensureController() -> AVPictureInPictureController? {
+        if needsRebuild {
+            guard controller?.isPictureInPictureActive != true else { return controller }
+            discardController()
+            needsRebuild = false
+        }
+        if controller == nil { controller = makeController() }
+        return controller
+    }
+
+    private func discardController() {
+        possibleObservation = nil
+        guard let controller else { return }
+        controller.delegate = nil
+        controller.contentSource = nil
+        self.controller = nil
+    }
+
+    func setAutomatic(_ enabled: Bool) {
+        autoWanted = enabled
+        if enabled && !stopPending { acceptsStarts = true }
+        if enabled {
+            guard !stopPending, let controller = ensureController() else { return }
+            prepareAudioSession()
+            controller.canStartPictureInPictureAutomaticallyFromInline = true
+        } else {
+            controller?.canStartPictureInPictureAutomaticallyFromInline = false
+        }
+    }
+
+    /// iOS owns the Home gesture transition. Allow its delegate callbacks to arrive before
+    /// deciding whether a session without silent audio can survive in the background.
+    func awaitAutomaticStart() {
+        guard !stopPending, autoWanted, ensureController() != nil,
+              !isStarting, !isActive, !awaitingSystemStart else { return }
+        waitingForReadiness = false
+        awaitingSystemStart = true
+        setStartDeadline(after: 4, message: CWL("iOS 未自动开启画中画，请检查系统的自动画中画设置"))
+    }
+
+    func returnedToForeground() {
+        guard awaitingSystemStart else { return }
+        awaitingSystemStart = false
+        cancelStartDeadline()
+    }
+
+    func cancelPendingStart() {
+        // Do not interrupt a start that AVKit has already begun; its delegate callbacks own that
+        // state. Clear both pre-start waits (including a pending automatic start).
+        guard !isStarting, waitingForReadiness || awaitingSystemStart else { return }
+        clearStartState()
+    }
+
+    @discardableResult
+    func start() -> Bool {
+        guard !stopPending else { return false }
+        guard let controller = ensureController() else {
+            onLog?(CWL("当前设备不支持系统画中画"))
+            return false
+        }
+        guard !isActive, !isStarting, !waitingForReadiness, !awaitingSystemStart else {
+            onLog?(CWL("画中画启动被忽略：活动={1}，启动中={2}，等待就绪={3}，等待系统={4}", [String(describing: isActive), String(describing: isStarting), String(describing: waitingForReadiness), String(describing: awaitingSystemStart)]))
+            return true
+        }
+        onLog?(CWL("请求画中画：图层就绪={1}，系统允许={2}，App={3}", [String(describing: surface.isReadyForPictureInPicture), String(describing: controller.isPictureInPicturePossible), String(describing: UIApplication.shared.applicationState.rawValue)]))
+        acceptsStarts = true
+        prepareAudioSession()
+        waitingForReadiness = true
+        setStartDeadline(after: 6, message: CWL("画中画未就绪：系统尚未允许启动或首帧未渲染"))
+        sourceMayBeReady()
+        return true
+    }
+
+    func sourceMayBeReady() {
+        guard waitingForReadiness, let controller, surface.isReadyForPictureInPicture,
+              controller.isPictureInPicturePossible, UIApplication.shared.applicationState == .active else { return }
+        waitingForReadiness = false
+        isStarting = true
+        setStartDeadline(after: 4, message: CWL("系统画中画 4 秒内没有启动"))
+        controller.startPictureInPicture()
+    }
+
+    private func prepareAudioSession() {
+        #if os(iOS)
+        do {
+            let session = AVAudioSession.sharedInstance()
+            if session.category != .playback && session.category != .playAndRecord {
+                try session.setCategory(.playback, mode: .default, options: [.mixWithOthers])
+            }
+            try session.setActive(true)
+        } catch {
+            onLog?(CWL("画中画音频会话准备失败：{1}", [String(describing: error.localizedDescription)]))
+        }
+        #endif
+    }
+
+    private func setStartDeadline(after delay: TimeInterval, message: String) {
+        cancelStartDeadline()
+        let work = DispatchWorkItem { [weak self] in
+            guard let self, !self.isActive else { return }
+            let wasStarting = self.isStarting
+            self.clearStartState()
+            // The controller never produced a delegate callback. Rebuild it next time instead of
+            // retrying the same possibly-stale content source.
+            if wasStarting { self.needsRebuild = true }
+            self.onLog?(message)
+            self.onFailure?()
+        }
+        startDeadline = work
+        DispatchQueue.main.asyncAfter(deadline: .now() + delay, execute: work)
+    }
+
+    private func cancelStartDeadline() {
+        startDeadline?.cancel()
+        startDeadline = nil
+    }
+
+    private func clearStartState() {
+        waitingForReadiness = false
+        awaitingSystemStart = false
+        isStarting = false
+        cancelStartDeadline()
+    }
+
+    func stop() {
+        stop(completion: {})
+    }
+
+    /// Stop PiP. The completion runs after AVKit's didStop (or after a bounded fallback), so the
+    /// caller can safely flush/re-parent the sample-buffer layer without racing AVKit.
+    func stop(completion: @escaping () -> Void) {
+        onLog?(CWL("停止画中画：活动={1}，启动中={2}，等待就绪={3}，等待系统={4}", [String(describing: isActive), String(describing: isStarting), String(describing: waitingForReadiness), String(describing: awaitingSystemStart)]))
+        acceptsStarts = false
+        autoWanted = false
+        // A start may be in flight even though isPictureInPictureActive is still false. Ask AVKit
+        // to stop it and wait for didStop/fallback instead of detaching the content source under it.
+        if stopPending {
+            stopCompletions.append(completion)
+            return
+        }
+        let wasStarting = isStarting || awaitingSystemStart
+        clearStartState()
+        guard let controller else {
+            completion()
+            return
+        }
+        controller.canStartPictureInPictureAutomaticallyFromInline = false
+        guard controller.isPictureInPictureActive || wasStarting else {
+            discardController()
+            completion()
+            return
+        }
+        stopPending = true
+        stopCompletions.append(completion)
+        let work = DispatchWorkItem { [weak self, weak controller] in
+            guard let self, let controller, self.controller === controller, self.stopPending else { return }
+            self.finishStop()
+        }
+        stopFallback = work
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.5, execute: work)
+        controller.stopPictureInPicture()
+    }
+
+    private func finishStop() {
+        clearStartState()
+        needsRebuild = true
+        stopPending = false
+        stopFallback?.cancel()
+        stopFallback = nil
+        let completions = stopCompletions
+        stopCompletions.removeAll()
+        discardController()
+        if presentedSource {
+            presentedSource = false
+            surface.replacePictureInPictureLayer()
+            onLog?("画中画关闭后已重建本机显示层")
+        }
+        let shouldRestore = restoreAfterStop
+        restoreAfterStop = false
+        if shouldRestore { onRestore?() }
+        completions.forEach { $0() }
+        if autoWanted {
+            DispatchQueue.main.async { [weak self] in
+                guard let self, self.autoWanted, !self.stopPending else { return }
+                self.setAutomatic(true)
+            }
+        }
+    }
+
+}
+
+extension CarPlayPictureInPicture: AVPictureInPictureControllerDelegate {
+    func pictureInPictureControllerWillStartPictureInPicture(_ pictureInPictureController: AVPictureInPictureController) {
+        guard controller === pictureInPictureController, acceptsStarts else { return }
+        waitingForReadiness = false
+        awaitingSystemStart = false
+        isStarting = true
+        setStartDeadline(after: 4, message: CWL("系统画中画 4 秒内没有启动"))
+    }
+
+    func pictureInPictureControllerDidStartPictureInPicture(_ pictureInPictureController: AVPictureInPictureController) {
+        guard controller === pictureInPictureController else { return }
+        presentedSource = true
+        clearStartState()
+        guard acceptsStarts else {
+            needsRebuild = true
+            pictureInPictureController.stopPictureInPicture()
+            return
+        }
+        onLog?(CWL("系统画中画已开启"))
+    }
+
+    func pictureInPictureController(_ pictureInPictureController: AVPictureInPictureController,
+                                    failedToStartPictureInPictureWithError error: Error) {
+        guard controller === pictureInPictureController else { return }
+        if stopPending {
+            finishStop()
+            return
+        }
+        clearStartState()
+        needsRebuild = true
+        guard acceptsStarts else { return }
+        onLog?(CWL("系统画中画启动失败：{1}", [String(describing: error.localizedDescription)]))
+        onFailure?()
+    }
+
+    func pictureInPictureControllerWillStopPictureInPicture(_ pictureInPictureController: AVPictureInPictureController) {
+        onLog?(CWL("系统画中画即将关闭：活动={1}，图层就绪={2}，App={3}，启动中={4}", [String(describing: pictureInPictureController.isPictureInPictureActive), String(describing: surface.isReadyForPictureInPicture), String(describing: UIApplication.shared.applicationState.rawValue), String(describing: isStarting)]))
+    }
+
+    func pictureInPictureControllerDidStopPictureInPicture(_ pictureInPictureController: AVPictureInPictureController) {
+        guard controller === pictureInPictureController else { return }
+        let wasOurStop = stopPending
+        finishStop()
+        guard !wasOurStop else { return }
+        onLog?(CWL("系统画中画已关闭"))
+        onStopped?()
+    }
+
+    func pictureInPictureController(_ pictureInPictureController: AVPictureInPictureController,
+                                    restoreUserInterfaceForPictureInPictureStopWithCompletionHandler completionHandler: @escaping (Bool) -> Void) {
+        guard controller === pictureInPictureController else {
+            completionHandler(false)
+            return
+        }
+        if isActive {
+            restoreAfterStop = true
+        } else {
+            onRestore?()
+        }
+        completionHandler(true)
+    }
+}
+
+extension CarPlayPictureInPicture: AVPictureInPictureSampleBufferPlaybackDelegate {
+    func pictureInPictureController(_ pictureInPictureController: AVPictureInPictureController,
+                                    setPlaying playing: Bool) {
+        // CarPlay is a live stream and cannot be paused independently.
+    }
+
+    func pictureInPictureControllerTimeRangeForPlayback(_ pictureInPictureController: AVPictureInPictureController) -> CMTimeRange {
+        // CarPlay is a live stream. Do not return .invalid here: AVKit queries this while the PiP
+        // window is opening, and the inline layer briefly reports "not ready" as PiP takes it over.
+        // Returning .invalid in that window makes AVKit open and immediately close the PiP window.
+        return CMTimeRange(start: .negativeInfinity, duration: .positiveInfinity)
+    }
+
+    func pictureInPictureControllerIsPlaybackPaused(_ pictureInPictureController: AVPictureInPictureController) -> Bool {
+        false
+    }
+
+    func pictureInPictureController(_ pictureInPictureController: AVPictureInPictureController,
+                                    didTransitionToRenderSize newRenderSize: CMVideoDimensions) {}
+
+    func pictureInPictureController(_ pictureInPictureController: AVPictureInPictureController,
+                                    skipByInterval skipInterval: CMTime,
+                                    completion completionHandler: @escaping () -> Void) {
+        completionHandler()
+    }
+}

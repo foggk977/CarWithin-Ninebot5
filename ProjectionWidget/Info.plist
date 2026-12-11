@@ -1,1 +1,11 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4NCjwhRE9DVFlQRSBwbGlzdCBQVUJMSUMgIi0vL0FwcGxlLy9EVEQgUExJU1QgMS4wLy9FTiIgImh0dHA6Ly93d3cuYXBwbGUuY29tL0RURHMvUHJvcGVydHlMaXN0LTEuMC5kdGQiPg0KPHBsaXN0IHZlcnNpb249IjEuMCI+DQo8ZGljdD4NCiAgICA8a2V5PkNGQnVuZGxlRGlzcGxheU5hbWU8L2tleT48c3RyaW5nPkNhcldpdGhpbjwvc3RyaW5nPg0KICAgIDxrZXk+TlNFeHRlbnNpb248L2tleT4NCiAgICA8ZGljdD4NCiAgICAgICAgPGtleT5OU0V4dGVuc2lvblBvaW50SWRlbnRpZmllcjwva2V5PjxzdHJpbmc+Y29tLmFwcGxlLndpZGdldGtpdC1leHRlbnNpb248L3N0cmluZz4NCiAgICA8L2RpY3Q+DQo8L2RpY3Q+DQo8L3BsaXN0Pg0K
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key><string>CarWithin</string>
+    <key>NSExtension</key>
+    <dict>
+        <key>NSExtensionPointIdentifier</key><string>com.apple.widgetkit-extension</string>
+    </dict>
+</dict>
+</plist>

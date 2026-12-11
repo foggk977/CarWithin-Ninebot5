@@ -1,1 +1,101 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBYQ1Rlc3QNCkB0ZXN0YWJsZSBpbXBvcnQgVERTQ2FyS2l0Q29yZQ0KDQpmaW5hbCBjbGFzcyBBTlRCTVNSaWRlUmVjb3JkVGVzdHM6IFhDVGVzdENhc2Ugew0KICAgIHByaXZhdGUgbGV0IG5vdyA9IElTTzg2MDFEYXRlRm9ybWF0dGVyKCkuZGF0ZShmcm9tOiAiMjAyNi0xMS0yNFQxMjowMDowMFoiKSENCiAgICBwcml2YXRlIGZ1bmMgcmVjb3JkKGlkOiBVVUlEID0gVVVJRCgpLCBuYW1lOiBTdHJpbmcgPSAiTXkgdmVoaWNsZSIsIHZlaGljbGU6IFVVSUQ/ID0gbmlsLA0KICAgICAgICAgICAgICAgICAgICAgICAgYm1zOiBVVUlEPyA9IG5pbCwgb2Zmc2V0OiBUaW1lSW50ZXJ2YWwgPSAwLCBjb21wbGV0ZWQ6IEJvb2wgPSB0cnVlKSAtPiBCTVNSaWRlUmVjb3JkIHsNCiAgICAgICAgQk1TUmlkZVJlY29yZChpZDogaWQsIHN0YXJ0ZWRBdDogbm93LmFkZGluZ1RpbWVJbnRlcnZhbChvZmZzZXQpLCBlbmRlZEF0OiBub3csDQogICAgICAgICAgICAgICAgICAgICAgdmVoaWNsZU5hbWU6IG5hbWUsIHN0YXRpc3RpY3M6IEFOVEJNU1Nlc3Npb25TdGF0aXN0aWNzKCksIGNvbXBsZXRlZDogY29tcGxldGVkLA0KICAgICAgICAgICAgICAgICAgICAgIHZlaGljbGVJRDogdmVoaWNsZSwgYm1zSUQ6IGJtcywgYm1zTmFtZTogYm1zID09IG5pbCA/IG5pbCA6ICJBTlQgdGVzdCIpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIHdpdGhTdG9yZShfIGJvZHk6IChCTVNSaWRlUmVjb3JkU3RvcmUpIHRocm93cyAtPiBWb2lkKSB0aHJvd3Mgew0KICAgICAgICBsZXQgc3VpdGUgPSAiQ2FyV2l0aGluLkJNU1JlY29yZHNUZXN0LlwoVVVJRCgpLnV1aWRTdHJpbmcpIg0KICAgICAgICBsZXQgZGVmYXVsdHMgPSB0cnkgWENUVW53cmFwKFVzZXJEZWZhdWx0cyhzdWl0ZU5hbWU6IHN1aXRlKSkNCiAgICAgICAgZGVmZXIgeyBkZWZhdWx0cy5yZW1vdmVQZXJzaXN0ZW50RG9tYWluKGZvck5hbWU6IHN1aXRlKSB9DQogICAgICAgIHRyeSBib2R5KEJNU1JpZGVSZWNvcmRTdG9yZShkZWZhdWx0czogZGVmYXVsdHMpKQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdENoZWNrcG9pbnRzUmVwbGFjZVRoZVNhbWVSZWNvcmRBbmRDb21wbGV0aW9uS2VlcHNJZGVudGl0eSgpIHRocm93cyB7DQogICAgICAgIHRyeSB3aXRoU3RvcmUgeyBzdG9yZSBpbg0KICAgICAgICAgICAgbGV0IGlkID0gVVVJRCgpLCBiYXR0ZXJ5ID0gVVVJRCgpDQogICAgICAgICAgICB0cnkgc3RvcmUuc2F2ZShyZWNvcmQoaWQ6IGlkLCBibXM6IGJhdHRlcnksIGNvbXBsZXRlZDogZmFsc2UpKQ0KICAgICAgICAgICAgdHJ5IHN0b3JlLnNhdmUocmVjb3JkKGlkOiBpZCwgYm1zOiBiYXR0ZXJ5LCBjb21wbGV0ZWQ6IGZhbHNlKSkNCiAgICAgICAgICAgIFhDVEFzc2VydEVxdWFsKHN0b3JlLnJlY29yZHMoKS5jb3VudCwgMSkNCiAgICAgICAgICAgIFhDVEFzc2VydEZhbHNlKHRyeSBYQ1RVbndyYXAoc3RvcmUucmVjb3JkcygpLmZpcnN0KS5jb21wbGV0ZWQpDQogICAgICAgICAgICB0cnkgc3RvcmUuc2F2ZShyZWNvcmQoaWQ6IGlkLCBibXM6IGJhdHRlcnkpKQ0KICAgICAgICAgICAgbGV0IHNhdmVkID0gdHJ5IFhDVFVud3JhcChzdG9yZS5yZWNvcmRzKCkuZmlyc3QpDQogICAgICAgICAgICBYQ1RBc3NlcnRFcXVhbChzYXZlZC5pZCwgaWQpDQogICAgICAgICAgICBYQ1RBc3NlcnRFcXVhbChzYXZlZC5ibXNJRCwgYmF0dGVyeSkNCiAgICAgICAgICAgIFhDVEFzc2VydEVxdWFsKHNhdmVkLmJtc05hbWUsICJBTlQgdGVzdCIpDQogICAgICAgICAgICBYQ1RBc3NlcnRUcnVlKHNhdmVkLmNvbXBsZXRlZCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdFN0b3JlUmV0YWluc1R3ZW50eU1vc3RSZWNlbnRseVNhdmVkUmVjb3Jkc0FuZERlbGV0ZXNPbmx5UmVxdWVzdGVkT25lKCkgdGhyb3dzIHsNCiAgICAgICAgdHJ5IHdpdGhTdG9yZSB7IHN0b3JlIGluDQogICAgICAgICAgICBsZXQgcmVjb3JkcyA9ICgwLi48MjUpLm1hcCB7IHJlY29yZChuYW1lOiAiUmVjb3JkIFwoJDApIikgfQ0KICAgICAgICAgICAgZm9yIHJlY29yZCBpbiByZWNvcmRzIHsgdHJ5IHN0b3JlLnNhdmUocmVjb3JkKSB9DQogICAgICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdG9yZS5yZWNvcmRzKCkubWFwKFwuaWQpLCByZWNvcmRzLnN1ZmZpeCgyMCkucmV2ZXJzZWQoKS5tYXAoXC5pZCkpDQogICAgICAgICAgICB0cnkgc3RvcmUucmVtb3ZlKHJlY29yZHNbMTBdLmlkKQ0KICAgICAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RvcmUucmVjb3JkcygpLmNvdW50LCAxOSkNCiAgICAgICAgICAgIFhDVEFzc2VydEZhbHNlKHN0b3JlLnJlY29yZHMoKS5jb250YWlucyB7ICQwLmlkID09IHJlY29yZHNbMTBdLmlkIH0pDQogICAgICAgICAgICB0cnkgc3RvcmUucmVtb3ZlKFVVSUQoKSkNCiAgICAgICAgICAgIFhDVEFzc2VydEVxdWFsKHN0b3JlLnJlY29yZHMoKS5jb3VudCwgMTkpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW5jIHRlc3RWZWhpY2xlSWRlbnRpdHlTdXJ2aXZlc1JlbmFtZUFuZExlZ2FjeVJlY29yZHNVc2VTYXZlZE5hbWUoKSB7DQogICAgICAgIGxldCB2ZWhpY2xlID0gVVVJRCgpDQogICAgICAgIGxldCBmaWx0ZXIgPSBCTVNSZWNvcmRGaWx0ZXIodmVoaWNsZUlEOiB2ZWhpY2xlLCB2ZWhpY2xlTmFtZTogIlJlbmFtZWQgdmVoaWNsZSIpDQogICAgICAgIFhDVEFzc2VydFRydWUoZmlsdGVyLm1hdGNoZXMocmVjb3JkKG5hbWU6ICJPbGQgbmFtZSIsIHZlaGljbGU6IHZlaGljbGUpKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2UoZmlsdGVyLm1hdGNoZXMocmVjb3JkKG5hbWU6ICJSZW5hbWVkIHZlaGljbGUiLCB2ZWhpY2xlOiBVVUlEKCkpKSkNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShmaWx0ZXIubWF0Y2hlcyhyZWNvcmQobmFtZTogIlJlbmFtZWQgdmVoaWNsZSIpKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2UoZmlsdGVyLm1hdGNoZXMocmVjb3JkKG5hbWU6ICJBbm90aGVyIGxlZ2FjeSB2ZWhpY2xlIikpKQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdEJNU0ZpbHRlckRpc3Rpbmd1aXNoZXNEZXZpY2VzV2l0aFRoZVNhbWVWZWhpY2xlTmFtZSgpIHsNCiAgICAgICAgbGV0IGJhdHRlcnkgPSBVVUlEKCkNCiAgICAgICAgbGV0IGZpbHRlciA9IEJNU1JlY29yZEZpbHRlcih2ZWhpY2xlTmFtZTogIk15IHZlaGljbGUiLCBibXNJRDogYmF0dGVyeSkNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShmaWx0ZXIubWF0Y2hlcyhyZWNvcmQoYm1zOiBiYXR0ZXJ5KSkpDQogICAgICAgIFhDVEFzc2VydEZhbHNlKGZpbHRlci5tYXRjaGVzKHJlY29yZChibXM6IFVVSUQoKSkpKQ0KICAgICAgICBYQ1RBc3NlcnRGYWxzZShmaWx0ZXIubWF0Y2hlcyhyZWNvcmQoKSkpDQogICAgICAgIFhDVEFzc2VydFRydWUoQk1TUmVjb3JkRmlsdGVyKCkubWF0Y2hlcyhyZWNvcmQoKSkpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0Q3VycmVudFJlY29yZElzTm90UHJlc2VudGVkQXNBbkludGVycnVwdGVkRnJhZ21lbnRPckNvbXBsZXRlZFJpZGUoKSB7DQogICAgICAgIGxldCBpZCA9IFVVSUQoKSwgZnJhZ21lbnQgPSByZWNvcmQoaWQ6IGlkLCBjb21wbGV0ZWQ6IGZhbHNlKQ0KICAgICAgICBYQ1RBc3NlcnRGYWxzZShCTVNSZWNvcmRGaWx0ZXIoY29tcGxldGlvbjogLmZyYWdtZW50cykubWF0Y2hlcyhmcmFnbWVudCwgYWN0aXZlUmVjb3JkSUQ6IGlkKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2UoQk1TUmVjb3JkRmlsdGVyKGNvbXBsZXRpb246IC5maW5pc2hlZCkubWF0Y2hlcyhmcmFnbWVudCwgYWN0aXZlUmVjb3JkSUQ6IGlkKSkNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShCTVNSZWNvcmRGaWx0ZXIoY29tcGxldGlvbjogLnJlY29yZGluZykubWF0Y2hlcyhmcmFnbWVudCwgYWN0aXZlUmVjb3JkSUQ6IGlkKSkNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShCTVNSZWNvcmRGaWx0ZXIoY29tcGxldGlvbjogLmZyYWdtZW50cykubWF0Y2hlcyhmcmFnbWVudCkpDQogICAgICAgIFhDVEFzc2VydEZhbHNlKEJNU1JlY29yZEZpbHRlcihjb21wbGV0aW9uOiAucmVjb3JkaW5nKS5tYXRjaGVzKGZyYWdtZW50KSkNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShCTVNSZWNvcmRGaWx0ZXIoY29tcGxldGlvbjogLmZpbmlzaGVkKS5tYXRjaGVzKHJlY29yZCgpKSkNCiAgICB9DQoNCiAgICBmdW5jIHRlc3RMb2NhbERhdGVGaWx0ZXJzSW5jbHVkZVRoZUJvdW5kYXJ5RGF5QW5kRXhjbHVkZUZ1dHVyZURheXMoKSB7DQogICAgICAgIHZhciBjYWxlbmRhciA9IENhbGVuZGFyKGlkZW50aWZpZXI6IC5ncmVnb3JpYW4pDQogICAgICAgIGNhbGVuZGFyLnRpbWVab25lID0gVGltZVpvbmUoc2Vjb25kc0Zyb21HTVQ6IDggKiAzNjAwKSENCiAgICAgICAgbGV0IHN0YXJ0ID0gY2FsZW5kYXIuc3RhcnRPZkRheShmb3I6IG5vdykNCiAgICAgICAgZm9yIChwZXJpb2QsIGRheXMpIGluIFsoQk1TUmVjb3JkRmlsdGVyLlBlcmlvZC50b2RheSwgMCksICgubGFzdDdEYXlzLCA2KSwgKC5sYXN0MzBEYXlzLCAyOSldIHsNCiAgICAgICAgICAgIGxldCBmaWx0ZXIgPSBCTVNSZWNvcmRGaWx0ZXIocGVyaW9kOiBwZXJpb2QpDQogICAgICAgICAgICBsZXQgbG93ZXIgPSBjYWxlbmRhci5kYXRlKGJ5QWRkaW5nOiAuZGF5LCB2YWx1ZTogLWRheXMsIHRvOiBzdGFydCkhDQogICAgICAgICAgICBYQ1RBc3NlcnRUcnVlKGZpbHRlci5tYXRjaGVzKHJlY29yZChvZmZzZXQ6IGxvd2VyLnRpbWVJbnRlcnZhbFNpbmNlKG5vdykpLCBub3c6IG5vdywgY2FsZW5kYXI6IGNhbGVuZGFyKSkNCiAgICAgICAgICAgIFhDVEFzc2VydEZhbHNlKGZpbHRlci5tYXRjaGVzKHJlY29yZChvZmZzZXQ6IGxvd2VyLnRpbWVJbnRlcnZhbFNpbmNlKG5vdykgLSAxKSwgbm93OiBub3csIGNhbGVuZGFyOiBjYWxlbmRhcikpDQogICAgICAgICAgICBsZXQgdG9tb3Jyb3cgPSBjYWxlbmRhci5kYXRlKGJ5QWRkaW5nOiAuZGF5LCB2YWx1ZTogMSwgdG86IHN0YXJ0KSENCiAgICAgICAgICAgIFhDVEFzc2VydEZhbHNlKGZpbHRlci5tYXRjaGVzKHJlY29yZChvZmZzZXQ6IHRvbW9ycm93LnRpbWVJbnRlcnZhbFNpbmNlKG5vdykpLCBub3c6IG5vdywgY2FsZW5kYXI6IGNhbGVuZGFyKSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdExlZ2FjeVJlY29yZFdpdGhvdXREZXZpY2VPclZlaGljbGVGaWVsZHNSZW1haW5zUmVhZGFibGUoKSB0aHJvd3Mgew0KICAgICAgICB2YXIganNvbiA9IHRyeSBYQ1RVbndyYXAoSlNPTlNlcmlhbGl6YXRpb24uanNvbk9iamVjdCh3aXRoOiBKU09ORW5jb2RlcigpLmVuY29kZShyZWNvcmQoKSkpIGFzPyBbU3RyaW5nOiBBbnldKQ0KICAgICAgICBmb3Iga2V5IGluIFsidmVoaWNsZUlEIiwgImJtc0lEIiwgImJtc05hbWUiXSB7IGpzb24ucmVtb3ZlVmFsdWUoZm9yS2V5OiBrZXkpIH0NCiAgICAgICAgbGV0IHJlc3RvcmVkID0gdHJ5IEpTT05EZWNvZGVyKCkuZGVjb2RlKEJNU1JpZGVSZWNvcmQuc2VsZiwgZnJvbTogSlNPTlNlcmlhbGl6YXRpb24uZGF0YSh3aXRoSlNPTk9iamVjdDoganNvbikpDQogICAgICAgIFhDVEFzc2VydE5pbChyZXN0b3JlZC52ZWhpY2xlSUQpDQogICAgICAgIFhDVEFzc2VydE5pbChyZXN0b3JlZC5ibXNJRCkNCiAgICAgICAgWENUQXNzZXJ0TmlsKHJlc3RvcmVkLmJtc05hbWUpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHJlc3RvcmVkLnZlaGljbGVOYW1lLCAiTXkgdmVoaWNsZSIpDQogICAgfQ0KfQ0K
+import Foundation
+import XCTest
+@testable import TDSCarKitCore
+
+final class ANTBMSRideRecordTests: XCTestCase {
+    private let now = ISO8601DateFormatter().date(from: "2026-11-24T12:00:00Z")!
+    private func record(id: UUID = UUID(), name: String = "My vehicle", vehicle: UUID? = nil,
+                        bms: UUID? = nil, offset: TimeInterval = 0, completed: Bool = true) -> BMSRideRecord {
+        BMSRideRecord(id: id, startedAt: now.addingTimeInterval(offset), endedAt: now,
+                      vehicleName: name, statistics: ANTBMSSessionStatistics(), completed: completed,
+                      vehicleID: vehicle, bmsID: bms, bmsName: bms == nil ? nil : "ANT test")
+    }
+
+    private func withStore(_ body: (BMSRideRecordStore) throws -> Void) throws {
+        let suite = "CarWithin.BMSRecordsTest.\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        try body(BMSRideRecordStore(defaults: defaults))
+    }
+
+    func testCheckpointsReplaceTheSameRecordAndCompletionKeepsIdentity() throws {
+        try withStore { store in
+            let id = UUID(), battery = UUID()
+            try store.save(record(id: id, bms: battery, completed: false))
+            try store.save(record(id: id, bms: battery, completed: false))
+            XCTAssertEqual(store.records().count, 1)
+            XCTAssertFalse(try XCTUnwrap(store.records().first).completed)
+            try store.save(record(id: id, bms: battery))
+            let saved = try XCTUnwrap(store.records().first)
+            XCTAssertEqual(saved.id, id)
+            XCTAssertEqual(saved.bmsID, battery)
+            XCTAssertEqual(saved.bmsName, "ANT test")
+            XCTAssertTrue(saved.completed)
+        }
+    }
+
+    func testStoreRetainsTwentyMostRecentlySavedRecordsAndDeletesOnlyRequestedOne() throws {
+        try withStore { store in
+            let records = (0..<25).map { record(name: "Record \($0)") }
+            for record in records { try store.save(record) }
+            XCTAssertEqual(store.records().map(\.id), records.suffix(20).reversed().map(\.id))
+            try store.remove(records[10].id)
+            XCTAssertEqual(store.records().count, 19)
+            XCTAssertFalse(store.records().contains { $0.id == records[10].id })
+            try store.remove(UUID())
+            XCTAssertEqual(store.records().count, 19)
+        }
+    }
+
+    func testVehicleIdentitySurvivesRenameAndLegacyRecordsUseSavedName() {
+        let vehicle = UUID()
+        let filter = BMSRecordFilter(vehicleID: vehicle, vehicleName: "Renamed vehicle")
+        XCTAssertTrue(filter.matches(record(name: "Old name", vehicle: vehicle)))
+        XCTAssertFalse(filter.matches(record(name: "Renamed vehicle", vehicle: UUID())))
+        XCTAssertTrue(filter.matches(record(name: "Renamed vehicle")))
+        XCTAssertFalse(filter.matches(record(name: "Another legacy vehicle")))
+    }
+
+    func testBMSFilterDistinguishesDevicesWithTheSameVehicleName() {
+        let battery = UUID()
+        let filter = BMSRecordFilter(vehicleName: "My vehicle", bmsID: battery)
+        XCTAssertTrue(filter.matches(record(bms: battery)))
+        XCTAssertFalse(filter.matches(record(bms: UUID())))
+        XCTAssertFalse(filter.matches(record()))
+        XCTAssertTrue(BMSRecordFilter().matches(record()))
+    }
+
+    func testCurrentRecordIsNotPresentedAsAnInterruptedFragmentOrCompletedRide() {
+        let id = UUID(), fragment = record(id: id, completed: false)
+        XCTAssertFalse(BMSRecordFilter(completion: .fragments).matches(fragment, activeRecordID: id))
+        XCTAssertFalse(BMSRecordFilter(completion: .finished).matches(fragment, activeRecordID: id))
+        XCTAssertTrue(BMSRecordFilter(completion: .recording).matches(fragment, activeRecordID: id))
+        XCTAssertTrue(BMSRecordFilter(completion: .fragments).matches(fragment))
+        XCTAssertFalse(BMSRecordFilter(completion: .recording).matches(fragment))
+        XCTAssertTrue(BMSRecordFilter(completion: .finished).matches(record()))
+    }
+
+    func testLocalDateFiltersIncludeTheBoundaryDayAndExcludeFutureDays() {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(secondsFromGMT: 8 * 3600)!
+        let start = calendar.startOfDay(for: now)
+        for (period, days) in [(BMSRecordFilter.Period.today, 0), (.last7Days, 6), (.last30Days, 29)] {
+            let filter = BMSRecordFilter(period: period)
+            let lower = calendar.date(byAdding: .day, value: -days, to: start)!
+            XCTAssertTrue(filter.matches(record(offset: lower.timeIntervalSince(now)), now: now, calendar: calendar))
+            XCTAssertFalse(filter.matches(record(offset: lower.timeIntervalSince(now) - 1), now: now, calendar: calendar))
+            let tomorrow = calendar.date(byAdding: .day, value: 1, to: start)!
+            XCTAssertFalse(filter.matches(record(offset: tomorrow.timeIntervalSince(now)), now: now, calendar: calendar))
+        }
+    }
+
+    func testLegacyRecordWithoutDeviceOrVehicleFieldsRemainsReadable() throws {
+        var json = try XCTUnwrap(JSONSerialization.jsonObject(with: JSONEncoder().encode(record())) as? [String: Any])
+        for key in ["vehicleID", "bmsID", "bmsName"] { json.removeValue(forKey: key) }
+        let restored = try JSONDecoder().decode(BMSRideRecord.self, from: JSONSerialization.data(withJSONObject: json))
+        XCTAssertNil(restored.vehicleID)
+        XCTAssertNil(restored.bmsID)
+        XCTAssertNil(restored.bmsName)
+        XCTAssertEqual(restored.vehicleName, "My vehicle")
+    }
+}

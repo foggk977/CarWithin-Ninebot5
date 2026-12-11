@@ -1,1 +1,21 @@
-I2luY2x1ZGUgIlREU0NhcktpdENyeXB0by5oIg0KI2luY2x1ZGUgPENvbW1vbkNyeXB0by9Db21tb25DcnlwdG9yLmg+DQppbnQgdGRzX2Nhcl9raXRfYWVzX2N0cihjb25zdCB1aW50OF90IGtleVsxNl0sIGNvbnN0IHVpbnQ4X3QgaXZbMTZdLCBjb25zdCB1aW50OF90ICppbnB1dCwgc2l6ZV90IGNvdW50LCB1aW50OF90ICpvdXRwdXQpIHsNCiAgICBDQ0NyeXB0b3JSZWYgY3J5cHRvciA9IE5VTEw7DQogICAgQ0NDcnlwdG9yU3RhdHVzIHN0YXR1cyA9IENDQ3J5cHRvckNyZWF0ZVdpdGhNb2RlKGtDQ0VuY3J5cHQsIGtDQ01vZGVDVFIsIGtDQ0FsZ29yaXRobUFFUywNCiAgICAgICAgY2NOb1BhZGRpbmcsIGl2LCBrZXksIDE2LCBOVUxMLCAwLCAwLCBrQ0NNb2RlT3B0aW9uQ1RSX0JFLCAmY3J5cHRvcik7DQogICAgaWYgKHN0YXR1cyAhPSBrQ0NTdWNjZXNzKSByZXR1cm4gc3RhdHVzOw0KICAgIHNpemVfdCB3cml0dGVuID0gMDsNCiAgICBzdGF0dXMgPSBDQ0NyeXB0b3JVcGRhdGUoY3J5cHRvciwgaW5wdXQsIGNvdW50LCBvdXRwdXQsIGNvdW50LCAmd3JpdHRlbik7DQogICAgQ0NDcnlwdG9yUmVsZWFzZShjcnlwdG9yKTsNCiAgICByZXR1cm4gc3RhdHVzID09IGtDQ1N1Y2Nlc3MgJiYgd3JpdHRlbiAhPSBjb3VudCA/IGtDQ0RlY29kZUVycm9yIDogc3RhdHVzOw0KfQ0KDQovLyBETCB1c2VzIHplcm8gcGFkZGluZyBzdXBwbGllZCBieSB0aGUgY2FsbGVyLCBuZXZlciBQS0NTIzcuDQppbnQgdGRzX2RsX2Flc19jYmMoaW50IGVuY3J5cHQsIGNvbnN0IHVpbnQ4X3Qga2V5WzE2XSwgY29uc3QgdWludDhfdCBpdlsxNl0sIGNvbnN0IHVpbnQ4X3QgKmlucHV0LCBzaXplX3QgY291bnQsIHVpbnQ4X3QgKm91dHB1dCkgew0KICAgIGlmICghY291bnQgfHwgY291bnQgJSAxNikgcmV0dXJuIGtDQ1BhcmFtRXJyb3I7DQogICAgc2l6ZV90IHdyaXR0ZW4gPSAwOw0KICAgIENDQ3J5cHRvclN0YXR1cyBzdGF0dXMgPSBDQ0NyeXB0KGVuY3J5cHQgPyBrQ0NFbmNyeXB0IDoga0NDRGVjcnlwdCwga0NDQWxnb3JpdGhtQUVTLA0KICAgICAgICAwLCBrZXksIDE2LCBpdiwgaW5wdXQsIGNvdW50LCBvdXRwdXQsIGNvdW50LCAmd3JpdHRlbik7DQogICAgcmV0dXJuIHN0YXR1cyA9PSBrQ0NTdWNjZXNzICYmIHdyaXR0ZW4gIT0gY291bnQgPyBrQ0NEZWNvZGVFcnJvciA6IHN0YXR1czsNCn0NCg==
+#include "TDSCarKitCrypto.h"
+#include <CommonCrypto/CommonCryptor.h>
+int tds_car_kit_aes_ctr(const uint8_t key[16], const uint8_t iv[16], const uint8_t *input, size_t count, uint8_t *output) {
+    CCCryptorRef cryptor = NULL;
+    CCCryptorStatus status = CCCryptorCreateWithMode(kCCEncrypt, kCCModeCTR, kCCAlgorithmAES,
+        ccNoPadding, iv, key, 16, NULL, 0, 0, kCCModeOptionCTR_BE, &cryptor);
+    if (status != kCCSuccess) return status;
+    size_t written = 0;
+    status = CCCryptorUpdate(cryptor, input, count, output, count, &written);
+    CCCryptorRelease(cryptor);
+    return status == kCCSuccess && written != count ? kCCDecodeError : status;
+}
+
+// DL uses zero padding supplied by the caller, never PKCS#7.
+int tds_dl_aes_cbc(int encrypt, const uint8_t key[16], const uint8_t iv[16], const uint8_t *input, size_t count, uint8_t *output) {
+    if (!count || count % 16) return kCCParamError;
+    size_t written = 0;
+    CCCryptorStatus status = CCCrypt(encrypt ? kCCEncrypt : kCCDecrypt, kCCAlgorithmAES,
+        0, key, 16, iv, input, count, output, count, &written);
+    return status == kCCSuccess && written != count ? kCCDecodeError : status;
+}

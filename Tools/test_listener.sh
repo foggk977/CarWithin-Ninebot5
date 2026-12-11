@@ -1,1 +1,19 @@
-IyEvYmluL2Jhc2gNCnNldCAtZXVvIHBpcGVmYWlsDQpwcm9qZWN0X3Jvb3Q9IiQoY2QgIiQoZGlybmFtZSAiJDAiKS8uLiIgJiYgcHdkKSINCndvcmtfZGlyPSIkKG1rdGVtcCAtZCAvcHJpdmF0ZS90bXAvdGRzLWNhcmtpdC1saXN0ZW5lci5YWFhYWFgpIg0KdHJhcCAncm0gLXJmICIkd29ya19kaXIiJyBFWElUDQpleHBvcnQgQ0xBTkdfTU9EVUxFX0NBQ0hFX1BBVEg9L3ByaXZhdGUvdG1wL3Rkcy1jYXJraXQtbmF0aXZlLWNhY2hlL2NsYW5nDQp4Y3J1biBjbGFuZyAtYyAiJHByb2plY3Rfcm9vdC9Tb3VyY2VzL0NURFNDYXJLaXRDcnlwdG8vVERTQ2FyS2l0Q3J5cHRvLmMiIFwNCiAgLUkgIiRwcm9qZWN0X3Jvb3QvU291cmNlcy9DVERTQ2FyS2l0Q3J5cHRvL2luY2x1ZGUiIC1vICIkd29ya19kaXIvY3J5cHRvLm8iDQp4Y3J1biBzd2lmdGMgLU8gLXBhcnNlLWFzLWxpYnJhcnkgLXN3aWZ0LXZlcnNpb24gNSBcDQogIC1tb2R1bGUtY2FjaGUtcGF0aCAvcHJpdmF0ZS90bXAvdGRzLWNhcmtpdC1uYXRpdmUtY2FjaGUvc3dpZnQgXA0KICAtaW1wb3J0LW9iamMtaGVhZGVyICIkcHJvamVjdF9yb290L1NvdXJjZXMvQ1REU0NhcktpdENyeXB0by9pbmNsdWRlL1REU0NhcktpdENyeXB0by5oIiBcDQogICIkcHJvamVjdF9yb290Ii9Tb3VyY2VzL1REU0NhcktpdENvcmUvKi5zd2lmdCBcDQogICIkcHJvamVjdF9yb290Ii9Tb3VyY2VzL1REU0NhcktpdENvcmUvVmVuZG9yL0JpZ0ludC8qLnN3aWZ0IFwNCiAgIiRwcm9qZWN0X3Jvb3QvQXBwL1JlY2VpdmVyQ29uZmlndXJhdGlvbi5zd2lmdCIgIiRwcm9qZWN0X3Jvb3QvQXBwL05hdGl2ZVJlY2VpdmVyLnN3aWZ0IiBcDQogICIkcHJvamVjdF9yb290L0FwcC9BaXJQbGF5Q3JlZGVudGlhbHMuc3dpZnQiIFwNCiAgIiRwcm9qZWN0X3Jvb3QvQXBwL0NhclBsYXlJbmZvLnN3aWZ0IiAiJHByb2plY3Rfcm9vdC9BcHAvQ2FyUGxheU1lZGlhU2Vzc2lvbi5zd2lmdCIgIiRwcm9qZWN0X3Jvb3QvQXBwL01lZGlhU29ja2V0cy5zd2lmdCIgXA0KICAiJHByb2plY3Rfcm9vdC9BcHAvQ2FyUGxheUF1ZGlvLnN3aWZ0IiBcDQogICIkcHJvamVjdF9yb290L1Rvb2xzL0xpc3RlbmVyU21va2Uuc3dpZnQiICIkd29ya19kaXIvY3J5cHRvLm8iIC1vICIkd29ya19kaXIvbGlzdGVuZXItdGVzdCINCiIkd29ya19kaXIvbGlzdGVuZXItdGVzdCIgIiRwcm9qZWN0X3Jvb3QvLmxvY2FsL0lkZW50aXR5Ig0K
+#!/bin/bash
+set -euo pipefail
+project_root="$(cd "$(dirname "$0")/.." && pwd)"
+work_dir="$(mktemp -d /private/tmp/tds-carkit-listener.XXXXXX)"
+trap 'rm -rf "$work_dir"' EXIT
+export CLANG_MODULE_CACHE_PATH=/private/tmp/tds-carkit-native-cache/clang
+xcrun clang -c "$project_root/Sources/CTDSCarKitCrypto/TDSCarKitCrypto.c" \
+  -I "$project_root/Sources/CTDSCarKitCrypto/include" -o "$work_dir/crypto.o"
+xcrun swiftc -O -parse-as-library -swift-version 5 \
+  -module-cache-path /private/tmp/tds-carkit-native-cache/swift \
+  -import-objc-header "$project_root/Sources/CTDSCarKitCrypto/include/TDSCarKitCrypto.h" \
+  "$project_root"/Sources/TDSCarKitCore/*.swift \
+  "$project_root"/Sources/TDSCarKitCore/Vendor/BigInt/*.swift \
+  "$project_root/App/ReceiverConfiguration.swift" "$project_root/App/NativeReceiver.swift" \
+  "$project_root/App/AirPlayCredentials.swift" \
+  "$project_root/App/CarPlayInfo.swift" "$project_root/App/CarPlayMediaSession.swift" "$project_root/App/MediaSockets.swift" \
+  "$project_root/App/CarPlayAudio.swift" \
+  "$project_root/Tools/ListenerSmoke.swift" "$work_dir/crypto.o" -o "$work_dir/listener-test"
+"$work_dir/listener-test" "$project_root/.local/Identity"

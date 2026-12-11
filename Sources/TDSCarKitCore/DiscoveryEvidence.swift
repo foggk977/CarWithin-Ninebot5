@@ -1,1 +1,37 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIEV2aWRlbmNlIGZvciBvbmUgcGVyaXBoZXJhbCBkdXJpbmcgb25lIHNjYW4gcm91bmQuIENvcmVCbHVldG9vdGggY2FuIHNwbGl0IGENCi8vLyBuYW1lLCBtYW51ZmFjdHVyZXIgZGF0YSwgYW5kIGNvbm5lY3RhYmlsaXR5IGFjcm9zcyBtdWx0aXBsZSBjYWxsYmFja3MuIFBhY2tldA0KLy8vIGFic2VuY2Ugb3IgY29ycnVwdGlvbiBjYW5ub3QgcmV2b2tlIGVhcmxpZXIgdmVyaWZpZWQgcHJvdG9jb2wgZXZpZGVuY2UuDQpwdWJsaWMgc3RydWN0IERpc2NvdmVyeUV2aWRlbmNlIHsNCiAgICBwdWJsaWMgcHJpdmF0ZShzZXQpIHZhciBhZHZlcnRpc2VtZW50OiBBZHZlcnRpc2VtZW50Pw0KICAgIHB1YmxpYyBwcml2YXRlKHNldCkgdmFyIGxvY2FsTmFtZSA9ICIiDQogICAgcHVibGljIHByaXZhdGUoc2V0KSB2YXIgaGFzQ29ubmVjdGFibGVBZHZlcnRpc2VtZW50ID0gZmFsc2UNCg0KICAgIHB1YmxpYyB2YXIgaXNFbGlnaWJsZTogQm9vbCB7DQogICAgICAgIGFkdmVydGlzZW1lbnQ/LmNhbkF0dGVtcHRMb2NhbEF1dGhlbnRpY2F0aW9uID09IHRydWUgJiYgIWxvY2FsTmFtZS5pc0VtcHR5ICYmIGhhc0Nvbm5lY3RhYmxlQWR2ZXJ0aXNlbWVudA0KICAgIH0NCg0KICAgIHB1YmxpYyBpbml0KCkge30NCg0KICAgIC8vLyBSZXR1cm5zIHdoZXRoZXIgdGhpcyByb3VuZCBoYXMgdmVyaWZpZWQgbWFudWZhY3R1cmVyIGV2aWRlbmNlLiBBIHZlcmlmaWVkDQogICAgLy8vIHVuc3VwcG9ydGVkIHByb3RvY29sIHJlbWFpbnMgYmxvY2tlZCBmb3IgdGhlIHJlc3Qgb2YgdGhpcyByb3VuZC4gQm90aCB2Mg0KICAgIC8vLyBhbmQgdjMgbWF5IGF0dGVtcHQgdGhlIGxvY2FsIGhhbmRzaGFrZTsgc3VjY2Vzc2Z1bCBhdXRoIHJlbWFpbnMgbWFuZGF0b3J5Lg0KICAgIEBkaXNjYXJkYWJsZVJlc3VsdA0KICAgIHB1YmxpYyBtdXRhdGluZyBmdW5jIG1lcmdlKG1hbnVmYWN0dXJlckRhdGE6IERhdGE/LCBsb2NhbE5hbWU6IFN0cmluZz8sIGlzQ29ubmVjdGFibGU6IEJvb2w/KSAtPiBCb29sIHsNCiAgICAgICAgLy8gQSBzY2FuIHJlc3BvbnNlIGNhbiBwcmVjZWRlIGl0cyBtYW51ZmFjdHVyZXIgcGFja2V0LiBUaGVzZSBmaWVsZHMgYWxvbmUNCiAgICAgICAgLy8gYXJlIG5ldmVyIGVsaWdpYmlsaXR5LCBidXQgbXVzdCByZW1haW4gYXZhaWxhYmxlIGZvciBsYXRlciB2ZXJpZmljYXRpb24uDQogICAgICAgIGlmIGxldCBsb2NhbE5hbWUsICFsb2NhbE5hbWUuaXNFbXB0eSB7IHNlbGYubG9jYWxOYW1lID0gbG9jYWxOYW1lIH0NCiAgICAgICAgaWYgaXNDb25uZWN0YWJsZSA9PSB0cnVlIHsgaGFzQ29ubmVjdGFibGVBZHZlcnRpc2VtZW50ID0gdHJ1ZSB9DQogICAgICAgIGlmIGxldCBtYW51ZmFjdHVyZXJEYXRhLCBsZXQgdmVyaWZpZWQgPSB0cnk/IEFkdmVydGlzZW1lbnQucGFyc2UobWFudWZhY3R1cmVyRGF0YTogbWFudWZhY3R1cmVyRGF0YSkgew0KICAgICAgICAgICAgLy8gUHJlc2VydmUgdGhlIG9yaWdpbmFsIGFwcCdzIGJlaGF2aW9yIGZvciBhIHZlcmlmaWVkIG1hbnVmYWN0dXJlcg0KICAgICAgICAgICAgLy8gcGFja2V0IHdpdGhvdXQgdGhpcyBvcHRpb25hbCBDb3JlQmx1ZXRvb3RoIGZpZWxkLiBNaXNzaW5nL2ludmFsaWQNCiAgICAgICAgICAgIC8vIG1hbnVmYWN0dXJlciBwYWNrZXRzIGNhbm5vdCBlc3RhYmxpc2ggdGhpcyBmYWxsYmFjayBldmlkZW5jZS4NCiAgICAgICAgICAgIGlmIGlzQ29ubmVjdGFibGUgPT0gbmlsIHsgaGFzQ29ubmVjdGFibGVBZHZlcnRpc2VtZW50ID0gdHJ1ZSB9DQogICAgICAgICAgICBpZiBhZHZlcnRpc2VtZW50ID09IG5pbCB8fCBhZHZlcnRpc2VtZW50Py5jYW5BdHRlbXB0TG9jYWxBdXRoZW50aWNhdGlvbiA9PSB0cnVlIHx8ICF2ZXJpZmllZC5jYW5BdHRlbXB0TG9jYWxBdXRoZW50aWNhdGlvbiB7DQogICAgICAgICAgICAgICAgYWR2ZXJ0aXNlbWVudCA9IHZlcmlmaWVkDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIGFkdmVydGlzZW1lbnQgIT0gbmlsDQogICAgfQ0KfQ0K
+import Foundation
+
+/// Evidence for one peripheral during one scan round. CoreBluetooth can split a
+/// name, manufacturer data, and connectability across multiple callbacks. Packet
+/// absence or corruption cannot revoke earlier verified protocol evidence.
+public struct DiscoveryEvidence {
+    public private(set) var advertisement: Advertisement?
+    public private(set) var localName = ""
+    public private(set) var hasConnectableAdvertisement = false
+
+    public var isEligible: Bool {
+        advertisement?.canAttemptLocalAuthentication == true && !localName.isEmpty && hasConnectableAdvertisement
+    }
+
+    public init() {}
+
+    /// Returns whether this round has verified manufacturer evidence. A verified
+    /// unsupported protocol remains blocked for the rest of this round. Both v2
+    /// and v3 may attempt the local handshake; successful auth remains mandatory.
+    @discardableResult
+    public mutating func merge(manufacturerData: Data?, localName: String?, isConnectable: Bool?) -> Bool {
+        // A scan response can precede its manufacturer packet. These fields alone
+        // are never eligibility, but must remain available for later verification.
+        if let localName, !localName.isEmpty { self.localName = localName }
+        if isConnectable == true { hasConnectableAdvertisement = true }
+        if let manufacturerData, let verified = try? Advertisement.parse(manufacturerData: manufacturerData) {
+            // Preserve the original app's behavior for a verified manufacturer
+            // packet without this optional CoreBluetooth field. Missing/invalid
+            // manufacturer packets cannot establish this fallback evidence.
+            if isConnectable == nil { hasConnectableAdvertisement = true }
+            if advertisement == nil || advertisement?.canAttemptLocalAuthentication == true || !verified.canAttemptLocalAuthentication {
+                advertisement = verified
+            }
+        }
+        return advertisement != nil
+    }
+}

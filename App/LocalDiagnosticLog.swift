@@ -1,1 +1,44 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIEFwcC13aWRlIGRpYWdub3N0aWMgbG9nIHN0b3JlIGJhY2tlZCBieSBgRG9jdW1lbnRzL0RpYWdub3N0aWNzYC4NCi8vLyBLZWVwcyBhIHNob3J0IHJvbGxpbmcgbG9nIGFuZCByZXRhaW5zIG1vcmUgaGlzdG9yeSBpbiBEZWJ1ZyBNb2RlLiBFeGNsdWRlZCBmcm9tIGJhY2t1cHMuDQplbnVtIExvY2FsRGlhZ25vc3RpY0xvZyB7DQogICAgcHJpdmF0ZSBzdGF0aWMgbGV0IHN0b3JlID0gRGlhZ25vc3RpY0xvZ1N0b3JlKA0KICAgICAgICBkaXJlY3Rvcnk6IEZpbGVNYW5hZ2VyLmRlZmF1bHQudXJscyhmb3I6IC5kb2N1bWVudERpcmVjdG9yeSwgaW46IC51c2VyRG9tYWluTWFzaylbMF0NCiAgICAgICAgICAgIC5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJEaWFnbm9zdGljcyIsIGlzRGlyZWN0b3J5OiB0cnVlKSwNCiAgICAgICAga2VlcHNCYXNpY0xvZzogdHJ1ZQ0KICAgICkNCg0KICAgIHN0YXRpYyB2YXIgaXNEZWJ1Z01vZGVFbmFibGVkOiBCb29sIHsNCiAgICAgICAgZ2V0IHsgc3RvcmUuaXNEZWJ1Z01vZGVFbmFibGVkIH0NCiAgICAgICAgc2V0IHsgc3RvcmUuaXNEZWJ1Z01vZGVFbmFibGVkID0gbmV3VmFsdWUgfQ0KICAgIH0NCg0KICAgIHN0YXRpYyBmdW5jIGFwcGVuZChfIGxpbmU6IFN0cmluZywgY29tcGxldGlvbjogKCgpIC0+IFZvaWQpPyA9IG5pbCkgew0KICAgICAgICBzdG9yZS5hcHBlbmQobGluZSwgY29tcGxldGlvbjogY29tcGxldGlvbikNCiAgICB9DQoNCiAgICBzdGF0aWMgZnVuYyBzdG9yYWdlU3VtbWFyeSgpIC0+IERpYWdub3N0aWNMb2dTdG9yZS5TdG9yYWdlU3VtbWFyeSB7DQogICAgICAgIHN0b3JlLnN0b3JhZ2VTdW1tYXJ5KCkNCiAgICB9DQoNCiAgICBzdGF0aWMgZnVuYyBsaXN0RmlsZXMoKSAtPiBbRGlhZ25vc3RpY0xvZ1N0b3JlLkxvZ0ZpbGVdIHsNCiAgICAgICAgc3RvcmUubGlzdEZpbGVzKCkNCiAgICB9DQoNCiAgICBzdGF0aWMgZnVuYyByZWFkUHJldmlldyhvZiBmaWxlVVJMOiBVUkwsIGNvbXBsZXRpb246IEBlc2NhcGluZyAoRGlhZ25vc3RpY0xvZ1N0b3JlLkNvbnRlbnRQcmV2aWV3PykgLT4gVm9pZCkgew0KICAgICAgICBzdG9yZS5yZWFkUHJldmlldyhvZjogZmlsZVVSTCwgY29tcGxldGlvbjogY29tcGxldGlvbikNCiAgICB9DQoNCiAgICBzdGF0aWMgZnVuYyBleHBvcnQoXyBjb21wbGV0aW9uOiBAZXNjYXBpbmcgKFVSTD8pIC0+IFZvaWQpIHsNCiAgICAgICAgc3RvcmUuZXhwb3J0Rm9yU2hhcmluZyhjb21wbGV0aW9uOiBjb21wbGV0aW9uKQ0KICAgIH0NCg0KICAgIHN0YXRpYyBmdW5jIGV4cG9ydFRyYW5zaWVudExpbmVzKF8gbGluZXM6IFtTdHJpbmddLCBjb21wbGV0aW9uOiBAZXNjYXBpbmcgKFVSTD8pIC0+IFZvaWQpIHsNCiAgICAgICAgc3RvcmUuZXhwb3J0VHJhbnNpZW50TGluZXMobGluZXMsIGNvbXBsZXRpb246IGNvbXBsZXRpb24pDQogICAgfQ0KDQogICAgc3RhdGljIGZ1bmMgY2xlYXIoXyBjb21wbGV0aW9uOiAoKCkgLT4gVm9pZCk/ID0gbmlsKSB7DQogICAgICAgIHN0b3JlLmNsZWFyKGNvbXBsZXRpb246IGNvbXBsZXRpb24pDQogICAgfQ0KfQ0K
+import Foundation
+
+/// App-wide diagnostic log store backed by `Documents/Diagnostics`.
+/// Keeps a short rolling log and retains more history in Debug Mode. Excluded from backups.
+enum LocalDiagnosticLog {
+    private static let store = DiagnosticLogStore(
+        directory: FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+            .appendingPathComponent("Diagnostics", isDirectory: true),
+        keepsBasicLog: true
+    )
+
+    static var isDebugModeEnabled: Bool {
+        get { store.isDebugModeEnabled }
+        set { store.isDebugModeEnabled = newValue }
+    }
+
+    static func append(_ line: String, completion: (() -> Void)? = nil) {
+        store.append(line, completion: completion)
+    }
+
+    static func storageSummary() -> DiagnosticLogStore.StorageSummary {
+        store.storageSummary()
+    }
+
+    static func listFiles() -> [DiagnosticLogStore.LogFile] {
+        store.listFiles()
+    }
+
+    static func readPreview(of fileURL: URL, completion: @escaping (DiagnosticLogStore.ContentPreview?) -> Void) {
+        store.readPreview(of: fileURL, completion: completion)
+    }
+
+    static func export(_ completion: @escaping (URL?) -> Void) {
+        store.exportForSharing(completion: completion)
+    }
+
+    static func exportTransientLines(_ lines: [String], completion: @escaping (URL?) -> Void) {
+        store.exportTransientLines(lines, completion: completion)
+    }
+
+    static func clear(_ completion: (() -> Void)? = nil) {
+        store.clear(completion: completion)
+    }
+}

@@ -1,1 +1,151 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBEYXJ3aW4NCg0KLy8vIFF1ZXVlLWNvbmZpbmVkIHNvY2tldCBoZWxwZXJzLiBQb3J0cyBhcmUgYm91bmQgc3luY2hyb25vdXNseSBiZWZvcmUgU0VUVVAgcmVwbGllcy4NCmZpbmFsIGNsYXNzIE1lZGlhVENQTGlzdGVuZXIgew0KICAgIGxldCBwb3J0OiBVSW50MTYNCiAgICBwcml2YXRlIHZhciBzb3VyY2U6IERpc3BhdGNoU291cmNlUmVhZD8NCiAgICB2YXIgb25Db25uZWN0aW9uOiAoKE1lZGlhVENQQ29ubmVjdGlvbikgLT4gVm9pZCk/DQogICAgaW5pdChxdWV1ZTogRGlzcGF0Y2hRdWV1ZSwgcGVlckFkZHJlc3M6IFN0cmluZykgdGhyb3dzIHsNCiAgICAgICAgbGV0IGZkID0gc29ja2V0KEFGX0lORVQsIFNPQ0tfU1RSRUFNLCAwKQ0KICAgICAgICBndWFyZCBmZCA+PSAwIGVsc2UgeyB0aHJvdyBQT1NJWEVycm9yKC5FSU8pIH0NCiAgICAgICAgdmFyIGFkZHJlc3MgPSBzb2NrYWRkcl9pbigpOyBhZGRyZXNzLnNpbl9sZW4gPSBVSW50OChNZW1vcnlMYXlvdXQ8c29ja2FkZHJfaW4+LnNpemUpOyBhZGRyZXNzLnNpbl9mYW1pbHkgPSBzYV9mYW1pbHlfdChBRl9JTkVUKQ0KICAgICAgICB2YXIgYWxsb3dlZCA9IGluX2FkZHIoKQ0KICAgICAgICBndWFyZCBpbmV0X3B0b24oQUZfSU5FVCwgcGVlckFkZHJlc3MsICZhbGxvd2VkKSA9PSAxIGVsc2UgeyBjbG9zZShmZCk7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKENXTCgi6ZyA6KaBIElQdjQg5aqS5L2T5a+556uv5Zyw5Z2AIikpIH0NCiAgICAgICAgbGV0IGJvdW5kID0gd2l0aFVuc2FmZVBvaW50ZXIodG86ICZhZGRyZXNzKSB7ICQwLndpdGhNZW1vcnlSZWJvdW5kKHRvOiBzb2NrYWRkci5zZWxmLCBjYXBhY2l0eTogMSkgeyBEYXJ3aW4uYmluZChmZCwgJDAsIHNvY2tsZW5fdChNZW1vcnlMYXlvdXQ8c29ja2FkZHJfaW4+LnNpemUpKSB9IH0NCiAgICAgICAgZ3VhcmQgYm91bmQgPT0gMCwgbGlzdGVuKGZkLCAyKSA9PSAwLCBmY250bChmZCwgRl9TRVRGTCwgT19OT05CTE9DSykgPT0gMCBlbHNlIHsgY2xvc2UoZmQpOyB0aHJvdyBQT1NJWEVycm9yKC5FSU8pIH0NCiAgICAgICAgdmFyIHNpemUgPSBzb2NrbGVuX3QoTWVtb3J5TGF5b3V0PHNvY2thZGRyX2luPi5zaXplKQ0KICAgICAgICBsZXQgbmFtZWQgPSB3aXRoVW5zYWZlTXV0YWJsZVBvaW50ZXIodG86ICZhZGRyZXNzKSB7ICQwLndpdGhNZW1vcnlSZWJvdW5kKHRvOiBzb2NrYWRkci5zZWxmLCBjYXBhY2l0eTogMSkgeyBnZXRzb2NrbmFtZShmZCwgJDAsICZzaXplKSB9IH0NCiAgICAgICAgZ3VhcmQgbmFtZWQgPT0gMCBlbHNlIHsgY2xvc2UoZmQpOyB0aHJvdyBQT1NJWEVycm9yKC5FSU8pIH0NCiAgICAgICAgcG9ydCA9IFVJbnQxNihiaWdFbmRpYW46IGFkZHJlc3Muc2luX3BvcnQpDQogICAgICAgIGxldCBzb3VyY2UgPSBEaXNwYXRjaFNvdXJjZS5tYWtlUmVhZFNvdXJjZShmaWxlRGVzY3JpcHRvcjogZmQsIHF1ZXVlOiBxdWV1ZSkNCiAgICAgICAgc2VsZi5zb3VyY2UgPSBzb3VyY2UNCiAgICAgICAgc291cmNlLnNldEV2ZW50SGFuZGxlciB7IFt3ZWFrIHNlbGZdIGluDQogICAgICAgICAgICBndWFyZCBsZXQgc2VsZiBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgIHZhciByZW1vdGUgPSBzb2NrYWRkcl9pbigpOyB2YXIgY291bnQgPSBzb2NrbGVuX3QoTWVtb3J5TGF5b3V0PHNvY2thZGRyX2luPi5zaXplKQ0KICAgICAgICAgICAgbGV0IGNsaWVudCA9IHdpdGhVbnNhZmVNdXRhYmxlUG9pbnRlcih0bzogJnJlbW90ZSkgeyAkMC53aXRoTWVtb3J5UmVib3VuZCh0bzogc29ja2FkZHIuc2VsZiwgY2FwYWNpdHk6IDEpIHsgYWNjZXB0KGZkLCAkMCwgJmNvdW50KSB9IH0NCiAgICAgICAgICAgIGd1YXJkIGNsaWVudCA+PSAwIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgZ3VhcmQgcmVtb3RlLnNpbl9hZGRyLnNfYWRkciA9PSBhbGxvd2VkLnNfYWRkciwgbGV0IGNhbGxiYWNrID0gc2VsZi5vbkNvbm5lY3Rpb24gZWxzZSB7IGNsb3NlKGNsaWVudCk7IHJldHVybiB9DQogICAgICAgICAgICBjYWxsYmFjayhNZWRpYVRDUENvbm5lY3Rpb24oZmQ6IGNsaWVudCwgcXVldWU6IHF1ZXVlKSkNCiAgICAgICAgfQ0KICAgICAgICBzb3VyY2Uuc2V0Q2FuY2VsSGFuZGxlciB7IGNsb3NlKGZkKSB9OyBzb3VyY2UucmVzdW1lKCkNCiAgICB9DQogICAgZnVuYyBzdG9wKCkgeyBzb3VyY2U/LmNhbmNlbCgpOyBzb3VyY2UgPSBuaWw7IG9uQ29ubmVjdGlvbiA9IG5pbCB9DQogICAgZGVpbml0IHsgc3RvcCgpIH0NCn0NCg0KZmluYWwgY2xhc3MgTWVkaWFUQ1BDb25uZWN0aW9uIHsNCiAgICBlbnVtIEVuZCB7IGNhc2UgZW9mLCByZWplY3RlZElucHV0LCBpb0Vycm9yKEludDMyKSB9DQogICAgcHJpdmF0ZSBsZXQgaW86IERpc3BhdGNoSU8NCiAgICBwcml2YXRlIGxldCBxdWV1ZTogRGlzcGF0Y2hRdWV1ZQ0KICAgIHByaXZhdGUgdmFyIHBlbmRpbmcgPSAwDQogICAgcHJpdmF0ZSB2YXIgc3RvcHBlZCA9IGZhbHNlDQogICAgdmFyIG9uQnl0ZXM6ICgoRGF0YSkgdGhyb3dzIC0+IFZvaWQpPw0KICAgIHZhciBvbkNsb3NlOiAoKEVuZCkgLT4gVm9pZCk/DQogICAgdmFyIHJlcG9ydHNUZXJtaW5hbFN0YXRlID0gZmFsc2UNCiAgICBpbml0KGZkOiBJbnQzMiwgcXVldWU6IERpc3BhdGNoUXVldWUpIHsNCiAgICAgICAgc2VsZi5xdWV1ZSA9IHF1ZXVlDQogICAgICAgIHZhciBvbmU6IEludDMyID0gMQ0KICAgICAgICBzZXRzb2Nrb3B0KGZkLCBTT0xfU09DS0VULCBTT19OT1NJR1BJUEUsICZvbmUsIHNvY2tsZW5fdChNZW1vcnlMYXlvdXQ8SW50MzI+LnNpemUpKQ0KICAgICAgICAvLyBUb3VjaCBhbmQgSElEIHJlcG9ydHMgYXJlIHRpbnk7IE5hZ2xlIHdvdWxkIGhvbGQgdGhlbSBiYWNrIGJlaGluZCB1bmFja25vd2xlZGdlZCBkYXRhLg0KICAgICAgICBzZXRzb2Nrb3B0KGZkLCBJUFBST1RPX1RDUCwgVENQX05PREVMQVksICZvbmUsIHNvY2tsZW5fdChNZW1vcnlMYXlvdXQ8SW50MzI+LnNpemUpKQ0KICAgICAgICBpbyA9IERpc3BhdGNoSU8odHlwZTogLnN0cmVhbSwgZmlsZURlc2NyaXB0b3I6IGZkLCBxdWV1ZTogcXVldWUpIHsgXyBpbiBjbG9zZShmZCkgfQ0KICAgICAgICBpby5zZXRMaW1pdChsb3dXYXRlcjogMSk7IGlvLnNldExpbWl0KGhpZ2hXYXRlcjogNjU1MzYpDQogICAgfQ0KICAgIGZ1bmMgc3RhcnQoKSB7DQogICAgICAgIGlvLnJlYWQob2Zmc2V0OiAwLCBsZW5ndGg6IEludC5tYXgsIHF1ZXVlOiBxdWV1ZSkgeyBbd2VhayBzZWxmXSBkb25lLCBkYXRhLCBlcnJvciBpbg0KICAgICAgICAgICAgZ3VhcmQgbGV0IHNlbGYsICFzZWxmLnN0b3BwZWQgZWxzZSB7IHJldHVybiB9DQogICAgICAgICAgICBkbyB7IGlmIGxldCBkYXRhLCAhZGF0YS5pc0VtcHR5IHsgdHJ5IHNlbGYub25CeXRlcz8oRGF0YShkYXRhKSkgfSB9DQogICAgICAgICAgICBjYXRjaCB7IHNlbGYuZmluaXNoKC5yZWplY3RlZElucHV0KTsgcmV0dXJuIH0NCiAgICAgICAgICAgIGlmIGVycm9yICE9IDAgeyBzZWxmLmZpbmlzaCguaW9FcnJvcihlcnJvcikpIH0NCiAgICAgICAgICAgIGVsc2UgaWYgZG9uZSB7IHNlbGYuZmluaXNoKC5lb2YpIH0NCiAgICAgICAgfQ0KICAgIH0NCiAgICBmdW5jIHNlbmQoXyBkYXRhOiBEYXRhKSB0aHJvd3Mgew0KICAgICAgICBndWFyZCAhc3RvcHBlZCwgcGVuZGluZyArIGRhdGEuY291bnQgPD0gMjU2ICogMTAyNCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5saW1pdEV4Y2VlZGVkKENXTCgi5LqL5Lu26L6T5Ye66Zif5YiXIikpIH0NCiAgICAgICAgcGVuZGluZyArPSBkYXRhLmNvdW50DQogICAgICAgIGxldCBieXRlcyA9IGRhdGEud2l0aFVuc2FmZUJ5dGVzIHsgRGlzcGF0Y2hEYXRhKGJ5dGVzOiAkMCkgfQ0KICAgICAgICBpby53cml0ZShvZmZzZXQ6IDAsIGRhdGE6IGJ5dGVzLCBxdWV1ZTogcXVldWUpIHsgW3dlYWsgc2VsZl0gZG9uZSwgXywgZXJyb3IgaW4NCiAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmLCAhc2VsZi5yZXBvcnRzVGVybWluYWxTdGF0ZSB8fCAhc2VsZi5zdG9wcGVkIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgaWYgZG9uZSB7IHNlbGYucGVuZGluZyAtPSBkYXRhLmNvdW50IH0NCiAgICAgICAgICAgIGlmIGVycm9yICE9IDAgeyBzZWxmLmZpbmlzaCguaW9FcnJvcihlcnJvcikpIH0NCiAgICAgICAgfQ0KICAgIH0NCiAgICBwcml2YXRlIGZ1bmMgZmluaXNoKF8gcmVhc29uOiBFbmQpIHsNCiAgICAgICAgZ3VhcmQgIXJlcG9ydHNUZXJtaW5hbFN0YXRlIHx8ICFzdG9wcGVkIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBsZXQgbm90aWZ5ID0gb25DbG9zZQ0KICAgICAgICBzdG9wKCkNCiAgICAgICAgbm90aWZ5PyhyZWFzb24pDQogICAgfQ0KICAgIGZ1bmMgc3RvcCgpIHsgZ3VhcmQgIXN0b3BwZWQgZWxzZSB7IHJldHVybiB9OyBzdG9wcGVkID0gdHJ1ZTsgaW8uY2xvc2UoZmxhZ3M6IC5zdG9wKTsgb25CeXRlcyA9IG5pbDsgaWYgcmVwb3J0c1Rlcm1pbmFsU3RhdGUgeyBvbkNsb3NlID0gbmlsIH0gfQ0KICAgIGRlaW5pdCB7IHN0b3AoKSB9DQp9DQoNCmZpbmFsIGNsYXNzIE1lZGlhVGltaW5nIHsNCiAgICBsZXQgcG9ydDogVUludDE2DQogICAgcHJpdmF0ZSB2YXIgc291cmNlOiBEaXNwYXRjaFNvdXJjZVJlYWQ/DQogICAgcHJpdmF0ZSB2YXIgdGltZXI6IERpc3BhdGNoU291cmNlVGltZXI/DQogICAgcHJpdmF0ZSB2YXIgcGVuZGluZzogRGF0YT8NCiAgICBwcml2YXRlIHZhciBvZmZzZXQ6IERvdWJsZSA9IDANCiAgICBwcml2YXRlIGxldCBvcmlnaW4gPSBEYXRlKCkudGltZUludGVydmFsU2luY2UxOTcwICsgMl8yMDhfOTg4XzgwMA0KICAgIHByaXZhdGUgbGV0IG1vbm90b25pYyA9IFByb2Nlc3NJbmZvLnByb2Nlc3NJbmZvLnN5c3RlbVVwdGltZQ0KICAgIHByaXZhdGUgZnVuYyBub3coKSAtPiBEb3VibGUgeyBvcmlnaW4gKyBQcm9jZXNzSW5mby5wcm9jZXNzSW5mby5zeXN0ZW1VcHRpbWUgLSBtb25vdG9uaWMgKyBvZmZzZXQgfQ0KICAgIGZ1bmMgdGltZXN0YW1wKCkgLT4gVUludDY0IHsgU2VsZi5lbmNvZGUobm93KCkpLnJlZHVjZShVSW50NjQoMCkpIHsgKCQwIDw8IDgpIHwgVUludDY0KCQxKSB9IH0NCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIGVuY29kZShfIHRpbWU6IERvdWJsZSkgLT4gRGF0YSB7DQogICAgICAgIGxldCBzZWNvbmRzID0gVUludDY0KHRpbWUucm91bmRlZCguZG93bikpLCBmcmFjdGlvbiA9IFVJbnQ2NCgodGltZSAtIHRpbWUucm91bmRlZCguZG93bikpICogNF8yOTRfOTY3XzI5NikNCiAgICAgICAgbGV0IHZhbHVlID0gKHNlY29uZHMgPDwgMzIpIHwgZnJhY3Rpb24NCiAgICAgICAgcmV0dXJuIERhdGEoc3RyaWRlKGZyb206IDU2LCB0aHJvdWdoOiAwLCBieTogLTgpLm1hcCB7IFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogdmFsdWUgPj4gJDApIH0pDQogICAgfQ0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgZGVjb2RlKF8gYnl0ZXM6IERhdGEpIC0+IERvdWJsZSB7DQogICAgICAgIGxldCB2YWx1ZSA9IGJ5dGVzLnJlZHVjZShVSW50NjQoMCkpIHsgKCQwIDw8IDgpIHwgVUludDY0KCQxKSB9DQogICAgICAgIHJldHVybiBEb3VibGUodmFsdWUgPj4gMzIpICsgRG91YmxlKHZhbHVlICYgMHhmZmZmZmZmZikgLyA0XzI5NF85NjdfMjk2DQogICAgfQ0KICAgIGluaXQocXVldWU6IERpc3BhdGNoUXVldWUsIHBlZXJBZGRyZXNzOiBTdHJpbmcsIHBlZXJQb3J0OiBVSW50MTYpIHRocm93cyB7DQogICAgICAgIGxldCBmZCA9IHNvY2tldChBRl9JTkVULCBTT0NLX0RHUkFNLCAwKQ0KICAgICAgICBndWFyZCBmZCA+PSAwIGVsc2UgeyB0aHJvdyBQT1NJWEVycm9yKC5FSU8pIH0NCiAgICAgICAgdmFyIHJlbW90ZSA9IHNvY2thZGRyX2luKCk7IHJlbW90ZS5zaW5fbGVuID0gVUludDgoTWVtb3J5TGF5b3V0PHNvY2thZGRyX2luPi5zaXplKTsgcmVtb3RlLnNpbl9mYW1pbHkgPSBzYV9mYW1pbHlfdChBRl9JTkVUKTsgcmVtb3RlLnNpbl9wb3J0ID0gcGVlclBvcnQuYmlnRW5kaWFuDQogICAgICAgIGd1YXJkIGluZXRfcHRvbihBRl9JTkVULCBwZWVyQWRkcmVzcywgJnJlbW90ZS5zaW5fYWRkcikgPT0gMSBlbHNlIHsgY2xvc2UoZmQpOyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIuaXtumSn+WQjOatpeWvueerr+WcsOWdgCIpKSB9DQogICAgICAgIHZhciBsb2NhbCA9IHNvY2thZGRyX2luKCk7IGxvY2FsLnNpbl9sZW4gPSByZW1vdGUuc2luX2xlbjsgbG9jYWwuc2luX2ZhbWlseSA9IHJlbW90ZS5zaW5fZmFtaWx5DQogICAgICAgIGxldCBib3VuZCA9IHdpdGhVbnNhZmVQb2ludGVyKHRvOiAmbG9jYWwpIHsgJDAud2l0aE1lbW9yeVJlYm91bmQodG86IHNvY2thZGRyLnNlbGYsIGNhcGFjaXR5OiAxKSB7IERhcndpbi5iaW5kKGZkLCAkMCwgc29ja2xlbl90KE1lbW9yeUxheW91dDxzb2NrYWRkcl9pbj4uc2l6ZSkpIH0gfQ0KICAgICAgICBndWFyZCBib3VuZCA9PSAwLCBmY250bChmZCwgRl9TRVRGTCwgT19OT05CTE9DSykgPT0gMCBlbHNlIHsgY2xvc2UoZmQpOyB0aHJvdyBQT1NJWEVycm9yKC5FSU8pIH0NCiAgICAgICAgdmFyIHNpemUgPSBzb2NrbGVuX3QoTWVtb3J5TGF5b3V0PHNvY2thZGRyX2luPi5zaXplKQ0KICAgICAgICBsZXQgbmFtZWQgPSB3aXRoVW5zYWZlTXV0YWJsZVBvaW50ZXIodG86ICZsb2NhbCkgeyAkMC53aXRoTWVtb3J5UmVib3VuZCh0bzogc29ja2FkZHIuc2VsZiwgY2FwYWNpdHk6IDEpIHsgZ2V0c29ja25hbWUoZmQsICQwLCAmc2l6ZSkgfSB9DQogICAgICAgIGd1YXJkIG5hbWVkID09IDAgZWxzZSB7IGNsb3NlKGZkKTsgdGhyb3cgUE9TSVhFcnJvciguRUlPKSB9DQogICAgICAgIHBvcnQgPSBVSW50MTYoYmlnRW5kaWFuOiBsb2NhbC5zaW5fcG9ydCkNCiAgICAgICAgbGV0IHNlbmQ6IChEYXRhKSAtPiBWb2lkID0geyBkYXRhIGluDQogICAgICAgICAgICBkYXRhLndpdGhVbnNhZmVCeXRlcyB7IGJ5dGVzIGluDQogICAgICAgICAgICAgICAgXyA9IHdpdGhVbnNhZmVQb2ludGVyKHRvOiAmcmVtb3RlKSB7ICQwLndpdGhNZW1vcnlSZWJvdW5kKHRvOiBzb2NrYWRkci5zZWxmLCBjYXBhY2l0eTogMSkgeyBzZW5kdG8oZmQsIGJ5dGVzLmJhc2VBZGRyZXNzLCBieXRlcy5jb3VudCwgMCwgJDAsIHNvY2tsZW5fdChNZW1vcnlMYXlvdXQ8c29ja2FkZHJfaW4+LnNpemUpKSB9IH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBsZXQgc291cmNlID0gRGlzcGF0Y2hTb3VyY2UubWFrZVJlYWRTb3VyY2UoZmlsZURlc2NyaXB0b3I6IGZkLCBxdWV1ZTogcXVldWUpOyBzZWxmLnNvdXJjZSA9IHNvdXJjZQ0KICAgICAgICBzb3VyY2Uuc2V0RXZlbnRIYW5kbGVyIHsgW3dlYWsgc2VsZl0gaW4NCiAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgdmFyIGJ5dGVzID0gW1VJbnQ4XShyZXBlYXRpbmc6IDAsIGNvdW50OiAyMDQ4KSwgcGVlciA9IHNvY2thZGRyX2luKCk7IHZhciBjb3VudCA9IHNvY2tsZW5fdChNZW1vcnlMYXlvdXQ8c29ja2FkZHJfaW4+LnNpemUpDQogICAgICAgICAgICBsZXQgbGVuZ3RoID0gd2l0aFVuc2FmZU11dGFibGVQb2ludGVyKHRvOiAmcGVlcikgeyAkMC53aXRoTWVtb3J5UmVib3VuZCh0bzogc29ja2FkZHIuc2VsZiwgY2FwYWNpdHk6IDEpIHsgcmVjdmZyb20oZmQsICZieXRlcywgYnl0ZXMuY291bnQsIDAsICQwLCAmY291bnQpIH0gfQ0KICAgICAgICAgICAgZ3VhcmQgbGVuZ3RoID09IDMyLCBwZWVyLnNpbl9hZGRyLnNfYWRkciA9PSByZW1vdGUuc2luX2FkZHIuc19hZGRyLCBwZWVyLnNpbl9wb3J0ID09IHJlbW90ZS5zaW5fcG9ydCBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgIGxldCBtZXNzYWdlID0gRGF0YShieXRlcy5wcmVmaXgobGVuZ3RoKSkNCiAgICAgICAgICAgIGlmIGJ5dGVzWzFdID09IDIxMCB7DQogICAgICAgICAgICAgICAgdmFyIHJlc3BvbnNlID0gRGF0YShbMHg4MCwgMjExLCAwLCA3XSkgKyBEYXRhKGNvdW50OiA0KQ0KICAgICAgICAgICAgICAgIHJlc3BvbnNlICs9IG1lc3NhZ2Uuc3VmZml4KDgpOyByZXNwb25zZSArPSBTZWxmLmVuY29kZShzZWxmLm5vdygpKTsgcmVzcG9uc2UgKz0gU2VsZi5lbmNvZGUoc2VsZi5ub3coKSk7IHNlbmQocmVzcG9uc2UpDQogICAgICAgICAgICB9IGVsc2UgaWYgYnl0ZXNbMV0gPT0gMjExLCBsZXQgcGVuZGluZyA9IHNlbGYucGVuZGluZywgbWVzc2FnZS5zdWJkYXRhKGluOiA4Li48MTYpID09IHBlbmRpbmcgew0KICAgICAgICAgICAgICAgIGxldCB0MSA9IFNlbGYuZGVjb2RlKHBlbmRpbmcpLCB0MiA9IFNlbGYuZGVjb2RlKG1lc3NhZ2Uuc3ViZGF0YShpbjogMTYuLjwyNCkpLCB0MyA9IFNlbGYuZGVjb2RlKG1lc3NhZ2Uuc3VmZml4KDgpKSwgdDQgPSBzZWxmLm5vdygpDQogICAgICAgICAgICAgICAgbGV0IHJ0dCA9ICh0NCAtIHQxKSAtICh0MyAtIHQyKQ0KICAgICAgICAgICAgICAgIGlmIHJ0dCA+PSAwLCBydHQgPCAxIHsgc2VsZi5vZmZzZXQgKz0gKCh0MiAtIHQxKSArICh0MyAtIHQ0KSkgLyAyIH0NCiAgICAgICAgICAgICAgICBzZWxmLnBlbmRpbmcgPSBuaWwNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBzb3VyY2Uuc2V0Q2FuY2VsSGFuZGxlciB7IGNsb3NlKGZkKSB9OyBzb3VyY2UucmVzdW1lKCkNCiAgICAgICAgaWYgcGVlclBvcnQgIT0gMCB7DQogICAgICAgICAgICBsZXQgdGltZXIgPSBEaXNwYXRjaFNvdXJjZS5tYWtlVGltZXJTb3VyY2UocXVldWU6IHF1ZXVlKTsgc2VsZi50aW1lciA9IHRpbWVyDQogICAgICAgICAgICB0aW1lci5zY2hlZHVsZShkZWFkbGluZTogLm5vdygpLCByZXBlYXRpbmc6IDEpDQogICAgICAgICAgICB0aW1lci5zZXRFdmVudEhhbmRsZXIgeyBbd2VhayBzZWxmXSBpbg0KICAgICAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgICAgIGxldCBzdGFtcCA9IFNlbGYuZW5jb2RlKHNlbGYubm93KCkpOyBzZWxmLnBlbmRpbmcgPSBzdGFtcA0KICAgICAgICAgICAgICAgIHNlbmQoRGF0YShbMHg4MCwgMjEwLCAwLCA3XSkgKyBEYXRhKGNvdW50OiAyMCkgKyBzdGFtcCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHRpbWVyLnJlc3VtZSgpDQogICAgICAgIH0NCiAgICB9DQogICAgZnVuYyBzdG9wKCkgeyB0aW1lcj8uY2FuY2VsKCk7IHRpbWVyID0gbmlsOyBzb3VyY2U/LmNhbmNlbCgpOyBzb3VyY2UgPSBuaWwgfQ0KICAgIGRlaW5pdCB7IHN0b3AoKSB9DQp9DQo=
+import Foundation
+import Darwin
+
+/// Queue-confined socket helpers. Ports are bound synchronously before SETUP replies.
+final class MediaTCPListener {
+    let port: UInt16
+    private var source: DispatchSourceRead?
+    var onConnection: ((MediaTCPConnection) -> Void)?
+    init(queue: DispatchQueue, peerAddress: String) throws {
+        let fd = socket(AF_INET, SOCK_STREAM, 0)
+        guard fd >= 0 else { throw POSIXError(.EIO) }
+        var address = sockaddr_in(); address.sin_len = UInt8(MemoryLayout<sockaddr_in>.size); address.sin_family = sa_family_t(AF_INET)
+        var allowed = in_addr()
+        guard inet_pton(AF_INET, peerAddress, &allowed) == 1 else { close(fd); throw ProtocolError.malformed(CWL("需要 IPv4 媒体对端地址")) }
+        let bound = withUnsafePointer(to: &address) { $0.withMemoryRebound(to: sockaddr.self, capacity: 1) { Darwin.bind(fd, $0, socklen_t(MemoryLayout<sockaddr_in>.size)) } }
+        guard bound == 0, listen(fd, 2) == 0, fcntl(fd, F_SETFL, O_NONBLOCK) == 0 else { close(fd); throw POSIXError(.EIO) }
+        var size = socklen_t(MemoryLayout<sockaddr_in>.size)
+        let named = withUnsafeMutablePointer(to: &address) { $0.withMemoryRebound(to: sockaddr.self, capacity: 1) { getsockname(fd, $0, &size) } }
+        guard named == 0 else { close(fd); throw POSIXError(.EIO) }
+        port = UInt16(bigEndian: address.sin_port)
+        let source = DispatchSource.makeReadSource(fileDescriptor: fd, queue: queue)
+        self.source = source
+        source.setEventHandler { [weak self] in
+            guard let self else { return }
+            var remote = sockaddr_in(); var count = socklen_t(MemoryLayout<sockaddr_in>.size)
+            let client = withUnsafeMutablePointer(to: &remote) { $0.withMemoryRebound(to: sockaddr.self, capacity: 1) { accept(fd, $0, &count) } }
+            guard client >= 0 else { return }
+            guard remote.sin_addr.s_addr == allowed.s_addr, let callback = self.onConnection else { close(client); return }
+            callback(MediaTCPConnection(fd: client, queue: queue))
+        }
+        source.setCancelHandler { close(fd) }; source.resume()
+    }
+    func stop() { source?.cancel(); source = nil; onConnection = nil }
+    deinit { stop() }
+}
+
+final class MediaTCPConnection {
+    enum End { case eof, rejectedInput, ioError(Int32) }
+    private let io: DispatchIO
+    private let queue: DispatchQueue
+    private var pending = 0
+    private var stopped = false
+    var onBytes: ((Data) throws -> Void)?
+    var onClose: ((End) -> Void)?
+    var reportsTerminalState = false
+    init(fd: Int32, queue: DispatchQueue) {
+        self.queue = queue
+        var one: Int32 = 1
+        setsockopt(fd, SOL_SOCKET, SO_NOSIGPIPE, &one, socklen_t(MemoryLayout<Int32>.size))
+        // Touch and HID reports are tiny; Nagle would hold them back behind unacknowledged data.
+        setsockopt(fd, IPPROTO_TCP, TCP_NODELAY, &one, socklen_t(MemoryLayout<Int32>.size))
+        io = DispatchIO(type: .stream, fileDescriptor: fd, queue: queue) { _ in close(fd) }
+        io.setLimit(lowWater: 1); io.setLimit(highWater: 65536)
+    }
+    func start() {
+        io.read(offset: 0, length: Int.max, queue: queue) { [weak self] done, data, error in
+            guard let self, !self.stopped else { return }
+            do { if let data, !data.isEmpty { try self.onBytes?(Data(data)) } }
+            catch { self.finish(.rejectedInput); return }
+            if error != 0 { self.finish(.ioError(error)) }
+            else if done { self.finish(.eof) }
+        }
+    }
+    func send(_ data: Data) throws {
+        guard !stopped, pending + data.count <= 256 * 1024 else { throw ProtocolError.limitExceeded(CWL("事件输出队列")) }
+        pending += data.count
+        let bytes = data.withUnsafeBytes { DispatchData(bytes: $0) }
+        io.write(offset: 0, data: bytes, queue: queue) { [weak self] done, _, error in
+            guard let self, !self.reportsTerminalState || !self.stopped else { return }
+            if done { self.pending -= data.count }
+            if error != 0 { self.finish(.ioError(error)) }
+        }
+    }
+    private func finish(_ reason: End) {
+        guard !reportsTerminalState || !stopped else { return }
+        let notify = onClose
+        stop()
+        notify?(reason)
+    }
+    func stop() { guard !stopped else { return }; stopped = true; io.close(flags: .stop); onBytes = nil; if reportsTerminalState { onClose = nil } }
+    deinit { stop() }
+}
+
+final class MediaTiming {
+    let port: UInt16
+    private var source: DispatchSourceRead?
+    private var timer: DispatchSourceTimer?
+    private var pending: Data?
+    private var offset: Double = 0
+    private let origin = Date().timeIntervalSince1970 + 2_208_988_800
+    private let monotonic = ProcessInfo.processInfo.systemUptime
+    private func now() -> Double { origin + ProcessInfo.processInfo.systemUptime - monotonic + offset }
+    func timestamp() -> UInt64 { Self.encode(now()).reduce(UInt64(0)) { ($0 << 8) | UInt64($1) } }
+    private static func encode(_ time: Double) -> Data {
+        let seconds = UInt64(time.rounded(.down)), fraction = UInt64((time - time.rounded(.down)) * 4_294_967_296)
+        let value = (seconds << 32) | fraction
+        return Data(stride(from: 56, through: 0, by: -8).map { UInt8(truncatingIfNeeded: value >> $0) })
+    }
+    private static func decode(_ bytes: Data) -> Double {
+        let value = bytes.reduce(UInt64(0)) { ($0 << 8) | UInt64($1) }
+        return Double(value >> 32) + Double(value & 0xffffffff) / 4_294_967_296
+    }
+    init(queue: DispatchQueue, peerAddress: String, peerPort: UInt16) throws {
+        let fd = socket(AF_INET, SOCK_DGRAM, 0)
+        guard fd >= 0 else { throw POSIXError(.EIO) }
+        var remote = sockaddr_in(); remote.sin_len = UInt8(MemoryLayout<sockaddr_in>.size); remote.sin_family = sa_family_t(AF_INET); remote.sin_port = peerPort.bigEndian
+        guard inet_pton(AF_INET, peerAddress, &remote.sin_addr) == 1 else { close(fd); throw ProtocolError.malformed(CWL("时钟同步对端地址")) }
+        var local = sockaddr_in(); local.sin_len = remote.sin_len; local.sin_family = remote.sin_family
+        let bound = withUnsafePointer(to: &local) { $0.withMemoryRebound(to: sockaddr.self, capacity: 1) { Darwin.bind(fd, $0, socklen_t(MemoryLayout<sockaddr_in>.size)) } }
+        guard bound == 0, fcntl(fd, F_SETFL, O_NONBLOCK) == 0 else { close(fd); throw POSIXError(.EIO) }
+        var size = socklen_t(MemoryLayout<sockaddr_in>.size)
+        let named = withUnsafeMutablePointer(to: &local) { $0.withMemoryRebound(to: sockaddr.self, capacity: 1) { getsockname(fd, $0, &size) } }
+        guard named == 0 else { close(fd); throw POSIXError(.EIO) }
+        port = UInt16(bigEndian: local.sin_port)
+        let send: (Data) -> Void = { data in
+            data.withUnsafeBytes { bytes in
+                _ = withUnsafePointer(to: &remote) { $0.withMemoryRebound(to: sockaddr.self, capacity: 1) { sendto(fd, bytes.baseAddress, bytes.count, 0, $0, socklen_t(MemoryLayout<sockaddr_in>.size)) } }
+            }
+        }
+        let source = DispatchSource.makeReadSource(fileDescriptor: fd, queue: queue); self.source = source
+        source.setEventHandler { [weak self] in
+            guard let self else { return }
+            var bytes = [UInt8](repeating: 0, count: 2048), peer = sockaddr_in(); var count = socklen_t(MemoryLayout<sockaddr_in>.size)
+            let length = withUnsafeMutablePointer(to: &peer) { $0.withMemoryRebound(to: sockaddr.self, capacity: 1) { recvfrom(fd, &bytes, bytes.count, 0, $0, &count) } }
+            guard length == 32, peer.sin_addr.s_addr == remote.sin_addr.s_addr, peer.sin_port == remote.sin_port else { return }
+            let message = Data(bytes.prefix(length))
+            if bytes[1] == 210 {
+                var response = Data([0x80, 211, 0, 7]) + Data(count: 4)
+                response += message.suffix(8); response += Self.encode(self.now()); response += Self.encode(self.now()); send(response)
+            } else if bytes[1] == 211, let pending = self.pending, message.subdata(in: 8..<16) == pending {
+                let t1 = Self.decode(pending), t2 = Self.decode(message.subdata(in: 16..<24)), t3 = Self.decode(message.suffix(8)), t4 = self.now()
+                let rtt = (t4 - t1) - (t3 - t2)
+                if rtt >= 0, rtt < 1 { self.offset += ((t2 - t1) + (t3 - t4)) / 2 }
+                self.pending = nil
+            }
+        }
+        source.setCancelHandler { close(fd) }; source.resume()
+        if peerPort != 0 {
+            let timer = DispatchSource.makeTimerSource(queue: queue); self.timer = timer
+            timer.schedule(deadline: .now(), repeating: 1)
+            timer.setEventHandler { [weak self] in
+                guard let self else { return }
+                let stamp = Self.encode(self.now()); self.pending = stamp
+                send(Data([0x80, 210, 0, 7]) + Data(count: 20) + stamp)
+            }
+            timer.resume()
+        }
+    }
+    func stop() { timer?.cancel(); timer = nil; source?.cancel(); source = nil }
+    deinit { stop() }
+}

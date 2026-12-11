@@ -1,1 +1,10 @@
-IyEvYmluL2Jhc2gNCnNldCAtZXVvIHBpcGVmYWlsDQpwcm9qZWN0X3Jvb3Q9IiQoY2QgIiQoZGlybmFtZSAiJDAiKS8uLiIgJiYgcHdkKSINCndvcmtfZGlyPSIkKG1rdGVtcCAtZCAvcHJpdmF0ZS90bXAvY2Fyd2l0aGluLXdpZmktdGVzdC5YWFhYWFgpIg0KdHJhcCAncm0gLXJmICIkd29ya19kaXIiJyBFWElUDQp4Y3J1biBzd2lmdGMgLXBhcnNlLWFzLWxpYnJhcnkgLXN3aWZ0LXZlcnNpb24gNSBcDQogICIkcHJvamVjdF9yb290L1NvdXJjZXMvVERTQ2FyS2l0Q29yZS9Mb2NhbGl6YXRpb24uc3dpZnQiIFwNCiAgIiRwcm9qZWN0X3Jvb3QvQXBwL0FpclBsYXlDcmVkZW50aWFscy5zd2lmdCIgXA0KICAiJHByb2plY3Rfcm9vdC9Ub29scy9XaUZpQ3JlZGVudGlhbHNTbW9rZS5zd2lmdCIgLW8gIiR3b3JrX2Rpci93aWZpLXRlc3QiDQoiJHdvcmtfZGlyL3dpZmktdGVzdCINCg==
+#!/bin/bash
+set -euo pipefail
+project_root="$(cd "$(dirname "$0")/.." && pwd)"
+work_dir="$(mktemp -d /private/tmp/carwithin-wifi-test.XXXXXX)"
+trap 'rm -rf "$work_dir"' EXIT
+xcrun swiftc -parse-as-library -swift-version 5 \
+  "$project_root/Sources/TDSCarKitCore/Localization.swift" \
+  "$project_root/App/AirPlayCredentials.swift" \
+  "$project_root/Tools/WiFiCredentialsSmoke.swift" -o "$work_dir/wifi-test"
+"$work_dir/wifi-test"

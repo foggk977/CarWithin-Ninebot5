@@ -1,1 +1,93 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KZmluYWwgY2xhc3MgVXBkYXRlU3R1YjogVVJMUHJvdG9jb2wgew0KICAgIHN0YXRpYyB2YXIgcmVzcG9uc2VzOiBbU3RyaW5nOiAoSW50LCBEYXRhKV0gPSBbOl0NCiAgICBzdGF0aWMgdmFyIHJlcXVlc3RzOiBbU3RyaW5nXSA9IFtdDQogICAgb3ZlcnJpZGUgY2xhc3MgZnVuYyBjYW5Jbml0KHdpdGggcmVxdWVzdDogVVJMUmVxdWVzdCkgLT4gQm9vbCB7IHRydWUgfQ0KICAgIG92ZXJyaWRlIGNsYXNzIGZ1bmMgY2Fub25pY2FsUmVxdWVzdChmb3IgcmVxdWVzdDogVVJMUmVxdWVzdCkgLT4gVVJMUmVxdWVzdCB7IHJlcXVlc3QgfQ0KICAgIG92ZXJyaWRlIGZ1bmMgc3RhcnRMb2FkaW5nKCkgew0KICAgICAgICBsZXQgdXJsID0gcmVxdWVzdC51cmwhDQogICAgICAgIFNlbGYucmVxdWVzdHMuYXBwZW5kKHVybC5hYnNvbHV0ZVN0cmluZykNCiAgICAgICAgbGV0IChzdGF0dXMsIGRhdGEpID0gU2VsZi5yZXNwb25zZXNbdXJsLmFic29sdXRlU3RyaW5nXSA/PyAoNDA0LCBEYXRhKCkpDQogICAgICAgIGNsaWVudD8udXJsUHJvdG9jb2woc2VsZiwgZGlkUmVjZWl2ZTogSFRUUFVSTFJlc3BvbnNlKHVybDogdXJsLCBzdGF0dXNDb2RlOiBzdGF0dXMsIGh0dHBWZXJzaW9uOiBuaWwsIGhlYWRlckZpZWxkczogbmlsKSEsIGNhY2hlU3RvcmFnZVBvbGljeTogLm5vdEFsbG93ZWQpDQogICAgICAgIGNsaWVudD8udXJsUHJvdG9jb2woc2VsZiwgZGlkTG9hZDogZGF0YSkNCiAgICAgICAgY2xpZW50Py51cmxQcm90b2NvbERpZEZpbmlzaExvYWRpbmcoc2VsZikNCiAgICB9DQogICAgb3ZlcnJpZGUgZnVuYyBzdG9wTG9hZGluZygpIHt9DQp9DQoNCkBtYWluDQpzdHJ1Y3QgVXBkYXRlU21va2Ugew0KICAgIHN0YXRpYyBmdW5jIG1haW4oKSBhc3luYyB0aHJvd3Mgew0KICAgICAgICBsZXQgYmFzZSA9ICJodHRwczovL2dpdGh1Yi5jb20veG16MjgvQ2FyV2l0aGluL3JlbGVhc2VzL2Rvd25sb2FkL3YxLjAuMS8iDQogICAgICAgIGxldCBhcGkgPSAiaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy94bXoyOC9DYXJXaXRoaW4vcmVsZWFzZXMvbGF0ZXN0Ig0KICAgICAgICBsZXQgY2hlY2tzdW0gPSBTdHJpbmcocmVwZWF0aW5nOiAiYSIsIGNvdW50OiA2NCkNCiAgICAgICAgdmFyIG1hbmlmZXN0OiBbU3RyaW5nOiBBbnldID0gWyJzY2hlbWFWZXJzaW9uIjogMSwgInByb2R1Y3QiOiAiQ2FyV2l0aGluIiwgInBsYXRmb3JtIjogImlvcyIsDQogICAgICAgICAgICAidmVyc2lvbiI6ICIxLjAuMSIsICJidWlsZCI6IDEzLCAibWluaW11bU9TVmVyc2lvbiI6ICIxNi40IiwgInJlbGVhc2VUYWciOiAidjEuMC4xIiwNCiAgICAgICAgICAgICJpcGFOYW1lIjogIkNhcldpdGhpbi5pcGEiLCAic2l6ZSI6IDEwMCwgInNoYTI1NiI6IGNoZWNrc3VtLCAibm90ZXMiOiAiU2hvcnQgc3VtbWFyeSJdDQogICAgICAgIHZhciByZWxlYXNlOiBbU3RyaW5nOiBBbnldID0gWyJpZCI6IDEsICJ0YWdfbmFtZSI6ICJ2MS4wLjEiLCAiYm9keSI6ICJGdWxsIHJlbGVhc2Ugbm90ZXMiLA0KICAgICAgICAgICAgImRyYWZ0IjogZmFsc2UsICJwcmVyZWxlYXNlIjogZmFsc2UsICJhc3NldHMiOiBbDQogICAgICAgICAgICAgICAgWyJpZCI6IDIsICJuYW1lIjogIkNhcldpdGhpbi5pcGEiLCAic2l6ZSI6IDEwMCwgImJyb3dzZXJfZG93bmxvYWRfdXJsIjogYmFzZSArICJDYXJXaXRoaW4uaXBhIl0sDQogICAgICAgICAgICAgICAgWyJpZCI6IDMsICJuYW1lIjogImlvcy11cGRhdGUuanNvbiIsICJzaXplIjogODAwLCAiYnJvd3Nlcl9kb3dubG9hZF91cmwiOiBiYXNlICsgImlvcy11cGRhdGUuanNvbiJdXV0NCiAgICAgICAgZnVuYyBwdWJsaXNoKCkgdGhyb3dzIHsNCiAgICAgICAgICAgIFVwZGF0ZVN0dWIucmVzcG9uc2VzW2FwaV0gPSAoMjAwLCB0cnkgSlNPTlNlcmlhbGl6YXRpb24uZGF0YSh3aXRoSlNPTk9iamVjdDogcmVsZWFzZSkpDQogICAgICAgICAgICBVcGRhdGVTdHViLnJlc3BvbnNlc1tiYXNlICsgImlvcy11cGRhdGUuanNvbiJdID0gKDIwMCwgdHJ5IEpTT05TZXJpYWxpemF0aW9uLmRhdGEod2l0aEpTT05PYmplY3Q6IG1hbmlmZXN0KSkNCiAgICAgICAgfQ0KICAgICAgICB0cnkgcHVibGlzaCgpDQogICAgICAgIGxldCBjb25maWd1cmF0aW9uID0gVVJMU2Vzc2lvbkNvbmZpZ3VyYXRpb24uZXBoZW1lcmFsDQogICAgICAgIGNvbmZpZ3VyYXRpb24ucHJvdG9jb2xDbGFzc2VzID0gW1VwZGF0ZVN0dWIuc2VsZl0NCiAgICAgICAgbGV0IHNlcnZpY2UgPSBBcHBSZWxlYXNlU2VydmljZShzZXNzaW9uOiBVUkxTZXNzaW9uKGNvbmZpZ3VyYXRpb246IGNvbmZpZ3VyYXRpb24pKQ0KICAgICAgICBsZXQgbGF0ZXN0ID0gdHJ5IGF3YWl0IHNlcnZpY2UubGF0ZXN0KCkNCiAgICAgICAgYXNzZXJ0KGxhdGVzdC51cGRhdGU/Lm5vdGVzID09ICJTaG9ydCBzdW1tYXJ5IiAmJiBsYXRlc3QuYm9keSA9PSAiRnVsbCByZWxlYXNlIG5vdGVzIikNCiAgICAgICAgYXNzZXJ0KGxhdGVzdC5pcGE/LnNoYTI1NiA9PSBjaGVja3N1bSkNCiAgICAgICAgYXNzZXJ0KGxhdGVzdC51cGRhdGU/LmxvY2FsaXplZE5vdGVzKGVuZ2xpc2g6IHRydWUpID09ICJTaG9ydCBzdW1tYXJ5IikNCiAgICAgICAgbWFuaWZlc3RbIm5vdGVzRW4iXSA9ICJFbmdsaXNoIHN1bW1hcnkiDQogICAgICAgIHRyeSBwdWJsaXNoKCkNCiAgICAgICAgbGV0IGJpbGluZ3VhbCA9IHRyeSBhd2FpdCBzZXJ2aWNlLmxhdGVzdCgpDQogICAgICAgIGFzc2VydChiaWxpbmd1YWwudXBkYXRlPy5sb2NhbGl6ZWROb3RlcyhlbmdsaXNoOiB0cnVlKSA9PSAiRW5nbGlzaCBzdW1tYXJ5IikNCiAgICAgICAgYXNzZXJ0KGJpbGluZ3VhbC51cGRhdGU/LmxvY2FsaXplZE5vdGVzKGVuZ2xpc2g6IGZhbHNlKSA9PSAiU2hvcnQgc3VtbWFyeSIpDQogICAgICAgIG1hbmlmZXN0WyJub3Rlc0VuIl0gPSAiICBcbiAiDQogICAgICAgIHRyeSBwdWJsaXNoKCkNCiAgICAgICAgbGV0IGJsYW5rRW5nbGlzaCA9IHRyeSBhd2FpdCBzZXJ2aWNlLmxhdGVzdCgpDQogICAgICAgIGFzc2VydChibGFua0VuZ2xpc2gudXBkYXRlPy5sb2NhbGl6ZWROb3RlcyhlbmdsaXNoOiB0cnVlKSA9PSAiU2hvcnQgc3VtbWFyeSIpDQogICAgICAgIG1hbmlmZXN0LnJlbW92ZVZhbHVlKGZvcktleTogIm5vdGVzRW4iKQ0KICAgICAgICB0cnkgcHVibGlzaCgpDQogICAgICAgIFVwZGF0ZVN0dWIucmVxdWVzdHMucmVtb3ZlQWxsKCkNCiAgICAgICAgXyA9IHRyeSBhd2FpdCBzZXJ2aWNlLmxhdGVzdCgpDQogICAgICAgIGxldCBzdWl0ZSA9ICJDYXJXaXRoaW4uVXBkYXRlU21va2UuIiArIFVVSUQoKS51dWlkU3RyaW5nDQogICAgICAgIGxldCBkZWZhdWx0cyA9IFVzZXJEZWZhdWx0cyhzdWl0ZU5hbWU6IHN1aXRlKSENCiAgICAgICAgZGVmZXIgeyBkZWZhdWx0cy5yZW1vdmVQZXJzaXN0ZW50RG9tYWluKGZvck5hbWU6IHN1aXRlKSB9DQogICAgICAgIGxldCBwb2xpY3kgPSBBcHBVcGRhdGVQb2xpY3koZGVmYXVsdHM6IGRlZmF1bHRzKQ0KICAgICAgICBhc3NlcnQocG9saWN5LnNob3VsZE9mZmVyKGxhdGVzdCwgaW5zdGFsbGVkQnVpbGQ6IDEyKSkNCiAgICAgICAgYXNzZXJ0KCFwb2xpY3kuc2hvdWxkT2ZmZXIobGF0ZXN0LCBpbnN0YWxsZWRCdWlsZDogMTMpKQ0KICAgICAgICBhc3NlcnQoIXBvbGljeS5zaG91bGRPZmZlcihsYXRlc3QsIGluc3RhbGxlZEJ1aWxkOiAxNCkpDQogICAgICAgIHZhciBsb3dlclZlcnNpb24gPSBsYXRlc3QNCiAgICAgICAgbG93ZXJWZXJzaW9uLnVwZGF0ZSA9IElPU1VwZGF0ZU1ldGFkYXRhKHNjaGVtYVZlcnNpb246IDEsIHByb2R1Y3Q6ICJDYXJXaXRoaW4iLCBwbGF0Zm9ybTogImlvcyIsIHZlcnNpb246ICIwLjEuMCIsDQogICAgICAgICAgICBidWlsZDogMTQsIG1pbmltdW1PU1ZlcnNpb246ICIxNi40IiwgcmVsZWFzZVRhZzogInYwLjEuMCIsIGlwYU5hbWU6ICJDYXJXaXRoaW4uaXBhIiwgc2l6ZTogMTAwLCBzaGEyNTY6IGNoZWNrc3VtLCBub3RlczogIlRlc3QiKQ0KICAgICAgICBhc3NlcnQocG9saWN5LnNob3VsZE9mZmVyKGxvd2VyVmVyc2lvbiwgaW5zdGFsbGVkQnVpbGQ6IDEzKSwgIk9ubHkgYnVpbGQgY29udHJvbHMgb3JkZXJpbmciKQ0KICAgICAgICBwb2xpY3kuaWdub3JlKGxhdGVzdCkNCiAgICAgICAgYXNzZXJ0KCFwb2xpY3kuc2hvdWxkT2ZmZXIobGF0ZXN0LCBpbnN0YWxsZWRCdWlsZDogMTIpKQ0KICAgICAgICBhc3NlcnQocG9saWN5LnNob3VsZE9mZmVyKGxvd2VyVmVyc2lvbiwgaW5zdGFsbGVkQnVpbGQ6IDEyKSwgIklnbm9yaW5nIGJ1aWxkIDEzIG11c3Qgbm90IGhpZGUgYnVpbGQgMTQiKQ0KICAgICAgICBwb2xpY3kuc3VjY2VlZGVkKG5vdzogMTAwXzAwMCkNCiAgICAgICAgYXNzZXJ0KCFwb2xpY3kuc2hvdWxkQ2hlY2sobm93OiAxMDBfMDAxKSkNCiAgICAgICAgYXNzZXJ0KHBvbGljeS5zaG91bGRDaGVjayhub3c6IDEwMF8wMDAgKyA4NjQwMCkpDQogICAgICAgIF8gPSB0cnkgYXdhaXQgc2VydmljZS5sYXRlc3QoKQ0KICAgICAgICBhc3NlcnQoVXBkYXRlU3R1Yi5yZXF1ZXN0cy5maWx0ZXIgeyAkMCA9PSBiYXNlICsgImlvcy11cGRhdGUuanNvbiIgfS5jb3VudCA9PSAyKQ0KICAgICAgICBfID0gdHJ5IGF3YWl0IHNlcnZpY2UubGF0ZXN0VGFnKCkNCiAgICAgICAgYXNzZXJ0KFVwZGF0ZVN0dWIucmVxdWVzdHMuZmlsdGVyIHsgJDAgPT0gYmFzZSArICJpb3MtdXBkYXRlLmpzb24iIH0uY291bnQgPT0gMiwgIkJyb3dzaW5nIGhpc3RvcnkgbXVzdCBub3QgY291bnQgYXMgY2hlY2tpbmciKQ0KICAgICAgICBtYW5pZmVzdFsicHJvZHVjdCJdID0gIk90aGVyQXBwIg0KICAgICAgICB0cnkgcHVibGlzaCgpDQogICAgICAgIGRvIHsgXyA9IHRyeSBhd2FpdCBzZXJ2aWNlLmxhdGVzdCgpOyBmYXRhbEVycm9yKCJGb3JlaWduIHByb2R1Y3QgYWNjZXB0ZWQiKSB9DQogICAgICAgIGNhdGNoIFJlbGVhc2VFcnJvci5pbnZhbGlkIHt9DQogICAgICAgIG1hbmlmZXN0WyJwcm9kdWN0Il0gPSAiQ2FyV2l0aGluIg0KICAgICAgICBtYW5pZmVzdFsic2l6ZSJdID0gMTAxDQogICAgICAgIHRyeSBwdWJsaXNoKCkNCiAgICAgICAgZG8geyBfID0gdHJ5IGF3YWl0IHNlcnZpY2UubGF0ZXN0KCk7IGZhdGFsRXJyb3IoIk1pc21hdGNoZWQgSVBBIHNpemUgYWNjZXB0ZWQiKSB9DQogICAgICAgIGNhdGNoIFJlbGVhc2VFcnJvci5pbnZhbGlkIHt9DQogICAgICAgIHJlbGVhc2VbImFzc2V0cyJdID0gW1siaWQiOiAyLCAibmFtZSI6ICJDYXJXaXRoaW4uaXBhIiwgInNpemUiOiAxMDAsICJicm93c2VyX2Rvd25sb2FkX3VybCI6IGJhc2UgKyAiQ2FyV2l0aGluLmlwYSJdXQ0KICAgICAgICB0cnkgcHVibGlzaCgpDQogICAgICAgIGRvIHsgXyA9IHRyeSBhd2FpdCBzZXJ2aWNlLmxhdGVzdCgpOyBmYXRhbEVycm9yKCJNaXNzaW5nIG1hbmlmZXN0IGFjY2VwdGVkIikgfQ0KICAgICAgICBjYXRjaCBSZWxlYXNlRXJyb3IubWlzc2luZ01ldGFkYXRhIHt9DQogICAgICAgIHByaW50KCJKU09OIGRpc2NvdmVyeSwgc3RyaWN0IHZhbGlkYXRpb24sIGJ1aWxkLW9ubHkgb3JkZXJpbmcsIGlnbm9yZSBhbmQgZmV0Y2gtY291bnQgY2hlY2tzIHBhc3NlZCIpDQogICAgfQ0KfQ0K
+import Foundation
+
+final class UpdateStub: URLProtocol {
+    static var responses: [String: (Int, Data)] = [:]
+    static var requests: [String] = []
+    override class func canInit(with request: URLRequest) -> Bool { true }
+    override class func canonicalRequest(for request: URLRequest) -> URLRequest { request }
+    override func startLoading() {
+        let url = request.url!
+        Self.requests.append(url.absoluteString)
+        let (status, data) = Self.responses[url.absoluteString] ?? (404, Data())
+        client?.urlProtocol(self, didReceive: HTTPURLResponse(url: url, statusCode: status, httpVersion: nil, headerFields: nil)!, cacheStoragePolicy: .notAllowed)
+        client?.urlProtocol(self, didLoad: data)
+        client?.urlProtocolDidFinishLoading(self)
+    }
+    override func stopLoading() {}
+}
+
+@main
+struct UpdateSmoke {
+    static func main() async throws {
+        let base = "https://github.com/xmz28/CarWithin/releases/download/v1.0.1/"
+        let api = "https://api.github.com/repos/xmz28/CarWithin/releases/latest"
+        let checksum = String(repeating: "a", count: 64)
+        var manifest: [String: Any] = ["schemaVersion": 1, "product": "CarWithin", "platform": "ios",
+            "version": "1.0.1", "build": 13, "minimumOSVersion": "16.4", "releaseTag": "v1.0.1",
+            "ipaName": "CarWithin.ipa", "size": 100, "sha256": checksum, "notes": "Short summary"]
+        var release: [String: Any] = ["id": 1, "tag_name": "v1.0.1", "body": "Full release notes",
+            "draft": false, "prerelease": false, "assets": [
+                ["id": 2, "name": "CarWithin.ipa", "size": 100, "browser_download_url": base + "CarWithin.ipa"],
+                ["id": 3, "name": "ios-update.json", "size": 800, "browser_download_url": base + "ios-update.json"]]]
+        func publish() throws {
+            UpdateStub.responses[api] = (200, try JSONSerialization.data(withJSONObject: release))
+            UpdateStub.responses[base + "ios-update.json"] = (200, try JSONSerialization.data(withJSONObject: manifest))
+        }
+        try publish()
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.protocolClasses = [UpdateStub.self]
+        let service = AppReleaseService(session: URLSession(configuration: configuration))
+        let latest = try await service.latest()
+        assert(latest.update?.notes == "Short summary" && latest.body == "Full release notes")
+        assert(latest.ipa?.sha256 == checksum)
+        assert(latest.update?.localizedNotes(english: true) == "Short summary")
+        manifest["notesEn"] = "English summary"
+        try publish()
+        let bilingual = try await service.latest()
+        assert(bilingual.update?.localizedNotes(english: true) == "English summary")
+        assert(bilingual.update?.localizedNotes(english: false) == "Short summary")
+        manifest["notesEn"] = "  \n "
+        try publish()
+        let blankEnglish = try await service.latest()
+        assert(blankEnglish.update?.localizedNotes(english: true) == "Short summary")
+        manifest.removeValue(forKey: "notesEn")
+        try publish()
+        UpdateStub.requests.removeAll()
+        _ = try await service.latest()
+        let suite = "CarWithin.UpdateSmoke." + UUID().uuidString
+        let defaults = UserDefaults(suiteName: suite)!
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let policy = AppUpdatePolicy(defaults: defaults)
+        assert(policy.shouldOffer(latest, installedBuild: 12))
+        assert(!policy.shouldOffer(latest, installedBuild: 13))
+        assert(!policy.shouldOffer(latest, installedBuild: 14))
+        var lowerVersion = latest
+        lowerVersion.update = IOSUpdateMetadata(schemaVersion: 1, product: "CarWithin", platform: "ios", version: "0.1.0",
+            build: 14, minimumOSVersion: "16.4", releaseTag: "v0.1.0", ipaName: "CarWithin.ipa", size: 100, sha256: checksum, notes: "Test")
+        assert(policy.shouldOffer(lowerVersion, installedBuild: 13), "Only build controls ordering")
+        policy.ignore(latest)
+        assert(!policy.shouldOffer(latest, installedBuild: 12))
+        assert(policy.shouldOffer(lowerVersion, installedBuild: 12), "Ignoring build 13 must not hide build 14")
+        policy.succeeded(now: 100_000)
+        assert(!policy.shouldCheck(now: 100_001))
+        assert(policy.shouldCheck(now: 100_000 + 86400))
+        _ = try await service.latest()
+        assert(UpdateStub.requests.filter { $0 == base + "ios-update.json" }.count == 2)
+        _ = try await service.latestTag()
+        assert(UpdateStub.requests.filter { $0 == base + "ios-update.json" }.count == 2, "Browsing history must not count as checking")
+        manifest["product"] = "OtherApp"
+        try publish()
+        do { _ = try await service.latest(); fatalError("Foreign product accepted") }
+        catch ReleaseError.invalid {}
+        manifest["product"] = "CarWithin"
+        manifest["size"] = 101
+        try publish()
+        do { _ = try await service.latest(); fatalError("Mismatched IPA size accepted") }
+        catch ReleaseError.invalid {}
+        release["assets"] = [["id": 2, "name": "CarWithin.ipa", "size": 100, "browser_download_url": base + "CarWithin.ipa"]]
+        try publish()
+        do { _ = try await service.latest(); fatalError("Missing manifest accepted") }
+        catch ReleaseError.missingMetadata {}
+        print("JSON discovery, strict validation, build-only ordering, ignore and fetch-count checks passed")
+    }
+}

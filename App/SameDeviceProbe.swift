@@ -1,1 +1,173 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIE1haW4tcXVldWUgc2Vzc2lvbiBmb3IgdGhlIGRpcmVjdCBhY2Nlc3NvcnkgdHJhbnNwb3J0Lg0KZmluYWwgY2xhc3MgU2FtZURldmljZVByb2JlIHsNCiAgICBwcml2YXRlIGxldCB0cmFuc3BvcnQgPSBEaXJlY3RBY2Nlc3NvcnlUcmFuc3BvcnQoKQ0KICAgIHByaXZhdGUgdmFyIHBhcnNlciA9IElBUDJQYXJzZXIoKQ0KICAgIHByaXZhdGUgdmFyIGdlbmVyYXRpb24gPSBVVUlEKCkNCiAgICBwcml2YXRlIHZhciBhY3RpdmUgPSBmYWxzZQ0KICAgIHByaXZhdGUgdmFyIGxpbmtlZCA9IGZhbHNlDQogICAgcHJpdmF0ZSB2YXIgYXV0aGVudGljYXRlZCA9IGZhbHNlDQogICAgcHJpdmF0ZSB2YXIgaWRlbnRpZmllZCA9IGZhbHNlDQogICAgcHJpdmF0ZSB2YXIgc2VxdWVuY2U6IFVJbnQ4ID0gMHgxMA0KICAgIHByaXZhdGUgdmFyIGFja25vd2xlZGdlbWVudDogVUludDggPSAwDQogICAgcHJpdmF0ZSB2YXIgbGFzdFBheWxvYWRTZXF1ZW5jZTogVUludDg/DQogICAgcHJpdmF0ZSB2YXIgc2Vzc2lvbjogVUludDggPSAxDQogICAgcHJpdmF0ZSB2YXIgaWRlbnRpdHk6IEFjY2Vzc29yeUlkZW50aXR5Pw0KICAgIHByaXZhdGUgdmFyIGNvbmZpZ3VyYXRpb246IFJlY2VpdmVyQ29uZmlndXJhdGlvbj8NCiAgICBwcml2YXRlIHZhciBtZXNzYWdlQnl0ZXMgPSBEYXRhKCkNCiAgICBwcml2YXRlIHZhciByZXF1ZXN0ZWQgPSBmYWxzZQ0KICAgIHByaXZhdGUgdmFyIGNvbnRyb2xWZXJpZmllZCA9IGZhbHNlDQogICAgcHJpdmF0ZSB2YXIgcmVjZWl2ZWRWaWRlbyA9IGZhbHNlDQogICAgcHJpdmF0ZSB2YXIgZXhwZWN0c0xvY2FsQ29udHJvbCA9IHRydWUNCiAgICB2YXIgb25Mb2c6ICgoU3RyaW5nKSAtPiBWb2lkKT8NCiAgICB2YXIgb25GaW5pc2hlZDogKChTdHJpbmcpIC0+IFZvaWQpPw0KICAgIHZhciBvblN0YWdlOiAoKFN0cmluZykgLT4gVm9pZCk/DQoNCiAgICBmdW5jIHN0YXJ0KGNvbmZpZ3VyYXRpb246IFJlY2VpdmVyQ29uZmlndXJhdGlvbiwgaWRlbnRpdHk6IEFjY2Vzc29yeUlkZW50aXR5LCBleHBlY3RzTG9jYWxDb250cm9sOiBCb29sID0gdHJ1ZSkgew0KICAgICAgICBzdG9wKCk7IGFjdGl2ZSA9IHRydWU7IHNlbGYuaWRlbnRpdHkgPSBpZGVudGl0eTsgc2VsZi5jb25maWd1cmF0aW9uID0gY29uZmlndXJhdGlvbg0KICAgICAgICBzZWxmLmV4cGVjdHNMb2NhbENvbnRyb2wgPSBleHBlY3RzTG9jYWxDb250cm9sDQogICAgICAgIGxldCBydW4gPSBnZW5lcmF0aW9uDQogICAgICAgIHRyYW5zcG9ydC5vbkRhdGEgPSB7IFt3ZWFrIHNlbGZdIGRhdGEgaW4gc2VsZj8ucmVjZWl2ZShkYXRhKSB9DQogICAgICAgIGRvIHsNCiAgICAgICAgICAgIC8vIFVzZSB0cmFuc3BvcnQgdHlwZSAyIGZvciBhIFdpLUZpIGFjY2Vzc29yeSBjb25uZWN0aW9uLg0KICAgICAgICAgICAgdHJ5IHRyYW5zcG9ydC5zdGFydCh3aXRoSWRlbnRpZmllcjogY29uZmlndXJhdGlvbi5kZXZpY2VJRCwgdHJhbnNwb3J0VHlwZTogMikNCiAgICAgICAgICAgIHN0YWdlKENXTCgi5bey5Yib5bu65pys5py66YWN5Lu256uv54K577yI5Lyg6L6T57G75Z6LIDLvvInvvIzmraPlnKjlu7rnq4sgaUFQMiIpKQ0KICAgICAgICAgICAgdHJ5IHRyYW5zcG9ydC5zZW5kKElBUDJQYWNrZXQucHJlc2VuY2UpDQogICAgICAgICAgICBEaXNwYXRjaFF1ZXVlLm1haW4uYXN5bmNBZnRlcihkZWFkbGluZTogLm5vdygpICsgMC4xKSB7IFt3ZWFrIHNlbGZdIGluDQogICAgICAgICAgICAgICAgZ3VhcmQgbGV0IHNlbGYsIHNlbGYuYWN0aXZlLCBzZWxmLmdlbmVyYXRpb24gPT0gcnVuIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgICAgIGRvIHsNCiAgICAgICAgICAgICAgICAgICAgbGV0IHN5biA9IElBUDJQYWNrZXQoY29udHJvbDogMHg4MCwgc2VxdWVuY2U6IHNlbGYuc2VxdWVuY2UsIGFja25vd2xlZGdlbWVudDogMCwgc2Vzc2lvbjogMCwNCiAgICAgICAgICAgICAgICAgICAgICAgIHBheWxvYWQ6IERhdGEoWzEsIDUsIDgsIDAsIDcsIDB4ZDAsIDAsIDB4ZmEsIDMsIDMsIDEsIDAsIDFdKSkNCiAgICAgICAgICAgICAgICAgICAgdHJ5IHNlbGYudHJhbnNwb3J0LnNlbmQoc3luLmVuY29kZWQoKSkNCiAgICAgICAgICAgICAgICB9IGNhdGNoIHsgc2VsZi5maW5pc2goQ1dMKCLmnKzmnLrkvKDovpPlhpnlhaXlpLHotKXvvJp7MX0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKV0pKSB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICBEaXNwYXRjaFF1ZXVlLm1haW4uYXN5bmNBZnRlcihkZWFkbGluZTogLm5vdygpICsgMjApIHsgW3dlYWsgc2VsZl0gaW4NCiAgICAgICAgICAgICAgICBndWFyZCBsZXQgc2VsZiwgc2VsZi5hY3RpdmUsIHNlbGYuZ2VuZXJhdGlvbiA9PSBydW4sICFzZWxmLnJlcXVlc3RlZCwgIXNlbGYuY29udHJvbFZlcmlmaWVkIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgICAgIC8vIE9sZGVyIGlQaG9uZXMgbWF5IGZpbmlzaCBpZGVudGlmaWNhdGlvbiBiZWZvcmUgYW5ub3VuY2luZyBDYXJQbGF5IGF2YWlsYWJpbGl0eS4NCiAgICAgICAgICAgICAgICAvLyBLZWVwIHRoZSBleGlzdGluZyBvdXRlciBkZWFkbGluZSBhbmQgd2FpdCBmb3IgdGhlIHJlYWwgYXZhaWxhYmlsaXR5IG5vdGlmaWNhdGlvbi4NCiAgICAgICAgICAgICAgICBpZiBzZWxmLmxpbmtlZCAmJiBzZWxmLmF1dGhlbnRpY2F0ZWQgJiYgc2VsZi5pZGVudGlmaWVkIHsgcmV0dXJuIH0NCiAgICAgICAgICAgICAgICBzZWxmLmZpbmlzaChDV0woIuS8muivneWQr+WKqOi2heaXtu+8iOmTvui3rz17MX3vvIzorqTor4E9ezJ977yM6K+G5YirPXszfe+8iSIsIFtTdHJpbmcoZGVzY3JpYmluZzogc2VsZi5saW5rZWQpLCBTdHJpbmcoZGVzY3JpYmluZzogc2VsZi5hdXRoZW50aWNhdGVkKSwgU3RyaW5nKGRlc2NyaWJpbmc6IHNlbGYuaWRlbnRpZmllZCldKSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIERpc3BhdGNoUXVldWUubWFpbi5hc3luY0FmdGVyKGRlYWRsaW5lOiAubm93KCkgKyA0NSkgeyBbd2VhayBzZWxmXSBpbg0KICAgICAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmLCBzZWxmLmFjdGl2ZSwgc2VsZi5nZW5lcmF0aW9uID09IHJ1biBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgICAgICBpZiBzZWxmLnJlY2VpdmVkVmlkZW8geyByZXR1cm4gfQ0KICAgICAgICAgICAgICAgIGlmICFzZWxmLnJlcXVlc3RlZCAmJiAhc2VsZi5jb250cm9sVmVyaWZpZWQgew0KICAgICAgICAgICAgICAgICAgICBzZWxmLmZpbmlzaChDV0woIumFjeS7tuivhuWIq+W3suWujOaIkO+8jGlQaG9uZSDlsJrmnKrlhYHorrjlkK/liqggQ2FyUGxheeOAgiIpKQ0KICAgICAgICAgICAgICAgIH0gZWxzZSBpZiBzZWxmLmV4cGVjdHNMb2NhbENvbnRyb2wgJiYgIXNlbGYuY29udHJvbFZlcmlmaWVkIHsNCiAgICAgICAgICAgICAgICAgICAgc2VsZi5maW5pc2goQ1dMKCJDYXJQbGF5IOaOp+WItui/nuaOpeWwmuacqumAmui/h+mqjOivge+8jOivt+ajgOafpSBXaS1GaSDlkI7ph43or5XjgIIiKSkNCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgc2VsZi5leHBlY3RzTG9jYWxDb250cm9sIHsNCiAgICAgICAgICAgICAgICAgICAgaWYgI2F2YWlsYWJsZShpT1MgMTcsICopIHsgcmV0dXJuIH0NCiAgICAgICAgICAgICAgICAgICAgc2VsZi5maW5pc2goQ1dMKCJDYXJQbGF5IOaOp+WItui/nuaOpeW3sumAmui/h+mqjOivge+8jOS9hiA0NSDnp5LlhoXmnKrmlLbliLDpppbluKfjgIIiKSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0gY2F0Y2ggeyBmaW5pc2goQ1dMKCLmnKzmnLrkvKDovpPlpLHotKXvvJp7MX0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKV0pKSB9DQogICAgfQ0KICAgIGZ1bmMgc3RvcCgpIHsNCiAgICAgICAgYWN0aXZlID0gZmFsc2U7IGdlbmVyYXRpb24gPSBVVUlEKCk7IHRyYW5zcG9ydC5zdG9wKCk7IHRyYW5zcG9ydC5vbkRhdGEgPSBuaWw7IHBhcnNlciA9IElBUDJQYXJzZXIoKQ0KICAgICAgICBpZGVudGl0eSA9IG5pbDsgY29uZmlndXJhdGlvbiA9IG5pbDsgbWVzc2FnZUJ5dGVzID0gRGF0YSgpOyBzZXF1ZW5jZSA9IDB4MTA7IGFja25vd2xlZGdlbWVudCA9IDANCiAgICAgICAgc2Vzc2lvbiA9IDE7IGxhc3RQYXlsb2FkU2VxdWVuY2UgPSBuaWw7IGxpbmtlZCA9IGZhbHNlOyBhdXRoZW50aWNhdGVkID0gZmFsc2U7IGlkZW50aWZpZWQgPSBmYWxzZTsgcmVxdWVzdGVkID0gZmFsc2U7IGNvbnRyb2xWZXJpZmllZCA9IGZhbHNlOyByZWNlaXZlZFZpZGVvID0gZmFsc2UNCiAgICB9DQogICAgZnVuYyBkaWRWZXJpZnlDb250cm9sKCkgew0KICAgICAgICBndWFyZCBhY3RpdmUsICFjb250cm9sVmVyaWZpZWQgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGNvbnRyb2xWZXJpZmllZCA9IHRydWUNCiAgICAgICAgc3RhZ2UoQ1dMKCJDYXJQbGF5IOaOp+WItui/nuaOpeW3sumqjOivge+8jOetieW+heinhumikSIpKQ0KICAgIH0NCiAgICBmdW5jIGRpZFJlY2VpdmVWaWRlbygpIHsNCiAgICAgICAgZ3VhcmQgYWN0aXZlIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICByZWNlaXZlZFZpZGVvID0gdHJ1ZQ0KICAgIH0NCiAgICBwcml2YXRlIGZ1bmMgcmVxdWVzdFNlc3Npb24oXyBjb25maWd1cmF0aW9uOiBSZWNlaXZlckNvbmZpZ3VyYXRpb24pIHRocm93cyB7DQogICAgICAgIGxldCB3aWZpID0gdHJ5IEFjY2Vzc29yeU1lc3NhZ2VzLldpRmkoc3NpZDogY29uZmlndXJhdGlvbi5zc2lkLCBwYXNzd29yZDogY29uZmlndXJhdGlvbi5wYXNzd29yZCwgY2hhbm5lbDogY29uZmlndXJhdGlvbi53aWZpQ2hhbm5lbCkNCiAgICAgICAgdHJ5IHNlbmQoQWNjZXNzb3J5TWVzc2FnZXMuc3RhcnRTZXNzaW9uKGFkZHJlc3M6IGNvbmZpZ3VyYXRpb24uYWRkcmVzcywgcG9ydDogY29uZmlndXJhdGlvbi5wb3J0LA0KICAgICAgICAgICAgZGV2aWNlSUQ6IGNvbmZpZ3VyYXRpb24uZGV2aWNlSUQsIHdpZmk6IHdpZmkpKQ0KICAgIH0NCiAgICBwcml2YXRlIGZ1bmMgc3RhZ2UoXyBtZXNzYWdlOiBTdHJpbmcpIHsgb25Mb2c/KG1lc3NhZ2UpOyBvblN0YWdlPyhtZXNzYWdlKSB9DQogICAgcHJpdmF0ZSBmdW5jIGZpbmlzaChfIG1lc3NhZ2U6IFN0cmluZykgeyBvbkxvZz8obWVzc2FnZSk7IHN0b3AoKTsgb25GaW5pc2hlZD8obWVzc2FnZSkgfQ0KICAgIHByaXZhdGUgZnVuYyBhY2soKSB0aHJvd3Mgew0KICAgICAgICB0cnkgdHJhbnNwb3J0LnNlbmQoSUFQMlBhY2tldChjb250cm9sOiAweDQwLCBzZXF1ZW5jZTogc2VxdWVuY2UsIGFja25vd2xlZGdlbWVudDogYWNrbm93bGVkZ2VtZW50LCBzZXNzaW9uOiAwKS5lbmNvZGVkKCkpDQogICAgfQ0KICAgIHByaXZhdGUgZnVuYyBzZW5kKF8gbWVzc2FnZTogSUFQMk1lc3NhZ2UpIHRocm93cyB7DQogICAgICAgIHNlcXVlbmNlICYrPSAxDQogICAgICAgIHRyeSB0cmFuc3BvcnQuc2VuZChJQVAyUGFja2V0KGNvbnRyb2w6IDB4NDAsIHNlcXVlbmNlOiBzZXF1ZW5jZSwgYWNrbm93bGVkZ2VtZW50OiBhY2tub3dsZWRnZW1lbnQsDQogICAgICAgICAgICBzZXNzaW9uOiBzZXNzaW9uLCBwYXlsb2FkOiBtZXNzYWdlLmVuY29kZWQoKSkuZW5jb2RlZCgpKQ0KICAgICAgICBvbkxvZz8oU3RyaW5nKGZvcm1hdDogQ1dMKCLlj5HpgIEgaUFQMiDmtojmga8gMHglMDRYIiksIG1lc3NhZ2UuaWQpKQ0KICAgIH0NCiAgICBwcml2YXRlIGZ1bmMgcmVjZWl2ZShfIGRhdGE6IERhdGEpIHsNCiAgICAgICAgZ3VhcmQgYWN0aXZlIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBkbyB7DQogICAgICAgICAgICBmb3IgZXZlbnQgaW4gdHJ5IHBhcnNlci5hcHBlbmQoZGF0YSkgew0KICAgICAgICAgICAgICAgIHN3aXRjaCBldmVudCB7DQogICAgICAgICAgICAgICAgY2FzZSAucHJlc2VuY2U6IG9uTG9nPyhDV0woIuacrOacuiBpT1Mg5pyN5Yqh5bey5ZON5bqUIGlBUDIg5Zyo57q/5o6i5rWLIikpDQogICAgICAgICAgICAgICAgY2FzZSAucGFja2V0KGxldCBwYWNrZXQpOg0KICAgICAgICAgICAgICAgICAgICBhY2tub3dsZWRnZW1lbnQgPSBwYWNrZXQuc2VxdWVuY2UNCiAgICAgICAgICAgICAgICAgICAgaWYgcGFja2V0LmNvbnRyb2wgJiAweDIwICE9IDAgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woImlPUyDph43nva7kuoYgaUFQMiDpk77ot68iKSkgfQ0KICAgICAgICAgICAgICAgICAgICBpZiBwYWNrZXQuY29udHJvbCAmIDB4ODAgIT0gMCB7DQogICAgICAgICAgICAgICAgICAgICAgICBndWFyZCBwYWNrZXQucGF5bG9hZC5jb3VudCA+PSAxMyBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoQ1dMKCJpQVAyIFNZTiDplb/luqbkuI3otrMiKSkgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgc2Vzc2lvbiA9IHBhY2tldC5wYXlsb2FkW3BhY2tldC5wYXlsb2FkLnN0YXJ0SW5kZXggKyAxMF0NCiAgICAgICAgICAgICAgICAgICAgICAgIGxpbmtlZCA9IHRydWU7IHRyeSBhY2soKTsgc3RhZ2UoQ1dMKCLmnKzmnLogaUFQMiDpk77ot6/lt7Lov57mjqXvvIzmraPlnKjnrYnlvoXphY3ku7borqTor4EiKSkNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgZ3VhcmQgbGlua2VkLCBwYWNrZXQuc2Vzc2lvbiA9PSBzZXNzaW9uLCAhcGFja2V0LnBheWxvYWQuaXNFbXB0eSBlbHNlIHsgY29udGludWUgfQ0KICAgICAgICAgICAgICAgICAgICB0cnkgYWNrKCkNCiAgICAgICAgICAgICAgICAgICAgaWYgbGFzdFBheWxvYWRTZXF1ZW5jZSA9PSBwYWNrZXQuc2VxdWVuY2UgeyBjb250aW51ZSB9DQogICAgICAgICAgICAgICAgICAgIGxhc3RQYXlsb2FkU2VxdWVuY2UgPSBwYWNrZXQuc2VxdWVuY2UNCiAgICAgICAgICAgICAgICAgICAgZ3VhcmQgbWVzc2FnZUJ5dGVzLmNvdW50ICsgcGFja2V0LnBheWxvYWQuY291bnQgPD0gNjU1MzUgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubGltaXRFeGNlZWRlZChDV0woImlBUDIg5o6n5Yi25raI5oGv6YeN57uEIikpIH0NCiAgICAgICAgICAgICAgICAgICAgbWVzc2FnZUJ5dGVzLmFwcGVuZChwYWNrZXQucGF5bG9hZCkNCiAgICAgICAgICAgICAgICAgICAgd2hpbGUgbWVzc2FnZUJ5dGVzLmNvdW50ID49IDYgew0KICAgICAgICAgICAgICAgICAgICAgICAgbGV0IGNvdW50ID0gSW50KG1lc3NhZ2VCeXRlc1ttZXNzYWdlQnl0ZXMuc3RhcnRJbmRleCArIDJdKSAqIDI1NiArIEludChtZXNzYWdlQnl0ZXNbbWVzc2FnZUJ5dGVzLnN0YXJ0SW5kZXggKyAzXSkNCiAgICAgICAgICAgICAgICAgICAgICAgIGd1YXJkIGNvdW50ID49IDYgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKENXTCgi5o6n5Yi25raI5oGv6ZW/5bqmIikpIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIGd1YXJkIG1lc3NhZ2VCeXRlcy5jb3VudCA+PSBjb3VudCBlbHNlIHsgYnJlYWsgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgbGV0IG1lc3NhZ2UgPSB0cnkgSUFQMk1lc3NhZ2UucGFyc2UoRGF0YShtZXNzYWdlQnl0ZXMucHJlZml4KGNvdW50KSkpDQogICAgICAgICAgICAgICAgICAgICAgICBtZXNzYWdlQnl0ZXMgPSBEYXRhKG1lc3NhZ2VCeXRlcy5kcm9wRmlyc3QoY291bnQpKQ0KICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IGhhbmRsZShtZXNzYWdlKQ0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgIWFjdGl2ZSB7IHJldHVybiB9DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0gY2F0Y2ggeyBmaW5pc2goQ1dMKCLmnKzmnLrphY3ku7bkvJror53lpLHotKXvvJp7MX0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKV0pKSB9DQogICAgfQ0KICAgIHByaXZhdGUgZnVuYyBoYW5kbGUoXyBtZXNzYWdlOiBJQVAyTWVzc2FnZSkgdGhyb3dzIHsNCiAgICAgICAgZ3VhcmQgbGV0IGlkZW50aXR5LCBsZXQgY29uZmlndXJhdGlvbiBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgb25Mb2c/KFN0cmluZyhmb3JtYXQ6IENXTCgi5pS25YiwIGlBUDIg5raI5oGvIDB4JTA0WCIpLCBtZXNzYWdlLmlkKSkNCiAgICAgICAgc3dpdGNoIG1lc3NhZ2UuaWQgew0KICAgICAgICBjYXNlIDB4YWEwMDoNCiAgICAgICAgICAgIHRyeSBzZW5kKElBUDJNZXNzYWdlKGlkOiAweGFhMDEsIHBhcmFtZXRlcnM6IFtJQVAyUGFyYW1ldGVyKGlkOiAwLCB2YWx1ZTogaWRlbnRpdHkuY2VydGlmaWNhdGVDaGFpbildKSkNCiAgICAgICAgY2FzZSAweGFhMDI6DQogICAgICAgICAgICBndWFyZCBsZXQgY2hhbGxlbmdlID0gbWVzc2FnZS5wYXJhbWV0ZXJzLmZpcnN0KHdoZXJlOiB7ICQwLmlkID09IDAgfSk/LnZhbHVlIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIue8uuWwkeiupOivgeaMkeaImCIpKSB9DQogICAgICAgICAgICB0cnkgc2VuZChJQVAyTWVzc2FnZShpZDogMHhhYTAzLCBwYXJhbWV0ZXJzOiBbSUFQMlBhcmFtZXRlcihpZDogMCwgdmFsdWU6IGlkZW50aXR5LnNpZ24oY2hhbGxlbmdlOiBjaGFsbGVuZ2UpKV0pKQ0KICAgICAgICBjYXNlIDB4YWEwNDogZmluaXNoKENXTCgiaU9TIOaLkue7neS6humFjeS7tuiupOivge+8iDB4QUEwNO+8iSIpKQ0KICAgICAgICBjYXNlIDB4YWEwNTogYXV0aGVudGljYXRlZCA9IHRydWU7IHN0YWdlKENXTCgiaU9TIOW3suaOpeWPl+mFjeS7tuiupOivgSIpKQ0KICAgICAgICBjYXNlIDB4MWQwMDogdHJ5IHNlbmQoQWNjZXNzb3J5TWVzc2FnZXMuaWRlbnRpZmljYXRpb24obmFtZTogY29uZmlndXJhdGlvbi5uYW1lLCBkZXZpY2VJRDogY29uZmlndXJhdGlvbi5kZXZpY2VJRCkpDQogICAgICAgIGNhc2UgMHgxZDAyOiBpZGVudGlmaWVkID0gdHJ1ZTsgc3RhZ2UoQ1dMKCJpT1Mg5bey5o6l5Y+X6YWN5Lu26K+G5Yir77yM5q2j5Zyo562J5b6FIENhclBsYXkg5Y+v55So6YCa55+lIikpDQogICAgICAgIGNhc2UgMHgxZDAzOg0KICAgICAgICAgICAgbGV0IHJlamVjdGVkID0gbWVzc2FnZS5wYXJhbWV0ZXJzLm1hcCB7IFN0cmluZyhmb3JtYXQ6ICIlMDRYOiVAIiwgJDAuaWQsICQwLnZhbHVlLnByZWZpeCgzMikubWFwIHsgU3RyaW5nKGZvcm1hdDogIiUwMlgiLCAkMCkgfS5qb2luZWQoKSkgfS5qb2luZWQoc2VwYXJhdG9yOiAiLCIpDQogICAgICAgICAgICBmaW5pc2goQ1dMKCJpT1Mg5ouS57ud5LqG6YWN5Lu26K+G5Yir77yIMHgxRDAz77yJ77yaezF9IiwgW1N0cmluZyhkZXNjcmliaW5nOiByZWplY3RlZCldKSkNCiAgICAgICAgY2FzZSAweDQzMDA6DQogICAgICAgICAgICBndWFyZCBhdXRoZW50aWNhdGVkLCBpZGVudGlmaWVkIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIuiupOivgeaIluivhuWIq+WujOaIkOWJjeaUtuWIsCBDYXJQbGF5IOWPr+eUqOmAmuefpSIpKSB9DQogICAgICAgICAgICBmb3IgZ3JvdXAgaW4gbWVzc2FnZS5wYXJhbWV0ZXJzIHsNCiAgICAgICAgICAgICAgICBsZXQgbmVzdGVkID0gdHJ5IElBUDJQYXJhbWV0ZXIucGFyc2UoZ3JvdXAudmFsdWUpDQogICAgICAgICAgICAgICAgaWYgbGV0IHZhbHVlID0gbmVzdGVkLmZpcnN0KHdoZXJlOiB7ICQwLmlkID09IDAgfSk/LnZhbHVlLmZpcnN0IHsNCiAgICAgICAgICAgICAgICAgICAgb25Mb2c/KENXTCgiQ2FyUGxheSDlj6/nlKjkvKDovpMgezF977yaezJ9IiwgW1N0cmluZyhkZXNjcmliaW5nOiBncm91cC5pZCksIFN0cmluZyhkZXNjcmliaW5nOiB2YWx1ZSldKSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiBjb250cm9sVmVyaWZpZWQgfHwgKCFleHBlY3RzTG9jYWxDb250cm9sICYmIHJlcXVlc3RlZCkgeyByZXR1cm4gfQ0KICAgICAgICAgICAgdHJ5IHJlcXVlc3RTZXNzaW9uKGNvbmZpZ3VyYXRpb24pDQogICAgICAgICAgICBpZiAhcmVxdWVzdGVkICYmIGV4cGVjdHNMb2NhbENvbnRyb2wgew0KICAgICAgICAgICAgICAgIGxldCBydW4gPSBnZW5lcmF0aW9uDQogICAgICAgICAgICAgICAgZm9yIGRlbGF5IGluIFszLjAsIDYuMCwgOS4wXSB7DQogICAgICAgICAgICAgICAgICAgIERpc3BhdGNoUXVldWUubWFpbi5hc3luY0FmdGVyKGRlYWRsaW5lOiAubm93KCkgKyBkZWxheSkgeyBbd2VhayBzZWxmXSBpbg0KICAgICAgICAgICAgICAgICAgICAgICAgZ3VhcmQgbGV0IHNlbGYsIHNlbGYuYWN0aXZlLCBzZWxmLmdlbmVyYXRpb24gPT0gcnVuLCAhc2VsZi5jb250cm9sVmVyaWZpZWQgZWxzZSB7IHJldHVybiB9DQogICAgICAgICAgICAgICAgICAgICAgICBkbyB7IHRyeSBzZWxmLnJlcXVlc3RTZXNzaW9uKGNvbmZpZ3VyYXRpb24pIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIGNhdGNoIHsgc2VsZi5maW5pc2goQ1dMKCLkvJror53ph43or5XlpLHotKXvvJp7MX0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGVycm9yKV0pKSB9DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXF1ZXN0ZWQgPSB0cnVlDQogICAgICAgICAgICBzdGFnZShleHBlY3RzTG9jYWxDb250cm9sDQogICAgICAgICAgICAgICAgPyBDV0woIuW3suivt+axguWcqCB7MX06ezJ9IOWQr+WKqCBDYXJQbGF577yM5Lya6K+d5q2j5Zyo562J5b6FIFRDUCDov57mjqUiLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGNvbmZpZ3VyYXRpb24uYWRkcmVzcyksIFN0cmluZyhkZXNjcmliaW5nOiBjb25maWd1cmF0aW9uLnBvcnQpXSkNCiAgICAgICAgICAgICAgICA6IENXTCgi5bey5ZCRIHsxfe+8iHsyfTp7M33vvInor7fmsYIgQ2FyUGxheeOAguivt+S/neaMgeatpCBBcHAg6L+Q6KGM5bm25p+l55yLIGlQYWQg55S76Z2i44CCIiwgW1N0cmluZyhkZXNjcmliaW5nOiBjb25maWd1cmF0aW9uLm5hbWUpLCBTdHJpbmcoZGVzY3JpYmluZzogY29uZmlndXJhdGlvbi5hZGRyZXNzKSwgU3RyaW5nKGRlc2NyaWJpbmc6IGNvbmZpZ3VyYXRpb24ucG9ydCldKSkNCiAgICAgICAgZGVmYXVsdDogb25Mb2c/KFN0cmluZyhmb3JtYXQ6IENXTCgi5pyq5aSE55CG55qE6YWN5Lu25raI5oGvIDB4JTA0WCIpLCBtZXNzYWdlLmlkKSkNCiAgICAgICAgfQ0KICAgIH0NCn0NCg==
+import Foundation
+
+/// Main-queue session for the direct accessory transport.
+final class SameDeviceProbe {
+    private let transport = DirectAccessoryTransport()
+    private var parser = IAP2Parser()
+    private var generation = UUID()
+    private var active = false
+    private var linked = false
+    private var authenticated = false
+    private var identified = false
+    private var sequence: UInt8 = 0x10
+    private var acknowledgement: UInt8 = 0
+    private var lastPayloadSequence: UInt8?
+    private var session: UInt8 = 1
+    private var identity: AccessoryIdentity?
+    private var configuration: ReceiverConfiguration?
+    private var messageBytes = Data()
+    private var requested = false
+    private var controlVerified = false
+    private var receivedVideo = false
+    private var expectsLocalControl = true
+    var onLog: ((String) -> Void)?
+    var onFinished: ((String) -> Void)?
+    var onStage: ((String) -> Void)?
+
+    func start(configuration: ReceiverConfiguration, identity: AccessoryIdentity, expectsLocalControl: Bool = true) {
+        stop(); active = true; self.identity = identity; self.configuration = configuration
+        self.expectsLocalControl = expectsLocalControl
+        let run = generation
+        transport.onData = { [weak self] data in self?.receive(data) }
+        do {
+            // Use transport type 2 for a Wi-Fi accessory connection.
+            try transport.start(withIdentifier: configuration.deviceID, transportType: 2)
+            stage(CWL("已创建本机配件端点（传输类型 2），正在建立 iAP2"))
+            try transport.send(IAP2Packet.presence)
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.1) { [weak self] in
+                guard let self, self.active, self.generation == run else { return }
+                do {
+                    let syn = IAP2Packet(control: 0x80, sequence: self.sequence, acknowledgement: 0, session: 0,
+                        payload: Data([1, 5, 8, 0, 7, 0xd0, 0, 0xfa, 3, 3, 1, 0, 1]))
+                    try self.transport.send(syn.encoded())
+                } catch { self.finish(CWL("本机传输写入失败：{1}", [String(describing: error.localizedDescription)])) }
+            }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 20) { [weak self] in
+                guard let self, self.active, self.generation == run, !self.requested, !self.controlVerified else { return }
+                // Older iPhones may finish identification before announcing CarPlay availability.
+                // Keep the existing outer deadline and wait for the real availability notification.
+                if self.linked && self.authenticated && self.identified { return }
+                self.finish(CWL("会话启动超时（链路={1}，认证={2}，识别={3}）", [String(describing: self.linked), String(describing: self.authenticated), String(describing: self.identified)]))
+            }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 45) { [weak self] in
+                guard let self, self.active, self.generation == run else { return }
+                if self.receivedVideo { return }
+                if !self.requested && !self.controlVerified {
+                    self.finish(CWL("配件识别已完成，iPhone 尚未允许启动 CarPlay。"))
+                } else if self.expectsLocalControl && !self.controlVerified {
+                    self.finish(CWL("CarPlay 控制连接尚未通过验证，请检查 Wi-Fi 后重试。"))
+                } else if self.expectsLocalControl {
+                    if #available(iOS 17, *) { return }
+                    self.finish(CWL("CarPlay 控制连接已通过验证，但 45 秒内未收到首帧。"))
+                }
+            }
+        } catch { finish(CWL("本机传输失败：{1}", [String(describing: error.localizedDescription)])) }
+    }
+    func stop() {
+        active = false; generation = UUID(); transport.stop(); transport.onData = nil; parser = IAP2Parser()
+        identity = nil; configuration = nil; messageBytes = Data(); sequence = 0x10; acknowledgement = 0
+        session = 1; lastPayloadSequence = nil; linked = false; authenticated = false; identified = false; requested = false; controlVerified = false; receivedVideo = false
+    }
+    func didVerifyControl() {
+        guard active, !controlVerified else { return }
+        controlVerified = true
+        stage(CWL("CarPlay 控制连接已验证，等待视频"))
+    }
+    func didReceiveVideo() {
+        guard active else { return }
+        receivedVideo = true
+    }
+    private func requestSession(_ configuration: ReceiverConfiguration) throws {
+        let wifi = try AccessoryMessages.WiFi(ssid: configuration.ssid, password: configuration.password, channel: configuration.wifiChannel)
+        try send(AccessoryMessages.startSession(address: configuration.address, port: configuration.port,
+            deviceID: configuration.deviceID, wifi: wifi))
+    }
+    private func stage(_ message: String) { onLog?(message); onStage?(message) }
+    private func finish(_ message: String) { onLog?(message); stop(); onFinished?(message) }
+    private func ack() throws {
+        try transport.send(IAP2Packet(control: 0x40, sequence: sequence, acknowledgement: acknowledgement, session: 0).encoded())
+    }
+    private func send(_ message: IAP2Message) throws {
+        sequence &+= 1
+        try transport.send(IAP2Packet(control: 0x40, sequence: sequence, acknowledgement: acknowledgement,
+            session: session, payload: message.encoded()).encoded())
+        onLog?(String(format: CWL("发送 iAP2 消息 0x%04X"), message.id))
+    }
+    private func receive(_ data: Data) {
+        guard active else { return }
+        do {
+            for event in try parser.append(data) {
+                switch event {
+                case .presence: onLog?(CWL("本机 iOS 服务已响应 iAP2 在线探测"))
+                case .packet(let packet):
+                    acknowledgement = packet.sequence
+                    if packet.control & 0x20 != 0 { throw ProtocolError.malformed(CWL("iOS 重置了 iAP2 链路")) }
+                    if packet.control & 0x80 != 0 {
+                        guard packet.payload.count >= 13 else { throw ProtocolError.malformed(CWL("iAP2 SYN 长度不足")) }
+                        session = packet.payload[packet.payload.startIndex + 10]
+                        linked = true; try ack(); stage(CWL("本机 iAP2 链路已连接，正在等待配件认证"))
+                        continue
+                    }
+                    guard linked, packet.session == session, !packet.payload.isEmpty else { continue }
+                    try ack()
+                    if lastPayloadSequence == packet.sequence { continue }
+                    lastPayloadSequence = packet.sequence
+                    guard messageBytes.count + packet.payload.count <= 65535 else { throw ProtocolError.limitExceeded(CWL("iAP2 控制消息重组")) }
+                    messageBytes.append(packet.payload)
+                    while messageBytes.count >= 6 {
+                        let count = Int(messageBytes[messageBytes.startIndex + 2]) * 256 + Int(messageBytes[messageBytes.startIndex + 3])
+                        guard count >= 6 else { throw ProtocolError.malformed(CWL("控制消息长度")) }
+                        guard messageBytes.count >= count else { break }
+                        let message = try IAP2Message.parse(Data(messageBytes.prefix(count)))
+                        messageBytes = Data(messageBytes.dropFirst(count))
+                        try handle(message)
+                        if !active { return }
+                    }
+                }
+            }
+        } catch { finish(CWL("本机配件会话失败：{1}", [String(describing: error.localizedDescription)])) }
+    }
+    private func handle(_ message: IAP2Message) throws {
+        guard let identity, let configuration else { return }
+        onLog?(String(format: CWL("收到 iAP2 消息 0x%04X"), message.id))
+        switch message.id {
+        case 0xaa00:
+            try send(IAP2Message(id: 0xaa01, parameters: [IAP2Parameter(id: 0, value: identity.certificateChain)]))
+        case 0xaa02:
+            guard let challenge = message.parameters.first(where: { $0.id == 0 })?.value else { throw ProtocolError.malformed(CWL("缺少认证挑战")) }
+            try send(IAP2Message(id: 0xaa03, parameters: [IAP2Parameter(id: 0, value: identity.sign(challenge: challenge))]))
+        case 0xaa04: finish(CWL("iOS 拒绝了配件认证（0xAA04）"))
+        case 0xaa05: authenticated = true; stage(CWL("iOS 已接受配件认证"))
+        case 0x1d00: try send(AccessoryMessages.identification(name: configuration.name, deviceID: configuration.deviceID))
+        case 0x1d02: identified = true; stage(CWL("iOS 已接受配件识别，正在等待 CarPlay 可用通知"))
+        case 0x1d03:
+            let rejected = message.parameters.map { String(format: "%04X:%@", $0.id, $0.value.prefix(32).map { String(format: "%02X", $0) }.joined()) }.joined(separator: ",")
+            finish(CWL("iOS 拒绝了配件识别（0x1D03）：{1}", [String(describing: rejected)]))
+        case 0x4300:
+            guard authenticated, identified else { throw ProtocolError.malformed(CWL("认证或识别完成前收到 CarPlay 可用通知")) }
+            for group in message.parameters {
+                let nested = try IAP2Parameter.parse(group.value)
+                if let value = nested.first(where: { $0.id == 0 })?.value.first {
+                    onLog?(CWL("CarPlay 可用传输 {1}：{2}", [String(describing: group.id), String(describing: value)]))
+                }
+            }
+            if controlVerified || (!expectsLocalControl && requested) { return }
+            try requestSession(configuration)
+            if !requested && expectsLocalControl {
+                let run = generation
+                for delay in [3.0, 6.0, 9.0] {
+                    DispatchQueue.main.asyncAfter(deadline: .now() + delay) { [weak self] in
+                        guard let self, self.active, self.generation == run, !self.controlVerified else { return }
+                        do { try self.requestSession(configuration) }
+                        catch { self.finish(CWL("会话重试失败：{1}", [String(describing: error)])) }
+                    }
+                }
+            }
+            requested = true
+            stage(expectsLocalControl
+                ? CWL("已请求在 {1}:{2} 启动 CarPlay，会话正在等待 TCP 连接", [String(describing: configuration.address), String(describing: configuration.port)])
+                : CWL("已向 {1}（{2}:{3}）请求 CarPlay。请保持此 App 运行并查看 iPad 画面。", [String(describing: configuration.name), String(describing: configuration.address), String(describing: configuration.port)]))
+        default: onLog?(String(format: CWL("未处理的配件消息 0x%04X"), message.id))
+        }
+    }
+}

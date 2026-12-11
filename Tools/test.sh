@@ -1,1 +1,6 @@
-IyEvYmluL2Jhc2gNCnNldCAtZXVvIHBpcGVmYWlsDQpwcm9qZWN0X3Jvb3Q9IiQoY2QgIiQoZGlybmFtZSAiJDAiKS8uLiIgJiYgcHdkKSINCmV4cG9ydCBDTEFOR19NT0RVTEVfQ0FDSEVfUEFUSD0vcHJpdmF0ZS90bXAvdGRzLWNhcmtpdC1uYXRpdmUtY2FjaGUvY2xhbmcNCmV4cG9ydCBTV0lGVFBNX01PRFVMRUNBQ0hFX09WRVJSSURFPS9wcml2YXRlL3RtcC90ZHMtY2Fya2l0LW5hdGl2ZS1jYWNoZS9zd2lmdA0Kc3dpZnQgdGVzdCAtYyByZWxlYXNlIC0tZGlzYWJsZS1zYW5kYm94IC0tcGFja2FnZS1wYXRoICIkcHJvamVjdF9yb290IiAtLXNjcmF0Y2gtcGF0aCAvcHJpdmF0ZS90bXAvdGRzLWNhcmtpdC1uYXRpdmUtdGVzdHMNCg==
+#!/bin/bash
+set -euo pipefail
+project_root="$(cd "$(dirname "$0")/.." && pwd)"
+export CLANG_MODULE_CACHE_PATH=/private/tmp/tds-carkit-native-cache/clang
+export SWIFTPM_MODULECACHE_OVERRIDE=/private/tmp/tds-carkit-native-cache/swift
+swift test -c release --disable-sandbox --package-path "$project_root" --scratch-path /private/tmp/tds-carkit-native-tests

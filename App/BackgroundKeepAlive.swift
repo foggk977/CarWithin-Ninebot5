@@ -1,1 +1,145 @@
-aW1wb3J0IEFWRm91bmRhdGlvbg0KDQovLy8gS2VlcHMgQ2FyV2l0aGluIHJ1bm5pbmcgYWZ0ZXIgdGhlIHVzZXIgbGVhdmVzIHRoZSBhcHAgb3IgbG9ja3MgdGhlIHBob25lLg0KLy8vDQovLy8gaU9TIHN1c3BlbmRzIGEgYmFja2dyb3VuZGVkIGFwcCBhYm91dCAxMCBzZWNvbmRzIGFmdGVyIGl0IHN0b3BzIGRvaW5nIGRlY2xhcmVkIGJhY2tncm91bmQNCi8vLyB3b3JrLCB3aGljaCBraWxscyB0aGUgQ2FyUGxheSBzZXNzaW9uLCB0aGUgYnJvd3NlciByZWNlaXZlciBhbmQgZXZlcnkgc29ja2V0LiBDYXJQbGF5IGF1ZGlvDQovLy8gb25seSBydW5zIHdoaWxlIHRoZSBpUGhvbmUgYWN0dWFsbHkgcGxheXMgc291bmQsIGFuZCBQaWN0dXJlIGluIFBpY3R1cmUgaXMgbm90IHNob3duIG9uIHRoZQ0KLy8vIGxvY2sgc2NyZWVuLiBMb29waW5nIHNpbGVudCBhdWRpbyBjb3VudHMgYXMgcGxheWJhY2sgZm9yIHRoZSBgYXVkaW9gIGJhY2tncm91bmQgbW9kZS4NCi8vLw0KLy8vIEl0IHN0YXJ0cyBpbiB0aGUgZm9yZWdyb3VuZCBiZWZvcmUgcmVxdWVzdGluZyBDYXJQbGF5IGFuZCBzdGF5cyBhY3RpdmUgZm9yIHRoZSBzZXNzaW9uLg0KLy8vIFdhaXRpbmcgZm9yIHRoZSBhcHAgdG8gcmVzaWduIGFjdGl2ZSBjYW4gZmFpbCBvbmNlIHRoZSB2aXJ0dWFsIENhckF1ZGlvIHJvdXRlIGlzIHNlbGVjdGVkLg0KLy8vIEl0IHVzZXMgYEFWQXVkaW9QbGF5ZXJgIHJhdGhlciB0aGFuIGEgc2Vjb25kDQovLy8gYEFWQXVkaW9FbmdpbmVgOiBhbiBleHRyYSBlbmdpbmUgdGhhdCByZXN0YXJ0ZWQgb24gY29uZmlndXJhdGlvbiBjaGFuZ2VzIHN0YWxsZWQgZXZlcnkgQ2FyUGxheQ0KLy8vIGF1ZGlvIHN0cmVhbSBTRVRVUCBmb3IgfjggcyBhbmQgYnJva2UgdGhlIGNvbm5lY3Rpb24uIEl0IG5ldmVyIGNoYW5nZXMgYW4gYXVkaW8gc2Vzc2lvbg0KLy8vIGNhdGVnb3J5IHRoYXQgQ2FyUGxheSBhdWRpbyBvciBQaVAgaGFzIGFscmVhZHkgY2hvc2VuLg0KLy8vDQovLy8gVGhlIHNoYXJlZCBhdWRpbyBzZXNzaW9uIGlzIHRoZSB3ZWFrIHBvaW50OiB3aGVuIHRoZSBsYXN0IENhclBsYXkgYXVkaW8gc3RyZWFtIGVuZHMgKGENCi8vLyBuYXZpZ2F0aW9uIHByb21wdCwgcGF1c2VkIG11c2ljKSBgQ2FyUGxheUF1ZGlvYCB1c2VkIHRvIGRlYWN0aXZhdGUgdGhlIHNlc3Npb24sIHdoaWNoIGFsc28NCi8vLyBzdG9wcGVkIHRoaXMgcGxheWVyLCBhbmQgdGhlIGFwcCB3YXMgc3VzcGVuZGVkIH4xMCBzIGxhdGVyLiBgQ2FyUGxheUF1ZGlvYCBub3cgY2hlY2tzDQovLy8gYGhvbGRzQXVkaW9TZXNzaW9uYCBiZWZvcmUgZGVhY3RpdmF0aW5nLCBhbmQgYSB3YXRjaGRvZyByZXN0YXJ0cyB0aGUgcGxheWVyIGlmIGFueXRoaW5nDQovLy8gZWxzZSBzdG9wcyBpdC4NCmZpbmFsIGNsYXNzIEJhY2tncm91bmRLZWVwQWxpdmUgew0KICAgIHByaXZhdGUgdmFyIHBsYXllcjogQVZBdWRpb1BsYXllcj8NCiAgICBwcml2YXRlIHZhciBvYnNlcnZlcnM6IFtOU09iamVjdFByb3RvY29sXSA9IFtdDQogICAgcHJpdmF0ZSB2YXIgd2F0Y2hkb2c6IFRpbWVyPw0KICAgIHByaXZhdGUgdmFyIHJlc3RhcnRzID0gMA0KICAgIHByaXZhdGUoc2V0KSB2YXIgaXNSdW5uaW5nID0gZmFsc2UNCiAgICB2YXIgb25Mb2c6ICgoU3RyaW5nKSAtPiBWb2lkKT8NCg0KICAgIHByaXZhdGUgc3RhdGljIGxldCBsb2NrID0gTlNMb2NrKCkNCiAgICBwcml2YXRlIHN0YXRpYyB2YXIgaG9sZGluZyA9IGZhbHNlDQogICAgLy8vIFRydWUgd2hpbGUgdGhlIGtlZXAtYWxpdmUgbmVlZHMgdGhlIHNoYXJlZCBhdWRpbyBzZXNzaW9uIGFjdGl2ZS4gUmVhZCBmcm9tIGFueSBxdWV1ZS4NCiAgICBzdGF0aWMgdmFyIGhvbGRzQXVkaW9TZXNzaW9uOiBCb29sIHsNCiAgICAgICAgbG9jay5sb2NrKCk7IGRlZmVyIHsgbG9jay51bmxvY2soKSB9DQogICAgICAgIHJldHVybiBob2xkaW5nDQogICAgfQ0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgc2V0SG9sZGluZyhfIHZhbHVlOiBCb29sKSB7IGxvY2subG9jaygpOyBob2xkaW5nID0gdmFsdWU7IGxvY2sudW5sb2NrKCkgfQ0KDQogICAgQGRpc2NhcmRhYmxlUmVzdWx0DQogICAgZnVuYyBzdGFydCgpIC0+IEJvb2wgew0KICAgICAgICBndWFyZCAhaXNSdW5uaW5nIGVsc2UgeyByZXR1cm4gdHJ1ZSB9DQogICAgICAgIFNlbGYuc2V0SG9sZGluZyh0cnVlKQ0KICAgICAgICBndWFyZCBwbGF5KHJlYXNvbjogbmlsKSBlbHNlIHsgU2VsZi5zZXRIb2xkaW5nKGZhbHNlKTsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgaXNSdW5uaW5nID0gdHJ1ZTsgcmVzdGFydHMgPSAwDQogICAgICAgIGxldCBjZW50ZXIgPSBOb3RpZmljYXRpb25DZW50ZXIuZGVmYXVsdA0KICAgICAgICBvYnNlcnZlcnMgPSBbDQogICAgICAgICAgICBjZW50ZXIuYWRkT2JzZXJ2ZXIoZm9yTmFtZTogQVZBdWRpb1Nlc3Npb24uaW50ZXJydXB0aW9uTm90aWZpY2F0aW9uLCBvYmplY3Q6IG5pbCwgcXVldWU6IC5tYWluKSB7IFt3ZWFrIHNlbGZdIG5vdGUgaW4NCiAgICAgICAgICAgICAgICBndWFyZCBsZXQgcmF3ID0gbm90ZS51c2VySW5mbz9bQVZBdWRpb1Nlc3Npb25JbnRlcnJ1cHRpb25UeXBlS2V5XSBhcz8gVUludCwNCiAgICAgICAgICAgICAgICAgICAgICBBVkF1ZGlvU2Vzc2lvbi5JbnRlcnJ1cHRpb25UeXBlKHJhd1ZhbHVlOiByYXcpID09IC5lbmRlZCBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgICAgICAvLyBSZXN1bWUgd2hldGhlciBvciBub3QgaU9TIHNldHMgc2hvdWxkUmVzdW1lOiBzdGF5aW5nIHNpbGVudCBtZWFucyBiZWluZyBzdXNwZW5kZWQuDQogICAgICAgICAgICAgICAgc2VsZj8ucmV2aXZlKHJlYXNvbjogQ1dMKCLpn7PpopHkuK3mlq3nu5PmnZ8iKSkNCiAgICAgICAgICAgIH0sDQogICAgICAgICAgICBjZW50ZXIuYWRkT2JzZXJ2ZXIoZm9yTmFtZTogQVZBdWRpb1Nlc3Npb24ubWVkaWFTZXJ2aWNlc1dlcmVSZXNldE5vdGlmaWNhdGlvbiwgb2JqZWN0OiBuaWwsIHF1ZXVlOiAubWFpbikgeyBbd2VhayBzZWxmXSBfIGluDQogICAgICAgICAgICAgICAgLy8gRXZlcnkgcGxheWVyIGlzIGludmFsaWQgYWZ0ZXIgYSBtZWRpYSBzZXJ2aWNlcyByZXNldDsgYnVpbGQgYSBuZXcgb25lLg0KICAgICAgICAgICAgICAgIHNlbGY/LnBsYXllciA9IG5pbA0KICAgICAgICAgICAgICAgIHNlbGY/LnJldml2ZShyZWFzb246IENXTCgi57O757uf5aqS5L2T5pyN5Yqh6YeN572uIikpDQogICAgICAgICAgICB9LA0KICAgICAgICAgICAgY2VudGVyLmFkZE9ic2VydmVyKGZvck5hbWU6IEFWQXVkaW9TZXNzaW9uLnJvdXRlQ2hhbmdlTm90aWZpY2F0aW9uLCBvYmplY3Q6IG5pbCwgcXVldWU6IC5tYWluKSB7IFt3ZWFrIHNlbGZdIF8gaW4NCiAgICAgICAgICAgICAgICBndWFyZCBsZXQgc2VsZiwgc2VsZi5pc1J1bm5pbmcsIHNlbGYucGxheWVyPy5pc1BsYXlpbmcgIT0gdHJ1ZSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgICAgICBzZWxmLnJldml2ZShyZWFzb246IENXTCgi6Z+z6aKR6Lev55Sx5Y+Y5YyWIikpDQogICAgICAgICAgICB9DQogICAgICAgIF0NCiAgICAgICAgLy8gQ2F0Y2hlcyBldmVyeSBvdGhlciB3YXkgdGhlIHBsYXllciBjYW4gYmUgc3RvcHBlZCAoc2Vzc2lvbiBkZWFjdGl2YXRlZCwgY2F0ZWdvcnkgY2hhbmdlKS4NCiAgICAgICAgbGV0IHRpbWVyID0gVGltZXIodGltZUludGVydmFsOiAyLCByZXBlYXRzOiB0cnVlKSB7IFt3ZWFrIHNlbGZdIF8gaW4NCiAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmLCBzZWxmLmlzUnVubmluZywgc2VsZi5wbGF5ZXI/LmlzUGxheWluZyAhPSB0cnVlIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgc2VsZi5yZXZpdmUocmVhc29uOiBDV0woIuajgOa1i+WIsOmdmemfs+aSreaUvuW3suWBnOatoiIpKQ0KICAgICAgICB9DQogICAgICAgIFJ1bkxvb3AubWFpbi5hZGQodGltZXIsIGZvck1vZGU6IC5jb21tb24pDQogICAgICAgIHdhdGNoZG9nID0gdGltZXINCiAgICAgICAgb25Mb2c/KENXTCgi5ZCO5Y+w5L+d5oyB5bey5byA5ZCvIikpDQogICAgICAgIHJldHVybiB0cnVlDQogICAgfQ0KDQogICAgZnVuYyBzdG9wKCkgew0KICAgICAgICBndWFyZCBpc1J1bm5pbmcgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGlzUnVubmluZyA9IGZhbHNlDQogICAgICAgIFNlbGYuc2V0SG9sZGluZyhmYWxzZSkNCiAgICAgICAgd2F0Y2hkb2c/LmludmFsaWRhdGUoKTsgd2F0Y2hkb2cgPSBuaWwNCiAgICAgICAgb2JzZXJ2ZXJzLmZvckVhY2goTm90aWZpY2F0aW9uQ2VudGVyLmRlZmF1bHQucmVtb3ZlT2JzZXJ2ZXIpDQogICAgICAgIG9ic2VydmVycyA9IFtdDQogICAgICAgIHBsYXllcj8uc3RvcCgpDQogICAgICAgIHBsYXllciA9IG5pbA0KICAgICAgICBDYXJQbGF5QXVkaW8uZW5kTWVkaWFTZXNzaW9uKCkNCiAgICAgICAgb25Mb2c/KENXTCgi5ZCO5Y+w5L+d5oyB5bey5YWz6ZetIikpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIHJldml2ZShyZWFzb246IFN0cmluZykgew0KICAgICAgICBndWFyZCBpc1J1bm5pbmcgZWxzZSB7IHJldHVybiB9DQogICAgICAgIHJlc3RhcnRzICs9IDENCiAgICAgICAgbGV0IG9rID0gcGxheShyZWFzb246IHJlYXNvbikNCiAgICAgICAgLy8gTG9nIHRoZSBmaXJzdCBmZXcgYW5kIHRoZW4gZXZlcnkgMTB0aCBzbyBhIGZsYXBwaW5nIHNlc3Npb24gY2Fubm90IGZsb29kIHRoZSBsb2cuDQogICAgICAgIGlmIHJlc3RhcnRzIDw9IDMgfHwgcmVzdGFydHMgJSAxMCA9PSAwIHsNCiAgICAgICAgICAgIG9uTG9nPyhvayA/IENXTCgi5ZCO5Y+w5L+d5oyB5bey5oGi5aSN77yIezF977yM56ysIHsyfSDmrKHvvIkiLCBbU3RyaW5nKGRlc2NyaWJpbmc6IHJlYXNvbiksIFN0cmluZyhkZXNjcmliaW5nOiByZXN0YXJ0cyldKSA6IENXTCgi5ZCO5Y+w5L+d5oyB5oGi5aSN5aSx6LSl77yIezF977yJIiwgW1N0cmluZyhkZXNjcmliaW5nOiByZWFzb24pXSkpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgcGxheShyZWFzb246IFN0cmluZz8pIC0+IEJvb2wgew0KICAgICAgICBkbyB7DQogICAgICAgICAgICBsZXQgc2Vzc2lvbiA9IEFWQXVkaW9TZXNzaW9uLnNoYXJlZEluc3RhbmNlKCkNCiAgICAgICAgICAgIGlmIHJlYXNvbiA9PSBuaWwgew0KICAgICAgICAgICAgICAgIG9uTG9nPyhDV0woIuWQjuWPsOS/neaMgeWHhuWkh++8muexu+WIqyB7MX3vvIzmqKHlvI8gezJ977yM6YCJ6aG5IHszfe+8jOi3r+eUsSB7NH0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IHNlc3Npb24uY2F0ZWdvcnkucmF3VmFsdWUpLCBTdHJpbmcoZGVzY3JpYmluZzogc2Vzc2lvbi5tb2RlLnJhd1ZhbHVlKSwgU3RyaW5nKGRlc2NyaWJpbmc6IHNlc3Npb24uY2F0ZWdvcnlPcHRpb25zLnJhd1ZhbHVlKSwgU3RyaW5nKGRlc2NyaWJpbmc6IHNlc3Npb24uY3VycmVudFJvdXRlLm91dHB1dHMubWFwIHsgJDAucG9ydFR5cGUucmF3VmFsdWUgfS5qb2luZWQoc2VwYXJhdG9yOiAiLCIpKV0pKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYgc2Vzc2lvbi5jYXRlZ29yeSAhPSAucGxheWJhY2sgJiYgc2Vzc2lvbi5jYXRlZ29yeSAhPSAucGxheUFuZFJlY29yZCB7DQogICAgICAgICAgICAgICAgdHJ5IHNlc3Npb24uc2V0Q2F0ZWdvcnkoLnBsYXliYWNrLCBtb2RlOiAuZGVmYXVsdCwgb3B0aW9uczogWy5taXhXaXRoT3RoZXJzXSkNCiAgICAgICAgICAgIH0gZWxzZSBpZiBzZXNzaW9uLmNhdGVnb3J5ID09IC5wbGF5YmFjayAmJiAhc2Vzc2lvbi5jYXRlZ29yeU9wdGlvbnMuY29udGFpbnMoLm1peFdpdGhPdGhlcnMpIHsNCiAgICAgICAgICAgICAgICAvLyBDYXJQbGF5IHBsYXliYWNrIG1heSBoYXZlIHNlbGVjdGVkIHRoaXMgY2F0ZWdvcnkgd2l0aG91dCBtaXhpbmcuIFNpbGVudA0KICAgICAgICAgICAgICAgIC8vIGtlZXAtYWxpdmUgbXVzdCBub3QgcmVxdWVzdCBleGNsdXNpdmUgYXVkaW8gZm9jdXMgZnJvbSB0aGUgc291cmNlIGlQaG9uZS4NCiAgICAgICAgICAgICAgICB0cnkgc2Vzc2lvbi5zZXRDYXRlZ29yeSgucGxheWJhY2ssIG1vZGU6IHNlc3Npb24ubW9kZSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvcHRpb25zOiBzZXNzaW9uLmNhdGVnb3J5T3B0aW9ucy51bmlvbigubWl4V2l0aE90aGVycykpDQogICAgICAgICAgICB9DQogICAgICAgICAgICB0cnkgc2Vzc2lvbi5zZXRBY3RpdmUodHJ1ZSkNCiAgICAgICAgICAgIGxldCBwbGF5ZXIgPSB0cnkgcGxheWVyID8/IEFWQXVkaW9QbGF5ZXIoZGF0YTogU2VsZi5zaWxlbnRXQVYpDQogICAgICAgICAgICBwbGF5ZXIubnVtYmVyT2ZMb29wcyA9IC0xDQogICAgICAgICAgICBwbGF5ZXIudm9sdW1lID0gMA0KICAgICAgICAgICAgc2VsZi5wbGF5ZXIgPSBwbGF5ZXINCiAgICAgICAgICAgIGd1YXJkIHBsYXllci5wbGF5KCkgZWxzZSB7DQogICAgICAgICAgICAgICAgc2VsZi5wbGF5ZXIgPSBuaWwNCiAgICAgICAgICAgICAgICBpZiByZWFzb24gPT0gbmlsIHsNCiAgICAgICAgICAgICAgICAgICAgb25Mb2c/KENXTCgi5ZCO5Y+w5L+d5oyB5byA5ZCv5aSx6LSl77ya57O757uf5ouS57ud5pKt5pS+77yI57G75YirIHsxfe+8jOaooeW8jyB7Mn3vvIzpgInpobkgezN977yM6Lev55SxIHs0fe+8iSIsIFtTdHJpbmcoZGVzY3JpYmluZzogc2Vzc2lvbi5jYXRlZ29yeS5yYXdWYWx1ZSksIFN0cmluZyhkZXNjcmliaW5nOiBzZXNzaW9uLm1vZGUucmF3VmFsdWUpLCBTdHJpbmcoZGVzY3JpYmluZzogc2Vzc2lvbi5jYXRlZ29yeU9wdGlvbnMucmF3VmFsdWUpLCBTdHJpbmcoZGVzY3JpYmluZzogc2Vzc2lvbi5jdXJyZW50Um91dGUub3V0cHV0cy5tYXAgeyAkMC5wb3J0VHlwZS5yYXdWYWx1ZSB9LmpvaW5lZChzZXBhcmF0b3I6ICIsIikpXSkpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgcmV0dXJuIHRydWUNCiAgICAgICAgfSBjYXRjaCB7DQogICAgICAgICAgICBpZiByZWFzb24gPT0gbmlsIHsgb25Mb2c/KENXTCgi5ZCO5Y+w5L+d5oyB5byA5ZCv5aSx6LSl77yaezF9IiwgW1N0cmluZyhkZXNjcmliaW5nOiBlcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbildKSkgfQ0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLy8gT25lIHNlY29uZCBvZiA4IGtIeiBtb25vIDE2LWJpdCBzaWxlbmNlLg0KICAgIHByaXZhdGUgc3RhdGljIGxldCBzaWxlbnRXQVY6IERhdGEgPSB7DQogICAgICAgIGxldCByYXRlOiBVSW50MzIgPSA4XzAwMCwgc2FtcGxlcyA9IHJhdGUNCiAgICAgICAgbGV0IGRhdGFCeXRlcyA9IHNhbXBsZXMgKiAyDQogICAgICAgIHZhciB3YXYgPSBEYXRhKCkNCiAgICAgICAgZnVuYyB1MzIoXyB2OiBVSW50MzIpIHsgd2l0aFVuc2FmZUJ5dGVzKG9mOiB2LmxpdHRsZUVuZGlhbikgeyB3YXYuYXBwZW5kKGNvbnRlbnRzT2Y6ICQwKSB9IH0NCiAgICAgICAgZnVuYyB1MTYoXyB2OiBVSW50MTYpIHsgd2l0aFVuc2FmZUJ5dGVzKG9mOiB2LmxpdHRsZUVuZGlhbikgeyB3YXYuYXBwZW5kKGNvbnRlbnRzT2Y6ICQwKSB9IH0NCiAgICAgICAgd2F2LmFwcGVuZChjb250ZW50c09mOiBBcnJheSgiUklGRiIudXRmOCkpOyB1MzIoMzYgKyBkYXRhQnl0ZXMpOyB3YXYuYXBwZW5kKGNvbnRlbnRzT2Y6IEFycmF5KCJXQVZFIi51dGY4KSkNCiAgICAgICAgd2F2LmFwcGVuZChjb250ZW50c09mOiBBcnJheSgiZm10ICIudXRmOCkpOyB1MzIoMTYpOyB1MTYoMSk7IHUxNigxKTsgdTMyKHJhdGUpOyB1MzIocmF0ZSAqIDIpOyB1MTYoMik7IHUxNigxNikNCiAgICAgICAgd2F2LmFwcGVuZChjb250ZW50c09mOiBBcnJheSgiZGF0YSIudXRmOCkpOyB1MzIoZGF0YUJ5dGVzKQ0KICAgICAgICB3YXYuYXBwZW5kKERhdGEoY291bnQ6IEludChkYXRhQnl0ZXMpKSkNCiAgICAgICAgcmV0dXJuIHdhdg0KICAgIH0oKQ0KDQogICAgZGVpbml0IHsgc3RvcCgpIH0NCn0NCg==
+import AVFoundation
+
+/// Keeps CarWithin running after the user leaves the app or locks the phone.
+///
+/// iOS suspends a backgrounded app about 10 seconds after it stops doing declared background
+/// work, which kills the CarPlay session, the browser receiver and every socket. CarPlay audio
+/// only runs while the iPhone actually plays sound, and Picture in Picture is not shown on the
+/// lock screen. Looping silent audio counts as playback for the `audio` background mode.
+///
+/// It starts in the foreground before requesting CarPlay and stays active for the session.
+/// Waiting for the app to resign active can fail once the virtual CarAudio route is selected.
+/// It uses `AVAudioPlayer` rather than a second
+/// `AVAudioEngine`: an extra engine that restarted on configuration changes stalled every CarPlay
+/// audio stream SETUP for ~8 s and broke the connection. It never changes an audio session
+/// category that CarPlay audio or PiP has already chosen.
+///
+/// The shared audio session is the weak point: when the last CarPlay audio stream ends (a
+/// navigation prompt, paused music) `CarPlayAudio` used to deactivate the session, which also
+/// stopped this player, and the app was suspended ~10 s later. `CarPlayAudio` now checks
+/// `holdsAudioSession` before deactivating, and a watchdog restarts the player if anything
+/// else stops it.
+final class BackgroundKeepAlive {
+    private var player: AVAudioPlayer?
+    private var observers: [NSObjectProtocol] = []
+    private var watchdog: Timer?
+    private var restarts = 0
+    private(set) var isRunning = false
+    var onLog: ((String) -> Void)?
+
+    private static let lock = NSLock()
+    private static var holding = false
+    /// True while the keep-alive needs the shared audio session active. Read from any queue.
+    static var holdsAudioSession: Bool {
+        lock.lock(); defer { lock.unlock() }
+        return holding
+    }
+    private static func setHolding(_ value: Bool) { lock.lock(); holding = value; lock.unlock() }
+
+    @discardableResult
+    func start() -> Bool {
+        guard !isRunning else { return true }
+        Self.setHolding(true)
+        guard play(reason: nil) else { Self.setHolding(false); return false }
+        isRunning = true; restarts = 0
+        let center = NotificationCenter.default
+        observers = [
+            center.addObserver(forName: AVAudioSession.interruptionNotification, object: nil, queue: .main) { [weak self] note in
+                guard let raw = note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
+                      AVAudioSession.InterruptionType(rawValue: raw) == .ended else { return }
+                // Resume whether or not iOS sets shouldResume: staying silent means being suspended.
+                self?.revive(reason: CWL("音频中断结束"))
+            },
+            center.addObserver(forName: AVAudioSession.mediaServicesWereResetNotification, object: nil, queue: .main) { [weak self] _ in
+                // Every player is invalid after a media services reset; build a new one.
+                self?.player = nil
+                self?.revive(reason: CWL("系统媒体服务重置"))
+            },
+            center.addObserver(forName: AVAudioSession.routeChangeNotification, object: nil, queue: .main) { [weak self] _ in
+                guard let self, self.isRunning, self.player?.isPlaying != true else { return }
+                self.revive(reason: CWL("音频路由变化"))
+            }
+        ]
+        // Catches every other way the player can be stopped (session deactivated, category change).
+        let timer = Timer(timeInterval: 2, repeats: true) { [weak self] _ in
+            guard let self, self.isRunning, self.player?.isPlaying != true else { return }
+            self.revive(reason: CWL("检测到静音播放已停止"))
+        }
+        RunLoop.main.add(timer, forMode: .common)
+        watchdog = timer
+        onLog?(CWL("后台保持已开启"))
+        return true
+    }
+
+    func stop() {
+        guard isRunning else { return }
+        isRunning = false
+        Self.setHolding(false)
+        watchdog?.invalidate(); watchdog = nil
+        observers.forEach(NotificationCenter.default.removeObserver)
+        observers = []
+        player?.stop()
+        player = nil
+        CarPlayAudio.endMediaSession()
+        onLog?(CWL("后台保持已关闭"))
+    }
+
+    private func revive(reason: String) {
+        guard isRunning else { return }
+        restarts += 1
+        let ok = play(reason: reason)
+        // Log the first few and then every 10th so a flapping session cannot flood the log.
+        if restarts <= 3 || restarts % 10 == 0 {
+            onLog?(ok ? CWL("后台保持已恢复（{1}，第 {2} 次）", [String(describing: reason), String(describing: restarts)]) : CWL("后台保持恢复失败（{1}）", [String(describing: reason)]))
+        }
+    }
+
+    private func play(reason: String?) -> Bool {
+        do {
+            let session = AVAudioSession.sharedInstance()
+            if reason == nil {
+                onLog?(CWL("后台保持准备：类别 {1}，模式 {2}，选项 {3}，路由 {4}", [String(describing: session.category.rawValue), String(describing: session.mode.rawValue), String(describing: session.categoryOptions.rawValue), String(describing: session.currentRoute.outputs.map { $0.portType.rawValue }.joined(separator: ","))]))
+            }
+            if session.category != .playback && session.category != .playAndRecord {
+                try session.setCategory(.playback, mode: .default, options: [.mixWithOthers])
+            } else if session.category == .playback && !session.categoryOptions.contains(.mixWithOthers) {
+                // CarPlay playback may have selected this category without mixing. Silent
+                // keep-alive must not request exclusive audio focus from the source iPhone.
+                try session.setCategory(.playback, mode: session.mode,
+                                        options: session.categoryOptions.union(.mixWithOthers))
+            }
+            try session.setActive(true)
+            let player = try player ?? AVAudioPlayer(data: Self.silentWAV)
+            player.numberOfLoops = -1
+            player.volume = 0
+            self.player = player
+            guard player.play() else {
+                self.player = nil
+                if reason == nil {
+                    onLog?(CWL("后台保持开启失败：系统拒绝播放（类别 {1}，模式 {2}，选项 {3}，路由 {4}）", [String(describing: session.category.rawValue), String(describing: session.mode.rawValue), String(describing: session.categoryOptions.rawValue), String(describing: session.currentRoute.outputs.map { $0.portType.rawValue }.joined(separator: ","))]))
+                }
+                return false
+            }
+            return true
+        } catch {
+            if reason == nil { onLog?(CWL("后台保持开启失败：{1}", [String(describing: error.localizedDescription)])) }
+            return false
+        }
+    }
+
+    /// One second of 8 kHz mono 16-bit silence.
+    private static let silentWAV: Data = {
+        let rate: UInt32 = 8_000, samples = rate
+        let dataBytes = samples * 2
+        var wav = Data()
+        func u32(_ v: UInt32) { withUnsafeBytes(of: v.littleEndian) { wav.append(contentsOf: $0) } }
+        func u16(_ v: UInt16) { withUnsafeBytes(of: v.littleEndian) { wav.append(contentsOf: $0) } }
+        wav.append(contentsOf: Array("RIFF".utf8)); u32(36 + dataBytes); wav.append(contentsOf: Array("WAVE".utf8))
+        wav.append(contentsOf: Array("fmt ".utf8)); u32(16); u16(1); u16(1); u32(rate); u32(rate * 2); u16(2); u16(16)
+        wav.append(contentsOf: Array("data".utf8)); u32(dataBytes)
+        wav.append(Data(count: Int(dataBytes)))
+        return wav
+    }()
+
+    deinit { stop() }
+}

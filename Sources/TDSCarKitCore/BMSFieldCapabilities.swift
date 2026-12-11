@@ -1,1 +1,88 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIENhcGFiaWxpdGllcyBhY2N1bXVsYXRlIHZhbGlkYXRlZCBmaWVsZHMgZm9yIG9uZSBkZXZpY2UvcHJvdG9jb2wgdmFyaWFudC4gTWlzc2luZyBmcmFtZXMgbmV2ZXIgc2hyaW5rIGxheW91dC4NCnB1YmxpYyBzdHJ1Y3QgQk1TRmllbGRDYXBhYmlsaXRpZXM6IEVxdWF0YWJsZSB7DQogICAgcHVibGljIHR5cGVhbGlhcyBGaWVsZCA9IEFOVEJNU0NhcmRDb25maWd1cmF0aW9uLkZpZWxkDQogICAgcHVibGljIGVudW0gQXZhaWxhYmlsaXR5OiBFcXVhdGFibGUgew0KICAgICAgICBjYXNlIGF2YWlsYWJsZSwgdGVtcG9yYXJpbHlNaXNzaW5nLCB3YWl0aW5nLCBub3RQcm92aWRlZA0KICAgICAgICBwdWJsaWMgdmFyIHRpdGxlOiBTdHJpbmcgew0KICAgICAgICAgICAgc3dpdGNoIHNlbGYgew0KICAgICAgICAgICAgY2FzZSAuYXZhaWxhYmxlOiAi5b2T5YmN5Y+v6K+75Y+WIg0KICAgICAgICAgICAgY2FzZSAudGVtcG9yYXJpbHlNaXNzaW5nOiAi5pqC5pyq6K+75YiwIg0KICAgICAgICAgICAgY2FzZSAud2FpdGluZzogIuetieW+heehruiupCINCiAgICAgICAgICAgIGNhc2UgLm5vdFByb3ZpZGVkOiAi5b2T5YmN5Y2P6K6u5pyq5o+Q5L6bIg0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KICAgIHB1YmxpYyBsZXQgZmFtaWx5OiBCTVNGYW1pbHkNCiAgICBwdWJsaWMgcHJpdmF0ZShzZXQpIHZhciBvYnNlcnZlZDogU2V0PEZpZWxkPiA9IFtdDQogICAgcHVibGljIHByaXZhdGUoc2V0KSB2YXIgdW5zdXBwb3J0ZWQ6IFNldDxGaWVsZD4gPSBbXQ0KICAgIHB1YmxpYyBwcml2YXRlKHNldCkgdmFyIHZhcmlhbnQ6IFN0cmluZz8NCiAgICBwdWJsaWMgaW5pdChmYW1pbHk6IEJNU0ZhbWlseSkgew0KICAgICAgICBzZWxmLmZhbWlseSA9IGZhbWlseQ0KICAgICAgICB1bnN1cHBvcnRlZCA9IFNlbGYuZXhjbHVkZWQoZmFtaWx5OiBmYW1pbHksIHZhcmlhbnQ6IG5pbCkNCiAgICB9DQogICAgcHVibGljIHN0YXRpYyBmdW5jIGZpZWxkcyhpbiByZWFkaW5nOiBBTlRCTVNSZWFkaW5nKSAtPiBTZXQ8RmllbGQ+IHsNCiAgICAgICAgdmFyIGZpZWxkcyA9IFNldDxGaWVsZD4oKQ0KICAgICAgICBmb3IgZmllbGQgaW4gW0ZpZWxkLmNoYXJnZSwgLnZvbHRhZ2UsIC5jdXJyZW50LCAucG93ZXIsIC5jYXBhY2l0eSwgLnJlbWFpbmluZ10gd2hlcmUgcmVhZGluZy5hdmFpbGFibGUuY29udGFpbnMoZmllbGQucmF3VmFsdWUpIHsNCiAgICAgICAgICAgIGZpZWxkcy5pbnNlcnQoZmllbGQpDQogICAgICAgIH0NCiAgICAgICAgaWYgcmVhZGluZy5tYXhpbXVtVGVtcGVyYXR1cmUgIT0gbmlsIHsgZmllbGRzLmluc2VydCgudGVtcGVyYXR1cmUpIH0NCiAgICAgICAgaWYgcmVhZGluZy5yZXBvcnRlZENlbGxEZWx0YSAhPSBuaWwgfHwgcmVhZGluZy5jZWxscy5jb21wYWN0TWFwKHsgJDAgfSkuY291bnQgPj0gMiB7IGZpZWxkcy5pbnNlcnQoLmNlbGxEZWx0YSkgfQ0KICAgICAgICAvLyBDYXBhY2l0eSBpcyBvbmx5IHJlcG9ydGVkIHdoZW4gdGhlIHByb3RvY29sIHN1cHBsaWVzIGJvdGggdmFsdWVzOw0KICAgICAgICAvLyBvdGhlcndpc2UgdGhlIGNhcmQgc2hvd3MgLS0vLS1BIGluc3RlYWQgb2YgYSBtaXNsZWFkaW5nIHplcm8uDQogICAgICAgIC8vIOWPquacieWNj+iuruWQjOaXtuaPkOS+m+aAu+WuuemHj+WSjOWJqeS9meWuuemHj+aXtuaJjeiupOS4uuivpeWtl+auteWPr+eUqO+8jA0KICAgICAgICAvLyDlkKbliJnljaHniYfmmL7npLogLS0vLS1B77yM5LiN5Lya5oqK57y65aSx5YC85b2T5oiQIDDjgIINCiAgICAgICAgaWYgcmVhZGluZy5hdmFpbGFibGUuY29udGFpbnMoImNhcGFjaXR5IiksIHJlYWRpbmcuYXZhaWxhYmxlLmNvbnRhaW5zKCJyZW1haW5pbmciKSB7DQogICAgICAgICAgICBmaWVsZHMuaW5zZXJ0KC5jYXBhY2l0eVN1bW1hcnkpDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIGZpZWxkcw0KICAgIH0NCiAgICBwdWJsaWMgbXV0YXRpbmcgZnVuYyBvYnNlcnZlKF8gcmVhZGluZzogQU5UQk1TUmVhZGluZykgew0KICAgICAgICBndWFyZCByZWFkaW5nLmZhbWlseSA9PSBmYW1pbHkgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGxldCBuZXh0VmFyaWFudDogU3RyaW5nDQogICAgICAgIHN3aXRjaCBmYW1pbHkgew0KICAgICAgICBjYXNlIC5qaWtvbmc6IG5leHRWYXJpYW50ID0gcmVhZGluZy5leHRyYURldGFpbHNbIuWNj+iuriJdID09ICJKSzA0IiA/ICJKSzA0IiA6ICJKSzAyIg0KICAgICAgICBjYXNlIC55YW55YW5nOiBuZXh0VmFyaWFudCA9IHJlYWRpbmcuZXh0cmFEZXRhaWxzWyLljY/orq4iXT8uY29udGFpbnMoIuaXpyBBIikgPT0gdHJ1ZSA/ICLml6cgQSIgOiAiQiINCiAgICAgICAgZGVmYXVsdDogbmV4dFZhcmlhbnQgPSBmYW1pbHkucmF3VmFsdWUNCiAgICAgICAgfQ0KICAgICAgICBpZiBsZXQgdmFyaWFudCwgdmFyaWFudCAhPSBuZXh0VmFyaWFudCB7IG9ic2VydmVkLnJlbW92ZUFsbCgpIH0NCiAgICAgICAgdmFyaWFudCA9IG5leHRWYXJpYW50DQogICAgICAgIHVuc3VwcG9ydGVkID0gU2VsZi5leGNsdWRlZChmYW1pbHk6IGZhbWlseSwgdmFyaWFudDogdmFyaWFudCkNCiAgICAgICAgb2JzZXJ2ZWQuZm9ybVVuaW9uKFNlbGYuZmllbGRzKGluOiByZWFkaW5nKS5zdWJ0cmFjdGluZyh1bnN1cHBvcnRlZCkpDQogICAgfQ0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgZXhjbHVkZWQoZmFtaWx5OiBCTVNGYW1pbHksIHZhcmlhbnQ6IFN0cmluZz8pIC0+IFNldDxGaWVsZD4gew0KICAgICAgICBzd2l0Y2ggZmFtaWx5IHsNCiAgICAgICAgY2FzZSAueGlhb2hhOiByZXR1cm4gU2V0KEZpZWxkLmFsbENhc2VzKS5zdWJ0cmFjdGluZyhbLmNoYXJnZV0pDQogICAgICAgIGNhc2UgLmppa29uZyB3aGVyZSB2YXJpYW50ID09ICJKSzA0IjogcmV0dXJuIFsuY2hhcmdlLCAuY3VycmVudCwgLnBvd2VyLCAudGVtcGVyYXR1cmUsIC5jYXBhY2l0eSwgLnJlbWFpbmluZ10NCiAgICAgICAgY2FzZSAueWFueWFuZyB3aGVyZSB2YXJpYW50ID09ICLml6cgQSI6IHJldHVybiBbLmNoYXJnZSwgLmN1cnJlbnQsIC5wb3dlciwgLmNhcGFjaXR5LCAucmVtYWluaW5nXQ0KICAgICAgICBkZWZhdWx0OiByZXR1cm4gW10NCiAgICAgICAgfQ0KICAgIH0NCiAgICBwdWJsaWMgZnVuYyBhdmFpbGFiaWxpdHkob2YgZmllbGQ6IEZpZWxkLCByZWFkaW5nOiBBTlRCTVNSZWFkaW5nPykgLT4gQXZhaWxhYmlsaXR5IHsNCiAgICAgICAgaWYgdW5zdXBwb3J0ZWQuY29udGFpbnMoZmllbGQpIHsgcmV0dXJuIC5ub3RQcm92aWRlZCB9DQogICAgICAgIGlmIGxldCByZWFkaW5nLCByZWFkaW5nLmZhbWlseSA9PSBmYW1pbHksIFNlbGYuZmllbGRzKGluOiByZWFkaW5nKS5jb250YWlucyhmaWVsZCkgeyByZXR1cm4gLmF2YWlsYWJsZSB9DQogICAgICAgIHJldHVybiBvYnNlcnZlZC5jb250YWlucyhmaWVsZCkgPyAudGVtcG9yYXJpbHlNaXNzaW5nIDogLndhaXRpbmcNCiAgICB9DQogICAgcHVibGljIGZ1bmMgZXhwbGFuYXRpb24ob2YgZmllbGQ6IEZpZWxkLCByZWFkaW5nOiBBTlRCTVNSZWFkaW5nPykgLT4gU3RyaW5nIHsNCiAgICAgICAgc3dpdGNoIGF2YWlsYWJpbGl0eShvZjogZmllbGQsIHJlYWRpbmc6IHJlYWRpbmcpIHsNCiAgICAgICAgY2FzZSAuYXZhaWxhYmxlOg0KICAgICAgICAgICAgaWYgZmllbGQgPT0gLmNhcGFjaXR5IHsgcmV0dXJuICLorr7lpIfmj5DkvpvnmoTpop3lrprmiJbphY3nva7lrrnph4/vvIzkuI3ku6Pooajlrp7mtYvlgaXlurflrrnph48iIH0NCiAgICAgICAgICAgIGlmIGZpZWxkID09IC5yZW1haW5pbmcgeyByZXR1cm4gcmVhZGluZz8uZXh0cmFEZXRhaWxzWyLliankvZnlrrnph4/mnaXmupAiXSA/PyAi6K6+5aSH5oql5ZGK55qE5Ymp5L2Z5a656YePIiB9DQogICAgICAgICAgICBpZiBmaWVsZCA9PSAuY2VsbERlbHRhIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gcmVhZGluZz8ucmVwb3J0ZWRDZWxsRGVsdGEgIT0gbmlsID8gIuiuvuWkh+aKpeWRiuWOi+W3riIgOiAi5oyJ5pyJ5pWI6YCQ5Liy55S15Y6L6K6h566XIg0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgcmV0dXJuICLlt7LmlLbliLDmnInmlYjmlbDmja4iDQogICAgICAgIGNhc2UgLnRlbXBvcmFyaWx5TWlzc2luZzogcmV0dXJuICLmm77or7vlj5bliLDmraTlrZfmrrXvvIznrYnlvoXmnInmlYjmlbDmja7mgaLlpI3vvJvmmL7npLogLS0iDQogICAgICAgIGNhc2UgLndhaXRpbmc6IHJldHVybiAi5bCa5pyq56Gu6K6k5q2k6K6+5aSH5piv5ZCm5o+Q5L6b77yb5LiN5aGr5YWF5Li66Zu2Ig0KICAgICAgICBjYXNlIC5ub3RQcm92aWRlZDogcmV0dXJuICLlvZPliY3mjqXlhaXljY/orq7mnKrmj5DkvpvmraTlrZfmrrUiDQogICAgICAgIH0NCiAgICB9DQogICAgcHVibGljIHZhciByZWNvbW1lbmRlZEZpZWxkczogW0ZpZWxkXSB7DQogICAgICAgIGxldCBvcmRlcjogW0ZpZWxkXSA9IFsuY2hhcmdlLCAudm9sdGFnZSwgLmN1cnJlbnQsIC50ZW1wZXJhdHVyZSwgLmNlbGxEZWx0YSwgLnBvd2VyLCAuY2FwYWNpdHksIC5yZW1haW5pbmddDQogICAgICAgIGlmICFvYnNlcnZlZC5pc0VtcHR5IHsgcmV0dXJuIEFycmF5KG9yZGVyLmZpbHRlciB7IG9ic2VydmVkLmNvbnRhaW5zKCQwKSB9LnByZWZpeCg0KSkgfQ0KICAgICAgICBpZiBmYW1pbHkgPT0gLnhpYW9oYSB7IHJldHVybiBbLmNoYXJnZV0gfQ0KICAgICAgICBpZiBmYW1pbHkgPT0gLmppa29uZyB7IHJldHVybiBbLnZvbHRhZ2UsIC5jZWxsRGVsdGFdIH0NCiAgICAgICAgcmV0dXJuIEFycmF5KG9yZGVyLmZpbHRlciB7ICF1bnN1cHBvcnRlZC5jb250YWlucygkMCkgfS5wcmVmaXgoNCkpDQogICAgfQ0KfQ0K
+import Foundation
+
+/// Capabilities accumulate validated fields for one device/protocol variant. Missing frames never shrink layout.
+public struct BMSFieldCapabilities: Equatable {
+    public typealias Field = ANTBMSCardConfiguration.Field
+    public enum Availability: Equatable {
+        case available, temporarilyMissing, waiting, notProvided
+        public var title: String {
+            switch self {
+            case .available: "当前可读取"
+            case .temporarilyMissing: "暂未读到"
+            case .waiting: "等待确认"
+            case .notProvided: "当前协议未提供"
+            }
+        }
+    }
+    public let family: BMSFamily
+    public private(set) var observed: Set<Field> = []
+    public private(set) var unsupported: Set<Field> = []
+    public private(set) var variant: String?
+    public init(family: BMSFamily) {
+        self.family = family
+        unsupported = Self.excluded(family: family, variant: nil)
+    }
+    public static func fields(in reading: ANTBMSReading) -> Set<Field> {
+        var fields = Set<Field>()
+        for field in [Field.charge, .voltage, .current, .power, .capacity, .remaining] where reading.available.contains(field.rawValue) {
+            fields.insert(field)
+        }
+        if reading.maximumTemperature != nil { fields.insert(.temperature) }
+        if reading.reportedCellDelta != nil || reading.cells.compactMap({ $0 }).count >= 2 { fields.insert(.cellDelta) }
+        // Capacity is only reported when the protocol supplies both values;
+        // otherwise the card shows --/--A instead of a misleading zero.
+        // 只有协议同时提供总容量和剩余容量时才认为该字段可用，
+        // 否则卡片显示 --/--A，不会把缺失值当成 0。
+        if reading.available.contains("capacity"), reading.available.contains("remaining") {
+            fields.insert(.capacitySummary)
+        }
+        return fields
+    }
+    public mutating func observe(_ reading: ANTBMSReading) {
+        guard reading.family == family else { return }
+        let nextVariant: String
+        switch family {
+        case .jikong: nextVariant = reading.extraDetails["协议"] == "JK04" ? "JK04" : "JK02"
+        case .yanyang: nextVariant = reading.extraDetails["协议"]?.contains("旧 A") == true ? "旧 A" : "B"
+        default: nextVariant = family.rawValue
+        }
+        if let variant, variant != nextVariant { observed.removeAll() }
+        variant = nextVariant
+        unsupported = Self.excluded(family: family, variant: variant)
+        observed.formUnion(Self.fields(in: reading).subtracting(unsupported))
+    }
+    private static func excluded(family: BMSFamily, variant: String?) -> Set<Field> {
+        switch family {
+        case .xiaoha: return Set(Field.allCases).subtracting([.charge])
+        case .jikong where variant == "JK04": return [.charge, .current, .power, .temperature, .capacity, .remaining]
+        case .yanyang where variant == "旧 A": return [.charge, .current, .power, .capacity, .remaining]
+        default: return []
+        }
+    }
+    public func availability(of field: Field, reading: ANTBMSReading?) -> Availability {
+        if unsupported.contains(field) { return .notProvided }
+        if let reading, reading.family == family, Self.fields(in: reading).contains(field) { return .available }
+        return observed.contains(field) ? .temporarilyMissing : .waiting
+    }
+    public func explanation(of field: Field, reading: ANTBMSReading?) -> String {
+        switch availability(of: field, reading: reading) {
+        case .available:
+            if field == .capacity { return "设备提供的额定或配置容量，不代表实测健康容量" }
+            if field == .remaining { return reading?.extraDetails["剩余容量来源"] ?? "设备报告的剩余容量" }
+            if field == .cellDelta {
+                return reading?.reportedCellDelta != nil ? "设备报告压差" : "按有效逐串电压计算"
+            }
+            return "已收到有效数据"
+        case .temporarilyMissing: return "曾读取到此字段，等待有效数据恢复；显示 --"
+        case .waiting: return "尚未确认此设备是否提供；不填充为零"
+        case .notProvided: return "当前接入协议未提供此字段"
+        }
+    }
+    public var recommendedFields: [Field] {
+        let order: [Field] = [.charge, .voltage, .current, .temperature, .cellDelta, .power, .capacity, .remaining]
+        if !observed.isEmpty { return Array(order.filter { observed.contains($0) }.prefix(4)) }
+        if family == .xiaoha { return [.charge] }
+        if family == .jikong { return [.voltage, .cellDelta] }
+        return Array(order.filter { !unsupported.contains($0) }.prefix(4))
+    }
+}

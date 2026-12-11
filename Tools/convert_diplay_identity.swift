@@ -1,1 +1,143 @@
-IyEvdXNyL2Jpbi9lbnYgc3dpZnQNCmltcG9ydCBGb3VuZGF0aW9uDQppbXBvcnQgQ3J5cHRvS2l0DQppbXBvcnQgU2VjdXJpdHkNCg0KZW51bSBDb252ZXJzaW9uRXJyb3I6IExvY2FsaXplZEVycm9yIHsNCiAgICBjYXNlIHVzYWdlDQogICAgY2FzZSBpbnZhbGlkSW5wdXQoU3RyaW5nKQ0KICAgIGNhc2Ugb3V0cHV0Tm90RW1wdHkNCiAgICBjYXNlIGNlcnRpZmljYXRlRXh0cmFjdGlvbg0KICAgIGNhc2UgaW52YWxpZENlcnRpZmljYXRlDQogICAgY2FzZSBrZXlDZXJ0aWZpY2F0ZU1pc21hdGNoDQogICAgY2FzZSBpbnZhbGlkUHJpdmF0ZUtleUxlbmd0aChJbnQpDQoNCiAgICB2YXIgZXJyb3JEZXNjcmlwdGlvbjogU3RyaW5nPyB7DQogICAgICAgIHN3aXRjaCBzZWxmIHsNCiAgICAgICAgY2FzZSAudXNhZ2U6DQogICAgICAgICAgICByZXR1cm4gIlVzYWdlOiBjb252ZXJ0X2RpcGxheV9pZGVudGl0eS5zd2lmdCA8b2ZmbGluZS1tZmkgaW5wdXQgZGlyZWN0b3J5PiA8ZW1wdHkgb3V0cHV0IGRpcmVjdG9yeT4iDQogICAgICAgIGNhc2UgLmludmFsaWRJbnB1dChsZXQgbmFtZSk6DQogICAgICAgICAgICByZXR1cm4gIk1pc3NpbmcsIGVtcHR5LCBvciBvdmVyc2l6ZWQgaW5wdXQ6IFwobmFtZSkiDQogICAgICAgIGNhc2UgLm91dHB1dE5vdEVtcHR5Og0KICAgICAgICAgICAgcmV0dXJuICJUaGUgb3V0cHV0IGRpcmVjdG9yeSBtdXN0IGJlIGVtcHR5Ig0KICAgICAgICBjYXNlIC5jZXJ0aWZpY2F0ZUV4dHJhY3Rpb246DQogICAgICAgICAgICByZXR1cm4gIkNvdWxkIG5vdCBleHRyYWN0IG9uZSBERVIgY2VydGlmaWNhdGUgZnJvbSBjZXJ0aWZpY2F0ZS5wN2IiDQogICAgICAgIGNhc2UgLmludmFsaWRDZXJ0aWZpY2F0ZToNCiAgICAgICAgICAgIHJldHVybiAiVGhlIGV4dHJhY3RlZCBhY2Nlc3NvcnkgY2VydGlmaWNhdGUgaXMgaW52YWxpZCINCiAgICAgICAgY2FzZSAua2V5Q2VydGlmaWNhdGVNaXNtYXRjaDoNCiAgICAgICAgICAgIHJldHVybiAiVGhlIFAtMjU2IHByaXZhdGUga2V5IGRvZXMgbm90IG1hdGNoIHRoZSBhY2Nlc3NvcnkgY2VydGlmaWNhdGUiDQogICAgICAgIGNhc2UgLmludmFsaWRQcml2YXRlS2V5TGVuZ3RoKGxldCBjb3VudCk6DQogICAgICAgICAgICByZXR1cm4gIlVuZXhwZWN0ZWQgWDkuNjMgUC0yNTYgcHJpdmF0ZS1rZXkgbGVuZ3RoOiBcKGNvdW50KSINCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KZnVuYyByZWFkQm91bmRlZChfIHVybDogVVJMLCBtYXhpbXVtOiBJbnQgPSA2NV81MzYpIHRocm93cyAtPiBEYXRhIHsNCiAgICBsZXQgdmFsdWVzID0gdHJ5IHVybC5yZXNvdXJjZVZhbHVlcyhmb3JLZXlzOiBbLmlzUmVndWxhckZpbGVLZXksIC5maWxlU2l6ZUtleV0pDQogICAgZ3VhcmQgdmFsdWVzLmlzUmVndWxhckZpbGUgPT0gdHJ1ZSwgbGV0IHNpemUgPSB2YWx1ZXMuZmlsZVNpemUsIHNpemUgPiAwLCBzaXplIDw9IG1heGltdW0gZWxzZSB7DQogICAgICAgIHRocm93IENvbnZlcnNpb25FcnJvci5pbnZhbGlkSW5wdXQodXJsLmxhc3RQYXRoQ29tcG9uZW50KQ0KICAgIH0NCiAgICBsZXQgZGF0YSA9IHRyeSBEYXRhKGNvbnRlbnRzT2Y6IHVybCwgb3B0aW9uczogWy51bmNhY2hlZF0pDQogICAgZ3VhcmQgIWRhdGEuaXNFbXB0eSwgZGF0YS5jb3VudCA8PSBtYXhpbXVtIGVsc2Ugew0KICAgICAgICB0aHJvdyBDb252ZXJzaW9uRXJyb3IuaW52YWxpZElucHV0KHVybC5sYXN0UGF0aENvbXBvbmVudCkNCiAgICB9DQogICAgcmV0dXJuIGRhdGENCn0NCg0KZnVuYyBzZXRPd25lck9ubHlQZXJtaXNzaW9ucyhfIHVybDogVVJMKSB0aHJvd3Mgew0KICAgIHRyeSBGaWxlTWFuYWdlci5kZWZhdWx0LnNldEF0dHJpYnV0ZXMoWy5wb3NpeFBlcm1pc3Npb25zOiAwbzYwMF0sIG9mSXRlbUF0UGF0aDogdXJsLnBhdGgpDQp9DQoNCmZ1bmMgcnVuT3BlblNTTChfIGFyZ3VtZW50czogW1N0cmluZ10pIHRocm93cyB7DQogICAgbGV0IHByb2Nlc3MgPSBQcm9jZXNzKCkNCiAgICBwcm9jZXNzLmV4ZWN1dGFibGVVUkwgPSBVUkwoZmlsZVVSTFdpdGhQYXRoOiAiL3Vzci9iaW4vb3BlbnNzbCIpDQogICAgcHJvY2Vzcy5hcmd1bWVudHMgPSBhcmd1bWVudHMNCiAgICBwcm9jZXNzLnN0YW5kYXJkSW5wdXQgPSBGaWxlSGFuZGxlLm51bGxEZXZpY2UNCiAgICBwcm9jZXNzLnN0YW5kYXJkT3V0cHV0ID0gRmlsZUhhbmRsZS5udWxsRGV2aWNlDQogICAgcHJvY2Vzcy5zdGFuZGFyZEVycm9yID0gRmlsZUhhbmRsZS5udWxsRGV2aWNlDQogICAgdHJ5IHByb2Nlc3MucnVuKCkNCiAgICBwcm9jZXNzLndhaXRVbnRpbEV4aXQoKQ0KICAgIGd1YXJkIHByb2Nlc3MudGVybWluYXRpb25SZWFzb24gPT0gLmV4aXQsIHByb2Nlc3MudGVybWluYXRpb25TdGF0dXMgPT0gMCBlbHNlIHsNCiAgICAgICAgdGhyb3cgQ29udmVyc2lvbkVycm9yLmNlcnRpZmljYXRlRXh0cmFjdGlvbg0KICAgIH0NCn0NCg0KZnVuYyBydW4oKSB0aHJvd3Mgew0KICAgIGxldCBhcmd1bWVudHM6IFtTdHJpbmddDQogICAgaWYgbGV0IHNlcGFyYXRvciA9IENvbW1hbmRMaW5lLmFyZ3VtZW50cy5sYXN0SW5kZXgob2Y6ICItLSIpIHsNCiAgICAgICAgYXJndW1lbnRzID0gQXJyYXkoQ29tbWFuZExpbmUuYXJndW1lbnRzW0NvbW1hbmRMaW5lLmFyZ3VtZW50cy5pbmRleChhZnRlcjogc2VwYXJhdG9yKS4uLl0pDQogICAgfSBlbHNlIHsNCiAgICAgICAgYXJndW1lbnRzID0gQXJyYXkoQ29tbWFuZExpbmUuYXJndW1lbnRzLmRyb3BGaXJzdCgpKQ0KICAgIH0NCiAgICBndWFyZCBhcmd1bWVudHMuY291bnQgPT0gMiBlbHNlIHsgdGhyb3cgQ29udmVyc2lvbkVycm9yLnVzYWdlIH0NCiAgICBsZXQgaW5wdXQgPSBVUkwoZmlsZVVSTFdpdGhQYXRoOiBhcmd1bWVudHNbMF0sIGlzRGlyZWN0b3J5OiB0cnVlKS5zdGFuZGFyZGl6ZWRGaWxlVVJMDQogICAgbGV0IG91dHB1dCA9IFVSTChmaWxlVVJMV2l0aFBhdGg6IGFyZ3VtZW50c1sxXSwgaXNEaXJlY3Rvcnk6IHRydWUpLnN0YW5kYXJkaXplZEZpbGVVUkwNCiAgICBsZXQgbWFuYWdlciA9IEZpbGVNYW5hZ2VyLmRlZmF1bHQNCiAgICB0cnkgbWFuYWdlci5jcmVhdGVEaXJlY3RvcnkoYXQ6IG91dHB1dCwgd2l0aEludGVybWVkaWF0ZURpcmVjdG9yaWVzOiBmYWxzZSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYXR0cmlidXRlczogWy5wb3NpeFBlcm1pc3Npb25zOiAwbzcwMF0pDQogICAgZ3VhcmQgdHJ5IG1hbmFnZXIuY29udGVudHNPZkRpcmVjdG9yeShhdFBhdGg6IG91dHB1dC5wYXRoKS5pc0VtcHR5IGVsc2Ugew0KICAgICAgICB0aHJvdyBDb252ZXJzaW9uRXJyb3Iub3V0cHV0Tm90RW1wdHkNCiAgICB9DQoNCiAgICBsZXQgY2hhaW5JbnB1dCA9IGlucHV0LmFwcGVuZGluZ1BhdGhDb21wb25lbnQoImNlcnRpZmljYXRlLnA3YiIpDQogICAgbGV0IGtleUlucHV0ID0gaW5wdXQuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgiaWRlbnRpdHkucGs4IikNCiAgICBsZXQgY2hhaW5PdXRwdXQgPSBvdXRwdXQuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgiY2VydGlmaWNhdGUucDdiIikNCiAgICBsZXQgbGVhZk91dHB1dCA9IG91dHB1dC5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJsZWFmLmNlciIpDQogICAgbGV0IHRlbXBvcmFyeVBFTSA9IG91dHB1dC5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJjZXJ0aWZpY2F0ZS1jaGFpbi5wZW0iKQ0KICAgIGxldCBrZXlPdXRwdXQgPSBvdXRwdXQuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgicHJpdmF0ZS54OTYzIikNCiAgICB2YXIgY29tcGxldGVkID0gZmFsc2UNCiAgICBkZWZlciB7DQogICAgICAgIHRyeT8gbWFuYWdlci5yZW1vdmVJdGVtKGF0OiB0ZW1wb3JhcnlQRU0pDQogICAgICAgIGlmICFjb21wbGV0ZWQgew0KICAgICAgICAgICAgZm9yIHVybCBpbiBbY2hhaW5PdXRwdXQsIGxlYWZPdXRwdXQsIGtleU91dHB1dF0geyB0cnk/IG1hbmFnZXIucmVtb3ZlSXRlbShhdDogdXJsKSB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBsZXQgY2hhaW4gPSB0cnkgcmVhZEJvdW5kZWQoY2hhaW5JbnB1dCkNCiAgICB0cnkgY2hhaW4ud3JpdGUodG86IGNoYWluT3V0cHV0LCBvcHRpb25zOiAuYXRvbWljKQ0KICAgIHRyeSBzZXRPd25lck9ubHlQZXJtaXNzaW9ucyhjaGFpbk91dHB1dCkNCg0KICAgIHRyeSBydW5PcGVuU1NMKFsicGtjczciLCAiLWluZm9ybSIsICJERVIiLCAiLWluIiwgY2hhaW5JbnB1dC5wYXRoLA0KICAgICAgICAgICAgICAgICAgICAiLXByaW50X2NlcnRzIiwgIi1vdXQiLCB0ZW1wb3JhcnlQRU0ucGF0aF0pDQogICAgdHJ5IHNldE93bmVyT25seVBlcm1pc3Npb25zKHRlbXBvcmFyeVBFTSkNCiAgICBsZXQgcGVtID0gdHJ5IHJlYWRCb3VuZGVkKHRlbXBvcmFyeVBFTSkNCiAgICBsZXQgbWFya2VyID0gIi0tLS0tQkVHSU4gQ0VSVElGSUNBVEUtLS0tLSINCiAgICBndWFyZCBTdHJpbmcoZGVjb2Rpbmc6IHBlbSwgYXM6IFVURjguc2VsZikuY29tcG9uZW50cyhzZXBhcmF0ZWRCeTogbWFya2VyKS5jb3VudCAtIDEgPT0gMSBlbHNlIHsNCiAgICAgICAgdGhyb3cgQ29udmVyc2lvbkVycm9yLmNlcnRpZmljYXRlRXh0cmFjdGlvbg0KICAgIH0NCiAgICB0cnkgcnVuT3BlblNTTChbIng1MDkiLCAiLWluZm9ybSIsICJQRU0iLCAiLWluIiwgdGVtcG9yYXJ5UEVNLnBhdGgsDQogICAgICAgICAgICAgICAgICAgICItb3V0Zm9ybSIsICJERVIiLCAiLW91dCIsIGxlYWZPdXRwdXQucGF0aF0pDQogICAgdHJ5IHNldE93bmVyT25seVBlcm1pc3Npb25zKGxlYWZPdXRwdXQpDQoNCiAgICBsZXQgbGVhZiA9IHRyeSByZWFkQm91bmRlZChsZWFmT3V0cHV0KQ0KICAgIGd1YXJkIGxldCBjZXJ0aWZpY2F0ZSA9IFNlY0NlcnRpZmljYXRlQ3JlYXRlV2l0aERhdGEobmlsLCBsZWFmIGFzIENGRGF0YSksDQogICAgICAgICAgbGV0IGNlcnRpZmljYXRlS2V5ID0gU2VjQ2VydGlmaWNhdGVDb3B5S2V5KGNlcnRpZmljYXRlKSBlbHNlIHsNCiAgICAgICAgdGhyb3cgQ29udmVyc2lvbkVycm9yLmludmFsaWRDZXJ0aWZpY2F0ZQ0KICAgIH0NCiAgICB2YXIgcHVibGljS2V5RXJyb3I6IFVubWFuYWdlZDxDRkVycm9yPj8NCiAgICBndWFyZCBsZXQgY2VydGlmaWNhdGVQdWJsaWNCeXRlcyA9IFNlY0tleUNvcHlFeHRlcm5hbFJlcHJlc2VudGF0aW9uKGNlcnRpZmljYXRlS2V5LCAmcHVibGljS2V5RXJyb3IpIGFzIERhdGE/IGVsc2Ugew0KICAgICAgICBpZiBsZXQgcHVibGljS2V5RXJyb3IgeyB0aHJvdyBwdWJsaWNLZXlFcnJvci50YWtlUmV0YWluZWRWYWx1ZSgpIH0NCiAgICAgICAgdGhyb3cgQ29udmVyc2lvbkVycm9yLmludmFsaWRDZXJ0aWZpY2F0ZQ0KICAgIH0NCg0KICAgIHZhciBwa2NzOCA9IHRyeSByZWFkQm91bmRlZChrZXlJbnB1dCwgbWF4aW11bTogMTZfMzg0KQ0KICAgIGRlZmVyIHsgcGtjczgucmVzZXRCeXRlcyhpbjogMC4uPHBrY3M4LmNvdW50KSB9DQogICAgbGV0IHByaXZhdGVLZXkgPSB0cnkgUDI1Ni5TaWduaW5nLlByaXZhdGVLZXkoZGVyUmVwcmVzZW50YXRpb246IHBrY3M4KQ0KICAgIHZhciB4OTYzID0gcHJpdmF0ZUtleS54OTYzUmVwcmVzZW50YXRpb24NCiAgICBkZWZlciB7IHg5NjMucmVzZXRCeXRlcyhpbjogMC4uPHg5NjMuY291bnQpIH0NCiAgICBndWFyZCB4OTYzLmNvdW50ID09IDk3IGVsc2UgeyB0aHJvdyBDb252ZXJzaW9uRXJyb3IuaW52YWxpZFByaXZhdGVLZXlMZW5ndGgoeDk2My5jb3VudCkgfQ0KICAgIGd1YXJkIGNlcnRpZmljYXRlUHVibGljQnl0ZXMgPT0geDk2My5wcmVmaXgoNjUpIGVsc2Ugew0KICAgICAgICB0aHJvdyBDb252ZXJzaW9uRXJyb3Iua2V5Q2VydGlmaWNhdGVNaXNtYXRjaA0KICAgIH0NCiAgICB0cnkgeDk2My53cml0ZSh0bzoga2V5T3V0cHV0LCBvcHRpb25zOiAuYXRvbWljKQ0KICAgIHRyeSBzZXRPd25lck9ubHlQZXJtaXNzaW9ucyhrZXlPdXRwdXQpDQogICAgY29tcGxldGVkID0gdHJ1ZQ0KICAgIHByaW50KCJJZGVudGl0eSBjb252ZXJzaW9uIHN1Y2NlZWRlZDogY2VydGlmaWNhdGUucDdiPVwoY2hhaW4uY291bnQpIGJ5dGVzLCBsZWFmLmNlcj1cKGxlYWYuY291bnQpIGJ5dGVzLCBwcml2YXRlLng5NjM9XCh4OTYzLmNvdW50KSBieXRlcyIpDQp9DQoNCmRvIHsNCiAgICB0cnkgcnVuKCkNCn0gY2F0Y2ggew0KICAgIEZpbGVIYW5kbGUuc3RhbmRhcmRFcnJvci53cml0ZShEYXRhKCJJZGVudGl0eSBjb252ZXJzaW9uIGZhaWxlZDogXChlcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbilcbiIudXRmOCkpDQogICAgZXhpdCgxKQ0KfQ0K
+#!/usr/bin/env swift
+import Foundation
+import CryptoKit
+import Security
+
+enum ConversionError: LocalizedError {
+    case usage
+    case invalidInput(String)
+    case outputNotEmpty
+    case certificateExtraction
+    case invalidCertificate
+    case keyCertificateMismatch
+    case invalidPrivateKeyLength(Int)
+
+    var errorDescription: String? {
+        switch self {
+        case .usage:
+            return "Usage: convert_diplay_identity.swift <offline-mfi input directory> <empty output directory>"
+        case .invalidInput(let name):
+            return "Missing, empty, or oversized input: \(name)"
+        case .outputNotEmpty:
+            return "The output directory must be empty"
+        case .certificateExtraction:
+            return "Could not extract one DER certificate from certificate.p7b"
+        case .invalidCertificate:
+            return "The extracted accessory certificate is invalid"
+        case .keyCertificateMismatch:
+            return "The P-256 private key does not match the accessory certificate"
+        case .invalidPrivateKeyLength(let count):
+            return "Unexpected X9.63 P-256 private-key length: \(count)"
+        }
+    }
+}
+
+func readBounded(_ url: URL, maximum: Int = 65_536) throws -> Data {
+    let values = try url.resourceValues(forKeys: [.isRegularFileKey, .fileSizeKey])
+    guard values.isRegularFile == true, let size = values.fileSize, size > 0, size <= maximum else {
+        throw ConversionError.invalidInput(url.lastPathComponent)
+    }
+    let data = try Data(contentsOf: url, options: [.uncached])
+    guard !data.isEmpty, data.count <= maximum else {
+        throw ConversionError.invalidInput(url.lastPathComponent)
+    }
+    return data
+}
+
+func setOwnerOnlyPermissions(_ url: URL) throws {
+    try FileManager.default.setAttributes([.posixPermissions: 0o600], ofItemAtPath: url.path)
+}
+
+func runOpenSSL(_ arguments: [String]) throws {
+    let process = Process()
+    process.executableURL = URL(fileURLWithPath: "/usr/bin/openssl")
+    process.arguments = arguments
+    process.standardInput = FileHandle.nullDevice
+    process.standardOutput = FileHandle.nullDevice
+    process.standardError = FileHandle.nullDevice
+    try process.run()
+    process.waitUntilExit()
+    guard process.terminationReason == .exit, process.terminationStatus == 0 else {
+        throw ConversionError.certificateExtraction
+    }
+}
+
+func run() throws {
+    let arguments: [String]
+    if let separator = CommandLine.arguments.lastIndex(of: "--") {
+        arguments = Array(CommandLine.arguments[CommandLine.arguments.index(after: separator)...])
+    } else {
+        arguments = Array(CommandLine.arguments.dropFirst())
+    }
+    guard arguments.count == 2 else { throw ConversionError.usage }
+    let input = URL(fileURLWithPath: arguments[0], isDirectory: true).standardizedFileURL
+    let output = URL(fileURLWithPath: arguments[1], isDirectory: true).standardizedFileURL
+    let manager = FileManager.default
+    try manager.createDirectory(at: output, withIntermediateDirectories: false,
+                                attributes: [.posixPermissions: 0o700])
+    guard try manager.contentsOfDirectory(atPath: output.path).isEmpty else {
+        throw ConversionError.outputNotEmpty
+    }
+
+    let chainInput = input.appendingPathComponent("certificate.p7b")
+    let keyInput = input.appendingPathComponent("identity.pk8")
+    let chainOutput = output.appendingPathComponent("certificate.p7b")
+    let leafOutput = output.appendingPathComponent("leaf.cer")
+    let temporaryPEM = output.appendingPathComponent("certificate-chain.pem")
+    let keyOutput = output.appendingPathComponent("private.x963")
+    var completed = false
+    defer {
+        try? manager.removeItem(at: temporaryPEM)
+        if !completed {
+            for url in [chainOutput, leafOutput, keyOutput] { try? manager.removeItem(at: url) }
+        }
+    }
+
+    let chain = try readBounded(chainInput)
+    try chain.write(to: chainOutput, options: .atomic)
+    try setOwnerOnlyPermissions(chainOutput)
+
+    try runOpenSSL(["pkcs7", "-inform", "DER", "-in", chainInput.path,
+                    "-print_certs", "-out", temporaryPEM.path])
+    try setOwnerOnlyPermissions(temporaryPEM)
+    let pem = try readBounded(temporaryPEM)
+    let marker = "-----BEGIN CERTIFICATE-----"
+    guard String(decoding: pem, as: UTF8.self).components(separatedBy: marker).count - 1 == 1 else {
+        throw ConversionError.certificateExtraction
+    }
+    try runOpenSSL(["x509", "-inform", "PEM", "-in", temporaryPEM.path,
+                    "-outform", "DER", "-out", leafOutput.path])
+    try setOwnerOnlyPermissions(leafOutput)
+
+    let leaf = try readBounded(leafOutput)
+    guard let certificate = SecCertificateCreateWithData(nil, leaf as CFData),
+          let certificateKey = SecCertificateCopyKey(certificate) else {
+        throw ConversionError.invalidCertificate
+    }
+    var publicKeyError: Unmanaged<CFError>?
+    guard let certificatePublicBytes = SecKeyCopyExternalRepresentation(certificateKey, &publicKeyError) as Data? else {
+        if let publicKeyError { throw publicKeyError.takeRetainedValue() }
+        throw ConversionError.invalidCertificate
+    }
+
+    var pkcs8 = try readBounded(keyInput, maximum: 16_384)
+    defer { pkcs8.resetBytes(in: 0..<pkcs8.count) }
+    let privateKey = try P256.Signing.PrivateKey(derRepresentation: pkcs8)
+    var x963 = privateKey.x963Representation
+    defer { x963.resetBytes(in: 0..<x963.count) }
+    guard x963.count == 97 else { throw ConversionError.invalidPrivateKeyLength(x963.count) }
+    guard certificatePublicBytes == x963.prefix(65) else {
+        throw ConversionError.keyCertificateMismatch
+    }
+    try x963.write(to: keyOutput, options: .atomic)
+    try setOwnerOnlyPermissions(keyOutput)
+    completed = true
+    print("Identity conversion succeeded: certificate.p7b=\(chain.count) bytes, leaf.cer=\(leaf.count) bytes, private.x963=\(x963.count) bytes")
+}
+
+do {
+    try run()
+} catch {
+    FileHandle.standardError.write(Data("Identity conversion failed: \(error.localizedDescription)\n".utf8))
+    exit(1)
+}

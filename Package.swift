@@ -1,1 +1,12 @@
-Ly8gc3dpZnQtdG9vbHMtdmVyc2lvbjogNS45DQppbXBvcnQgUGFja2FnZURlc2NyaXB0aW9uDQpsZXQgcGFja2FnZSA9IFBhY2thZ2UoDQogICAgbmFtZTogIlREU0NhcktpdCIsDQogICAgcGxhdGZvcm1zOiBbLmlPUygudjE2KSwgLm1hY09TKC52MTMpXSwNCiAgICBwcm9kdWN0czogWy5saWJyYXJ5KG5hbWU6ICJURFNDYXJLaXRDb3JlIiwgdGFyZ2V0czogWyJURFNDYXJLaXRDb3JlIl0pXSwNCiAgICB0YXJnZXRzOiBbDQogICAgICAgIC50YXJnZXQobmFtZTogIkNURFNDYXJLaXRDcnlwdG8iLCBsaW5rZXJTZXR0aW5nczogWy5saW5rZWRGcmFtZXdvcmsoIlNlY3VyaXR5IiwgLndoZW4ocGxhdGZvcm1zOiBbLmlPUywgLm1hY09TXSkpXSksDQogICAgICAgIC50YXJnZXQobmFtZTogIlREU0NhcktpdENvcmUiLCBkZXBlbmRlbmNpZXM6IFsiQ1REU0NhcktpdENyeXB0byJdKSwNCiAgICAgICAgLnRlc3RUYXJnZXQobmFtZTogIlREU0NhcktpdENvcmVUZXN0cyIsIGRlcGVuZGVuY2llczogWyJURFNDYXJLaXRDb3JlIl0pDQogICAgXQ0KKQ0K
+// swift-tools-version: 5.9
+import PackageDescription
+let package = Package(
+    name: "TDSCarKit",
+    platforms: [.iOS(.v16), .macOS(.v13)],
+    products: [.library(name: "TDSCarKitCore", targets: ["TDSCarKitCore"])],
+    targets: [
+        .target(name: "CTDSCarKitCrypto", linkerSettings: [.linkedFramework("Security", .when(platforms: [.iOS, .macOS]))]),
+        .target(name: "TDSCarKitCore", dependencies: ["CTDSCarKitCrypto"]),
+        .testTarget(name: "TDSCarKitCoreTests", dependencies: ["TDSCarKitCore"])
+    ]
+)

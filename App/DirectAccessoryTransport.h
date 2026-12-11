@@ -1,1 +1,10 @@
-I2ltcG9ydCA8Rm91bmRhdGlvbi9Gb3VuZGF0aW9uLmg+DQpOU19BU1NVTUVfTk9OTlVMTF9CRUdJTg0KLy8vIERpcmVjdCBhY2Nlc3NvcnkgdHJhbnNwb3J0LiBBbGwgbWV0aG9kcyBhbmQgY2FsbGJhY2tzIHJ1biBvbiB0aGUgbWFpbiBxdWV1ZS4NCkBpbnRlcmZhY2UgRGlyZWN0QWNjZXNzb3J5VHJhbnNwb3J0IDogTlNPYmplY3QNCkBwcm9wZXJ0eShub25hdG9taWMsIGNvcHksIG51bGxhYmxlKSB2b2lkICheb25EYXRhKShOU0RhdGEgKmRhdGEpOw0KLSAoQk9PTClzdGFydFdpdGhJZGVudGlmaWVyOihOU1N0cmluZyAqKWlkZW50aWZpZXIgdHJhbnNwb3J0VHlwZTooTlNVSW50ZWdlcil0cmFuc3BvcnRUeXBlIGVycm9yOihOU0Vycm9yICoqKWVycm9yOw0KLSAoQk9PTClzZW5kRGF0YTooTlNEYXRhICopZGF0YSBlcnJvcjooTlNFcnJvciAqKillcnJvcjsNCi0gKHZvaWQpc3RvcDsNCkBlbmQNCk5TX0FTU1VNRV9OT05OVUxMX0VORA0K
+#import <Foundation/Foundation.h>
+NS_ASSUME_NONNULL_BEGIN
+/// Direct accessory transport. All methods and callbacks run on the main queue.
+@interface DirectAccessoryTransport : NSObject
+@property(nonatomic, copy, nullable) void (^onData)(NSData *data);
+- (BOOL)startWithIdentifier:(NSString *)identifier transportType:(NSUInteger)transportType error:(NSError **)error;
+- (BOOL)sendData:(NSData *)data error:(NSError **)error;
+- (void)stop;
+@end
+NS_ASSUME_NONNULL_END

@@ -1,1 +1,169 @@
-Ly8NCi8vICBTdWJ0cmFjdGlvbi5zd2lmdA0KLy8gIEJpZ0ludA0KLy8NCi8vICBDcmVhdGVkIGJ5IEvDoXJvbHkgTMWRcmVudGV5IG9uIDIwMTYtMDEtMDMuDQovLyAgQ29weXJpZ2h0IMKpIDIwMTYtMjAxNyBLw6Fyb2x5IEzFkXJlbnRleS4NCi8vDQoNCmV4dGVuc2lvbiBCaWdVSW50IHsNCiAgICAvL01BUks6IFN1YnRyYWN0aW9uDQoNCiAgICAvLy8gU3VidHJhY3QgYHdvcmRgIGZyb20gdGhpcyBpbnRlZ2VyIGluIHBsYWNlLCByZXR1cm5pbmcgYSBmbGFnIGluZGljYXRpbmcgaWYgdGhlIG9wZXJhdGlvbg0KICAgIC8vLyBjYXVzZWQgYW4gYXJpdGhtZXRpYyBvdmVyZmxvdy4gYHdvcmRgIGlzIHNoaWZ0ZWQgYHNoaWZ0YCB3b3JkcyB0byB0aGUgbGVmdCBiZWZvcmUgYmVpbmcgc3VidHJhY3RlZC4NCiAgICAvLy8NCiAgICAvLy8gLSBOb3RlOiBJZiB0aGUgcmVzdWx0IGluZGljYXRlcyBhbiBvdmVyZmxvdywgdGhlbiBgc2VsZmAgYmVjb21lcyB0aGUgdHdvJ3MgY29tcGxlbWVudCBvZiB0aGUgYWJzb2x1dGUgZGlmZmVyZW5jZS4NCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50KQ0KICAgIGludGVybmFsIG11dGF0aW5nIGZ1bmMgc3VidHJhY3RXb3JkUmVwb3J0aW5nT3ZlcmZsb3coXyB3b3JkOiBXb3JkLCBzaGlmdGVkQnkgc2hpZnQ6IEludCA9IDApIC0+IEJvb2wgew0KICAgICAgICBwcmVjb25kaXRpb24oc2hpZnQgPj0gMCkNCiAgICAgICAgdmFyIGNhcnJ5OiBXb3JkID0gd29yZA0KICAgICAgICB2YXIgaSA9IHNoaWZ0DQogICAgICAgIGxldCBjb3VudCA9IHNlbGYuY291bnQNCiAgICAgICAgd2hpbGUgY2FycnkgPiAwICYmIGkgPCBjb3VudCB7DQogICAgICAgICAgICBsZXQgKGQsIGMpID0gc2VsZltpXS5zdWJ0cmFjdGluZ1JlcG9ydGluZ092ZXJmbG93KGNhcnJ5KQ0KICAgICAgICAgICAgc2VsZltpXSA9IGQNCiAgICAgICAgICAgIGNhcnJ5ID0gKGMgPyAxIDogMCkNCiAgICAgICAgICAgIGkgKz0gMQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBjYXJyeSA+IDANCiAgICB9DQoNCiAgICAvLy8gU3VidHJhY3QgYHdvcmRgIGZyb20gdGhpcyBpbnRlZ2VyLCByZXR1cm5pbmcgdGhlIGRpZmZlcmVuY2UgYW5kIGEgZmxhZyB0aGF0IGlzIHRydWUgaWYgdGhlIG9wZXJhdGlvbg0KICAgIC8vLyBjYXVzZWQgYW4gYXJpdGhtZXRpYyBvdmVyZmxvdy4gYHdvcmRgIGlzIHNoaWZ0ZWQgYHNoaWZ0YCB3b3JkcyB0byB0aGUgbGVmdCBiZWZvcmUgYmVpbmcgc3VidHJhY3RlZC4NCiAgICAvLy8NCiAgICAvLy8gLSBOb3RlOiBJZiBgb3ZlcmZsb3dgIGlzIHRydWUsIHRoZW4gdGhlIHJldHVybmVkIHZhbHVlIGlzIHRoZSB0d28ncyBjb21wbGVtZW50IG9mIHRoZSBhYnNvbHV0ZSBkaWZmZXJlbmNlLg0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oY291bnQpDQogICAgaW50ZXJuYWwgZnVuYyBzdWJ0cmFjdGluZ1dvcmRSZXBvcnRpbmdPdmVyZmxvdyhfIHdvcmQ6IFdvcmQsIHNoaWZ0ZWRCeSBzaGlmdDogSW50ID0gMCkgLT4gKHBhcnRpYWxWYWx1ZTogQmlnVUludCwgb3ZlcmZsb3c6IEJvb2wpIHsNCiAgICAgICAgdmFyIHJlc3VsdCA9IHNlbGYNCiAgICAgICAgbGV0IG92ZXJmbG93ID0gcmVzdWx0LnN1YnRyYWN0V29yZFJlcG9ydGluZ092ZXJmbG93KHdvcmQsIHNoaWZ0ZWRCeTogc2hpZnQpDQogICAgICAgIHJldHVybiAocmVzdWx0LCBvdmVyZmxvdykNCiAgICB9DQoNCiAgICAvLy8gU3VidHJhY3QgYSBkaWdpdCBgZGAgZnJvbSB0aGlzIGludGVnZXIgaW4gcGxhY2UuDQogICAgLy8vIGBkYCBpcyBzaGlmdGVkIGBzaGlmdGAgZGlnaXRzIHRvIHRoZSBsZWZ0IGJlZm9yZSBiZWluZyBzdWJ0cmFjdGVkLg0KICAgIC8vLw0KICAgIC8vLyAtIFJlcXVpcmVzOiBzZWxmID49IGQgKiAyXnNoaWZ0DQogICAgLy8vIC0gQ29tcGxleGl0eTogTyhjb3VudCkNCiAgICBpbnRlcm5hbCBtdXRhdGluZyBmdW5jIHN1YnRyYWN0V29yZChfIHdvcmQ6IFdvcmQsIHNoaWZ0ZWRCeSBzaGlmdDogSW50ID0gMCkgew0KICAgICAgICBsZXQgb3ZlcmZsb3cgPSBzdWJ0cmFjdFdvcmRSZXBvcnRpbmdPdmVyZmxvdyh3b3JkLCBzaGlmdGVkQnk6IHNoaWZ0KQ0KICAgICAgICBwcmVjb25kaXRpb24oIW92ZXJmbG93KQ0KICAgIH0NCg0KICAgIC8vLyBTdWJ0cmFjdCBhIGRpZ2l0IGBkYCBmcm9tIHRoaXMgaW50ZWdlciBhbmQgcmV0dXJuIHRoZSByZXN1bHQuDQogICAgLy8vIGBkYCBpcyBzaGlmdGVkIGBzaGlmdGAgZGlnaXRzIHRvIHRoZSBsZWZ0IGJlZm9yZSBiZWluZyBzdWJ0cmFjdGVkLg0KICAgIC8vLw0KICAgIC8vLyAtIFJlcXVpcmVzOiBzZWxmID49IGQgKiAyXnNoaWZ0DQogICAgLy8vIC0gQ29tcGxleGl0eTogTyhjb3VudCkNCiAgICBpbnRlcm5hbCBmdW5jIHN1YnRyYWN0aW5nV29yZChfIHdvcmQ6IFdvcmQsIHNoaWZ0ZWRCeSBzaGlmdDogSW50ID0gMCkgLT4gQmlnVUludCB7DQogICAgICAgIHZhciByZXN1bHQgPSBzZWxmDQogICAgICAgIHJlc3VsdC5zdWJ0cmFjdFdvcmQod29yZCwgc2hpZnRlZEJ5OiBzaGlmdCkNCiAgICAgICAgcmV0dXJuIHJlc3VsdA0KICAgIH0NCg0KICAgIC8vLyBTdWJ0cmFjdCBgb3RoZXJgIGZyb20gdGhpcyBpbnRlZ2VyIGluIHBsYWNlLCBhbmQgcmV0dXJuIGEgZmxhZyBpbmRpY2F0aW5nIGlmIHRoZSBvcGVyYXRpb24gY2F1c2VkIGFuDQogICAgLy8vIGFyaXRobWV0aWMgb3ZlcmZsb3cuIGBvdGhlcmAgaXMgc2hpZnRlZCBgc2hpZnRgIGRpZ2l0cyB0byB0aGUgbGVmdCBiZWZvcmUgYmVpbmcgc3VidHJhY3RlZC4NCiAgICAvLy8NCiAgICAvLy8gLSBOb3RlOiBJZiB0aGUgcmVzdWx0IGluZGljYXRlcyBhbiBvdmVyZmxvdywgdGhlbiBgc2VsZmAgYmVjb21lcyB0aGUgdHdvcycgY29tcGxlbWVudCBvZiB0aGUgYWJzb2x1dGUgZGlmZmVyZW5jZS4NCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50KQ0KICAgIHB1YmxpYyBtdXRhdGluZyBmdW5jIHN1YnRyYWN0UmVwb3J0aW5nT3ZlcmZsb3coXyBiOiBCaWdVSW50LCBzaGlmdGVkQnkgc2hpZnQ6IEludCA9IDApIC0+IEJvb2wgew0KICAgICAgICBwcmVjb25kaXRpb24oc2hpZnQgPj0gMCkNCiAgICAgICAgdmFyIGNhcnJ5ID0gZmFsc2UNCiAgICAgICAgdmFyIGJpID0gMA0KICAgICAgICBsZXQgYmMgPSBiLmNvdW50DQogICAgICAgIGxldCBjb3VudCA9IHNlbGYuY291bnQNCiAgICAgICAgd2hpbGUgYmkgPCBiYyB8fCAoc2hpZnQgKyBiaSA8IGNvdW50ICYmIGNhcnJ5KSB7DQogICAgICAgICAgICBsZXQgYWkgPSBzaGlmdCArIGJpDQogICAgICAgICAgICBsZXQgKGQsIGMpID0gc2VsZlthaV0uc3VidHJhY3RpbmdSZXBvcnRpbmdPdmVyZmxvdyhiW2JpXSkNCiAgICAgICAgICAgIGlmIGNhcnJ5IHsNCiAgICAgICAgICAgICAgICBsZXQgKGQyLCBjMikgPSBkLnN1YnRyYWN0aW5nUmVwb3J0aW5nT3ZlcmZsb3coMSkNCiAgICAgICAgICAgICAgICBzZWxmW2FpXSA9IGQyDQogICAgICAgICAgICAgICAgY2FycnkgPSBjIHx8IGMyDQogICAgICAgICAgICB9DQogICAgICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgICAgICBzZWxmW2FpXSA9IGQNCiAgICAgICAgICAgICAgICBjYXJyeSA9IGMNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGJpICs9IDENCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gY2FycnkNCiAgICB9DQoNCiAgICAvLy8gU3VidHJhY3QgYG90aGVyYCBmcm9tIHRoaXMgaW50ZWdlciwgcmV0dXJuaW5nIHRoZSBkaWZmZXJlbmNlIGFuZCBhIGZsYWcgaW5kaWNhdGluZyBhcml0aG1ldGljIG92ZXJmbG93Lg0KICAgIC8vLyBgb3RoZXJgIGlzIHNoaWZ0ZWQgYHNoaWZ0YCBkaWdpdHMgdG8gdGhlIGxlZnQgYmVmb3JlIGJlaW5nIHN1YnRyYWN0ZWQuDQogICAgLy8vDQogICAgLy8vIC0gTm90ZTogSWYgYG92ZXJmbG93YCBpcyB0cnVlLCB0aGVuIHRoZSByZXN1bHQgdmFsdWUgaXMgdGhlIHR3b3MnIGNvbXBsZW1lbnQgb2YgdGhlIGFic29sdXRlIHZhbHVlIG9mIHRoZSBkaWZmZXJlbmNlLg0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oY291bnQpDQogICAgcHVibGljIGZ1bmMgc3VidHJhY3RpbmdSZXBvcnRpbmdPdmVyZmxvdyhfIG90aGVyOiBCaWdVSW50LCBzaGlmdGVkQnkgc2hpZnQ6IEludCkgLT4gKHBhcnRpYWxWYWx1ZTogQmlnVUludCwgb3ZlcmZsb3c6IEJvb2wpIHsNCiAgICAgICAgdmFyIHJlc3VsdCA9IHNlbGYNCiAgICAgICAgbGV0IG92ZXJmbG93ID0gcmVzdWx0LnN1YnRyYWN0UmVwb3J0aW5nT3ZlcmZsb3cob3RoZXIsIHNoaWZ0ZWRCeTogc2hpZnQpDQogICAgICAgIHJldHVybiAocmVzdWx0LCBvdmVyZmxvdykNCiAgICB9DQogICAgDQogICAgLy8vIFN1YnRyYWN0cyBgb3RoZXJgIGZyb20gYHNlbGZgLCByZXR1cm5pbmcgdGhlIHJlc3VsdCBhbmQgYSBmbGFnIGluZGljYXRpbmcgYXJpdGhtZXRpYyBvdmVyZmxvdy4NCiAgICAvLy8NCiAgICAvLy8gLSBOb3RlOiBXaGVuIHRoZSBvcGVyYXRpb24gb3ZlcmZsb3dzLCB0aGVuIGBwYXJ0aWFsVmFsdWVgIGlzIHRoZSB0d29zJyBjb21wbGVtZW50IG9mIHRoZSBhYnNvbHV0ZSB2YWx1ZSBvZiB0aGUgZGlmZmVyZW5jZS4NCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50KQ0KICAgIHB1YmxpYyBmdW5jIHN1YnRyYWN0aW5nUmVwb3J0aW5nT3ZlcmZsb3coXyBvdGhlcjogQmlnVUludCkgLT4gKHBhcnRpYWxWYWx1ZTogQmlnVUludCwgb3ZlcmZsb3c6IEJvb2wpIHsNCiAgICAgICAgcmV0dXJuIHNlbGYuc3VidHJhY3RpbmdSZXBvcnRpbmdPdmVyZmxvdyhvdGhlciwgc2hpZnRlZEJ5OiAwKQ0KICAgIH0NCiAgICANCiAgICAvLy8gU3VidHJhY3QgYG90aGVyYCBmcm9tIHRoaXMgaW50ZWdlciBpbiBwbGFjZS4NCiAgICAvLy8gYG90aGVyYCBpcyBzaGlmdGVkIGBzaGlmdGAgZGlnaXRzIHRvIHRoZSBsZWZ0IGJlZm9yZSBiZWluZyBzdWJ0cmFjdGVkLg0KICAgIC8vLw0KICAgIC8vLyAtIFJlcXVpcmVzOiBzZWxmID49IG90aGVyICogMl5zaGlmdA0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oY291bnQpDQogICAgcHVibGljIG11dGF0aW5nIGZ1bmMgc3VidHJhY3QoXyBvdGhlcjogQmlnVUludCwgc2hpZnRlZEJ5IHNoaWZ0OiBJbnQgPSAwKSB7DQogICAgICAgIGxldCBvdmVyZmxvdyA9IHN1YnRyYWN0UmVwb3J0aW5nT3ZlcmZsb3cob3RoZXIsIHNoaWZ0ZWRCeTogc2hpZnQpDQogICAgICAgIHByZWNvbmRpdGlvbighb3ZlcmZsb3cpDQogICAgfQ0KDQogICAgLy8vIFN1YnRyYWN0IGBiYCBmcm9tIHRoaXMgaW50ZWdlciwgYW5kIHJldHVybiB0aGUgZGlmZmVyZW5jZS4NCiAgICAvLy8gYGJgIGlzIHNoaWZ0ZWQgYHNoaWZ0YCBkaWdpdHMgdG8gdGhlIGxlZnQgYmVmb3JlIGJlaW5nIHN1YnRyYWN0ZWQuDQogICAgLy8vDQogICAgLy8vIC0gUmVxdWlyZXM6IHNlbGYgPj0gYiAqIDJec2hpZnQNCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50KQ0KICAgIHB1YmxpYyBmdW5jIHN1YnRyYWN0aW5nKF8gb3RoZXI6IEJpZ1VJbnQsIHNoaWZ0ZWRCeSBzaGlmdDogSW50ID0gMCkgLT4gQmlnVUludCB7DQogICAgICAgIHZhciByZXN1bHQgPSBzZWxmDQogICAgICAgIHJlc3VsdC5zdWJ0cmFjdChvdGhlciwgc2hpZnRlZEJ5OiBzaGlmdCkNCiAgICAgICAgcmV0dXJuIHJlc3VsdA0KICAgIH0NCg0KICAgIC8vLyBEZWNyZW1lbnQgdGhpcyBpbnRlZ2VyIGJ5IG9uZS4NCiAgICAvLy8NCiAgICAvLy8gLSBSZXF1aXJlczogIWlzWmVybw0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oY291bnQpDQogICAgcHVibGljIG11dGF0aW5nIGZ1bmMgZGVjcmVtZW50KHNoaWZ0ZWRCeSBzaGlmdDogSW50ID0gMCkgew0KICAgICAgICBzZWxmLnN1YnRyYWN0KDEsIHNoaWZ0ZWRCeTogc2hpZnQpDQogICAgfQ0KDQogICAgLy8vIFN1YnRyYWN0IGBiYCBmcm9tIGBhYCBhbmQgcmV0dXJuIHRoZSByZXN1bHQuDQogICAgLy8vDQogICAgLy8vIC0gUmVxdWlyZXM6IGEgPj0gYg0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oYS5jb3VudCkNCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgLShhOiBCaWdVSW50LCBiOiBCaWdVSW50KSAtPiBCaWdVSW50IHsNCiAgICAgICAgcmV0dXJuIGEuc3VidHJhY3RpbmcoYikNCiAgICB9DQoNCiAgICAvLy8gU3VidHJhY3QgYGJgIGZyb20gYGFgIGFuZCBzdG9yZSB0aGUgcmVzdWx0IGluIGBhYC4NCiAgICAvLy8NCiAgICAvLy8gLSBSZXF1aXJlczogYSA+PSBiDQogICAgLy8vIC0gQ29tcGxleGl0eTogTyhhLmNvdW50KQ0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyAtPShhOiBpbm91dCBCaWdVSW50LCBiOiBCaWdVSW50KSB7DQogICAgICAgIGEuc3VidHJhY3QoYikNCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBCaWdJbnQgew0KICAgIHB1YmxpYyBtdXRhdGluZyBmdW5jIG5lZ2F0ZSgpIHsNCiAgICAgICAgZ3VhcmQgIW1hZ25pdHVkZS5pc1plcm8gZWxzZSB7IHJldHVybiB9DQogICAgICAgIHNlbGYuc2lnbiA9IHNlbGYuc2lnbiA9PSAucGx1cyA/IC5taW51cyA6IC5wbHVzDQogICAgfQ0KDQogICAgLy8vIFN1YnRyYWN0IGBiYCBmcm9tIGBhYCBhbmQgcmV0dXJuIHRoZSByZXN1bHQuDQogICAgcHVibGljIHN0YXRpYyBmdW5jIC0oYTogQmlnSW50LCBiOiBCaWdJbnQpIC0+IEJpZ0ludCB7DQogICAgICAgIHJldHVybiBhICsgLWINCiAgICB9DQoNCiAgICAvLy8gU3VidHJhY3QgYGJgIGZyb20gYGFgIGluIHBsYWNlLg0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyAtPShhOiBpbm91dCBCaWdJbnQsIGI6IEJpZ0ludCkgeyBhID0gYSAtIGIgfQ0KfQ0K
+//
+//  Subtraction.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2016-01-03.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+extension BigUInt {
+    //MARK: Subtraction
+
+    /// Subtract `word` from this integer in place, returning a flag indicating if the operation
+    /// caused an arithmetic overflow. `word` is shifted `shift` words to the left before being subtracted.
+    ///
+    /// - Note: If the result indicates an overflow, then `self` becomes the two's complement of the absolute difference.
+    /// - Complexity: O(count)
+    internal mutating func subtractWordReportingOverflow(_ word: Word, shiftedBy shift: Int = 0) -> Bool {
+        precondition(shift >= 0)
+        var carry: Word = word
+        var i = shift
+        let count = self.count
+        while carry > 0 && i < count {
+            let (d, c) = self[i].subtractingReportingOverflow(carry)
+            self[i] = d
+            carry = (c ? 1 : 0)
+            i += 1
+        }
+        return carry > 0
+    }
+
+    /// Subtract `word` from this integer, returning the difference and a flag that is true if the operation
+    /// caused an arithmetic overflow. `word` is shifted `shift` words to the left before being subtracted.
+    ///
+    /// - Note: If `overflow` is true, then the returned value is the two's complement of the absolute difference.
+    /// - Complexity: O(count)
+    internal func subtractingWordReportingOverflow(_ word: Word, shiftedBy shift: Int = 0) -> (partialValue: BigUInt, overflow: Bool) {
+        var result = self
+        let overflow = result.subtractWordReportingOverflow(word, shiftedBy: shift)
+        return (result, overflow)
+    }
+
+    /// Subtract a digit `d` from this integer in place.
+    /// `d` is shifted `shift` digits to the left before being subtracted.
+    ///
+    /// - Requires: self >= d * 2^shift
+    /// - Complexity: O(count)
+    internal mutating func subtractWord(_ word: Word, shiftedBy shift: Int = 0) {
+        let overflow = subtractWordReportingOverflow(word, shiftedBy: shift)
+        precondition(!overflow)
+    }
+
+    /// Subtract a digit `d` from this integer and return the result.
+    /// `d` is shifted `shift` digits to the left before being subtracted.
+    ///
+    /// - Requires: self >= d * 2^shift
+    /// - Complexity: O(count)
+    internal func subtractingWord(_ word: Word, shiftedBy shift: Int = 0) -> BigUInt {
+        var result = self
+        result.subtractWord(word, shiftedBy: shift)
+        return result
+    }
+
+    /// Subtract `other` from this integer in place, and return a flag indicating if the operation caused an
+    /// arithmetic overflow. `other` is shifted `shift` digits to the left before being subtracted.
+    ///
+    /// - Note: If the result indicates an overflow, then `self` becomes the twos' complement of the absolute difference.
+    /// - Complexity: O(count)
+    public mutating func subtractReportingOverflow(_ b: BigUInt, shiftedBy shift: Int = 0) -> Bool {
+        precondition(shift >= 0)
+        var carry = false
+        var bi = 0
+        let bc = b.count
+        let count = self.count
+        while bi < bc || (shift + bi < count && carry) {
+            let ai = shift + bi
+            let (d, c) = self[ai].subtractingReportingOverflow(b[bi])
+            if carry {
+                let (d2, c2) = d.subtractingReportingOverflow(1)
+                self[ai] = d2
+                carry = c || c2
+            }
+            else {
+                self[ai] = d
+                carry = c
+            }
+            bi += 1
+        }
+        return carry
+    }
+
+    /// Subtract `other` from this integer, returning the difference and a flag indicating arithmetic overflow.
+    /// `other` is shifted `shift` digits to the left before being subtracted.
+    ///
+    /// - Note: If `overflow` is true, then the result value is the twos' complement of the absolute value of the difference.
+    /// - Complexity: O(count)
+    public func subtractingReportingOverflow(_ other: BigUInt, shiftedBy shift: Int) -> (partialValue: BigUInt, overflow: Bool) {
+        var result = self
+        let overflow = result.subtractReportingOverflow(other, shiftedBy: shift)
+        return (result, overflow)
+    }
+    
+    /// Subtracts `other` from `self`, returning the result and a flag indicating arithmetic overflow.
+    ///
+    /// - Note: When the operation overflows, then `partialValue` is the twos' complement of the absolute value of the difference.
+    /// - Complexity: O(count)
+    public func subtractingReportingOverflow(_ other: BigUInt) -> (partialValue: BigUInt, overflow: Bool) {
+        return self.subtractingReportingOverflow(other, shiftedBy: 0)
+    }
+    
+    /// Subtract `other` from this integer in place.
+    /// `other` is shifted `shift` digits to the left before being subtracted.
+    ///
+    /// - Requires: self >= other * 2^shift
+    /// - Complexity: O(count)
+    public mutating func subtract(_ other: BigUInt, shiftedBy shift: Int = 0) {
+        let overflow = subtractReportingOverflow(other, shiftedBy: shift)
+        precondition(!overflow)
+    }
+
+    /// Subtract `b` from this integer, and return the difference.
+    /// `b` is shifted `shift` digits to the left before being subtracted.
+    ///
+    /// - Requires: self >= b * 2^shift
+    /// - Complexity: O(count)
+    public func subtracting(_ other: BigUInt, shiftedBy shift: Int = 0) -> BigUInt {
+        var result = self
+        result.subtract(other, shiftedBy: shift)
+        return result
+    }
+
+    /// Decrement this integer by one.
+    ///
+    /// - Requires: !isZero
+    /// - Complexity: O(count)
+    public mutating func decrement(shiftedBy shift: Int = 0) {
+        self.subtract(1, shiftedBy: shift)
+    }
+
+    /// Subtract `b` from `a` and return the result.
+    ///
+    /// - Requires: a >= b
+    /// - Complexity: O(a.count)
+    public static func -(a: BigUInt, b: BigUInt) -> BigUInt {
+        return a.subtracting(b)
+    }
+
+    /// Subtract `b` from `a` and store the result in `a`.
+    ///
+    /// - Requires: a >= b
+    /// - Complexity: O(a.count)
+    public static func -=(a: inout BigUInt, b: BigUInt) {
+        a.subtract(b)
+    }
+}
+
+extension BigInt {
+    public mutating func negate() {
+        guard !magnitude.isZero else { return }
+        self.sign = self.sign == .plus ? .minus : .plus
+    }
+
+    /// Subtract `b` from `a` and return the result.
+    public static func -(a: BigInt, b: BigInt) -> BigInt {
+        return a + -b
+    }
+
+    /// Subtract `b` from `a` in place.
+    public static func -=(a: inout BigInt, b: BigInt) { a = a - b }
+}

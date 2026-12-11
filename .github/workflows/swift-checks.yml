@@ -1,1 +1,26 @@
-bmFtZTogU3dpZnQgY2hlY2tzDQoNCm9uOg0KICBwdWxsX3JlcXVlc3Q6DQogICAgYnJhbmNoZXM6IFttYWluXQ0KDQpwZXJtaXNzaW9uczoNCiAgY29udGVudHM6IHJlYWQNCg0KY29uY3VycmVuY3k6DQogIGdyb3VwOiAke3sgZ2l0aHViLndvcmtmbG93IH19LSR7eyBnaXRodWIucmVmIH19DQogIGNhbmNlbC1pbi1wcm9ncmVzczogdHJ1ZQ0KDQpqb2JzOg0KICByZWdyZXNzaW9uOg0KICAgIG5hbWU6IFN3aWZ0IGNvcmUgYW5kIGxlZ2FjeSA2LjINCiAgICBydW5zLW9uOiBtYWNvcy0yNg0KICAgIHRpbWVvdXQtbWludXRlczogMTUNCiAgICBzdGVwczoNCiAgICAgIC0gdXNlczogYWN0aW9ucy9jaGVja291dEAzZDNjNDJlNWFhYzViYTgwNTgyNWRhNzY0MTBjMTgxMjczYmE5MGIxICMgdjcuMC4xDQogICAgICAgIHdpdGg6DQogICAgICAgICAgcGVyc2lzdC1jcmVkZW50aWFsczogZmFsc2UNCiAgICAgIC0gbmFtZTogVmVyaWZ5IGxlZ2FjeSA2LjIgY29tcGF0aWJpbGl0eQ0KICAgICAgICBydW46IHB5dGhvbjMgVG9vbHMvdmVyaWZ5X2xlZ2FjeTYyLnB5DQogICAgICAtIG5hbWU6IFJ1biBTd2lmdCBjb3JlIHRlc3RzDQogICAgICAgIHJ1bjogYmFzaCBUb29scy90ZXN0LnNoDQo=
+name: Swift checks
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  regression:
+    name: Swift core and legacy 6.2
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify legacy 6.2 compatibility
+        run: python3 Tools/verify_legacy62.py
+      - name: Run Swift core tests
+        run: bash Tools/test.sh

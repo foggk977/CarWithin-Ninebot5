@@ -1,1 +1,118 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEdQTC0zLjAtb3ItbGF0ZXINCi8vIEFpclBsYXkgU1JQLTZhIHJlc3BvbmRlciwgYWRhcHRlZCBmcm9tIFBsYXlQb3J0IFBhaXJTZXR1cC5rdCBhbmQgU3JwNmEua3QuDQppbXBvcnQgRm91bmRhdGlvbg0KaW1wb3J0IENyeXB0b0tpdA0KaW1wb3J0IFNlY3VyaXR5DQoNCmZpbmFsIGNsYXNzIFNSUFNlcnZlciB7DQogICAgc3RhdGljIGxldCBtb2R1bHVzID0gQmlnVUludCgiRkZGRkZGRkZGRkZGRkZGRkM5MEZEQUEyMjE2OEMyMzRDNEM2NjI4QjgwREMxQ0QxMjkwMjRFMDg4QTY3Q0M3NDAyMEJCRUE2M0IxMzlCMjI1MTRBMDg3OThFMzQwNERERUY5NTE5QjNDRDNBNDMxQjMwMkIwQTZERjI1RjE0Mzc0RkUxMzU2RDZENTFDMjQ1RTQ4NUI1NzY2MjVFN0VDNkY0NEM0MkU5QTYzN0VENkIwQkZGNUNCNkY0MDZCN0VERUUzODZCRkI1QTg5OUZBNUFFOUYyNDExN0M0QjFGRTY0OTI4NjY1MUVDRTQ1QjNEQzIwMDdDQjhBMTYzQkYwNTk4REE0ODM2MUM1NUQzOUE2OTE2M0ZBOEZEMjRDRjVGODM2NTVEMjNEQ0EzQUQ5NjFDNjJGMzU2MjA4NTUyQkI5RUQ1MjkwNzcwOTY5NjZENjcwQzM1NEU0QUJDOTgwNEYxNzQ2QzA4Q0ExODIxN0MzMjkwNUU0NjJFMzZDRTNCRTM5RTc3MkMxODBFODYwMzlCMjc4M0EyRUMwN0EyOEZCNUM1NURGMDZGNEM1MkM5REUyQkNCRjY5NTU4MTcxODM5OTU0OTdDRUE5NTZBRTUxNUQyMjYxODk4RkEwNTEwMTU3MjhFNUE4QUFBQzQyREFEMzMxNzBEMDQ1MDdBMzNBODU1MjFBQkRGMUNCQTY0RUNGQjg1MDQ1OERCRUYwQThBRUE3MTU3NUQwNjBDN0RCMzk3MEY4NUE2RTFFNEM3QUJGNUFFOENEQjA5MzNENzFFOEM5NEUwNEEyNTYxOURDRUUzRDIyNjFBRDJFRTZCRjEyRkZBMDZEOThBMDg2NEQ4NzYwMjczM0VDODZBNjQ1MjFGMkIxODE3N0IyMDBDQkJFMTE3NTc3QTYxNUQ2Qzc3MDk4OEMwQkFEOTQ2RTIwOEUyNEZBMDc0RTVBQjMxNDNEQjVCRkNFMEZEMTA4RTRCODJEMTIwQTkzQUQyQ0FGRkZGRkZGRkZGRkZGRkZGIiwgcmFkaXg6IDE2KSENCiAgICBzdGF0aWMgbGV0IGdlbmVyYXRvciA9IEJpZ1VJbnQoNSkNCiAgICBzdGF0aWMgZnVuYyBoYXNoKF8gdmFsdWVzOiBEYXRhLi4uKSAtPiBEYXRhIHsgRGF0YShTSEE1MTIuaGFzaChkYXRhOiB2YWx1ZXMucmVkdWNlKERhdGEoKSwgKykpKSB9DQogICAgc3RhdGljIGZ1bmMgcGFkKF8gdmFsdWU6IEJpZ1VJbnQpIC0+IERhdGEgew0KICAgICAgICBsZXQgZGF0YSA9IHZhbHVlLnNlcmlhbGl6ZSgpDQogICAgICAgIHJldHVybiBEYXRhKHJlcGVhdGluZzogMCwgY291bnQ6IG1heCgwLCAzODQgLSBkYXRhLmNvdW50KSkgKyBkYXRhDQogICAgfQ0KICAgIHN0YXRpYyBmdW5jIHJhbmRvbShfIGNvdW50OiBJbnQpIHRocm93cyAtPiBEYXRhIHsNCiAgICAgICAgdmFyIGJ5dGVzID0gW1VJbnQ4XShyZXBlYXRpbmc6IDAsIGNvdW50OiBjb3VudCkNCiAgICAgICAgZ3VhcmQgU2VjUmFuZG9tQ29weUJ5dGVzKGtTZWNSYW5kb21EZWZhdWx0LCBjb3VudCwgJmJ5dGVzKSA9PSBlcnJTZWNTdWNjZXNzIGVsc2Ugew0KICAgICAgICAgICAgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoInNlY3VyZSByYW5kb20gZ2VuZXJhdGlvbiIpDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIERhdGEoYnl0ZXMpDQogICAgfQ0KICAgIGxldCBzYWx0OiBEYXRhDQogICAgbGV0IHB1YmxpY0tleTogRGF0YQ0KICAgIHByaXZhdGUgbGV0IHZlcmlmaWVyOiBCaWdVSW50DQogICAgcHJpdmF0ZSBsZXQgZXhwb25lbnQ6IEJpZ1VJbnQNCiAgICBwcml2YXRlIHZhciBjb25zdW1lZCA9IGZhbHNlDQogICAgLy8gSW5qZWN0YWJsZSBlbnRyb3B5IG9ubHkgZm9yIGRldGVybWluaXN0aWMgY3Jvc3MtaW1wbGVtZW50YXRpb24gdGVzdCB2ZWN0b3JzLg0KICAgIGluaXQoc2FsdDogRGF0YT8gPSBuaWwsIHByaXZhdGVCeXRlczogRGF0YT8gPSBuaWwpIHRocm93cyB7DQogICAgICAgIGxldCBzYWx0ID0gdHJ5IHNhbHQgPz8gU2VsZi5yYW5kb20oMTYpDQogICAgICAgIGxldCBwcml2YXRlQnl0ZXMgPSB0cnkgcHJpdmF0ZUJ5dGVzID8/IFNlbGYucmFuZG9tKDMyKQ0KICAgICAgICBndWFyZCBzYWx0LmNvdW50ID09IDE2LCBwcml2YXRlQnl0ZXMuY291bnQgPT0gMzIsIEJpZ1VJbnQocHJpdmF0ZUJ5dGVzKSAhPSAwIGVsc2Ugew0KICAgICAgICAgICAgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoIlNSUCBlbnRyb3B5IikNCiAgICAgICAgfQ0KICAgICAgICBzZWxmLnNhbHQgPSBzYWx0OyBleHBvbmVudCA9IEJpZ1VJbnQocHJpdmF0ZUJ5dGVzKQ0KICAgICAgICBsZXQgeCA9IEJpZ1VJbnQoU2VsZi5oYXNoKHNhbHQsIFNlbGYuaGFzaChEYXRhKCJQYWlyLVNldHVwOjM5MzkiLnV0ZjgpKSkpDQogICAgICAgIHZlcmlmaWVyID0gU2VsZi5nZW5lcmF0b3IucG93ZXIoeCwgbW9kdWx1czogU2VsZi5tb2R1bHVzKQ0KICAgICAgICBsZXQgayA9IEJpZ1VJbnQoU2VsZi5oYXNoKFNlbGYucGFkKFNlbGYubW9kdWx1cyksIFNlbGYucGFkKFNlbGYuZ2VuZXJhdG9yKSkpDQogICAgICAgIHB1YmxpY0tleSA9IFNlbGYucGFkKChrICogdmVyaWZpZXIgKyBTZWxmLmdlbmVyYXRvci5wb3dlcihleHBvbmVudCwgbW9kdWx1czogU2VsZi5tb2R1bHVzKSkgJSBTZWxmLm1vZHVsdXMpDQogICAgfQ0KICAgIGZ1bmMgdmVyaWZ5KHB1YmxpY0tleSBwZWVyOiBEYXRhLCBwcm9vZjogRGF0YSkgdGhyb3dzIC0+IChrZXk6IFN5bW1ldHJpY0tleSwgcHJvb2Y6IERhdGEpIHsNCiAgICAgICAgZ3VhcmQgIWNvbnN1bWVkIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgiU1JQIHByb29mIHJldXNlZCIpIH0NCiAgICAgICAgY29uc3VtZWQgPSB0cnVlDQogICAgICAgIGd1YXJkIHBlZXIuY291bnQgPT0gMzg0LCBwcm9vZi5jb3VudCA9PSA2NCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoIlNSUCBwcm9vZi9rZXkgbGVuZ3RoIikgfQ0KICAgICAgICBsZXQgYSA9IEJpZ1VJbnQocGVlciksIG4gPSBTZWxmLm1vZHVsdXMNCiAgICAgICAgZ3VhcmQgYSA+IDAsIGEgPCBuIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgiU1JQIHB1YmxpYyBrZXkiKSB9DQogICAgICAgIGxldCB1ID0gQmlnVUludChTZWxmLmhhc2gocGVlciwgcHVibGljS2V5KSkNCiAgICAgICAgZ3VhcmQgdSAhPSAwIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgiU1JQIHNjcmFtYmxpbmcgcGFyYW1ldGVyIikgfQ0KICAgICAgICBsZXQgc2hhcmVkID0gKChhICogdmVyaWZpZXIucG93ZXIodSwgbW9kdWx1czogbikpICUgbikucG93ZXIoZXhwb25lbnQsIG1vZHVsdXM6IG4pDQogICAgICAgIGxldCBrZXkgPSBTZWxmLmhhc2goc2hhcmVkLnNlcmlhbGl6ZSgpKQ0KICAgICAgICBsZXQgeG9yID0gRGF0YSh6aXAoU2VsZi5oYXNoKG4uc2VyaWFsaXplKCkpLCBTZWxmLmhhc2goU2VsZi5nZW5lcmF0b3Iuc2VyaWFsaXplKCkpKS5tYXAgeyAkMCBeICQxIH0pDQogICAgICAgIGxldCBleHBlY3RlZCA9IFNlbGYuaGFzaCh4b3IsIFNlbGYuaGFzaChEYXRhKCJQYWlyLVNldHVwIi51dGY4KSksIHNhbHQsIHBlZXIsIHB1YmxpY0tleSwga2V5KQ0KICAgICAgICB2YXIgZGlmZmVyZW5jZTogVUludDggPSAwDQogICAgICAgIGZvciAoYSwgYikgaW4gemlwKGV4cGVjdGVkLCBwcm9vZikgeyBkaWZmZXJlbmNlIHw9IGEgXiBiIH0NCiAgICAgICAgZ3VhcmQgZGlmZmVyZW5jZSA9PSAwIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgiU1JQIGF1dGhlbnRpY2F0aW9uIHByb29mIikgfQ0KICAgICAgICByZXR1cm4gKFN5bW1ldHJpY0tleShkYXRhOiBrZXkpLCBTZWxmLmhhc2gocGVlciwgcHJvb2YsIGtleSkpDQogICAgfQ0KfQ0KDQpwdWJsaWMgZmluYWwgY2xhc3MgUGFpclNldHVwIHsNCiAgICBwcml2YXRlIGxldCBpZGVudGlmaWVyOiBEYXRhDQogICAgcHJpdmF0ZSBsZXQgc2lnbmluZ0tleTogQ3VydmUyNTUxOS5TaWduaW5nLlByaXZhdGVLZXkNCiAgICBwcml2YXRlIGxldCBzYXZlOiAoU3RyaW5nLCBEYXRhKSB0aHJvd3MgLT4gVm9pZA0KICAgIHByaXZhdGUgdmFyIHNycDogU1JQU2VydmVyPw0KICAgIHByaXZhdGUgdmFyIGtleTogU3ltbWV0cmljS2V5Pw0KICAgIHByaXZhdGUgdmFyIGV4cGVjdGVkU3RhdGU6IFVJbnQ4ID0gMQ0KICAgIHB1YmxpYyBwcml2YXRlKHNldCkgdmFyIGNvbXBsZXRlID0gZmFsc2UNCiAgICBwdWJsaWMgaW5pdChpZGVudGlmaWVyOiBTdHJpbmcsIHNpZ25pbmdLZXk6IEN1cnZlMjU1MTkuU2lnbmluZy5Qcml2YXRlS2V5LA0KICAgICAgICAgICAgICAgIHNhdmU6IEBlc2NhcGluZyAoU3RyaW5nLCBEYXRhKSB0aHJvd3MgLT4gVm9pZCkgew0KICAgICAgICBzZWxmLmlkZW50aWZpZXIgPSBEYXRhKGlkZW50aWZpZXIudXRmOCk7IHNlbGYuc2lnbmluZ0tleSA9IHNpZ25pbmdLZXk7IHNlbGYuc2F2ZSA9IHNhdmUNCiAgICB9DQogICAgcHVibGljIGZ1bmMgaGFuZGxlKF8gYm9keTogRGF0YSkgdGhyb3dzIC0+IERhdGEgew0KICAgICAgICBkbyB7DQogICAgICAgICAgICBsZXQgZmllbGRzID0gdHJ5IFRMVjguZGVjb2RlKGJvZHkpDQogICAgICAgICAgICBndWFyZCBsZXQgc3RhdGUgPSBmaWVsZHNbNl0sIHN0YXRlLmNvdW50ID09IDEsIHN0YXRlLmZpcnN0ID09IGV4cGVjdGVkU3RhdGUsICFjb21wbGV0ZSBlbHNlIHsNCiAgICAgICAgICAgICAgICB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgicGFpci1zZXR1cCBzZXF1ZW5jZSIpDQogICAgICAgICAgICB9DQogICAgICAgICAgICBzd2l0Y2ggZXhwZWN0ZWRTdGF0ZSB7DQogICAgICAgICAgICBjYXNlIDE6DQogICAgICAgICAgICAgICAgZ3VhcmQgZmllbGRzWzBdID09IERhdGEoWzBdKSwgZmllbGRzWzE5XSA9PSBuaWwgZWxzZSB7DQogICAgICAgICAgICAgICAgICAgIHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKCJ1bnN1cHBvcnRlZCBwYWlyLXNldHVwIG1ldGhvZCBvciBmbGFncyIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGxldCBzZXNzaW9uID0gdHJ5IFNSUFNlcnZlcigpOyBzcnAgPSBzZXNzaW9uOyBleHBlY3RlZFN0YXRlID0gMw0KICAgICAgICAgICAgICAgIHJldHVybiBUTFY4LmVuY29kZShbKDYsIERhdGEoWzJdKSksICgzLCBzZXNzaW9uLnB1YmxpY0tleSksICgyLCBzZXNzaW9uLnNhbHQpXSkNCiAgICAgICAgICAgIGNhc2UgMzoNCiAgICAgICAgICAgICAgICBndWFyZCBsZXQgc3JwLCBsZXQgcGVlciA9IGZpZWxkc1szXSwgbGV0IHByb29mID0gZmllbGRzWzRdIGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgibWlzc2luZyBTUlAgcHJvb2YiKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBsZXQgcmVzdWx0ID0gdHJ5IHNycC52ZXJpZnkocHVibGljS2V5OiBwZWVyLCBwcm9vZjogcHJvb2YpDQogICAgICAgICAgICAgICAga2V5ID0gcmVzdWx0LmtleTsgc2VsZi5zcnAgPSBuaWw7IGV4cGVjdGVkU3RhdGUgPSA1DQogICAgICAgICAgICAgICAgcmV0dXJuIFRMVjguZW5jb2RlKFsoNiwgRGF0YShbNF0pKSwgKDQsIHJlc3VsdC5wcm9vZildKQ0KICAgICAgICAgICAgY2FzZSA1Og0KICAgICAgICAgICAgICAgIGd1YXJkIGxldCBrZXksIGxldCBlbmNyeXB0ZWQgPSBmaWVsZHNbNV0sIGVuY3J5cHRlZC5jb3VudCA+PSAxNiBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoIm1pc3NpbmcgZW5jcnlwdGVkIHBhaXJpbmcgaWRlbnRpdHkiKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBsZXQgZW5jcnlwdGlvbiA9IFBhaXJWZXJpZnkuZGVyaXZlKGtleSwgc2FsdDogIlBhaXItU2V0dXAtRW5jcnlwdC1TYWx0IiwgaW5mbzogIlBhaXItU2V0dXAtRW5jcnlwdC1JbmZvIikNCiAgICAgICAgICAgICAgICBsZXQgYm94ID0gdHJ5IENoYUNoYVBvbHkuU2VhbGVkQm94KG5vbmNlOiBQYWlyVmVyaWZ5Lm5vbmNlKCJQUy1Nc2cwNSIpLCBjaXBoZXJ0ZXh0OiBlbmNyeXB0ZWQuZHJvcExhc3QoMTYpLCB0YWc6IGVuY3J5cHRlZC5zdWZmaXgoMTYpKQ0KICAgICAgICAgICAgICAgIGxldCBzdWIgPSB0cnkgVExWOC5kZWNvZGUoQ2hhQ2hhUG9seS5vcGVuKGJveCwgdXNpbmc6IGVuY3J5cHRpb24pKQ0KICAgICAgICAgICAgICAgIGd1YXJkIGxldCBpZCA9IHN1YlsxXSwgKDEuLi4yNTYpLmNvbnRhaW5zKGlkLmNvdW50KSwgbGV0IGlkU3RyaW5nID0gU3RyaW5nKGRhdGE6IGlkLCBlbmNvZGluZzogLnV0ZjgpLA0KICAgICAgICAgICAgICAgICAgICAgIGxldCBwZWVyID0gc3ViWzNdLCBwZWVyLmNvdW50ID09IDMyLCBsZXQgc2lnbmF0dXJlID0gc3ViWzEwXSwgc2lnbmF0dXJlLmNvdW50ID09IDY0IGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgicGFpcmluZyBpZGVudGl0eSBmaWVsZHMiKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBsZXQgcHVibGljS2V5ID0gdHJ5IEN1cnZlMjU1MTkuU2lnbmluZy5QdWJsaWNLZXkocmF3UmVwcmVzZW50YXRpb246IHBlZXIpDQogICAgICAgICAgICAgICAgbGV0IGNvbnRyb2xsZXJLZXkgPSBQYWlyVmVyaWZ5LmRlcml2ZShrZXksIHNhbHQ6ICJQYWlyLVNldHVwLUNvbnRyb2xsZXItU2lnbi1TYWx0IiwgaW5mbzogIlBhaXItU2V0dXAtQ29udHJvbGxlci1TaWduLUluZm8iKQ0KICAgICAgICAgICAgICAgIGxldCBzaWduZWQgPSBjb250cm9sbGVyS2V5LndpdGhVbnNhZmVCeXRlcyB7IERhdGEoJDApIH0gKyBpZCArIHBlZXINCiAgICAgICAgICAgICAgICBndWFyZCBwdWJsaWNLZXkuaXNWYWxpZFNpZ25hdHVyZShzaWduYXR1cmUsIGZvcjogc2lnbmVkKSBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoInBhaXJpbmcgaWRlbnRpdHkgc2lnbmF0dXJlIikgfQ0KICAgICAgICAgICAgICAgIGxldCBhY2Nlc3NvcnlLZXkgPSBQYWlyVmVyaWZ5LmRlcml2ZShrZXksIHNhbHQ6ICJQYWlyLVNldHVwLUFjY2Vzc29yeS1TaWduLVNhbHQiLCBpbmZvOiAiUGFpci1TZXR1cC1BY2Nlc3NvcnktU2lnbi1JbmZvIikNCiAgICAgICAgICAgICAgICBsZXQgbG9jYWwgPSBzaWduaW5nS2V5LnB1YmxpY0tleS5yYXdSZXByZXNlbnRhdGlvbg0KICAgICAgICAgICAgICAgIGxldCBsb2NhbFNpZ25hdHVyZSA9IHRyeSBzaWduaW5nS2V5LnNpZ25hdHVyZShmb3I6IGFjY2Vzc29yeUtleS53aXRoVW5zYWZlQnl0ZXMgeyBEYXRhKCQwKSB9ICsgaWRlbnRpZmllciArIGxvY2FsKQ0KICAgICAgICAgICAgICAgIGxldCByZXNwb25zZSA9IFRMVjguZW5jb2RlKFsoMSwgaWRlbnRpZmllciksICgzLCBsb2NhbCksICgxMCwgbG9jYWxTaWduYXR1cmUpXSkNCiAgICAgICAgICAgICAgICBsZXQgc2VhbGVkID0gdHJ5IENoYUNoYVBvbHkuc2VhbChyZXNwb25zZSwgdXNpbmc6IGVuY3J5cHRpb24sIG5vbmNlOiBQYWlyVmVyaWZ5Lm5vbmNlKCJQUy1Nc2cwNiIpKQ0KICAgICAgICAgICAgICAgIHRyeSBzYXZlKGlkU3RyaW5nLCBwZWVyKQ0KICAgICAgICAgICAgICAgIGNvbXBsZXRlID0gdHJ1ZTsgc2VsZi5rZXkgPSBuaWw7IGV4cGVjdGVkU3RhdGUgPSAwDQogICAgICAgICAgICAgICAgcmV0dXJuIFRMVjguZW5jb2RlKFsoNiwgRGF0YShbNl0pKSwgKDUsIHNlYWxlZC5jaXBoZXJ0ZXh0ICsgc2VhbGVkLnRhZyldKQ0KICAgICAgICAgICAgZGVmYXVsdDogdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoInBhaXItc2V0dXAgc3RhdGUiKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9IGNhdGNoIHsgc3JwID0gbmlsOyBrZXkgPSBuaWw7IGV4cGVjdGVkU3RhdGUgPSAwOyB0aHJvdyBlcnJvciB9DQogICAgfQ0KfQ0K
+// SPDX-License-Identifier: GPL-3.0-or-later
+// AirPlay SRP-6a responder, adapted from PlayPort PairSetup.kt and Srp6a.kt.
+import Foundation
+import CryptoKit
+import Security
+
+final class SRPServer {
+    static let modulus = BigUInt("FFFFFFFFFFFFFFFFC90FDAA22168C234C4C6628B80DC1CD129024E088A67CC74020BBEA63B139B22514A08798E3404DDEF9519B3CD3A431B302B0A6DF25F14374FE1356D6D51C245E485B576625E7EC6F44C42E9A637ED6B0BFF5CB6F406B7EDEE386BFB5A899FA5AE9F24117C4B1FE649286651ECE45B3DC2007CB8A163BF0598DA48361C55D39A69163FA8FD24CF5F83655D23DCA3AD961C62F356208552BB9ED529077096966D670C354E4ABC9804F1746C08CA18217C32905E462E36CE3BE39E772C180E86039B2783A2EC07A28FB5C55DF06F4C52C9DE2BCBF6955817183995497CEA956AE515D2261898FA051015728E5A8AAAC42DAD33170D04507A33A85521ABDF1CBA64ECFB850458DBEF0A8AEA71575D060C7DB3970F85A6E1E4C7ABF5AE8CDB0933D71E8C94E04A25619DCEE3D2261AD2EE6BF12FFA06D98A0864D87602733EC86A64521F2B18177B200CBBE117577A615D6C770988C0BAD946E208E24FA074E5AB3143DB5BFCE0FD108E4B82D120A93AD2CAFFFFFFFFFFFFFFFF", radix: 16)!
+    static let generator = BigUInt(5)
+    static func hash(_ values: Data...) -> Data { Data(SHA512.hash(data: values.reduce(Data(), +))) }
+    static func pad(_ value: BigUInt) -> Data {
+        let data = value.serialize()
+        return Data(repeating: 0, count: max(0, 384 - data.count)) + data
+    }
+    static func random(_ count: Int) throws -> Data {
+        var bytes = [UInt8](repeating: 0, count: count)
+        guard SecRandomCopyBytes(kSecRandomDefault, count, &bytes) == errSecSuccess else {
+            throw ProtocolError.malformed("secure random generation")
+        }
+        return Data(bytes)
+    }
+    let salt: Data
+    let publicKey: Data
+    private let verifier: BigUInt
+    private let exponent: BigUInt
+    private var consumed = false
+    // Injectable entropy only for deterministic cross-implementation test vectors.
+    init(salt: Data? = nil, privateBytes: Data? = nil) throws {
+        let salt = try salt ?? Self.random(16)
+        let privateBytes = try privateBytes ?? Self.random(32)
+        guard salt.count == 16, privateBytes.count == 32, BigUInt(privateBytes) != 0 else {
+            throw ProtocolError.malformed("SRP entropy")
+        }
+        self.salt = salt; exponent = BigUInt(privateBytes)
+        let x = BigUInt(Self.hash(salt, Self.hash(Data("Pair-Setup:3939".utf8))))
+        verifier = Self.generator.power(x, modulus: Self.modulus)
+        let k = BigUInt(Self.hash(Self.pad(Self.modulus), Self.pad(Self.generator)))
+        publicKey = Self.pad((k * verifier + Self.generator.power(exponent, modulus: Self.modulus)) % Self.modulus)
+    }
+    func verify(publicKey peer: Data, proof: Data) throws -> (key: SymmetricKey, proof: Data) {
+        guard !consumed else { throw ProtocolError.malformed("SRP proof reused") }
+        consumed = true
+        guard peer.count == 384, proof.count == 64 else { throw ProtocolError.malformed("SRP proof/key length") }
+        let a = BigUInt(peer), n = Self.modulus
+        guard a > 0, a < n else { throw ProtocolError.malformed("SRP public key") }
+        let u = BigUInt(Self.hash(peer, publicKey))
+        guard u != 0 else { throw ProtocolError.malformed("SRP scrambling parameter") }
+        let shared = ((a * verifier.power(u, modulus: n)) % n).power(exponent, modulus: n)
+        let key = Self.hash(shared.serialize())
+        let xor = Data(zip(Self.hash(n.serialize()), Self.hash(Self.generator.serialize())).map { $0 ^ $1 })
+        let expected = Self.hash(xor, Self.hash(Data("Pair-Setup".utf8)), salt, peer, publicKey, key)
+        var difference: UInt8 = 0
+        for (a, b) in zip(expected, proof) { difference |= a ^ b }
+        guard difference == 0 else { throw ProtocolError.malformed("SRP authentication proof") }
+        return (SymmetricKey(data: key), Self.hash(peer, proof, key))
+    }
+}
+
+public final class PairSetup {
+    private let identifier: Data
+    private let signingKey: Curve25519.Signing.PrivateKey
+    private let save: (String, Data) throws -> Void
+    private var srp: SRPServer?
+    private var key: SymmetricKey?
+    private var expectedState: UInt8 = 1
+    public private(set) var complete = false
+    public init(identifier: String, signingKey: Curve25519.Signing.PrivateKey,
+                save: @escaping (String, Data) throws -> Void) {
+        self.identifier = Data(identifier.utf8); self.signingKey = signingKey; self.save = save
+    }
+    public func handle(_ body: Data) throws -> Data {
+        do {
+            let fields = try TLV8.decode(body)
+            guard let state = fields[6], state.count == 1, state.first == expectedState, !complete else {
+                throw ProtocolError.malformed("pair-setup sequence")
+            }
+            switch expectedState {
+            case 1:
+                guard fields[0] == Data([0]), fields[19] == nil else {
+                    throw ProtocolError.malformed("unsupported pair-setup method or flags")
+                }
+                let session = try SRPServer(); srp = session; expectedState = 3
+                return TLV8.encode([(6, Data([2])), (3, session.publicKey), (2, session.salt)])
+            case 3:
+                guard let srp, let peer = fields[3], let proof = fields[4] else {
+                    throw ProtocolError.malformed("missing SRP proof")
+                }
+                let result = try srp.verify(publicKey: peer, proof: proof)
+                key = result.key; self.srp = nil; expectedState = 5
+                return TLV8.encode([(6, Data([4])), (4, result.proof)])
+            case 5:
+                guard let key, let encrypted = fields[5], encrypted.count >= 16 else {
+                    throw ProtocolError.malformed("missing encrypted pairing identity")
+                }
+                let encryption = PairVerify.derive(key, salt: "Pair-Setup-Encrypt-Salt", info: "Pair-Setup-Encrypt-Info")
+                let box = try ChaChaPoly.SealedBox(nonce: PairVerify.nonce("PS-Msg05"), ciphertext: encrypted.dropLast(16), tag: encrypted.suffix(16))
+                let sub = try TLV8.decode(ChaChaPoly.open(box, using: encryption))
+                guard let id = sub[1], (1...256).contains(id.count), let idString = String(data: id, encoding: .utf8),
+                      let peer = sub[3], peer.count == 32, let signature = sub[10], signature.count == 64 else {
+                    throw ProtocolError.malformed("pairing identity fields")
+                }
+                let publicKey = try Curve25519.Signing.PublicKey(rawRepresentation: peer)
+                let controllerKey = PairVerify.derive(key, salt: "Pair-Setup-Controller-Sign-Salt", info: "Pair-Setup-Controller-Sign-Info")
+                let signed = controllerKey.withUnsafeBytes { Data($0) } + id + peer
+                guard publicKey.isValidSignature(signature, for: signed) else { throw ProtocolError.malformed("pairing identity signature") }
+                let accessoryKey = PairVerify.derive(key, salt: "Pair-Setup-Accessory-Sign-Salt", info: "Pair-Setup-Accessory-Sign-Info")
+                let local = signingKey.publicKey.rawRepresentation
+                let localSignature = try signingKey.signature(for: accessoryKey.withUnsafeBytes { Data($0) } + identifier + local)
+                let response = TLV8.encode([(1, identifier), (3, local), (10, localSignature)])
+                let sealed = try ChaChaPoly.seal(response, using: encryption, nonce: PairVerify.nonce("PS-Msg06"))
+                try save(idString, peer)
+                complete = true; self.key = nil; expectedState = 0
+                return TLV8.encode([(6, Data([6])), (5, sealed.ciphertext + sealed.tag)])
+            default: throw ProtocolError.malformed("pair-setup state")
+            }
+        } catch { srp = nil; key = nil; expectedState = 0; throw error }
+    }
+}

@@ -1,1 +1,172 @@
-LyogQ29weXJpZ2h0IDIwMTUsIEtlbm5ldGggTWFjS2F5LiBMaWNlbnNlZCB1bmRlciB0aGUgQlNEIDItY2xhdXNlIGxpY2Vuc2UuICovDQoNCiNpZm5kZWYgX1VFQ0NfVkxJX0hfDQojZGVmaW5lIF9VRUNDX1ZMSV9IXw0KDQojaW5jbHVkZSAidUVDQy5oIg0KI2luY2x1ZGUgInR5cGVzLmgiDQoNCi8qIEZ1bmN0aW9ucyBmb3IgcmF3IGxhcmdlLWludGVnZXIgbWFuaXB1bGF0aW9uLiBUaGVzZSBhcmUgb25seSBhdmFpbGFibGUNCiAgIGlmIHVFQ0MuYyBpcyBjb21waWxlZCB3aXRoIHVFQ0NfRU5BQkxFX1ZMSV9BUEkgZGVmaW5lZCB0byAxLiAqLw0KI2lmbmRlZiB1RUNDX0VOQUJMRV9WTElfQVBJDQogICAgI2RlZmluZSB1RUNDX0VOQUJMRV9WTElfQVBJIDANCiNlbmRpZg0KDQojaWZkZWYgX19jcGx1c3BsdXMNCmV4dGVybiAiQyINCnsNCiNlbmRpZg0KDQojaWYgdUVDQ19FTkFCTEVfVkxJX0FQSQ0KDQp2b2lkIHVFQ0NfdmxpX2NsZWFyKHVFQ0Nfd29yZF90ICp2bGksIHdvcmRjb3VudF90IG51bV93b3Jkcyk7DQoNCi8qIENvbnN0YW50LXRpbWUgY29tcGFyaXNvbiB0byB6ZXJvIC0gc2VjdXJlIHdheSB0byBjb21wYXJlIGxvbmcgaW50ZWdlcnMgKi8NCi8qIFJldHVybnMgMSBpZiB2bGkgPT0gMCwgMCBvdGhlcndpc2UuICovDQp1RUNDX3dvcmRfdCB1RUNDX3ZsaV9pc1plcm8oY29uc3QgdUVDQ193b3JkX3QgKnZsaSwgd29yZGNvdW50X3QgbnVtX3dvcmRzKTsNCg0KLyogUmV0dXJucyBub256ZXJvIGlmIGJpdCAnYml0JyBvZiB2bGkgaXMgc2V0LiAqLw0KdUVDQ193b3JkX3QgdUVDQ192bGlfdGVzdEJpdChjb25zdCB1RUNDX3dvcmRfdCAqdmxpLCBiaXRjb3VudF90IGJpdCk7DQoNCi8qIENvdW50cyB0aGUgbnVtYmVyIG9mIGJpdHMgcmVxdWlyZWQgdG8gcmVwcmVzZW50IHZsaS4gKi8NCmJpdGNvdW50X3QgdUVDQ192bGlfbnVtQml0cyhjb25zdCB1RUNDX3dvcmRfdCAqdmxpLCBjb25zdCB3b3JkY291bnRfdCBtYXhfd29yZHMpOw0KDQovKiBTZXRzIGRlc3QgPSBzcmMuICovDQp2b2lkIHVFQ0NfdmxpX3NldCh1RUNDX3dvcmRfdCAqZGVzdCwgY29uc3QgdUVDQ193b3JkX3QgKnNyYywgd29yZGNvdW50X3QgbnVtX3dvcmRzKTsNCg0KLyogQ29uc3RhbnQtdGltZSBjb21wYXJpc29uIGZ1bmN0aW9uIC0gc2VjdXJlIHdheSB0byBjb21wYXJlIGxvbmcgaW50ZWdlcnMgKi8NCi8qIFJldHVybnMgb25lIGlmIGxlZnQgPT0gcmlnaHQsIHplcm8gb3RoZXJ3aXNlICovDQp1RUNDX3dvcmRfdCB1RUNDX3ZsaV9lcXVhbChjb25zdCB1RUNDX3dvcmRfdCAqbGVmdCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IHVFQ0Nfd29yZF90ICpyaWdodCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgIHdvcmRjb3VudF90IG51bV93b3Jkcyk7DQoNCi8qIENvbnN0YW50LXRpbWUgY29tcGFyaXNvbiBmdW5jdGlvbiAtIHNlY3VyZSB3YXkgdG8gY29tcGFyZSBsb25nIGludGVnZXJzICovDQovKiBSZXR1cm5zIHNpZ24gb2YgbGVmdCAtIHJpZ2h0LCBpbiBjb25zdGFudCB0aW1lLiAqLw0KY21wcmVzdWx0X3QgdUVDQ192bGlfY21wKGNvbnN0IHVFQ0Nfd29yZF90ICpsZWZ0LCBjb25zdCB1RUNDX3dvcmRfdCAqcmlnaHQsIHdvcmRjb3VudF90IG51bV93b3Jkcyk7DQoNCi8qIENvbXB1dGVzIHZsaSA9IHZsaSA+PiAxLiAqLw0Kdm9pZCB1RUNDX3ZsaV9yc2hpZnQxKHVFQ0Nfd29yZF90ICp2bGksIHdvcmRjb3VudF90IG51bV93b3Jkcyk7DQoNCi8qIENvbXB1dGVzIHJlc3VsdCA9IGxlZnQgKyByaWdodCwgcmV0dXJuaW5nIGNhcnJ5LiBDYW4gbW9kaWZ5IGluIHBsYWNlLiAqLw0KdUVDQ193b3JkX3QgdUVDQ192bGlfYWRkKHVFQ0Nfd29yZF90ICpyZXN1bHQsDQogICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgdUVDQ193b3JkX3QgKmxlZnQsDQogICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgdUVDQ193b3JkX3QgKnJpZ2h0LA0KICAgICAgICAgICAgICAgICAgICAgICAgIHdvcmRjb3VudF90IG51bV93b3Jkcyk7DQoNCi8qIENvbXB1dGVzIHJlc3VsdCA9IGxlZnQgLSByaWdodCwgcmV0dXJuaW5nIGJvcnJvdy4gQ2FuIG1vZGlmeSBpbiBwbGFjZS4gKi8NCnVFQ0Nfd29yZF90IHVFQ0NfdmxpX3N1Yih1RUNDX3dvcmRfdCAqcmVzdWx0LA0KICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IHVFQ0Nfd29yZF90ICpsZWZ0LA0KICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IHVFQ0Nfd29yZF90ICpyaWdodCwNCiAgICAgICAgICAgICAgICAgICAgICAgICB3b3JkY291bnRfdCBudW1fd29yZHMpOw0KDQovKiBDb21wdXRlcyByZXN1bHQgPSBsZWZ0ICogcmlnaHQuIFJlc3VsdCBtdXN0IGJlIDIgKiBudW1fd29yZHMgbG9uZy4gKi8NCnZvaWQgdUVDQ192bGlfbXVsdCh1RUNDX3dvcmRfdCAqcmVzdWx0LA0KICAgICAgICAgICAgICAgICAgIGNvbnN0IHVFQ0Nfd29yZF90ICpsZWZ0LA0KICAgICAgICAgICAgICAgICAgIGNvbnN0IHVFQ0Nfd29yZF90ICpyaWdodCwNCiAgICAgICAgICAgICAgICAgICB3b3JkY291bnRfdCBudW1fd29yZHMpOw0KDQovKiBDb21wdXRlcyByZXN1bHQgPSBsZWZ0XjIuIFJlc3VsdCBtdXN0IGJlIDIgKiBudW1fd29yZHMgbG9uZy4gKi8NCnZvaWQgdUVDQ192bGlfc3F1YXJlKHVFQ0Nfd29yZF90ICpyZXN1bHQsIGNvbnN0IHVFQ0Nfd29yZF90ICpsZWZ0LCB3b3JkY291bnRfdCBudW1fd29yZHMpOw0KDQovKiBDb21wdXRlcyByZXN1bHQgPSAobGVmdCArIHJpZ2h0KSAlIG1vZC4NCiAgIEFzc3VtZXMgdGhhdCBsZWZ0IDwgbW9kIGFuZCByaWdodCA8IG1vZCwgYW5kIHRoYXQgcmVzdWx0IGRvZXMgbm90IG92ZXJsYXAgbW9kLiAqLw0Kdm9pZCB1RUNDX3ZsaV9tb2RBZGQodUVDQ193b3JkX3QgKnJlc3VsdCwNCiAgICAgICAgICAgICAgICAgICAgIGNvbnN0IHVFQ0Nfd29yZF90ICpsZWZ0LA0KICAgICAgICAgICAgICAgICAgICAgY29uc3QgdUVDQ193b3JkX3QgKnJpZ2h0LA0KICAgICAgICAgICAgICAgICAgICAgY29uc3QgdUVDQ193b3JkX3QgKm1vZCwNCiAgICAgICAgICAgICAgICAgICAgIHdvcmRjb3VudF90IG51bV93b3Jkcyk7DQoNCi8qIENvbXB1dGVzIHJlc3VsdCA9IChsZWZ0IC0gcmlnaHQpICUgbW9kLg0KICAgQXNzdW1lcyB0aGF0IGxlZnQgPCBtb2QgYW5kIHJpZ2h0IDwgbW9kLCBhbmQgdGhhdCByZXN1bHQgZG9lcyBub3Qgb3ZlcmxhcCBtb2QuICovDQp2b2lkIHVFQ0NfdmxpX21vZFN1Yih1RUNDX3dvcmRfdCAqcmVzdWx0LA0KICAgICAgICAgICAgICAgICAgICAgY29uc3QgdUVDQ193b3JkX3QgKmxlZnQsDQogICAgICAgICAgICAgICAgICAgICBjb25zdCB1RUNDX3dvcmRfdCAqcmlnaHQsDQogICAgICAgICAgICAgICAgICAgICBjb25zdCB1RUNDX3dvcmRfdCAqbW9kLA0KICAgICAgICAgICAgICAgICAgICAgd29yZGNvdW50X3QgbnVtX3dvcmRzKTsNCg0KLyogQ29tcHV0ZXMgcmVzdWx0ID0gcHJvZHVjdCAlIG1vZCwgd2hlcmUgcHJvZHVjdCBpcyAyTiB3b3JkcyBsb25nLg0KICAgQ3VycmVudGx5IG9ubHkgZGVzaWduZWQgdG8gd29yayBmb3IgbW9kID09IGN1cnZlLT5wIG9yIGN1cnZlX24uICovDQp2b2lkIHVFQ0NfdmxpX21tb2QodUVDQ193b3JkX3QgKnJlc3VsdCwNCiAgICAgICAgICAgICAgICAgICB1RUNDX3dvcmRfdCAqcHJvZHVjdCwNCiAgICAgICAgICAgICAgICAgICBjb25zdCB1RUNDX3dvcmRfdCAqbW9kLA0KICAgICAgICAgICAgICAgICAgIHdvcmRjb3VudF90IG51bV93b3Jkcyk7DQoNCi8qIENhbGN1bGF0ZXMgcmVzdWx0ID0gcHJvZHVjdCAobW9kIGN1cnZlLT5wKSwgd2hlcmUgcHJvZHVjdCBpcyB1cCB0bw0KICAgMiAqIGN1cnZlLT5udW1fd29yZHMgbG9uZy4gKi8NCnZvaWQgdUVDQ192bGlfbW1vZF9mYXN0KHVFQ0Nfd29yZF90ICpyZXN1bHQsIHVFQ0Nfd29yZF90ICpwcm9kdWN0LCB1RUNDX0N1cnZlIGN1cnZlKTsNCg0KLyogQ29tcHV0ZXMgcmVzdWx0ID0gKGxlZnQgKiByaWdodCkgJSBtb2QuDQogICBDdXJyZW50bHkgb25seSBkZXNpZ25lZCB0byB3b3JrIGZvciBtb2QgPT0gY3VydmUtPnAgb3IgY3VydmVfbi4gKi8NCnZvaWQgdUVDQ192bGlfbW9kTXVsdCh1RUNDX3dvcmRfdCAqcmVzdWx0LA0KICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IHVFQ0Nfd29yZF90ICpsZWZ0LA0KICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IHVFQ0Nfd29yZF90ICpyaWdodCwNCiAgICAgICAgICAgICAgICAgICAgICBjb25zdCB1RUNDX3dvcmRfdCAqbW9kLA0KICAgICAgICAgICAgICAgICAgICAgIHdvcmRjb3VudF90IG51bV93b3Jkcyk7DQoNCi8qIENvbXB1dGVzIHJlc3VsdCA9IChsZWZ0ICogcmlnaHQpICUgY3VydmUtPnAuICovDQp2b2lkIHVFQ0NfdmxpX21vZE11bHRfZmFzdCh1RUNDX3dvcmRfdCAqcmVzdWx0LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgdUVDQ193b3JkX3QgKmxlZnQsDQogICAgICAgICAgICAgICAgICAgICAgICAgICBjb25zdCB1RUNDX3dvcmRfdCAqcmlnaHQsDQogICAgICAgICAgICAgICAgICAgICAgICAgICB1RUNDX0N1cnZlIGN1cnZlKTsNCg0KLyogQ29tcHV0ZXMgcmVzdWx0ID0gbGVmdF4yICUgbW9kLg0KICAgQ3VycmVudGx5IG9ubHkgZGVzaWduZWQgdG8gd29yayBmb3IgbW9kID09IGN1cnZlLT5wIG9yIGN1cnZlX24uICovDQp2b2lkIHVFQ0NfdmxpX21vZFNxdWFyZSh1RUNDX3dvcmRfdCAqcmVzdWx0LA0KICAgICAgICAgICAgICAgICAgICAgICAgY29uc3QgdUVDQ193b3JkX3QgKmxlZnQsDQogICAgICAgICAgICAgICAgICAgICAgICBjb25zdCB1RUNDX3dvcmRfdCAqbW9kLA0KICAgICAgICAgICAgICAgICAgICAgICAgd29yZGNvdW50X3QgbnVtX3dvcmRzKTsNCg0KLyogQ29tcHV0ZXMgcmVzdWx0ID0gbGVmdF4yICUgY3VydmUtPnAuICovDQp2b2lkIHVFQ0NfdmxpX21vZFNxdWFyZV9mYXN0KHVFQ0Nfd29yZF90ICpyZXN1bHQsIGNvbnN0IHVFQ0Nfd29yZF90ICpsZWZ0LCB1RUNDX0N1cnZlIGN1cnZlKTsNCg0KLyogQ29tcHV0ZXMgcmVzdWx0ID0gKDEgLyBpbnB1dCkgJSBtb2QuKi8NCnZvaWQgdUVDQ192bGlfbW9kSW52KHVFQ0Nfd29yZF90ICpyZXN1bHQsDQogICAgICAgICAgICAgICAgICAgICBjb25zdCB1RUNDX3dvcmRfdCAqaW5wdXQsDQogICAgICAgICAgICAgICAgICAgICBjb25zdCB1RUNDX3dvcmRfdCAqbW9kLA0KICAgICAgICAgICAgICAgICAgICAgd29yZGNvdW50X3QgbnVtX3dvcmRzKTsNCg0KI2lmIHVFQ0NfU1VQUE9SVF9DT01QUkVTU0VEX1BPSU5UDQovKiBDYWxjdWxhdGVzIGEgPSBzcXJ0KGEpIChtb2QgY3VydmUtPnApICovDQp2b2lkIHVFQ0NfdmxpX21vZF9zcXJ0KHVFQ0Nfd29yZF90ICphLCB1RUNDX0N1cnZlIGN1cnZlKTsNCiNlbmRpZg0KDQovKiBDb252ZXJ0cyBhbiBpbnRlZ2VyIGluIHVFQ0MgbmF0aXZlIGZvcm1hdCB0byBiaWctZW5kaWFuIGJ5dGVzLiAqLw0Kdm9pZCB1RUNDX3ZsaV9uYXRpdmVUb0J5dGVzKHVpbnQ4X3QgKmJ5dGVzLCBpbnQgbnVtX2J5dGVzLCBjb25zdCB1RUNDX3dvcmRfdCAqbmF0aXZlKTsNCi8qIENvbnZlcnRzIGJpZy1lbmRpYW4gYnl0ZXMgdG8gYW4gaW50ZWdlciBpbiB1RUNDIG5hdGl2ZSBmb3JtYXQuICovDQp2b2lkIHVFQ0NfdmxpX2J5dGVzVG9OYXRpdmUodUVDQ193b3JkX3QgKm5hdGl2ZSwgY29uc3QgdWludDhfdCAqYnl0ZXMsIGludCBudW1fYnl0ZXMpOw0KDQp1bnNpZ25lZCB1RUNDX2N1cnZlX251bV93b3Jkcyh1RUNDX0N1cnZlIGN1cnZlKTsNCnVuc2lnbmVkIHVFQ0NfY3VydmVfbnVtX2J5dGVzKHVFQ0NfQ3VydmUgY3VydmUpOw0KdW5zaWduZWQgdUVDQ19jdXJ2ZV9udW1fYml0cyh1RUNDX0N1cnZlIGN1cnZlKTsNCnVuc2lnbmVkIHVFQ0NfY3VydmVfbnVtX25fd29yZHModUVDQ19DdXJ2ZSBjdXJ2ZSk7DQp1bnNpZ25lZCB1RUNDX2N1cnZlX251bV9uX2J5dGVzKHVFQ0NfQ3VydmUgY3VydmUpOw0KdW5zaWduZWQgdUVDQ19jdXJ2ZV9udW1fbl9iaXRzKHVFQ0NfQ3VydmUgY3VydmUpOw0KDQpjb25zdCB1RUNDX3dvcmRfdCAqdUVDQ19jdXJ2ZV9wKHVFQ0NfQ3VydmUgY3VydmUpOw0KY29uc3QgdUVDQ193b3JkX3QgKnVFQ0NfY3VydmVfbih1RUNDX0N1cnZlIGN1cnZlKTsNCmNvbnN0IHVFQ0Nfd29yZF90ICp1RUNDX2N1cnZlX0codUVDQ19DdXJ2ZSBjdXJ2ZSk7DQpjb25zdCB1RUNDX3dvcmRfdCAqdUVDQ19jdXJ2ZV9iKHVFQ0NfQ3VydmUgY3VydmUpOw0KDQppbnQgdUVDQ192YWxpZF9wb2ludChjb25zdCB1RUNDX3dvcmRfdCAqcG9pbnQsIHVFQ0NfQ3VydmUgY3VydmUpOw0KDQovKiBNdWx0aXBsaWVzIGEgcG9pbnQgYnkgYSBzY2FsYXIuIFBvaW50cyBhcmUgcmVwcmVzZW50ZWQgYnkgdGhlIFggY29vcmRpbmF0ZSBmb2xsb3dlZCBieQ0KICAgdGhlIFkgY29vcmRpbmF0ZSBpbiB0aGUgc2FtZSBhcnJheSwgYm90aCBjb29yZGluYXRlcyBhcmUgY3VydmUtPm51bV93b3JkcyBsb25nLiBOb3RlDQogICB0aGF0IHNjYWxhciBtdXN0IGJlIGN1cnZlLT5udW1fbl93b3JkcyBsb25nIChOT1QgY3VydmUtPm51bV93b3JkcykuICovDQp2b2lkIHVFQ0NfcG9pbnRfbXVsdCh1RUNDX3dvcmRfdCAqcmVzdWx0LA0KICAgICAgICAgICAgICAgICAgICAgY29uc3QgdUVDQ193b3JkX3QgKnBvaW50LA0KICAgICAgICAgICAgICAgICAgICAgY29uc3QgdUVDQ193b3JkX3QgKnNjYWxhciwNCiAgICAgICAgICAgICAgICAgICAgIHVFQ0NfQ3VydmUgY3VydmUpOw0KDQovKiBHZW5lcmF0ZXMgYSByYW5kb20gaW50ZWdlciBpbiB0aGUgcmFuZ2UgMCA8IHJhbmRvbSA8IHRvcC4NCiAgIEJvdGggcmFuZG9tIGFuZCB0b3AgaGF2ZSBudW1fd29yZHMgd29yZHMuICovDQppbnQgdUVDQ19nZW5lcmF0ZV9yYW5kb21faW50KHVFQ0Nfd29yZF90ICpyYW5kb20sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IHVFQ0Nfd29yZF90ICp0b3AsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdvcmRjb3VudF90IG51bV93b3Jkcyk7DQoNCiNlbmRpZiAvKiB1RUNDX0VOQUJMRV9WTElfQVBJICovDQoNCiNpZmRlZiBfX2NwbHVzcGx1cw0KfSAvKiBlbmQgb2YgZXh0ZXJuICJDIiAqLw0KI2VuZGlmDQoNCiNlbmRpZiAvKiBfVUVDQ19WTElfSF8gKi8NCg==
+/* Copyright 2015, Kenneth MacKay. Licensed under the BSD 2-clause license. */
+
+#ifndef _UECC_VLI_H_
+#define _UECC_VLI_H_
+
+#include "uECC.h"
+#include "types.h"
+
+/* Functions for raw large-integer manipulation. These are only available
+   if uECC.c is compiled with uECC_ENABLE_VLI_API defined to 1. */
+#ifndef uECC_ENABLE_VLI_API
+    #define uECC_ENABLE_VLI_API 0
+#endif
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+#if uECC_ENABLE_VLI_API
+
+void uECC_vli_clear(uECC_word_t *vli, wordcount_t num_words);
+
+/* Constant-time comparison to zero - secure way to compare long integers */
+/* Returns 1 if vli == 0, 0 otherwise. */
+uECC_word_t uECC_vli_isZero(const uECC_word_t *vli, wordcount_t num_words);
+
+/* Returns nonzero if bit 'bit' of vli is set. */
+uECC_word_t uECC_vli_testBit(const uECC_word_t *vli, bitcount_t bit);
+
+/* Counts the number of bits required to represent vli. */
+bitcount_t uECC_vli_numBits(const uECC_word_t *vli, const wordcount_t max_words);
+
+/* Sets dest = src. */
+void uECC_vli_set(uECC_word_t *dest, const uECC_word_t *src, wordcount_t num_words);
+
+/* Constant-time comparison function - secure way to compare long integers */
+/* Returns one if left == right, zero otherwise */
+uECC_word_t uECC_vli_equal(const uECC_word_t *left,
+                           const uECC_word_t *right,
+                           wordcount_t num_words);
+
+/* Constant-time comparison function - secure way to compare long integers */
+/* Returns sign of left - right, in constant time. */
+cmpresult_t uECC_vli_cmp(const uECC_word_t *left, const uECC_word_t *right, wordcount_t num_words);
+
+/* Computes vli = vli >> 1. */
+void uECC_vli_rshift1(uECC_word_t *vli, wordcount_t num_words);
+
+/* Computes result = left + right, returning carry. Can modify in place. */
+uECC_word_t uECC_vli_add(uECC_word_t *result,
+                         const uECC_word_t *left,
+                         const uECC_word_t *right,
+                         wordcount_t num_words);
+
+/* Computes result = left - right, returning borrow. Can modify in place. */
+uECC_word_t uECC_vli_sub(uECC_word_t *result,
+                         const uECC_word_t *left,
+                         const uECC_word_t *right,
+                         wordcount_t num_words);
+
+/* Computes result = left * right. Result must be 2 * num_words long. */
+void uECC_vli_mult(uECC_word_t *result,
+                   const uECC_word_t *left,
+                   const uECC_word_t *right,
+                   wordcount_t num_words);
+
+/* Computes result = left^2. Result must be 2 * num_words long. */
+void uECC_vli_square(uECC_word_t *result, const uECC_word_t *left, wordcount_t num_words);
+
+/* Computes result = (left + right) % mod.
+   Assumes that left < mod and right < mod, and that result does not overlap mod. */
+void uECC_vli_modAdd(uECC_word_t *result,
+                     const uECC_word_t *left,
+                     const uECC_word_t *right,
+                     const uECC_word_t *mod,
+                     wordcount_t num_words);
+
+/* Computes result = (left - right) % mod.
+   Assumes that left < mod and right < mod, and that result does not overlap mod. */
+void uECC_vli_modSub(uECC_word_t *result,
+                     const uECC_word_t *left,
+                     const uECC_word_t *right,
+                     const uECC_word_t *mod,
+                     wordcount_t num_words);
+
+/* Computes result = product % mod, where product is 2N words long.
+   Currently only designed to work for mod == curve->p or curve_n. */
+void uECC_vli_mmod(uECC_word_t *result,
+                   uECC_word_t *product,
+                   const uECC_word_t *mod,
+                   wordcount_t num_words);
+
+/* Calculates result = product (mod curve->p), where product is up to
+   2 * curve->num_words long. */
+void uECC_vli_mmod_fast(uECC_word_t *result, uECC_word_t *product, uECC_Curve curve);
+
+/* Computes result = (left * right) % mod.
+   Currently only designed to work for mod == curve->p or curve_n. */
+void uECC_vli_modMult(uECC_word_t *result,
+                      const uECC_word_t *left,
+                      const uECC_word_t *right,
+                      const uECC_word_t *mod,
+                      wordcount_t num_words);
+
+/* Computes result = (left * right) % curve->p. */
+void uECC_vli_modMult_fast(uECC_word_t *result,
+                           const uECC_word_t *left,
+                           const uECC_word_t *right,
+                           uECC_Curve curve);
+
+/* Computes result = left^2 % mod.
+   Currently only designed to work for mod == curve->p or curve_n. */
+void uECC_vli_modSquare(uECC_word_t *result,
+                        const uECC_word_t *left,
+                        const uECC_word_t *mod,
+                        wordcount_t num_words);
+
+/* Computes result = left^2 % curve->p. */
+void uECC_vli_modSquare_fast(uECC_word_t *result, const uECC_word_t *left, uECC_Curve curve);
+
+/* Computes result = (1 / input) % mod.*/
+void uECC_vli_modInv(uECC_word_t *result,
+                     const uECC_word_t *input,
+                     const uECC_word_t *mod,
+                     wordcount_t num_words);
+
+#if uECC_SUPPORT_COMPRESSED_POINT
+/* Calculates a = sqrt(a) (mod curve->p) */
+void uECC_vli_mod_sqrt(uECC_word_t *a, uECC_Curve curve);
+#endif
+
+/* Converts an integer in uECC native format to big-endian bytes. */
+void uECC_vli_nativeToBytes(uint8_t *bytes, int num_bytes, const uECC_word_t *native);
+/* Converts big-endian bytes to an integer in uECC native format. */
+void uECC_vli_bytesToNative(uECC_word_t *native, const uint8_t *bytes, int num_bytes);
+
+unsigned uECC_curve_num_words(uECC_Curve curve);
+unsigned uECC_curve_num_bytes(uECC_Curve curve);
+unsigned uECC_curve_num_bits(uECC_Curve curve);
+unsigned uECC_curve_num_n_words(uECC_Curve curve);
+unsigned uECC_curve_num_n_bytes(uECC_Curve curve);
+unsigned uECC_curve_num_n_bits(uECC_Curve curve);
+
+const uECC_word_t *uECC_curve_p(uECC_Curve curve);
+const uECC_word_t *uECC_curve_n(uECC_Curve curve);
+const uECC_word_t *uECC_curve_G(uECC_Curve curve);
+const uECC_word_t *uECC_curve_b(uECC_Curve curve);
+
+int uECC_valid_point(const uECC_word_t *point, uECC_Curve curve);
+
+/* Multiplies a point by a scalar. Points are represented by the X coordinate followed by
+   the Y coordinate in the same array, both coordinates are curve->num_words long. Note
+   that scalar must be curve->num_n_words long (NOT curve->num_words). */
+void uECC_point_mult(uECC_word_t *result,
+                     const uECC_word_t *point,
+                     const uECC_word_t *scalar,
+                     uECC_Curve curve);
+
+/* Generates a random integer in the range 0 < random < top.
+   Both random and top have num_words words. */
+int uECC_generate_random_int(uECC_word_t *random,
+                             const uECC_word_t *top,
+                             wordcount_t num_words);
+
+#endif /* uECC_ENABLE_VLI_API */
+
+#ifdef __cplusplus
+} /* end of extern "C" */
+#endif
+
+#endif /* _UECC_VLI_H_ */

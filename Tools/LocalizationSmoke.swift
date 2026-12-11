@@ -1,1 +1,21 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KQG1haW4NCnN0cnVjdCBMb2NhbGl6YXRpb25TbW9rZSB7DQogICAgc3RhdGljIGZ1bmMgbWFpbigpIHsNCiAgICAgICAgbGV0IGVuZ2xpc2ggPSBDb21tYW5kTGluZS5hcmd1bWVudHMuY29udGFpbnMoIi0tZXhwZWN0LWVuZ2xpc2giKQ0KICAgICAgICBhc3NlcnQoQ2FyV2l0aGluTGFuZ3VhZ2UuaXNFbmdsaXNoID09IGVuZ2xpc2gsICJVbmV4cGVjdGVkIGJ1bmRsZSBsYW5ndWFnZTogXChCdW5kbGUubWFpbi5wcmVmZXJyZWRMb2NhbGl6YXRpb25zKSIpDQogICAgICAgIGFzc2VydChDV0woIuiuvue9riIpID09IChlbmdsaXNoID8gIlNldHRpbmdzIiA6ICLorr7nva4iKSkNCiAgICAgICAgbGV0IGluc2VydGVkID0gIkNhZmUgezJ9Ig0KICAgICAgICBsZXQgcmVzdWx0ID0gQ1dMKCLlt7Lkv53lrZggV2ktRmkg6aKE6K6+4oCcezF94oCdIiwgW2luc2VydGVkXSkNCiAgICAgICAgYXNzZXJ0KHJlc3VsdC5jb250YWlucyhpbnNlcnRlZCksICJBcmd1bWVudHMgbXVzdCBub3QgYmUgcmVpbnRlcnByZXRlZCBhcyBwbGFjZWhvbGRlcnMiKQ0KICAgICAgICBhc3NlcnQoIXJlc3VsdC5jb250YWlucygiezF9IikpDQogICAgICAgIGFzc2VydChDV0woIueJiOacrCB7MX3vvIh7Mn3vvIkiLCBbIjEuMC40IiwgIjE2Il0pID09IChlbmdsaXNoID8gIlZlcnNpb24gMS4wLjQgKDE2KSIgOiAi54mI5pysIDEuMC4077yIMTbvvIkiKSkNCiAgICAgICAgYXNzZXJ0KENXTCgiQW4gdW5rbm93biBrZXkiKSA9PSAiQW4gdW5rbm93biBrZXkiKQ0KICAgICAgICBsZXQgcGFnZSA9IFN0cmluZyhkZWNvZGluZzogQnJvd3NlclJlY2VpdmVyUGFnZS5odG1sLCBhczogVVRGOC5zZWxmKQ0KICAgICAgICBhc3NlcnQoIXBhZ2UuY29udGFpbnMoIlxcIyh2ZXJzaW9uKSIpLCAiUGFnZSB2ZXJzaW9uIG11c3QgYmUgZXhwYW5kZWQiKQ0KICAgICAgICBhc3NlcnQocGFnZS5jb250YWlucygiY29uc3QgUEFHRV9WRVJTSU9OPSciICsgQnJvd3NlclJlY2VpdmVyUGFnZS52ZXJzaW9uICsgIiciKSkNCiAgICAgICAgYXNzZXJ0KHBhZ2UuY29udGFpbnMoZW5nbGlzaCA/ICJDb25uZWN0aW5nIHRvIENhcldpdGhpbuKApiIgOiAi5q2j5Zyo6L+e5o6lIENhcldpdGhpbuKApiIpKQ0KICAgICAgICBwcmludCgiTG9jYWxpemF0aW9uIGxvb2t1cCwgbGFuZ3VhZ2Ugc2VsZWN0aW9uLCBmYWxsYmFjayBhbmQgcGFyYW1ldGVyIGNoZWNrcyBwYXNzZWQ6IFwoQnVuZGxlLm1haW4ucHJlZmVycmVkTG9jYWxpemF0aW9ucykiKQ0KICAgIH0NCn0NCg==
+import Foundation
+
+@main
+struct LocalizationSmoke {
+    static func main() {
+        let english = CommandLine.arguments.contains("--expect-english")
+        assert(CarWithinLanguage.isEnglish == english, "Unexpected bundle language: \(Bundle.main.preferredLocalizations)")
+        assert(CWL("设置") == (english ? "Settings" : "设置"))
+        let inserted = "Cafe {2}"
+        let result = CWL("已保存 Wi-Fi 预设“{1}”", [inserted])
+        assert(result.contains(inserted), "Arguments must not be reinterpreted as placeholders")
+        assert(!result.contains("{1}"))
+        assert(CWL("版本 {1}（{2}）", ["1.0.4", "16"]) == (english ? "Version 1.0.4 (16)" : "版本 1.0.4（16）"))
+        assert(CWL("An unknown key") == "An unknown key")
+        let page = String(decoding: BrowserReceiverPage.html, as: UTF8.self)
+        assert(!page.contains("\\#(version)"), "Page version must be expanded")
+        assert(page.contains("const PAGE_VERSION='" + BrowserReceiverPage.version + "'"))
+        assert(page.contains(english ? "Connecting to CarWithin…" : "正在连接 CarWithin…"))
+        print("Localization lookup, language selection, fallback and parameter checks passed: \(Bundle.main.preferredLocalizations)")
+    }
+}

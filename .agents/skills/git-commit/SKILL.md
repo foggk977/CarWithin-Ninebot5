@@ -1,1 +1,151 @@
-LS0tDQpuYW1lOiBnaXQtY29tbWl0DQpkZXNjcmlwdGlvbjogUHJlcGFyZSBhbmQgY3JlYXRlIENvbnZlbnRpb25hbCBDb21taXRzIGZvciBDYXJXaXRoaW4uIFVzZSB3aGVuIGEgY29udHJpYnV0b3IgYXNrcyB0byBjb21taXQgY2hhbmdlcywgc3BsaXQgYSBkaWZmIGludG8gY29tbWl0cywgb3IgaW52b2tlcyAvY29tbWl0Lg0KbGljZW5zZTogTUlUDQphbGxvd2VkLXRvb2xzOiBCYXNoDQotLS0NCg0KIyBHaXQgQ29tbWl0DQoNClJlYWQgdGhlIFtjb250cmlidXRpb24gZ3VpZGVdKC4uLy4uLy4uL0NPTlRSSUJVVElORy5tZCkgYmVmb3JlIHByZXBhcmluZyBjb21taXRzLiBLZWVwIGVhY2ggY29tbWl0IGZvY3VzZWQgb24gb25lIGluZGVwZW5kZW50bHkgcmV2aWV3YWJsZSBjaGFuZ2UgYW5kIGNob29zZSB0aGUgdHlwZSBhbmQgc2NvcGUgZnJvbSB0aGUgYWN0dWFsIGRpZmYuDQoNCiMjIENvbnZlbnRpb25hbCBDb21taXQgRm9ybWF0DQoNCmBgYHRleHQNCjx0eXBlPig8c2NvcGU+KTogPHN1bW1hcnk+DQpgYGANCg0KRm9yIHJlcG9zaXRvcnktd2lkZSBjaGFuZ2VzLCB1c2UgYDx0eXBlPjogPHN1bW1hcnk+YC4gV3JpdGUgYSBwbGFpbi10ZXh0IHRpdGxlIHdpdGhvdXQgZW1vamkuIEFmdGVyIHRoZSBjb2xvbiBhbmQgb25lIHNwYWNlLCBkZXNjcmliZSB0aGUgY2hhbmdlIGRpcmVjdGx5LiBVc2UgdGhlIGJvZHkgZm9yIGNvbnRleHQgb3IgYSBmb290ZXIgZm9yIGFuIGFzc29jaWF0ZWQgaXNzdWUgd2hlbiBoZWxwZnVsLg0KDQojIyBDb21taXQgVHlwZXMNCg0KfCBUeXBlIHwgUHVycG9zZSB8DQp8IC0tLSB8IC0tLSB8DQp8IGBmZWF0YCB8IE5ldyBmZWF0dXJlIHwNCnwgYGZpeGAgfCBCdWcgZml4IHwNCnwgYGRvY3NgIHwgRG9jdW1lbnRhdGlvbiBvbmx5IHwNCnwgYHN0eWxlYCB8IEZvcm1hdHRpbmcvc3R5bGUgKG5vIGxvZ2ljKSB8DQp8IGByZWZhY3RvcmAgfCBDb2RlIHJlZmFjdG9yIChubyBmZWF0dXJlL2ZpeCkgfA0KfCBgcGVyZmAgfCBQZXJmb3JtYW5jZSBpbXByb3ZlbWVudCB8DQp8IGB0ZXN0YCB8IEFkZC91cGRhdGUgdGVzdHMgfA0KfCBgYnVpbGRgIHwgQnVpbGQgc3lzdGVtL2RlcGVuZGVuY2llcyB8DQp8IGBjaWAgfCBDSS9jb25maWcgY2hhbmdlcyB8DQp8IGBjaG9yZWAgfCBNYWludGVuYW5jZS9taXNjIHwNCnwgYHJldmVydGAgfCBSZXZlcnQgY29tbWl0IHwNCg0KIyMgQnJlYWtpbmcgQ2hhbmdlcw0KDQpgYGANCiMgRXhjbGFtYXRpb24gbWFyayBhZnRlciB0eXBlL3Njb3BlDQpmZWF0ITogcmVtb3ZlIGRlcHJlY2F0ZWQgZW5kcG9pbnQNCg0KIyBCUkVBS0lORyBDSEFOR0UgZm9vdGVyDQpmZWF0KGNvbmZpZyk6IGFsbG93IGNvbmZpZyB0byBleHRlbmQgb3RoZXIgY29uZmlncw0KDQpCUkVBS0lORyBDSEFOR0U6IGBleHRlbmRzYCBrZXkgYmVoYXZpb3IgY2hhbmdlZA0KYGBgDQoNCiMjIFdvcmtmbG93DQoNCiMjIyAxLiBBbmFseXplIERpZmYNCg0KYGBgYmFzaA0KIyBJZiBmaWxlcyBhcmUgc3RhZ2VkLCB1c2Ugc3RhZ2VkIGRpZmYNCmdpdCBkaWZmIC0tc3RhZ2VkDQoNCiMgSWYgbm90aGluZyBzdGFnZWQsIHVzZSB3b3JraW5nIHRyZWUgZGlmZg0KZ2l0IGRpZmYNCg0KIyBBbHNvIGNoZWNrIHN0YXR1cw0KZ2l0IHN0YXR1cyAtLXBvcmNlbGFpbg0KYGBgDQoNCiMjIyAyLiBTdGFnZSBGaWxlcyAoaWYgbmVlZGVkKQ0KDQpJZiBub3RoaW5nIGlzIHN0YWdlZCBvciB5b3Ugd2FudCB0byBncm91cCBjaGFuZ2VzIGRpZmZlcmVudGx5Og0KDQpgYGBiYXNoDQojIFN0YWdlIHNwZWNpZmljIGZpbGVzDQpnaXQgYWRkIHBhdGgvdG8vZmlsZTEgcGF0aC90by9maWxlMg0KDQojIFN0YWdlIGJ5IHBhdHRlcm4NCmdpdCBhZGQgKi50ZXN0LioNCmdpdCBhZGQgc3JjL2NvbXBvbmVudHMvKg0KDQojIEludGVyYWN0aXZlIHN0YWdpbmcNCmdpdCBhZGQgLXANCmBgYA0KDQoqKk5ldmVyIGNvbW1pdCBzZWNyZXRzKiogKC5lbnYsIGNyZWRlbnRpYWxzLmpzb24sIHByaXZhdGUga2V5cykuDQoNCiMjIyAzLiBEZXRlcm1pbmUgQ29tbWl0IE1lc3NhZ2UgTGFuZ3VhZ2UNCg0KQ2hvb3NlIHRoZSBuYXR1cmFsIGxhbmd1YWdlIGZvciB0aGUgZGVzY3JpcHRpb24gYW5kIGJvZHkgYmVmb3JlIGRyYWZ0aW5nIHRoZSBtZXNzYWdlLiBVc2UgdGhpcyBwcmlvcml0eSBvcmRlcjoNCg0KMS4gQW4gZXhwbGljaXQgbGFuZ3VhZ2UgcmVxdWVzdCBpbiB0aGUgY3VycmVudCBjb252ZXJzYXRpb24gKGZvciBleGFtcGxlLCDigJxjb21taXQg55So5Lit5paH4oCdKSB3aW5zLg0KMi4gUmVwb3NpdG9yeSBpbnN0cnVjdGlvbnMgYW5kIGNvbnRyaWJ1dGlvbiBkb2N1bWVudHMgKGBBR0VOVFMubWRgLCBgQ09OVFJJQlVUSU5HKmAsIHJlbGVhc2UgZ3VpZGVzLCBvciBjb21taXQgbWVzc2FnZSB0ZW1wbGF0ZXMpIHRha2UgcHJlY2VkZW5jZSBvdmVyIGluZmVyZW5jZS4NCjMuIEluc3BlY3QgcmVjZW50IGNvbW1pdCBzdWJqZWN0cyB3aXRoIGBnaXQgbG9nIC0yMCAtLXByZXR0eT0lc2AgYW5kIHVzZSB0aGUgbGFuZ3VhZ2UgdXNlZCBieSB0aGUgY2xlYXIgbWFqb3JpdHkuIENvdW50IHRoZSBkZXNjcmlwdGl2ZSB0ZXh0LCBub3QgdGhlIENvbnZlbnRpb25hbCBDb21taXQgdHlwZSBvciBzY29wZTsgQ2hpbmVzZSBjaGFyYWN0ZXJzIGFyZSBzdHJvbmcgZXZpZGVuY2UgZm9yIENoaW5lc2UsIHdoaWxlIGNvbnNpc3RlbnRseSBFbmdsaXNoIHByb3NlIGlzIHN0cm9uZyBldmlkZW5jZSBmb3IgRW5nbGlzaC4NCjQuIElmIGhpc3RvcnkgaXMgbWl4ZWQsIGluc3BlY3QgdGhlIG1haW4gUkVBRE1FIGFuZCBtYWludGFpbmVyLWZhY2luZyBkb2N1bWVudGF0aW9uIGZvciB0aGUgZG9taW5hbnQgcHJvamVjdCBsYW5ndWFnZS4gSWYgdGhlcmUgaXMgc3RpbGwgbm8gY2xlYXIgc2lnbmFsLCB1c2UgRW5nbGlzaC4NCg0KS2VlcCBDb252ZW50aW9uYWwgQ29tbWl0IGtleXdvcmRzIHN1Y2ggYXMgYGZlYXRgLCBgZml4YCwgYGRvY3NgLCBhbmQgdGhlIHNjb3BlIGluIHRoZWlyIHN0YW5kYXJkIGZvcm0uIFRyYW5zbGF0ZSB0aGUgZGVzY3JpcHRpdmUgdGV4dCBhbmQgYm9keSwgbm90IHRoZSBwYXJzZWFibGUgaGVhZGVyIGdyYW1tYXIuDQoNCkV4YW1wbGVzOg0KDQpgYGB0ZXh0DQojIENoaW5lc2UgcHJvamVjdCBvciBleHBsaWNpdCBDaGluZXNlIHJlcXVlc3QNCmZlYXQoaW9zKTog5pSv5oyB5omr5o+P5Luq6KGo5LqM57u056CB5aGr5YWlIFdpLUZpIOWPguaVsA0KDQojIEVuZ2xpc2ggcHJvamVjdCB3aXRoIG5vIGNvbnRyYXJ5IGluc3RydWN0aW9uDQpmZWF0KGF1dGgpOiBhZGQgcGFzc2tleSBzaWduLWluDQpgYGANCg0KIyMjIDQuIEdlbmVyYXRlIENvbW1pdCBNZXNzYWdlDQoNCkFuYWx5emUgdGhlIGRpZmYgdG8gZGV0ZXJtaW5lOg0KDQotICoqVHlwZSoqOiBXaGF0IGtpbmQgb2YgY2hhbmdlIGlzIHN0YWdlZD8NCi0gKipTY29wZSoqOiBXaGF0IGFyZWEvbW9kdWxlIGlzIGFmZmVjdGVkPw0KLSAqKkxhbmd1YWdlKio6IFVzZSB0aGUgbGFuZ3VhZ2Ugc2VsZWN0ZWQgaW4gdGhlIHByZXZpb3VzIHN0ZXAgZm9yIHRoZSBkZXNjcmlwdGlvbiBhbmQgYm9keS4NCi0gKipEZXNjcmlwdGlvbioqOiBPbmUtbGluZSBzdW1tYXJ5IG9mIHdoYXQgY2hhbmdlZCAocHJlc2VudCB0ZW5zZSwgaW1wZXJhdGl2ZSBtb29kLCA8NzIgY2hhcnMpDQoNCkV4YW1wbGVzOg0KDQpgYGB0ZXh0DQpmZWF0KGF1dGgpOiBhZGQgcGFzc2tleSBzaWduLWluDQpmaXgocGFyc2VyKTogaGFuZGxlIGVtcHR5IGlucHV0DQpkb2NzOiBjbGFyaWZ5IHJlbGVhc2Ugd29ya2Zsb3cNCnJlZmFjdG9yKGNvcmUpITogcmVtb3ZlIGxlZ2FjeSBhZGFwdGVyDQpgYGANCg0KIyMjIDUuIEV4ZWN1dGUgQ29tbWl0DQoNCmBgYGJhc2gNCiMgU2luZ2xlIGxpbmUNCmdpdCBjb21taXQgLW0gIjx0eXBlPig8c2NvcGU+KTogPHN1bW1hcnk+Ig0KDQojIE11bHRpLWxpbmUgd2l0aCBib2R5L2Zvb3Rlcg0KZ2l0IGNvbW1pdCAtbSAiJChjYXQgPDwnRU9GJw0KPHR5cGU+KDxzY29wZT4pOiA8c3VtbWFyeT4NCg0KPG9wdGlvbmFsIGJvZHk+DQoNCjxvcHRpb25hbCBmb290ZXI+DQpFT0YNCikiDQpgYGANCg0KIyMgQmVzdCBQcmFjdGljZXMNCg0KLSBPbmUgbG9naWNhbCBjaGFuZ2UgcGVyIGNvbW1pdA0KLSBQcmVzZW50IHRlbnNlOiAiYWRkIiBub3QgImFkZGVkIg0KLSBJbXBlcmF0aXZlIG1vb2Q6ICJmaXggYnVnIiBub3QgImZpeGVzIGJ1ZyINCi0gUmVmZXJlbmNlIGlzc3VlczogYENsb3NlcyAjMTIzYCwgYFJlZnMgIzQ1NmANCi0gS2VlcCBkZXNjcmlwdGlvbiB1bmRlciA3MiBjaGFyYWN0ZXJzDQoNCiMjIEdpdCBTYWZldHkgUHJvdG9jb2wNCg0KLSBORVZFUiB1cGRhdGUgZ2l0IGNvbmZpZw0KLSBORVZFUiBydW4gZGVzdHJ1Y3RpdmUgY29tbWFuZHMgKC0tZm9yY2UsIGhhcmQgcmVzZXQpIHdpdGhvdXQgZXhwbGljaXQgcmVxdWVzdA0KLSBORVZFUiBza2lwIGhvb2tzICgtLW5vLXZlcmlmeSkgdW5sZXNzIHVzZXIgYXNrcw0KLSBORVZFUiBmb3JjZSBwdXNoIHRvIG1haW4vbWFzdGVyDQotIElmIGNvbW1pdCBmYWlscyBkdWUgdG8gaG9va3MsIGZpeCBhbmQgY3JlYXRlIE5FVyBjb21taXQgKGRvbid0IGFtZW5kKQ0K
+---
+name: git-commit
+description: Prepare and create Conventional Commits for CarWithin. Use when a contributor asks to commit changes, split a diff into commits, or invokes /commit.
+license: MIT
+allowed-tools: Bash
+---
+
+# Git Commit
+
+Read the [contribution guide](../../../CONTRIBUTING.md) before preparing commits. Keep each commit focused on one independently reviewable change and choose the type and scope from the actual diff.
+
+## Conventional Commit Format
+
+```text
+<type>(<scope>): <summary>
+```
+
+For repository-wide changes, use `<type>: <summary>`. Write a plain-text title without emoji. After the colon and one space, describe the change directly. Use the body for context or a footer for an associated issue when helpful.
+
+## Commit Types
+
+| Type | Purpose |
+| --- | --- |
+| `feat` | New feature |
+| `fix` | Bug fix |
+| `docs` | Documentation only |
+| `style` | Formatting/style (no logic) |
+| `refactor` | Code refactor (no feature/fix) |
+| `perf` | Performance improvement |
+| `test` | Add/update tests |
+| `build` | Build system/dependencies |
+| `ci` | CI/config changes |
+| `chore` | Maintenance/misc |
+| `revert` | Revert commit |
+
+## Breaking Changes
+
+```
+# Exclamation mark after type/scope
+feat!: remove deprecated endpoint
+
+# BREAKING CHANGE footer
+feat(config): allow config to extend other configs
+
+BREAKING CHANGE: `extends` key behavior changed
+```
+
+## Workflow
+
+### 1. Analyze Diff
+
+```bash
+# If files are staged, use staged diff
+git diff --staged
+
+# If nothing staged, use working tree diff
+git diff
+
+# Also check status
+git status --porcelain
+```
+
+### 2. Stage Files (if needed)
+
+If nothing is staged or you want to group changes differently:
+
+```bash
+# Stage specific files
+git add path/to/file1 path/to/file2
+
+# Stage by pattern
+git add *.test.*
+git add src/components/*
+
+# Interactive staging
+git add -p
+```
+
+**Never commit secrets** (.env, credentials.json, private keys).
+
+### 3. Determine Commit Message Language
+
+Choose the natural language for the description and body before drafting the message. Use this priority order:
+
+1. An explicit language request in the current conversation (for example, “commit 用中文”) wins.
+2. Repository instructions and contribution documents (`AGENTS.md`, `CONTRIBUTING*`, release guides, or commit message templates) take precedence over inference.
+3. Inspect recent commit subjects with `git log -20 --pretty=%s` and use the language used by the clear majority. Count the descriptive text, not the Conventional Commit type or scope; Chinese characters are strong evidence for Chinese, while consistently English prose is strong evidence for English.
+4. If history is mixed, inspect the main README and maintainer-facing documentation for the dominant project language. If there is still no clear signal, use English.
+
+Keep Conventional Commit keywords such as `feat`, `fix`, `docs`, and the scope in their standard form. Translate the descriptive text and body, not the parseable header grammar.
+
+Examples:
+
+```text
+# Chinese project or explicit Chinese request
+feat(ios): 支持扫描仪表二维码填入 Wi-Fi 参数
+
+# English project with no contrary instruction
+feat(auth): add passkey sign-in
+```
+
+### 4. Generate Commit Message
+
+Analyze the diff to determine:
+
+- **Type**: What kind of change is staged?
+- **Scope**: What area/module is affected?
+- **Language**: Use the language selected in the previous step for the description and body.
+- **Description**: One-line summary of what changed (present tense, imperative mood, <72 chars)
+
+Examples:
+
+```text
+feat(auth): add passkey sign-in
+fix(parser): handle empty input
+docs: clarify release workflow
+refactor(core)!: remove legacy adapter
+```
+
+### 5. Execute Commit
+
+```bash
+# Single line
+git commit -m "<type>(<scope>): <summary>"
+
+# Multi-line with body/footer
+git commit -m "$(cat <<'EOF'
+<type>(<scope>): <summary>
+
+<optional body>
+
+<optional footer>
+EOF
+)"
+```
+
+## Best Practices
+
+- One logical change per commit
+- Present tense: "add" not "added"
+- Imperative mood: "fix bug" not "fixes bug"
+- Reference issues: `Closes #123`, `Refs #456`
+- Keep description under 72 characters
+
+## Git Safety Protocol
+
+- NEVER update git config
+- NEVER run destructive commands (--force, hard reset) without explicit request
+- NEVER skip hooks (--no-verify) unless user asks
+- NEVER force push to main/master
+- If commit fails due to hooks, fix and create NEW commit (don't amend)

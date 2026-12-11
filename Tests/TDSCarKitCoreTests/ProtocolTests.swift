@@ -1,1 +1,106 @@
-aW1wb3J0IFhDVGVzdA0KaW1wb3J0IENyeXB0b0tpdA0KaW1wb3J0IFNlY3VyaXR5DQpAdGVzdGFibGUgaW1wb3J0IFREU0NhcktpdENvcmUNCg0KZmluYWwgY2xhc3MgUHJvdG9jb2xUZXN0czogWENUZXN0Q2FzZSB7DQogICAgZnVuYyB0ZXN0SUFQMktub3duSGVhZGVyQW5kRnJhZ21lbnRlZFBhY2tldHMoKSB0aHJvd3Mgew0KICAgICAgICBsZXQgYWNrID0gSUFQMlBhY2tldChjb250cm9sOiAweDQwLCBzZXF1ZW5jZTogMSwgYWNrbm93bGVkZ2VtZW50OiAyLCBzZXNzaW9uOiAwKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbCh0cnkgYWNrLmVuY29kZWQoKSwgRGF0YShbMHhmZiwgMHg1YSwgMCwgOSwgMHg0MCwgMSwgMiwgMCwgMHg1Yl0pKQ0KICAgICAgICBsZXQgbWVzc2FnZSA9IElBUDJNZXNzYWdlKGlkOiAweGFhMDMsIHBhcmFtZXRlcnM6IFsuaW5pdChpZDogMCwgdmFsdWU6IERhdGEoWzEsIDIsIDNdKSldKQ0KICAgICAgICBsZXQgcGFja2V0ID0gSUFQMlBhY2tldChjb250cm9sOiAweDQwLCBzZXF1ZW5jZTogMjU1LCBhY2tub3dsZWRnZW1lbnQ6IDIsIHNlc3Npb246IDEwLCBwYXlsb2FkOiB0cnkgbWVzc2FnZS5lbmNvZGVkKCkpDQogICAgICAgIGxldCBieXRlcyA9IElBUDJQYWNrZXQucHJlc2VuY2UgKyAodHJ5IGFjay5lbmNvZGVkKCkpICsgKHRyeSBwYWNrZXQuZW5jb2RlZCgpKQ0KICAgICAgICB2YXIgcGFyc2VyID0gSUFQMlBhcnNlcigpOyB2YXIgZXZlbnRzOiBbSUFQMkV2ZW50XSA9IFtdDQogICAgICAgIGZvciBieXRlIGluIGJ5dGVzIHsgZXZlbnRzICs9IHRyeSBwYXJzZXIuYXBwZW5kKERhdGEoW2J5dGVdKSkgfQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChldmVudHMsIFsucHJlc2VuY2UsIC5wYWNrZXQoYWNrKSwgLnBhY2tldChwYWNrZXQpXSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwodHJ5IElBUDJNZXNzYWdlLnBhcnNlKHBhY2tldC5wYXlsb2FkKSwgbWVzc2FnZSkNCiAgICB9DQogICAgZnVuYyB0ZXN0SUFQMlJlamVjdHNDb3JydXB0aW9uQW5kTWFsZm9ybWVkUGFyYW1ldGVycygpIHRocm93cyB7DQogICAgICAgIHZhciBieXRlcyA9IHRyeSBJQVAyUGFja2V0KGNvbnRyb2w6IDB4NDAsIHNlcXVlbmNlOiAwLCBhY2tub3dsZWRnZW1lbnQ6IDAsIHNlc3Npb246IDEsIHBheWxvYWQ6IERhdGEoWzFdKSkuZW5jb2RlZCgpDQogICAgICAgIGJ5dGVzWzldIF49IDENCiAgICAgICAgdmFyIHBhcnNlciA9IElBUDJQYXJzZXIoKTsgWENUQXNzZXJ0VGhyb3dzRXJyb3IodHJ5IHBhcnNlci5hcHBlbmQoYnl0ZXMpKQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgSUFQMlBhcmFtZXRlci5wYXJzZShEYXRhKFswLCAwLCAwLCAxXSkpKQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgSUFQMk1lc3NhZ2UoaWQ6IDEsIHBhcmFtZXRlcnM6IFsuaW5pdChpZDogMCwgdmFsdWU6IERhdGEoY291bnQ6IDY1NTM1KSldKS5lbmNvZGVkKCkpDQogICAgfQ0KICAgIGZ1bmMgdGVzdFJUU1BGcmFnbWVudGF0aW9uQmluYXJ5Qm9keUFuZFBpcGVsaW5pbmcoKSB0aHJvd3Mgew0KICAgICAgICBsZXQgZmlyc3QgPSBEYXRhKCJQT1NUIC9hdXRoLXNldHVwIFJUU1AvMS4wXHJcbkNTZXE6IDFcclxuQ29udGVudC1MZW5ndGg6IDRcclxuXHJcbiIudXRmOCkgKyBEYXRhKFswLCAyNTUsIDEzLCAxMF0pDQogICAgICAgIGxldCBzZWNvbmQgPSBEYXRhKCJPUFRJT05TICogUlRTUC8xLjBcclxuQ1NlcTogMlxyXG5cclxuIi51dGY4KQ0KICAgICAgICB2YXIgcGFyc2VyID0gUlRTUFBhcnNlcigpOyB2YXIgcmVxdWVzdHM6IFtSVFNQUmVxdWVzdF0gPSBbXQ0KICAgICAgICBmb3IgYnl0ZSBpbiBmaXJzdCArIHNlY29uZCB7IHJlcXVlc3RzICs9IHRyeSBwYXJzZXIuYXBwZW5kKERhdGEoW2J5dGVdKSkgfQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChyZXF1ZXN0cy5jb3VudCwgMikNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocmVxdWVzdHNbMF0uYm9keSwgRGF0YShbMCwgMjU1LCAxMywgMTBdKSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocmVxdWVzdHNbMV0ubWV0aG9kLCAiT1BUSU9OUyIpDQogICAgICAgIGxldCByZXNwb25zZSA9IFN0cmluZyhkZWNvZGluZzogUlRTUFJlc3BvbnNlKCkuZW5jb2RlZChmb3I6IHJlcXVlc3RzWzFdKSwgYXM6IFVURjguc2VsZikNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShyZXNwb25zZS5jb250YWlucygiQ1NlcTogMlxyXG4iKSkNCiAgICB9DQogICAgZnVuYyB0ZXN0UlRTUFJlamVjdHNBbWJpZ3VvdXNPck92ZXJzaXplZExlbmd0aHMoKSB7DQogICAgICAgIGZvciBoZWFkZXJzIGluIFsiQ29udGVudC1MZW5ndGg6IC0xIiwgIkNvbnRlbnQtTGVuZ3RoOiA5OTk5OTk5OSIsICJDb250ZW50LUxlbmd0aDogMFxyXG5Db250ZW50LUxlbmd0aDogMSIsICJUcmFuc2Zlci1FbmNvZGluZzogY2h1bmtlZCJdIHsNCiAgICAgICAgICAgIHZhciBwYXJzZXIgPSBSVFNQUGFyc2VyKCkNCiAgICAgICAgICAgIFhDVEFzc2VydFRocm93c0Vycm9yKHRyeSBwYXJzZXIuYXBwZW5kKERhdGEoIlBPU1QgLyBSVFNQLzEuMFxyXG5cKGhlYWRlcnMpXHJcblxyXG4iLnV0ZjgpKSkNCiAgICAgICAgfQ0KICAgIH0NCiAgICBmdW5jIHRlc3RCTEVGcmFtZVBhcnRpYWxBbmRPdmVyc2l6ZSgpIHRocm93cyB7DQogICAgICAgIGxldCBmcmFtZSA9IEJMRUZyYW1lKHR5cGU6IDMsIHBheWxvYWQ6IERhdGEoWzB4ZTEsIDB4NDEsIDB4NjEsIDB4MDFdKSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwodHJ5IGZyYW1lLmVuY29kZWQoKS5wcmVmaXgoNiksIERhdGEoWzAsIDMsIDAsIDAsIDAsIDRdKSkNCiAgICAgICAgdmFyIHBhcnNlciA9IEJMRUZyYW1lUGFyc2VyKCk7IHZhciBmcmFtZXM6IFtCTEVGcmFtZV0gPSBbXQ0KICAgICAgICBmb3IgYnl0ZSBpbiB0cnkgZnJhbWUuZW5jb2RlZCgpIHsgZnJhbWVzICs9IHRyeSBwYXJzZXIuYXBwZW5kKERhdGEoW2J5dGVdKSkgfQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChmcmFtZXMsIFtmcmFtZV0pDQogICAgICAgIFhDVEFzc2VydFRocm93c0Vycm9yKHRyeSBwYXJzZXIuYXBwZW5kKERhdGEoWzAsIDEsIDAsIDEsIDAsIDFdKSkpDQogICAgfQ0KICAgIGZ1bmMgdGVzdEFubmV4QkNvbnZlcnNpb24oKSB0aHJvd3Mgew0KICAgICAgICBsZXQgdW5pdHMgPSB0cnkgQW5uZXhCLnVuaXRzKGluOiBEYXRhKFswLCAwLCAwLCAxLCAweDY3LCAyLCAwLCAwLCAxLCAweDY4LCAzXSkpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHVuaXRzLCBbRGF0YShbMHg2NywgMl0pLCBEYXRhKFsweDY4LCAzXSldKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbCh0cnkgQW5uZXhCLmxlbmd0aFByZWZpeGVkKHVuaXRzKSwgRGF0YShbMCwgMCwgMCwgMiwgMHg2NywgMiwgMCwgMCwgMCwgMiwgMHg2OCwgM10pKQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgQW5uZXhCLnVuaXRzKGluOiBEYXRhKFswLCAwLCAxXSkpKQ0KICAgIH0NCiAgICBmdW5jIHRlc3RMb2NhbElkZW50aXR5TWF0Y2hlc0NlcnRpZmljYXRlQW5kU2lnbnMoKSB0aHJvd3Mgew0KICAgICAgICBsZXQgZm9sZGVyID0gVVJMKGZpbGVVUkxXaXRoUGF0aDogI2ZpbGVQYXRoKS5kZWxldGluZ0xhc3RQYXRoQ29tcG9uZW50KCkuZGVsZXRpbmdMYXN0UGF0aENvbXBvbmVudCgpLmRlbGV0aW5nTGFzdFBhdGhDb21wb25lbnQoKS5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCIubG9jYWwvSWRlbnRpdHkiKQ0KICAgICAgICBndWFyZCBGaWxlTWFuYWdlci5kZWZhdWx0LmZpbGVFeGlzdHMoYXRQYXRoOiBmb2xkZXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgicHJpdmF0ZS54OTYzIikucGF0aCkgZWxzZSB7DQogICAgICAgICAgICB0aHJvdyBYQ1RTa2lwKCJMb2NhbCBpZGVudGl0eSBoYXMgbm90IGJlZW4gaW1wb3J0ZWQiKQ0KICAgICAgICB9DQogICAgICAgIGxldCBpZGVudGl0eSA9IHRyeSBBY2Nlc3NvcnlJZGVudGl0eShjZXJ0aWZpY2F0ZUNoYWluOiBEYXRhKGNvbnRlbnRzT2Y6IGZvbGRlci5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJjZXJ0aWZpY2F0ZS5wN2IiKSksDQogICAgICAgICAgICBsZWFmQ2VydGlmaWNhdGU6IERhdGEoY29udGVudHNPZjogZm9sZGVyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoImxlYWYuY2VyIikpLA0KICAgICAgICAgICAgcHJpdmF0ZUtleVg5NjM6IERhdGEoY29udGVudHNPZjogZm9sZGVyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoInByaXZhdGUueDk2MyIpKSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwodHJ5IGlkZW50aXR5LnNpZ24oY2hhbGxlbmdlOiBEYXRhKHJlcGVhdGluZzogMywgY291bnQ6IDMyKSkuY291bnQsIDY0KQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgaWRlbnRpdHkuc2lnbihjaGFsbGVuZ2U6IERhdGEoWzFdKSkpDQogICAgfQ0KICAgIGZ1bmMgdGVzdE9QQUNLSWRlbnRpZmljYXRpb25FbmNvZGluZygpIHRocm93cyB7DQogICAgICAgIFhDVEFzc2VydEVxdWFsKHRyeSBPUEFDSy5lbmNvZGUoLmRpY3Rpb25hcnkoWyJhIjogLmJvb2wodHJ1ZSldKSksIERhdGEoWzB4ZTEsIDB4NDEsIDB4NjEsIDB4MDFdKSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwodHJ5IE9QQUNLLmVuY29kZSgudWludCg3MDAwKSksIERhdGEoWzB4MzEsIDB4NTgsIDB4MWJdKSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwodHJ5IE9QQUNLLmVuY29kZSguc3RyaW5nKFN0cmluZyhyZXBlYXRpbmc6ICJhIiwgY291bnQ6IDMzKSkpLnByZWZpeCgyKSwgRGF0YShbMHg2MSwgMzNdKSkNCiAgICB9DQogICAgZnVuYyB0ZXN0QUVTQ1RSS25vd25OSVNUVmVjdG9yKCkgdGhyb3dzIHsNCiAgICAgICAgZnVuYyBoZXgoXyB0ZXh0OiBTdHJpbmcpIC0+IERhdGEgew0KICAgICAgICAgICAgbGV0IGNoYXJzID0gQXJyYXkodGV4dCk7IHJldHVybiBEYXRhKHN0cmlkZShmcm9tOiAwLCB0bzogY2hhcnMuY291bnQsIGJ5OiAyKS5tYXAgeyBVSW50OChTdHJpbmcoY2hhcnNbJDAuLi4kMCsxXSksIHJhZGl4OiAxNikhIH0pDQogICAgICAgIH0NCiAgICAgICAgbGV0IGVuY3J5cHRlZCA9IHRyeSBNRmlTQVAuYWVzQ1RSKGtleTogaGV4KCIyYjdlMTUxNjI4YWVkMmE2YWJmNzE1ODgwOWNmNGYzYyIpLA0KICAgICAgICAgICAgaXY6IGhleCgiZjBmMWYyZjNmNGY1ZjZmN2Y4ZjlmYWZiZmNmZGZlZmYiKSwgZGF0YTogaGV4KCI2YmMxYmVlMjJlNDA5Zjk2ZTkzZDdlMTE3MzkzMTcyYSIpKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChlbmNyeXB0ZWQsIGhleCgiODc0ZDYxOTFiNjIwZTMyNjFiZWY2ODY0OTkwZGI2Y2UiKSkNCiAgICB9DQogICAgZnVuYyB0ZXN0TUZpU0FQUmVzcG9uc2VDYW5CZVZlcmlmaWVkQnlDb250cm9sbGVyKCkgdGhyb3dzIHsNCiAgICAgICAgbGV0IGZvbGRlciA9IFVSTChmaWxlVVJMV2l0aFBhdGg6ICNmaWxlUGF0aCkuZGVsZXRpbmdMYXN0UGF0aENvbXBvbmVudCgpLmRlbGV0aW5nTGFzdFBhdGhDb21wb25lbnQoKS5kZWxldGluZ0xhc3RQYXRoQ29tcG9uZW50KCkuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgiLmxvY2FsL0lkZW50aXR5IikNCiAgICAgICAgZ3VhcmQgRmlsZU1hbmFnZXIuZGVmYXVsdC5maWxlRXhpc3RzKGF0UGF0aDogZm9sZGVyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoInByaXZhdGUueDk2MyIpLnBhdGgpIGVsc2Ugew0KICAgICAgICAgICAgdGhyb3cgWENUU2tpcCgiTG9jYWwgaWRlbnRpdHkgaGFzIG5vdCBiZWVuIGltcG9ydGVkIikNCiAgICAgICAgfQ0KICAgICAgICBsZXQgY2hhaW4gPSB0cnkgRGF0YShjb250ZW50c09mOiBmb2xkZXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgiY2VydGlmaWNhdGUucDdiIikpDQogICAgICAgIGxldCBsZWFmID0gdHJ5IERhdGEoY29udGVudHNPZjogZm9sZGVyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoImxlYWYuY2VyIikpDQogICAgICAgIGxldCBpZGVudGl0eSA9IHRyeSBBY2Nlc3NvcnlJZGVudGl0eShjZXJ0aWZpY2F0ZUNoYWluOiBjaGFpbiwgbGVhZkNlcnRpZmljYXRlOiBsZWFmLA0KICAgICAgICAgICAgcHJpdmF0ZUtleVg5NjM6IERhdGEoY29udGVudHNPZjogZm9sZGVyLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoInByaXZhdGUueDk2MyIpKSkNCiAgICAgICAgbGV0IGNvbnRyb2xsZXIgPSBDdXJ2ZTI1NTE5LktleUFncmVlbWVudC5Qcml2YXRlS2V5KCkNCiAgICAgICAgbGV0IHJlc3BvbnNlID0gdHJ5IE1GaVNBUC5yZXNwb25kKHRvOiBEYXRhKFsxXSkgKyBjb250cm9sbGVyLnB1YmxpY0tleS5yYXdSZXByZXNlbnRhdGlvbiwgaWRlbnRpdHk6IGlkZW50aXR5KQ0KICAgICAgICBsZXQgYWNjZXNzb3J5UHVibGljID0gdHJ5IEN1cnZlMjU1MTkuS2V5QWdyZWVtZW50LlB1YmxpY0tleShyYXdSZXByZXNlbnRhdGlvbjogcmVzcG9uc2UucHJlZml4KDMyKSkNCiAgICAgICAgbGV0IHNoYXJlZCA9IHRyeSBjb250cm9sbGVyLnNoYXJlZFNlY3JldEZyb21LZXlBZ3JlZW1lbnQod2l0aDogYWNjZXNzb3J5UHVibGljKQ0KICAgICAgICBsZXQgc2VjcmV0ID0gc2hhcmVkLndpdGhVbnNhZmVCeXRlcyB7IERhdGEoJDApIH0NCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoSW50KHJlc3BvbnNlLmJlMzIoMzIpKSwgY2hhaW4uY291bnQpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKERhdGEocmVzcG9uc2UuZHJvcEZpcnN0KDM2KS5wcmVmaXgoY2hhaW4uY291bnQpKSwgY2hhaW4pDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHJlc3BvbnNlLmJlMzIoMzYgKyBjaGFpbi5jb3VudCksIDY0KQ0KICAgICAgICBsZXQgZW5jcnlwdGVkU2lnbmF0dXJlID0gRGF0YShyZXNwb25zZS5kcm9wRmlyc3QoNDAgKyBjaGFpbi5jb3VudCkpDQogICAgICAgIGxldCBzaWduYXR1cmUgPSB0cnkgTUZpU0FQLmFlc0NUUihrZXk6IERhdGEoSW5zZWN1cmUuU0hBMS5oYXNoKGRhdGE6IERhdGEoIkFFUy1LRVkiLnV0ZjgpICsgc2VjcmV0KS5wcmVmaXgoMTYpKSwNCiAgICAgICAgICAgIGl2OiBEYXRhKEluc2VjdXJlLlNIQTEuaGFzaChkYXRhOiBEYXRhKCJBRVMtSVYiLnV0ZjgpICsgc2VjcmV0KS5wcmVmaXgoMTYpKSwgZGF0YTogZW5jcnlwdGVkU2lnbmF0dXJlKQ0KICAgICAgICBsZXQgY2VydGlmaWNhdGUgPSBTZWNDZXJ0aWZpY2F0ZUNyZWF0ZVdpdGhEYXRhKG5pbCwgbGVhZiBhcyBDRkRhdGEpIQ0KICAgICAgICBsZXQgcHVibGljS2V5ID0gU2VjQ2VydGlmaWNhdGVDb3B5S2V5KGNlcnRpZmljYXRlKSENCiAgICAgICAgbGV0IGRpZ2VzdCA9IERhdGEoU0hBMjU2Lmhhc2goZGF0YTogYWNjZXNzb3J5UHVibGljLnJhd1JlcHJlc2VudGF0aW9uICsgY29udHJvbGxlci5wdWJsaWNLZXkucmF3UmVwcmVzZW50YXRpb24pKQ0KICAgICAgICBYQ1RBc3NlcnRUcnVlKFNlY0tleVZlcmlmeVNpZ25hdHVyZShwdWJsaWNLZXksIC5lY2RzYVNpZ25hdHVyZVJGQzQ3NTQsIGRpZ2VzdCBhcyBDRkRhdGEsIHNpZ25hdHVyZSBhcyBDRkRhdGEsIG5pbCkpDQogICAgICAgIFhDVEFzc2VydFRocm93c0Vycm9yKHRyeSBNRmlTQVAucmVzcG9uZCh0bzogRGF0YShbMl0pICsgY29udHJvbGxlci5wdWJsaWNLZXkucmF3UmVwcmVzZW50YXRpb24sIGlkZW50aXR5OiBpZGVudGl0eSkpDQogICAgfQ0KfQ0K
+import XCTest
+import CryptoKit
+import Security
+@testable import TDSCarKitCore
+
+final class ProtocolTests: XCTestCase {
+    func testIAP2KnownHeaderAndFragmentedPackets() throws {
+        let ack = IAP2Packet(control: 0x40, sequence: 1, acknowledgement: 2, session: 0)
+        XCTAssertEqual(try ack.encoded(), Data([0xff, 0x5a, 0, 9, 0x40, 1, 2, 0, 0x5b]))
+        let message = IAP2Message(id: 0xaa03, parameters: [.init(id: 0, value: Data([1, 2, 3]))])
+        let packet = IAP2Packet(control: 0x40, sequence: 255, acknowledgement: 2, session: 10, payload: try message.encoded())
+        let bytes = IAP2Packet.presence + (try ack.encoded()) + (try packet.encoded())
+        var parser = IAP2Parser(); var events: [IAP2Event] = []
+        for byte in bytes { events += try parser.append(Data([byte])) }
+        XCTAssertEqual(events, [.presence, .packet(ack), .packet(packet)])
+        XCTAssertEqual(try IAP2Message.parse(packet.payload), message)
+    }
+    func testIAP2RejectsCorruptionAndMalformedParameters() throws {
+        var bytes = try IAP2Packet(control: 0x40, sequence: 0, acknowledgement: 0, session: 1, payload: Data([1])).encoded()
+        bytes[9] ^= 1
+        var parser = IAP2Parser(); XCTAssertThrowsError(try parser.append(bytes))
+        XCTAssertThrowsError(try IAP2Parameter.parse(Data([0, 0, 0, 1])))
+        XCTAssertThrowsError(try IAP2Message(id: 1, parameters: [.init(id: 0, value: Data(count: 65535))]).encoded())
+    }
+    func testRTSPFragmentationBinaryBodyAndPipelining() throws {
+        let first = Data("POST /auth-setup RTSP/1.0\r\nCSeq: 1\r\nContent-Length: 4\r\n\r\n".utf8) + Data([0, 255, 13, 10])
+        let second = Data("OPTIONS * RTSP/1.0\r\nCSeq: 2\r\n\r\n".utf8)
+        var parser = RTSPParser(); var requests: [RTSPRequest] = []
+        for byte in first + second { requests += try parser.append(Data([byte])) }
+        XCTAssertEqual(requests.count, 2)
+        XCTAssertEqual(requests[0].body, Data([0, 255, 13, 10]))
+        XCTAssertEqual(requests[1].method, "OPTIONS")
+        let response = String(decoding: RTSPResponse().encoded(for: requests[1]), as: UTF8.self)
+        XCTAssertTrue(response.contains("CSeq: 2\r\n"))
+    }
+    func testRTSPRejectsAmbiguousOrOversizedLengths() {
+        for headers in ["Content-Length: -1", "Content-Length: 99999999", "Content-Length: 0\r\nContent-Length: 1", "Transfer-Encoding: chunked"] {
+            var parser = RTSPParser()
+            XCTAssertThrowsError(try parser.append(Data("POST / RTSP/1.0\r\n\(headers)\r\n\r\n".utf8)))
+        }
+    }
+    func testBLEFramePartialAndOversize() throws {
+        let frame = BLEFrame(type: 3, payload: Data([0xe1, 0x41, 0x61, 0x01]))
+        XCTAssertEqual(try frame.encoded().prefix(6), Data([0, 3, 0, 0, 0, 4]))
+        var parser = BLEFrameParser(); var frames: [BLEFrame] = []
+        for byte in try frame.encoded() { frames += try parser.append(Data([byte])) }
+        XCTAssertEqual(frames, [frame])
+        XCTAssertThrowsError(try parser.append(Data([0, 1, 0, 1, 0, 1])))
+    }
+    func testAnnexBConversion() throws {
+        let units = try AnnexB.units(in: Data([0, 0, 0, 1, 0x67, 2, 0, 0, 1, 0x68, 3]))
+        XCTAssertEqual(units, [Data([0x67, 2]), Data([0x68, 3])])
+        XCTAssertEqual(try AnnexB.lengthPrefixed(units), Data([0, 0, 0, 2, 0x67, 2, 0, 0, 0, 2, 0x68, 3]))
+        XCTAssertThrowsError(try AnnexB.units(in: Data([0, 0, 1])))
+    }
+    func testLocalIdentityMatchesCertificateAndSigns() throws {
+        let folder = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent(".local/Identity")
+        guard FileManager.default.fileExists(atPath: folder.appendingPathComponent("private.x963").path) else {
+            throw XCTSkip("Local identity has not been imported")
+        }
+        let identity = try AccessoryIdentity(certificateChain: Data(contentsOf: folder.appendingPathComponent("certificate.p7b")),
+            leafCertificate: Data(contentsOf: folder.appendingPathComponent("leaf.cer")),
+            privateKeyX963: Data(contentsOf: folder.appendingPathComponent("private.x963")))
+        XCTAssertEqual(try identity.sign(challenge: Data(repeating: 3, count: 32)).count, 64)
+        XCTAssertThrowsError(try identity.sign(challenge: Data([1])))
+    }
+    func testOPACKIdentificationEncoding() throws {
+        XCTAssertEqual(try OPACK.encode(.dictionary(["a": .bool(true)])), Data([0xe1, 0x41, 0x61, 0x01]))
+        XCTAssertEqual(try OPACK.encode(.uint(7000)), Data([0x31, 0x58, 0x1b]))
+        XCTAssertEqual(try OPACK.encode(.string(String(repeating: "a", count: 33))).prefix(2), Data([0x61, 33]))
+    }
+    func testAESCTRKnownNISTVector() throws {
+        func hex(_ text: String) -> Data {
+            let chars = Array(text); return Data(stride(from: 0, to: chars.count, by: 2).map { UInt8(String(chars[$0...$0+1]), radix: 16)! })
+        }
+        let encrypted = try MFiSAP.aesCTR(key: hex("2b7e151628aed2a6abf7158809cf4f3c"),
+            iv: hex("f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff"), data: hex("6bc1bee22e409f96e93d7e117393172a"))
+        XCTAssertEqual(encrypted, hex("874d6191b620e3261bef6864990db6ce"))
+    }
+    func testMFiSAPResponseCanBeVerifiedByController() throws {
+        let folder = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent(".local/Identity")
+        guard FileManager.default.fileExists(atPath: folder.appendingPathComponent("private.x963").path) else {
+            throw XCTSkip("Local identity has not been imported")
+        }
+        let chain = try Data(contentsOf: folder.appendingPathComponent("certificate.p7b"))
+        let leaf = try Data(contentsOf: folder.appendingPathComponent("leaf.cer"))
+        let identity = try AccessoryIdentity(certificateChain: chain, leafCertificate: leaf,
+            privateKeyX963: Data(contentsOf: folder.appendingPathComponent("private.x963")))
+        let controller = Curve25519.KeyAgreement.PrivateKey()
+        let response = try MFiSAP.respond(to: Data([1]) + controller.publicKey.rawRepresentation, identity: identity)
+        let accessoryPublic = try Curve25519.KeyAgreement.PublicKey(rawRepresentation: response.prefix(32))
+        let shared = try controller.sharedSecretFromKeyAgreement(with: accessoryPublic)
+        let secret = shared.withUnsafeBytes { Data($0) }
+        XCTAssertEqual(Int(response.be32(32)), chain.count)
+        XCTAssertEqual(Data(response.dropFirst(36).prefix(chain.count)), chain)
+        XCTAssertEqual(response.be32(36 + chain.count), 64)
+        let encryptedSignature = Data(response.dropFirst(40 + chain.count))
+        let signature = try MFiSAP.aesCTR(key: Data(Insecure.SHA1.hash(data: Data("AES-KEY".utf8) + secret).prefix(16)),
+            iv: Data(Insecure.SHA1.hash(data: Data("AES-IV".utf8) + secret).prefix(16)), data: encryptedSignature)
+        let certificate = SecCertificateCreateWithData(nil, leaf as CFData)!
+        let publicKey = SecCertificateCopyKey(certificate)!
+        let digest = Data(SHA256.hash(data: accessoryPublic.rawRepresentation + controller.publicKey.rawRepresentation))
+        XCTAssertTrue(SecKeyVerifySignature(publicKey, .ecdsaSignatureRFC4754, digest as CFData, signature as CFData, nil))
+        XCTAssertThrowsError(try MFiSAP.respond(to: Data([2]) + controller.publicKey.rawRepresentation, identity: identity))
+    }
+}

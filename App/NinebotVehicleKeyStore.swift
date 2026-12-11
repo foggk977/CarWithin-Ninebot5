@@ -1,1 +1,114 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBTZWN1cml0eQ0KDQovLy8gS2V5cyBuZXZlciBsZWF2ZSB0aGUgZGV2aWNlJ3MgS2V5Y2hhaW4uIFBlbmRpbmcgbWF0ZXJpYWwgaXMgc2F2ZWQgYmVmb3JlIFNFVF9QV0QsDQovLy8gc28gYSBjb25uZWN0aW9uIGxvc3MgYWZ0ZXIgdGhlIHZlaGljbGUgd3JpdGVzIGl0IGNhbm5vdCBkaXNjYXJkIHRoZSBvbmx5IGNvcHkuDQpzdHJ1Y3QgTmluZWJvdFZlaGljbGVLZXlTdG9yZSB7DQogICAgc3RydWN0IFJlY29yZDogQ29kYWJsZSB7DQogICAgICAgIHZhciBjb25maXJtZWRLZXk6IERhdGE/DQogICAgICAgIHZhciBwZW5kaW5nS2V5OiBEYXRhPw0KICAgICAgICB2YXIgcGVuZGluZ1dyaXRlQWNrbm93bGVkZ2VkID0gZmFsc2UNCg0KICAgICAgICB2YXIgYXV0aGVudGljYXRpb25DYW5kaWRhdGVzOiBbRGF0YV0gew0KICAgICAgICAgICAgdmFyIHJlc3VsdDogW0RhdGFdID0gW10NCiAgICAgICAgICAgIGlmIGxldCBwZW5kaW5nS2V5IHsgcmVzdWx0LmFwcGVuZChwZW5kaW5nS2V5KSB9DQogICAgICAgICAgICBpZiBsZXQgY29uZmlybWVkS2V5LCAhcmVzdWx0LmNvbnRhaW5zKGNvbmZpcm1lZEtleSkgeyByZXN1bHQuYXBwZW5kKGNvbmZpcm1lZEtleSkgfQ0KICAgICAgICAgICAgcmV0dXJuIHJlc3VsdA0KICAgICAgICB9DQogICAgfQ0KDQogICAgZW51bSBGYWlsdXJlOiBMb2NhbGl6ZWRFcnJvciB7DQogICAgICAgIGNhc2Ugc3lzdGVtKE9TU3RhdHVzKQ0KICAgICAgICBjYXNlIGludmFsaWRSZWNvcmQNCiAgICAgICAgdmFyIGVycm9yRGVzY3JpcHRpb246IFN0cmluZz8gew0KICAgICAgICAgICAgc3dpdGNoIHNlbGYgew0KICAgICAgICAgICAgY2FzZSAuc3lzdGVtKGxldCBjb2RlKTogcmV0dXJuIENXTCgi6ZKl5YyZ5Liy5peg5rOV6K6/6Zeu77yIezF977yJ77yb6K+35YWI6Kej6ZSBIGlQaG9uZeOAgiIsIFtTdHJpbmcoY29kZSldKQ0KICAgICAgICAgICAgY2FzZSAuaW52YWxpZFJlY29yZDogcmV0dXJuIENXTCgi5L+d5a2Y55qE6JOd54mZ5a+G6ZKl6K6w5b2V5peg5pWI77yb5Y6f6K6w5b2V5pyq5L+u5pS544CCIikNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgbGV0IHNlcnZpY2U6IFN0cmluZw0KDQogICAgaW5pdChwcm9maWxlU3VmZml4OiBTdHJpbmcgPSAiIikgew0KICAgICAgICBzZXJ2aWNlID0gImxvY2FsLnRkcy5jYXJraXQubmluZWJvdC5ibGUtdjIiICsgcHJvZmlsZVN1ZmZpeA0KICAgIH0NCg0KICAgIC8vLyBEZWxldGUgdGhlIGV4YWN0IHZlaGljbGUgcmVjb3JkLCBpbmNsdWRpbmcgY29uZmlybWVkIGFuZCBwZW5kaW5nIGtleXMuDQogICAgLy8vIFRoaXMgZGVsaWJlcmF0ZWx5IGRvZXMgbm90IGxvYWQvZGVjb2RlIGl0IGZpcnN0OiBjb3JydXB0IHJlY29yZHMgbXVzdCBiZSByZW1vdmFibGUuDQogICAgZnVuYyByZW1vdmUoZm9yIGlkOiBVVUlEKSB0aHJvd3Mgew0KICAgICAgICBsZXQgc3RhdHVzID0gU2VjSXRlbURlbGV0ZShiYXNlUXVlcnkoaWQpIGFzIENGRGljdGlvbmFyeSkNCiAgICAgICAgZ3VhcmQgc3RhdHVzID09IGVyclNlY1N1Y2Nlc3MgfHwgc3RhdHVzID09IGVyclNlY0l0ZW1Ob3RGb3VuZCBlbHNlIHsgdGhyb3cgRmFpbHVyZS5zeXN0ZW0oc3RhdHVzKSB9DQogICAgfQ0KDQogICAgZnVuYyBsb2FkKGZvciBpZDogVVVJRCkgdGhyb3dzIC0+IFJlY29yZCB7DQogICAgICAgIHZhciBxdWVyeSA9IGJhc2VRdWVyeShpZCkNCiAgICAgICAgcXVlcnlba1NlY1JldHVybkRhdGEgYXMgU3RyaW5nXSA9IHRydWUNCiAgICAgICAgcXVlcnlba1NlY01hdGNoTGltaXQgYXMgU3RyaW5nXSA9IGtTZWNNYXRjaExpbWl0T25lDQogICAgICAgIHZhciByZXN1bHQ6IENGVHlwZVJlZj8NCiAgICAgICAgbGV0IHN0YXR1cyA9IFNlY0l0ZW1Db3B5TWF0Y2hpbmcocXVlcnkgYXMgQ0ZEaWN0aW9uYXJ5LCAmcmVzdWx0KQ0KICAgICAgICBpZiBzdGF0dXMgPT0gZXJyU2VjSXRlbU5vdEZvdW5kIHsgcmV0dXJuIFJlY29yZCgpIH0NCiAgICAgICAgZ3VhcmQgc3RhdHVzID09IGVyclNlY1N1Y2Nlc3MgZWxzZSB7IHRocm93IEZhaWx1cmUuc3lzdGVtKHN0YXR1cykgfQ0KICAgICAgICBndWFyZCBsZXQgZGF0YSA9IHJlc3VsdCBhcz8gRGF0YSwNCiAgICAgICAgICAgICAgbGV0IHJlY29yZCA9IHRyeT8gSlNPTkRlY29kZXIoKS5kZWNvZGUoUmVjb3JkLnNlbGYsIGZyb206IGRhdGEpLA0KICAgICAgICAgICAgICBbcmVjb3JkLmNvbmZpcm1lZEtleSwgcmVjb3JkLnBlbmRpbmdLZXldLmFsbFNhdGlzZnkoeyAkMCA9PSBuaWwgfHwgJDAhLmNvdW50ID09IDMyIHx8ICQwIS5jb3VudCA9PSAxNiB9KQ0KICAgICAgICBlbHNlIHsgdGhyb3cgRmFpbHVyZS5pbnZhbGlkUmVjb3JkIH0NCiAgICAgICAgcmV0dXJuIHJlY29yZA0KICAgIH0NCg0KICAgIC8vLyBSZXVzZSBhIHBlbmRpbmcga2V5IG9uIGFuIGV4cGxpY2l0bHkgcmVxdWVzdGVkIHJldHJ5IGluc3RlYWQgb2Ygb3ZlcndyaXRpbmcgaXQsDQogICAgLy8vIHVubGVzcyBhIGZyZXNoIHJlLXBhaXIgZXhwbGljaXRseSByZXF1ZXN0cyBhIG5ldyBjYW5kaWRhdGUuDQogICAgZnVuYyBwcmVwYXJlQ2FuZGlkYXRlKGZvciBpZDogVVVJRCwgZm9yY2VOZXc6IEJvb2wgPSBmYWxzZSkgdGhyb3dzIC0+IERhdGEgew0KICAgICAgICB2YXIgcmVjb3JkID0gdHJ5IGxvYWQoZm9yOiBpZCkNCiAgICAgICAgaWYgIWZvcmNlTmV3LCBsZXQgcGVuZGluZyA9IHJlY29yZC5wZW5kaW5nS2V5IHsgcmV0dXJuIHBlbmRpbmcgfQ0KICAgICAgICB2YXIgYnl0ZXMgPSBbVUludDhdKHJlcGVhdGluZzogMCwgY291bnQ6IDMyKQ0KICAgICAgICBsZXQgc3RhdHVzID0gU2VjUmFuZG9tQ29weUJ5dGVzKGtTZWNSYW5kb21EZWZhdWx0LCBieXRlcy5jb3VudCwgJmJ5dGVzKQ0KICAgICAgICBndWFyZCBzdGF0dXMgPT0gZXJyU2VjU3VjY2VzcyBlbHNlIHsgdGhyb3cgRmFpbHVyZS5zeXN0ZW0oc3RhdHVzKSB9DQogICAgICAgIGxldCBjYW5kaWRhdGUgPSBEYXRhKGJ5dGVzKQ0KICAgICAgICByZWNvcmQucGVuZGluZ0tleSA9IGNhbmRpZGF0ZQ0KICAgICAgICByZWNvcmQucGVuZGluZ1dyaXRlQWNrbm93bGVkZ2VkID0gZmFsc2UNCiAgICAgICAgdHJ5IHNhdmUocmVjb3JkLCBmb3I6IGlkKQ0KICAgICAgICByZXR1cm4gY2FuZGlkYXRlDQogICAgfQ0KDQogICAgZnVuYyBhY2tub3dsZWRnZVdyaXRlKF8ga2V5OiBEYXRhLCBmb3IgaWQ6IFVVSUQpIHRocm93cyB7DQogICAgICAgIHZhciByZWNvcmQgPSB0cnkgbG9hZChmb3I6IGlkKQ0KICAgICAgICBndWFyZCByZWNvcmQucGVuZGluZ0tleSA9PSBrZXkgZWxzZSB7IHRocm93IEZhaWx1cmUuaW52YWxpZFJlY29yZCB9DQogICAgICAgIHJlY29yZC5wZW5kaW5nV3JpdGVBY2tub3dsZWRnZWQgPSB0cnVlDQogICAgICAgIHRyeSBzYXZlKHJlY29yZCwgZm9yOiBpZCkNCiAgICB9DQoNCiAgICAvLy8gT25seSBhbiBhdXRoZW50aWNhdGVkIDVEIHN1Y2Nlc3MgcHJvbW90ZXMgYSBrZXkuIEEgZmFpbGVkIGF0dGVtcHQgcmV0YWlucw0KICAgIC8vLyBib3RoIHRoZSBvcmlnaW5hbCBjb25maXJtZWQga2V5IGFuZCB0aGUgd3JpdGUtYWhlYWQgY2FuZGlkYXRlLg0KICAgIGZ1bmMgY29uZmlybUF1dGhlbnRpY2F0aW9uKF8ga2V5OiBEYXRhLCBmb3IgaWQ6IFVVSUQpIHRocm93cyB7DQogICAgICAgIHZhciByZWNvcmQgPSB0cnkgbG9hZChmb3I6IGlkKQ0KICAgICAgICBndWFyZCByZWNvcmQucGVuZGluZ0tleSA9PSBrZXkgfHwgcmVjb3JkLmNvbmZpcm1lZEtleSA9PSBrZXkgZWxzZSB7IHRocm93IEZhaWx1cmUuaW52YWxpZFJlY29yZCB9DQogICAgICAgIHJlY29yZC5jb25maXJtZWRLZXkgPSBrZXkNCiAgICAgICAgaWYgcmVjb3JkLnBlbmRpbmdLZXkgPT0ga2V5IHsNCiAgICAgICAgICAgIHJlY29yZC5wZW5kaW5nS2V5ID0gbmlsDQogICAgICAgICAgICByZWNvcmQucGVuZGluZ1dyaXRlQWNrbm93bGVkZ2VkID0gZmFsc2UNCiAgICAgICAgfQ0KICAgICAgICB0cnkgc2F2ZShyZWNvcmQsIGZvcjogaWQpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIGJhc2VRdWVyeShfIGlkOiBVVUlEKSAtPiBbU3RyaW5nOiBBbnldIHsNCiAgICAgICAgW2tTZWNDbGFzcyBhcyBTdHJpbmc6IGtTZWNDbGFzc0dlbmVyaWNQYXNzd29yZCwNCiAgICAgICAgIGtTZWNBdHRyU2VydmljZSBhcyBTdHJpbmc6IHNlcnZpY2UsDQogICAgICAgICBrU2VjQXR0ckFjY291bnQgYXMgU3RyaW5nOiBpZC51dWlkU3RyaW5nXQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuYyBzYXZlKF8gcmVjb3JkOiBSZWNvcmQsIGZvciBpZDogVVVJRCkgdGhyb3dzIHsNCiAgICAgICAgbGV0IGRhdGEgPSB0cnkgSlNPTkVuY29kZXIoKS5lbmNvZGUocmVjb3JkKQ0KICAgICAgICBsZXQgcXVlcnkgPSBiYXNlUXVlcnkoaWQpDQogICAgICAgIGxldCB1cGRhdGU6IFtTdHJpbmc6IEFueV0gPSBba1NlY1ZhbHVlRGF0YSBhcyBTdHJpbmc6IGRhdGEsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrU2VjQXR0ckFjY2Vzc2libGUgYXMgU3RyaW5nOiBrU2VjQXR0ckFjY2Vzc2libGVBZnRlckZpcnN0VW5sb2NrVGhpc0RldmljZU9ubHldDQogICAgICAgIGxldCBzdGF0dXMgPSBTZWNJdGVtVXBkYXRlKHF1ZXJ5IGFzIENGRGljdGlvbmFyeSwgdXBkYXRlIGFzIENGRGljdGlvbmFyeSkNCiAgICAgICAgaWYgc3RhdHVzID09IGVyclNlY0l0ZW1Ob3RGb3VuZCB7DQogICAgICAgICAgICBsZXQgaW5zZXJ0aW9uID0gcXVlcnkubWVyZ2luZyh1cGRhdGUpIHsgXywgbmV3IGluIG5ldyB9DQogICAgICAgICAgICBsZXQgYWRkU3RhdHVzID0gU2VjSXRlbUFkZChpbnNlcnRpb24gYXMgQ0ZEaWN0aW9uYXJ5LCBuaWwpDQogICAgICAgICAgICBndWFyZCBhZGRTdGF0dXMgPT0gZXJyU2VjU3VjY2VzcyBlbHNlIHsgdGhyb3cgRmFpbHVyZS5zeXN0ZW0oYWRkU3RhdHVzKSB9DQogICAgICAgIH0gZWxzZSBpZiBzdGF0dXMgIT0gZXJyU2VjU3VjY2VzcyB7DQogICAgICAgICAgICB0aHJvdyBGYWlsdXJlLnN5c3RlbShzdGF0dXMpDQogICAgICAgIH0NCiAgICB9DQp9DQo=
+import Foundation
+import Security
+
+/// Keys never leave the device's Keychain. Pending material is saved before SET_PWD,
+/// so a connection loss after the vehicle writes it cannot discard the only copy.
+struct NinebotVehicleKeyStore {
+    struct Record: Codable {
+        var confirmedKey: Data?
+        var pendingKey: Data?
+        var pendingWriteAcknowledged = false
+
+        var authenticationCandidates: [Data] {
+            var result: [Data] = []
+            if let pendingKey { result.append(pendingKey) }
+            if let confirmedKey, !result.contains(confirmedKey) { result.append(confirmedKey) }
+            return result
+        }
+    }
+
+    enum Failure: LocalizedError {
+        case system(OSStatus)
+        case invalidRecord
+        var errorDescription: String? {
+            switch self {
+            case .system(let code): return CWL("钥匙串无法访问（{1}）；请先解锁 iPhone。", [String(code)])
+            case .invalidRecord: return CWL("保存的蓝牙密钥记录无效；原记录未修改。")
+            }
+        }
+    }
+
+    private let service: String
+
+    init(profileSuffix: String = "") {
+        service = "local.tds.carkit.ninebot.ble-v2" + profileSuffix
+    }
+
+    /// Delete the exact vehicle record, including confirmed and pending keys.
+    /// This deliberately does not load/decode it first: corrupt records must be removable.
+    func remove(for id: UUID) throws {
+        let status = SecItemDelete(baseQuery(id) as CFDictionary)
+        guard status == errSecSuccess || status == errSecItemNotFound else { throw Failure.system(status) }
+    }
+
+    func load(for id: UUID) throws -> Record {
+        var query = baseQuery(id)
+        query[kSecReturnData as String] = true
+        query[kSecMatchLimit as String] = kSecMatchLimitOne
+        var result: CFTypeRef?
+        let status = SecItemCopyMatching(query as CFDictionary, &result)
+        if status == errSecItemNotFound { return Record() }
+        guard status == errSecSuccess else { throw Failure.system(status) }
+        guard let data = result as? Data,
+              let record = try? JSONDecoder().decode(Record.self, from: data),
+              [record.confirmedKey, record.pendingKey].allSatisfy({ $0 == nil || $0!.count == 32 || $0!.count == 16 })
+        else { throw Failure.invalidRecord }
+        return record
+    }
+
+    /// Reuse a pending key on an explicitly requested retry instead of overwriting it,
+    /// unless a fresh re-pair explicitly requests a new candidate.
+    func prepareCandidate(for id: UUID, forceNew: Bool = false) throws -> Data {
+        var record = try load(for: id)
+        if !forceNew, let pending = record.pendingKey { return pending }
+        var bytes = [UInt8](repeating: 0, count: 32)
+        let status = SecRandomCopyBytes(kSecRandomDefault, bytes.count, &bytes)
+        guard status == errSecSuccess else { throw Failure.system(status) }
+        let candidate = Data(bytes)
+        record.pendingKey = candidate
+        record.pendingWriteAcknowledged = false
+        try save(record, for: id)
+        return candidate
+    }
+
+    func acknowledgeWrite(_ key: Data, for id: UUID) throws {
+        var record = try load(for: id)
+        guard record.pendingKey == key else { throw Failure.invalidRecord }
+        record.pendingWriteAcknowledged = true
+        try save(record, for: id)
+    }
+
+    /// Only an authenticated 5D success promotes a key. A failed attempt retains
+    /// both the original confirmed key and the write-ahead candidate.
+    func confirmAuthentication(_ key: Data, for id: UUID) throws {
+        var record = try load(for: id)
+        guard record.pendingKey == key || record.confirmedKey == key else { throw Failure.invalidRecord }
+        record.confirmedKey = key
+        if record.pendingKey == key {
+            record.pendingKey = nil
+            record.pendingWriteAcknowledged = false
+        }
+        try save(record, for: id)
+    }
+
+    private func baseQuery(_ id: UUID) -> [String: Any] {
+        [kSecClass as String: kSecClassGenericPassword,
+         kSecAttrService as String: service,
+         kSecAttrAccount as String: id.uuidString]
+    }
+
+    private func save(_ record: Record, for id: UUID) throws {
+        let data = try JSONEncoder().encode(record)
+        let query = baseQuery(id)
+        let update: [String: Any] = [kSecValueData as String: data,
+                                    kSecAttrAccessible as String: kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly]
+        let status = SecItemUpdate(query as CFDictionary, update as CFDictionary)
+        if status == errSecItemNotFound {
+            let insertion = query.merging(update) { _, new in new }
+            let addStatus = SecItemAdd(insertion as CFDictionary, nil)
+            guard addStatus == errSecSuccess else { throw Failure.system(addStatus) }
+        } else if status != errSecSuccess {
+            throw Failure.system(status)
+        }
+    }
+}

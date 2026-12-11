@@ -1,1 +1,24 @@
-IyDotKHnjK7mjIfljZcNCg0K57K+566A5YiG5pSv55qE6IyD5Zu05pivKirmtY/op4jlmaggKyDkuZ3lj7cgNSDlr7gqKui+k+WHuuOAguivt+WLv+mHjeaWsOW8leWFpeWFtuS7lui9puWei+aIluWNj+iurui+k+WHuuOAgg0KDQrkuIDkuKogUFIg5bC96YeP6Kej5Yaz5LiA5Liq5Y+v54us56uL5a6h6ZiF55qE6Zeu6aKY44CC5aaC5p6c5ZCM5pe26KaB5pS55YWx5Lqr6YC76L6R44CB6Z+z6aKR44CB6YeN6L+e44CB562+5ZCN5oiW5omT5YyF77yM6K+35ouG5oiQ54us56uL5o+Q5Lqk77yM5pa55L6/5YiG5Yir6aqM6K+B5ZKM5Zue6YCA44CCDQoNCiMjIFBSIOivtOaYjg0KDQotICoq5pS55YqoKirjgILor7TmmI7mtonlj4rnmoTlubPlj7DkuI7lip/og73jgILmlLnliqjkuZ3lj7fmipXlsY/ml7bms6jmmI7ku6rooajlm7rku7bniYjmnKzvvIzmiYvovrnmn6XkuI3liLDnmoTlj6/ku6XmoIfkuLrmnKrnn6XjgIINCi0gKirlvbHlk43ojIPlm7QqKuOAguivtOaYjuaUueWKqOWPquW9seWTjeS5neWPt+i+k+WHuuOAgea1j+iniOWZqOi+k+WHuu+8jOi/mOaYr+S8muW9seWTjeWFseS6q+mAu+i+keOAguWmguaenOS9v+eUqOS6huWFtuS7lumhueebrueahOa6kOeggeaIluWNj+iurui1hOaWme+8jOivt+azqOaYjuadpea6kOWSjOiuuOWPr+OAgg0KLSAqKuW3sumqjOivgSoq44CC5rOo5piO5rWL6K+V54mI5pys44CB6K6+5aSH5ZKM57uT5p6c44CC57yW6K+R44CB5qih5ouf5Luq6KGo44CB5a6e6L2m5Ye655S744CB5oyB57ut5oqV5bGP5ZKM5pat57q/5Zue6L+e5YiG5Yir6K6w5b2V44CC5pyJ5pel5b+X5pe25o+Q5L6b55u45YWz54mH5q6177yM5YWI56e76ZmkIFdpLUZpIOWvhueggeOAgemFjeS7tui6q+S7veaWh+S7tuWPiuS4quS6uuS/oeaBr+OAgg0KLSAqKuW+hemqjOivgSoq44CC5YiX5Ye65omL6L6557y65bCR55qE6K6+5aSH77yM5Lul5Y+K5LuN6ZyA5aSN5rWL55qE5Zy65pmv44CCDQoNCiMjIOaPkOS6pOS4juajgOafpQ0KDQrmjqjojZDkvb/nlKggYHR5cGUoc2NvcGUpOiDmkZjopoFg77yM5L6L5aaCIGBmaXgoaW9zKTog5L+u5aSN5Lmd5Y+35Luq6KGo5pat57q/5Zue6L+eYOOAguaRmOimgeWPr+eUqOS4reaWh+aIluiLseaWh+OAgue7tOaKpOiAheaVtOWQiOWklumDqOi0oeeMruaXtuS/neeVmeS9nOiAheaPkOS6pO+8jOmAgumFjeS4u+e6v+eahOS/ruaUueWNleeLrOaPkOS6pOOAgg0KDQrlkJEgYG1haW5gIOWPkei1tyBQUiDlkI7vvIzlj6/lnKggQ2hlY2tzIOafpeeciyBTd2lmdCDmoLjlv4PmtYvor5XjgILmnKzlnLDlj6/ku6Xov5DooYzvvJoNCg0KYGBgc2gNCmJhc2ggVG9vbHMvdGVzdC5zaA0KYGBgDQoNCua1i+ivlemcgOimgSBtYWNPUyDlkowgU3dpZnQg5bel5YW36ZO+44CC5Lmd5Y+3IDUg5a+45a6e6L2m5Ye655S75Y+K6ZW/5pe26Ze06L+Q6KGM5LuN6ZyA5a+55bqU6K6+5aSH5a6e5rWL44CCDQo=
+# 贡献指南
+
+精简分支的范围是**浏览器 + 九号 5 寸**输出。请勿重新引入其他车型或协议输出。
+
+一个 PR 尽量解决一个可独立审阅的问题。如果同时要改共享逻辑、音频、重连、签名或打包，请拆成独立提交，方便分别验证和回退。
+
+## PR 说明
+
+- **改动**。说明涉及的平台与功能。改动九号投屏时注明仪表固件版本，手边查不到的可以标为未知。
+- **影响范围**。说明改动只影响九号输出、浏览器输出，还是会影响共享逻辑。如果使用了其他项目的源码或协议资料，请注明来源和许可。
+- **已验证**。注明测试版本、设备和结果。编译、模拟仪表、实车出画、持续投屏和断线回连分别记录。有日志时提供相关片段，先移除 Wi-Fi 密码、配件身份文件及个人信息。
+- **待验证**。列出手边缺少的设备，以及仍需复测的场景。
+
+## 提交与检查
+
+推荐使用 `type(scope): 摘要`，例如 `fix(ios): 修复九号仪表断线回连`。摘要可用中文或英文。维护者整合外部贡献时保留作者提交，适配主线的修改单独提交。
+
+向 `main` 发起 PR 后，可在 Checks 查看 Swift 核心测试。本地可以运行：
+
+```sh
+bash Tools/test.sh
+```
+
+测试需要 macOS 和 Swift 工具链。九号 5 寸实车出画及长时间运行仍需对应设备实测。

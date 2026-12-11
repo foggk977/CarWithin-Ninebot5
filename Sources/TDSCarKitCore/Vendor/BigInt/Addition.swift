@@ -1,1 +1,126 @@
-Ly8NCi8vICBBZGRpdGlvbi5zd2lmdA0KLy8gIEJpZ0ludA0KLy8NCi8vICBDcmVhdGVkIGJ5IEvDoXJvbHkgTMWRcmVudGV5IG9uIDIwMTYtMDEtMDMuDQovLyAgQ29weXJpZ2h0IMKpIDIwMTYtMjAxNyBLw6Fyb2x5IEzFkXJlbnRleS4NCi8vDQoNCmV4dGVuc2lvbiBCaWdVSW50IHsNCiAgICAvL01BUks6IEFkZGl0aW9uDQogICAgDQogICAgLy8vIEFkZCBgd29yZGAgdG8gdGhpcyBpbnRlZ2VyIGluIHBsYWNlLg0KICAgIC8vLyBgd29yZGAgaXMgc2hpZnRlZCBgc2hpZnRgIHdvcmRzIHRvIHRoZSBsZWZ0IGJlZm9yZSBiZWluZyBhZGRlZC4NCiAgICAvLy8NCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKG1heChjb3VudCwgc2hpZnQpKQ0KICAgIGludGVybmFsIG11dGF0aW5nIGZ1bmMgYWRkV29yZChfIHdvcmQ6IFdvcmQsIHNoaWZ0ZWRCeSBzaGlmdDogSW50ID0gMCkgew0KICAgICAgICBwcmVjb25kaXRpb24oc2hpZnQgPj0gMCkNCiAgICAgICAgdmFyIGNhcnJ5ID0gd29yZA0KICAgICAgICB2YXIgaSA9IHNoaWZ0DQogICAgICAgIHdoaWxlIGNhcnJ5ID4gMCB7DQogICAgICAgICAgICBsZXQgKGQsIGMpID0gc2VsZltpXS5hZGRpbmdSZXBvcnRpbmdPdmVyZmxvdyhjYXJyeSkNCiAgICAgICAgICAgIHNlbGZbaV0gPSBkDQogICAgICAgICAgICBjYXJyeSA9IChjID8gMSA6IDApDQogICAgICAgICAgICBpICs9IDENCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8vLyBBZGQgdGhlIGRpZ2l0IGBkYCB0byB0aGlzIGludGVnZXIgYW5kIHJldHVybiB0aGUgcmVzdWx0Lg0KICAgIC8vLyBgZGAgaXMgc2hpZnRlZCBgc2hpZnRgIHdvcmRzIHRvIHRoZSBsZWZ0IGJlZm9yZSBiZWluZyBhZGRlZC4NCiAgICAvLy8NCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKG1heChjb3VudCwgc2hpZnQpKQ0KICAgIGludGVybmFsIGZ1bmMgYWRkaW5nV29yZChfIHdvcmQ6IFdvcmQsIHNoaWZ0ZWRCeSBzaGlmdDogSW50ID0gMCkgLT4gQmlnVUludCB7DQogICAgICAgIHZhciByID0gc2VsZg0KICAgICAgICByLmFkZFdvcmQod29yZCwgc2hpZnRlZEJ5OiBzaGlmdCkNCiAgICAgICAgcmV0dXJuIHINCiAgICB9DQoNCiAgICAvLy8gQWRkIGBiYCB0byB0aGlzIGludGVnZXIgaW4gcGxhY2UuDQogICAgLy8vIGBiYCBpcyBzaGlmdGVkIGBzaGlmdGAgd29yZHMgdG8gdGhlIGxlZnQgYmVmb3JlIGJlaW5nIGFkZGVkLg0KICAgIC8vLw0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8obWF4KGNvdW50LCBiLmNvdW50ICsgc2hpZnQpKQ0KICAgIGludGVybmFsIG11dGF0aW5nIGZ1bmMgYWRkKF8gYjogQmlnVUludCwgc2hpZnRlZEJ5IHNoaWZ0OiBJbnQgPSAwKSB7DQogICAgICAgIHByZWNvbmRpdGlvbihzaGlmdCA+PSAwKQ0KICAgICAgICB2YXIgY2FycnkgPSBmYWxzZQ0KICAgICAgICB2YXIgYmkgPSAwDQogICAgICAgIGxldCBiYyA9IGIuY291bnQNCiAgICAgICAgd2hpbGUgYmkgPCBiYyB8fCBjYXJyeSB7DQogICAgICAgICAgICBsZXQgYWkgPSBzaGlmdCArIGJpDQogICAgICAgICAgICBsZXQgKGQsIGMpID0gc2VsZlthaV0uYWRkaW5nUmVwb3J0aW5nT3ZlcmZsb3coYltiaV0pDQogICAgICAgICAgICBpZiBjYXJyeSB7DQogICAgICAgICAgICAgICAgbGV0IChkMiwgYzIpID0gZC5hZGRpbmdSZXBvcnRpbmdPdmVyZmxvdygxKQ0KICAgICAgICAgICAgICAgIHNlbGZbYWldID0gZDINCiAgICAgICAgICAgICAgICBjYXJyeSA9IGMgfHwgYzINCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGVsc2Ugew0KICAgICAgICAgICAgICAgIHNlbGZbYWldID0gZA0KICAgICAgICAgICAgICAgIGNhcnJ5ID0gYw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgYmkgKz0gMQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8vIEFkZCBgYmAgdG8gdGhpcyBpbnRlZ2VyIGFuZCByZXR1cm4gdGhlIHJlc3VsdC4NCiAgICAvLy8gYGJgIGlzIHNoaWZ0ZWQgYHNoaWZ0YCB3b3JkcyB0byB0aGUgbGVmdCBiZWZvcmUgYmVpbmcgYWRkZWQuDQogICAgLy8vDQogICAgLy8vIC0gQ29tcGxleGl0eTogTyhtYXgoY291bnQsIGIuY291bnQgKyBzaGlmdCkpDQogICAgaW50ZXJuYWwgZnVuYyBhZGRpbmcoXyBiOiBCaWdVSW50LCBzaGlmdGVkQnkgc2hpZnQ6IEludCA9IDApIC0+IEJpZ1VJbnQgew0KICAgICAgICB2YXIgciA9IHNlbGYNCiAgICAgICAgci5hZGQoYiwgc2hpZnRlZEJ5OiBzaGlmdCkNCiAgICAgICAgcmV0dXJuIHINCiAgICB9DQoNCiAgICAvLy8gSW5jcmVtZW50IHRoaXMgaW50ZWdlciBieSBvbmUuIElmIGBzaGlmdGAgaXMgbm9uLXplcm8sIGl0IHNlbGVjdHMNCiAgICAvLy8gdGhlIHdvcmQgdGhhdCBpcyB0byBiZSBpbmNyZW1lbnRlZC4NCiAgICAvLy8NCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50ICsgc2hpZnQpDQogICAgaW50ZXJuYWwgbXV0YXRpbmcgZnVuYyBpbmNyZW1lbnQoc2hpZnRlZEJ5IHNoaWZ0OiBJbnQgPSAwKSB7DQogICAgICAgIHNlbGYuYWRkV29yZCgxLCBzaGlmdGVkQnk6IHNoaWZ0KQ0KICAgIH0NCg0KICAgIC8vLyBBZGQgYGFgIGFuZCBgYmAgdG9nZXRoZXIgYW5kIHJldHVybiB0aGUgcmVzdWx0Lg0KICAgIC8vLw0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8obWF4KGEuY291bnQsIGIuY291bnQpKQ0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyArKGE6IEJpZ1VJbnQsIGI6IEJpZ1VJbnQpIC0+IEJpZ1VJbnQgew0KICAgICAgICByZXR1cm4gYS5hZGRpbmcoYikNCiAgICB9DQoNCiAgICAvLy8gQWRkIGBhYCBhbmQgYGJgIHRvZ2V0aGVyLCBhbmQgc3RvcmUgdGhlIHN1bSBpbiBgYWAuDQogICAgLy8vDQogICAgLy8vIC0gQ29tcGxleGl0eTogTyhtYXgoYS5jb3VudCwgYi5jb3VudCkpDQogICAgcHVibGljIHN0YXRpYyBmdW5jICs9KGE6IGlub3V0IEJpZ1VJbnQsIGI6IEJpZ1VJbnQpIHsNCiAgICAgICAgYS5hZGQoYiwgc2hpZnRlZEJ5OiAwKQ0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIEJpZ0ludCB7DQogICAgLy8vIEFkZCBgYWAgdG8gYGJgIGFuZCByZXR1cm4gdGhlIHJlc3VsdC4NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgKyhhOiBCaWdJbnQsIGI6IEJpZ0ludCkgLT4gQmlnSW50IHsNCiAgICAgICAgc3dpdGNoIChhLnNpZ24sIGIuc2lnbikgew0KICAgICAgICBjYXNlICgucGx1cywgLnBsdXMpOg0KICAgICAgICAgICAgcmV0dXJuIEJpZ0ludChzaWduOiAucGx1cywgbWFnbml0dWRlOiBhLm1hZ25pdHVkZSArIGIubWFnbml0dWRlKQ0KICAgICAgICBjYXNlICgubWludXMsIC5taW51cyk6DQogICAgICAgICAgICByZXR1cm4gQmlnSW50KHNpZ246IC5taW51cywgbWFnbml0dWRlOiBhLm1hZ25pdHVkZSArIGIubWFnbml0dWRlKQ0KICAgICAgICBjYXNlICgucGx1cywgLm1pbnVzKToNCiAgICAgICAgICAgIGlmIGEubWFnbml0dWRlID49IGIubWFnbml0dWRlIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gQmlnSW50KHNpZ246IC5wbHVzLCBtYWduaXR1ZGU6IGEubWFnbml0dWRlIC0gYi5tYWduaXR1ZGUpDQogICAgICAgICAgICB9DQogICAgICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gQmlnSW50KHNpZ246IC5taW51cywgbWFnbml0dWRlOiBiLm1hZ25pdHVkZSAtIGEubWFnbml0dWRlKQ0KICAgICAgICAgICAgfQ0KICAgICAgICBjYXNlICgubWludXMsIC5wbHVzKToNCiAgICAgICAgICAgIGlmIGIubWFnbml0dWRlID49IGEubWFnbml0dWRlIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gQmlnSW50KHNpZ246IC5wbHVzLCBtYWduaXR1ZGU6IGIubWFnbml0dWRlIC0gYS5tYWduaXR1ZGUpDQogICAgICAgICAgICB9DQogICAgICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gQmlnSW50KHNpZ246IC5taW51cywgbWFnbml0dWRlOiBhLm1hZ25pdHVkZSAtIGIubWFnbml0dWRlKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8vIEFkZCBgYmAgdG8gYGFgIGluIHBsYWNlLg0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyArPShhOiBpbm91dCBCaWdJbnQsIGI6IEJpZ0ludCkgew0KICAgICAgICBhID0gYSArIGINCiAgICB9DQp9DQoNCg==
+//
+//  Addition.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2016-01-03.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+extension BigUInt {
+    //MARK: Addition
+    
+    /// Add `word` to this integer in place.
+    /// `word` is shifted `shift` words to the left before being added.
+    ///
+    /// - Complexity: O(max(count, shift))
+    internal mutating func addWord(_ word: Word, shiftedBy shift: Int = 0) {
+        precondition(shift >= 0)
+        var carry = word
+        var i = shift
+        while carry > 0 {
+            let (d, c) = self[i].addingReportingOverflow(carry)
+            self[i] = d
+            carry = (c ? 1 : 0)
+            i += 1
+        }
+    }
+
+    /// Add the digit `d` to this integer and return the result.
+    /// `d` is shifted `shift` words to the left before being added.
+    ///
+    /// - Complexity: O(max(count, shift))
+    internal func addingWord(_ word: Word, shiftedBy shift: Int = 0) -> BigUInt {
+        var r = self
+        r.addWord(word, shiftedBy: shift)
+        return r
+    }
+
+    /// Add `b` to this integer in place.
+    /// `b` is shifted `shift` words to the left before being added.
+    ///
+    /// - Complexity: O(max(count, b.count + shift))
+    internal mutating func add(_ b: BigUInt, shiftedBy shift: Int = 0) {
+        precondition(shift >= 0)
+        var carry = false
+        var bi = 0
+        let bc = b.count
+        while bi < bc || carry {
+            let ai = shift + bi
+            let (d, c) = self[ai].addingReportingOverflow(b[bi])
+            if carry {
+                let (d2, c2) = d.addingReportingOverflow(1)
+                self[ai] = d2
+                carry = c || c2
+            }
+            else {
+                self[ai] = d
+                carry = c
+            }
+            bi += 1
+        }
+    }
+
+    /// Add `b` to this integer and return the result.
+    /// `b` is shifted `shift` words to the left before being added.
+    ///
+    /// - Complexity: O(max(count, b.count + shift))
+    internal func adding(_ b: BigUInt, shiftedBy shift: Int = 0) -> BigUInt {
+        var r = self
+        r.add(b, shiftedBy: shift)
+        return r
+    }
+
+    /// Increment this integer by one. If `shift` is non-zero, it selects
+    /// the word that is to be incremented.
+    ///
+    /// - Complexity: O(count + shift)
+    internal mutating func increment(shiftedBy shift: Int = 0) {
+        self.addWord(1, shiftedBy: shift)
+    }
+
+    /// Add `a` and `b` together and return the result.
+    ///
+    /// - Complexity: O(max(a.count, b.count))
+    public static func +(a: BigUInt, b: BigUInt) -> BigUInt {
+        return a.adding(b)
+    }
+
+    /// Add `a` and `b` together, and store the sum in `a`.
+    ///
+    /// - Complexity: O(max(a.count, b.count))
+    public static func +=(a: inout BigUInt, b: BigUInt) {
+        a.add(b, shiftedBy: 0)
+    }
+}
+
+extension BigInt {
+    /// Add `a` to `b` and return the result.
+    public static func +(a: BigInt, b: BigInt) -> BigInt {
+        switch (a.sign, b.sign) {
+        case (.plus, .plus):
+            return BigInt(sign: .plus, magnitude: a.magnitude + b.magnitude)
+        case (.minus, .minus):
+            return BigInt(sign: .minus, magnitude: a.magnitude + b.magnitude)
+        case (.plus, .minus):
+            if a.magnitude >= b.magnitude {
+                return BigInt(sign: .plus, magnitude: a.magnitude - b.magnitude)
+            }
+            else {
+                return BigInt(sign: .minus, magnitude: b.magnitude - a.magnitude)
+            }
+        case (.minus, .plus):
+            if b.magnitude >= a.magnitude {
+                return BigInt(sign: .plus, magnitude: b.magnitude - a.magnitude)
+            }
+            else {
+                return BigInt(sign: .minus, magnitude: a.magnitude - b.magnitude)
+            }
+        }
+    }
+
+    /// Add `b` to `a` in place.
+    public static func +=(a: inout BigInt, b: BigInt) {
+        a = a + b
+    }
+}
+

@@ -1,1 +1,90 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBOZXR3b3JrDQppbXBvcnQgRGFyd2luDQoNCi8vLyBPYnNlcnZlcyB0aGUgcGhvbmUncyBDYXJQbGF5IGNvbnRyb2wgc2VydmljZS4gRGlzY292ZXJ5IGlzIGRpYWdub3N0aWMgdW50aWwgYQ0KLy8vIHNlcnZpY2UgY2FuIGJlIG1hdGNoZWQgdG8gdGhlIGludGVuZGVkIHBob25lOyBuZXZlciB0cmlnZ2VycyB1bnJlbGF0ZWQgcGVlcnMuDQpmaW5hbCBjbGFzcyBDYXJQbGF5Q29udHJvbEJyb3dzZXIgew0KICAgIHByaXZhdGUgdmFyIGJyb3dzZXI6IE5XQnJvd3Nlcj8NCiAgICB2YXIgb25Mb2c6ICgoU3RyaW5nKSAtPiBWb2lkKT8NCiAgICBmdW5jIHN0YXJ0KCkgew0KICAgICAgICBzdG9wKCkNCiAgICAgICAgbGV0IGJyb3dzZXIgPSBOV0Jyb3dzZXIoZm9yOiAuYm9uam91cldpdGhUWFRSZWNvcmQodHlwZTogIl9jYXJwbGF5LWN0cmwuX3RjcCIsIGRvbWFpbjogbmlsKSwgdXNpbmc6IC50Y3ApDQogICAgICAgIHNlbGYuYnJvd3NlciA9IGJyb3dzZXINCiAgICAgICAgYnJvd3Nlci5zdGF0ZVVwZGF0ZUhhbmRsZXIgPSB7IFt3ZWFrIHNlbGZdIHN0YXRlIGluDQogICAgICAgICAgICBpZiBjYXNlIC5mYWlsZWQobGV0IGVycm9yKSA9IHN0YXRlIHsgc2VsZj8ub25Mb2c/KENXTCgiQ2FyUGxheSDmjqfliLbmnI3liqHlj5HnjrDlpLHotKXvvJp7MX0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGVycm9yLmxvY2FsaXplZERlc2NyaXB0aW9uKV0pKSB9DQogICAgICAgIH0NCiAgICAgICAgYnJvd3Nlci5icm93c2VSZXN1bHRzQ2hhbmdlZEhhbmRsZXIgPSB7IFt3ZWFrIHNlbGZdIHJlc3VsdHMsIF8gaW4NCiAgICAgICAgICAgIHNlbGY/Lm9uTG9nPyhDV0woIuWPkeeOsCB7MX0g5LiqIENhclBsYXkg5o6n5Yi25pyN5YqhIiwgW1N0cmluZyhkZXNjcmliaW5nOiByZXN1bHRzLmNvdW50KV0pKQ0KICAgICAgICAgICAgZm9yIHJlc3VsdCBpbiByZXN1bHRzIHsgc2VsZj8ub25Mb2c/KENXTCgiQ2FyUGxheSDmjqfliLbnq6/ngrnvvJp7MX0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IHJlc3VsdC5lbmRwb2ludCldKSkgfQ0KICAgICAgICB9DQogICAgICAgIGJyb3dzZXIuc3RhcnQocXVldWU6IC5tYWluKQ0KICAgIH0NCiAgICBmdW5jIHN0b3AoKSB7IGJyb3dzZXI/LmNhbmNlbCgpOyBicm93c2VyID0gbmlsIH0NCn0NCg0KLy8vIEV4cGxpY2l0bHkgY2hvb3NlIGEgVERTIENhciBLaXQNCi8vLyByZWNlaXZlciwgdGhlbiB1c2UgdGhlIHNvdXJjZSBpUGhvbmUncyBhY2Nlc3NvcnkgdHJhbnNwb3J0IHRvIHJlcXVlc3QgdGhhdCBkaXNwbGF5Lg0KZmluYWwgY2xhc3MgVERTQ2FyS2l0UmVjZWl2ZXJCcm93c2VyOiBOU09iamVjdCwgTmV0U2VydmljZUJyb3dzZXJEZWxlZ2F0ZSwgTmV0U2VydmljZURlbGVnYXRlIHsNCiAgICBzdHJ1Y3QgVGFyZ2V0OiBFcXVhdGFibGUgew0KICAgICAgICBsZXQgbmFtZTogU3RyaW5nDQogICAgICAgIGxldCBhZGRyZXNzOiBTdHJpbmcNCiAgICAgICAgbGV0IHBvcnQ6IFVJbnQxNg0KICAgICAgICBsZXQgZGV2aWNlSUQ6IFN0cmluZw0KICAgIH0NCiAgICBwcml2YXRlIHZhciBicm93c2VyOiBOZXRTZXJ2aWNlQnJvd3Nlcj8NCiAgICBwcml2YXRlIHZhciBzZXJ2aWNlczogW05ldFNlcnZpY2VdID0gW10NCiAgICBwcml2YXRlIHZhciByZXNvbHZlZDogW09iamVjdElkZW50aWZpZXI6IFRhcmdldF0gPSBbOl0NCiAgICB2YXIgb25UYXJnZXRzOiAoKFtUYXJnZXRdKSAtPiBWb2lkKT8NCiAgICB2YXIgb25Mb2c6ICgoU3RyaW5nKSAtPiBWb2lkKT8NCiAgICBmdW5jIHN0YXJ0KCkgew0KICAgICAgICBzdG9wKCkNCiAgICAgICAgbGV0IGJyb3dzZXIgPSBOZXRTZXJ2aWNlQnJvd3NlcigpOyBzZWxmLmJyb3dzZXIgPSBicm93c2VyOyBicm93c2VyLmRlbGVnYXRlID0gc2VsZg0KICAgICAgICBicm93c2VyLnNlYXJjaEZvclNlcnZpY2VzKG9mVHlwZTogUmVjZWl2ZXJDb25maWd1cmF0aW9uLmRpc2NvdmVyeVR5cGUsIGluRG9tYWluOiAibG9jYWwuIikNCiAgICB9DQogICAgZnVuYyBzdG9wKCkgew0KICAgICAgICBicm93c2VyPy5kZWxlZ2F0ZSA9IG5pbDsgYnJvd3Nlcj8uc3RvcCgpOyBicm93c2VyID0gbmlsDQogICAgICAgIHNlcnZpY2VzLmZvckVhY2ggeyAkMC5kZWxlZ2F0ZSA9IG5pbDsgJDAuc3RvcCgpIH07IHNlcnZpY2VzID0gW107IHJlc29sdmVkID0gWzpdDQogICAgfQ0KICAgIGZ1bmMgbmV0U2VydmljZUJyb3dzZXIoXyBicm93c2VyOiBOZXRTZXJ2aWNlQnJvd3NlciwgZGlkRmluZCBzZXJ2aWNlOiBOZXRTZXJ2aWNlLCBtb3JlQ29taW5nOiBCb29sKSB7DQogICAgICAgIGd1YXJkIGJyb3dzZXIgPT09IHNlbGYuYnJvd3NlciBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgc2VydmljZXMuYXBwZW5kKHNlcnZpY2UpOyBzZXJ2aWNlLmRlbGVnYXRlID0gc2VsZjsgc2VydmljZS5yZXNvbHZlKHdpdGhUaW1lb3V0OiA4KQ0KICAgIH0NCiAgICBmdW5jIG5ldFNlcnZpY2VCcm93c2VyKF8gYnJvd3NlcjogTmV0U2VydmljZUJyb3dzZXIsIGRpZFJlbW92ZSBzZXJ2aWNlOiBOZXRTZXJ2aWNlLCBtb3JlQ29taW5nOiBCb29sKSB7DQogICAgICAgIGd1YXJkIGJyb3dzZXIgPT09IHNlbGYuYnJvd3NlciBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgbGV0IHJlbW92ZWQgPSBzZXJ2aWNlcy5maWx0ZXIgeyAkMC5uYW1lID09IHNlcnZpY2UubmFtZSAmJiAkMC50eXBlID09IHNlcnZpY2UudHlwZSAmJiAkMC5kb21haW4gPT0gc2VydmljZS5kb21haW4gfQ0KICAgICAgICByZW1vdmVkLmZvckVhY2ggeyByZXNvbHZlZC5yZW1vdmVWYWx1ZShmb3JLZXk6IE9iamVjdElkZW50aWZpZXIoJDApKTsgJDAuZGVsZWdhdGUgPSBuaWw7ICQwLnN0b3AoKSB9DQogICAgICAgIHNlcnZpY2VzLnJlbW92ZUFsbCB7IGNhbmRpZGF0ZSBpbiByZW1vdmVkLmNvbnRhaW5zIHsgJDAgPT09IGNhbmRpZGF0ZSB9IH07IHB1Ymxpc2goKQ0KICAgIH0NCiAgICBmdW5jIG5ldFNlcnZpY2VCcm93c2VyKF8gYnJvd3NlcjogTmV0U2VydmljZUJyb3dzZXIsIGRpZE5vdFNlYXJjaCBlcnJvckRpY3Q6IFtTdHJpbmc6IE5TTnVtYmVyXSkgew0KICAgICAgICBvbkxvZz8oQ1dMKCLmjqXmlLbnq6/lj5HnjrDlpLHotKXvvJp7MX0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGVycm9yRGljdCldKSkNCiAgICB9DQogICAgZnVuYyBuZXRTZXJ2aWNlRGlkUmVzb2x2ZUFkZHJlc3MoXyBzZW5kZXI6IE5ldFNlcnZpY2UpIHsNCiAgICAgICAgZ3VhcmQgc2VydmljZXMuY29udGFpbnMod2hlcmU6IHsgJDAgPT09IHNlbmRlciB9KSwgbGV0IHR4dERhdGEgPSBzZW5kZXIudHh0UmVjb3JkRGF0YSgpIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBsZXQgdHh0ID0gTmV0U2VydmljZS5kaWN0aW9uYXJ5KGZyb21UWFRSZWNvcmQ6IHR4dERhdGEpDQogICAgICAgIGd1YXJkIHR4dFsiYXBwIl0gPT0gRGF0YSgiVERTQ2FyS2l0Ii51dGY4KSwNCiAgICAgICAgICAgICAgbGV0IGRldmljZUlEID0gdHh0WyJkZXZpY2VpZCJdLmZsYXRNYXAoeyBTdHJpbmcoZGF0YTogJDAsIGVuY29kaW5nOiAudXRmOCkgfSksDQogICAgICAgICAgICAgIGRldmljZUlELnJhbmdlKG9mOiAiXlswLTlBLUZhLWZdezJ9KDpbMC05QS1GYS1mXXsyfSl7NX0kIiwgb3B0aW9uczogLnJlZ3VsYXJFeHByZXNzaW9uKSAhPSBuaWwsDQogICAgICAgICAgICAgIGRldmljZUlELmNhc2VJbnNlbnNpdGl2ZUNvbXBhcmUoUmVjZWl2ZXJDb25maWd1cmF0aW9uLnBlcnNpc3RlbnREZXZpY2VJRCgpKSAhPSAub3JkZXJlZFNhbWUsDQogICAgICAgICAgICAgIGxldCBwb3J0ID0gVUludDE2KGV4YWN0bHk6IHNlbmRlci5wb3J0KSwgcG9ydCA+IDAgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGZvciBkYXRhIGluIHNlbmRlci5hZGRyZXNzZXMgPz8gW10gew0KICAgICAgICAgICAgdmFyIGFkZHJlc3MgPSBzb2NrYWRkcl9pbigpDQogICAgICAgICAgICBndWFyZCBkYXRhLmNvdW50ID49IE1lbW9yeUxheW91dDxzb2NrYWRkcl9pbj4uc2l6ZSBlbHNlIHsgY29udGludWUgfQ0KICAgICAgICAgICAgXyA9IHdpdGhVbnNhZmVNdXRhYmxlQnl0ZXMob2Y6ICZhZGRyZXNzKSB7IGRhdGEuY29weUJ5dGVzKHRvOiAkMCwgY291bnQ6IE1lbW9yeUxheW91dDxzb2NrYWRkcl9pbj4uc2l6ZSkgfQ0KICAgICAgICAgICAgZ3VhcmQgYWRkcmVzcy5zaW5fZmFtaWx5ID09IHNhX2ZhbWlseV90KEFGX0lORVQpIGVsc2UgeyBjb250aW51ZSB9DQogICAgICAgICAgICBsZXQgbnVtZXJpYyA9IFVJbnQzMihiaWdFbmRpYW46IGFkZHJlc3Muc2luX2FkZHIuc19hZGRyKQ0KICAgICAgICAgICAgZ3VhcmQgbnVtZXJpYyA+PiAyNCAhPSAwLCBudW1lcmljID4+IDI0ICE9IDEyNywgbnVtZXJpYyA+PiAyNCA8IDIyNCBlbHNlIHsgY29udGludWUgfQ0KICAgICAgICAgICAgdmFyIGJ1ZmZlciA9IFtDQ2hhcl0ocmVwZWF0aW5nOiAwLCBjb3VudDogSW50KElORVRfQUREUlNUUkxFTikpDQogICAgICAgICAgICBndWFyZCBpbmV0X250b3AoQUZfSU5FVCwgJmFkZHJlc3Muc2luX2FkZHIsICZidWZmZXIsIHNvY2tsZW5fdChidWZmZXIuY291bnQpKSAhPSBuaWwgZWxzZSB7IGNvbnRpbnVlIH0NCiAgICAgICAgICAgIGxldCB0YXJnZXQgPSBUYXJnZXQobmFtZTogc2VuZGVyLm5hbWUsIGFkZHJlc3M6IFN0cmluZyhjU3RyaW5nOiBidWZmZXIpLCBwb3J0OiBwb3J0LCBkZXZpY2VJRDogZGV2aWNlSUQpDQogICAgICAgICAgICByZXNvbHZlZFtPYmplY3RJZGVudGlmaWVyKHNlbmRlcildID0gdGFyZ2V0DQogICAgICAgICAgICBvbkxvZz8oQ1dMKCLlj5HnjrDmjqXmlLbnq68gezF977yM5Zyw5Z2AIHsyfTp7M30iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IHRhcmdldC5uYW1lKSwgU3RyaW5nKGRlc2NyaWJpbmc6IHRhcmdldC5hZGRyZXNzKSwgU3RyaW5nKGRlc2NyaWJpbmc6IHRhcmdldC5wb3J0KV0pKQ0KICAgICAgICAgICAgcHVibGlzaCgpOyByZXR1cm4NCiAgICAgICAgfQ0KICAgIH0NCiAgICBwcml2YXRlIGZ1bmMgcHVibGlzaCgpIHsNCiAgICAgICAgdmFyIHVuaXF1ZTogW1N0cmluZzogVGFyZ2V0XSA9IFs6XQ0KICAgICAgICByZXNvbHZlZC52YWx1ZXMuZm9yRWFjaCB7IHVuaXF1ZVskMC5kZXZpY2VJRC51cHBlcmNhc2VkKCldID0gJDAgfQ0KICAgICAgICBvblRhcmdldHM/KHVuaXF1ZS52YWx1ZXMuc29ydGVkIHsgJDAubmFtZSA8ICQxLm5hbWUgfSkNCiAgICB9DQp9DQo=
+import Foundation
+import Network
+import Darwin
+
+/// Observes the phone's CarPlay control service. Discovery is diagnostic until a
+/// service can be matched to the intended phone; never triggers unrelated peers.
+final class CarPlayControlBrowser {
+    private var browser: NWBrowser?
+    var onLog: ((String) -> Void)?
+    func start() {
+        stop()
+        let browser = NWBrowser(for: .bonjourWithTXTRecord(type: "_carplay-ctrl._tcp", domain: nil), using: .tcp)
+        self.browser = browser
+        browser.stateUpdateHandler = { [weak self] state in
+            if case .failed(let error) = state { self?.onLog?(CWL("CarPlay 控制服务发现失败：{1}", [String(describing: error.localizedDescription)])) }
+        }
+        browser.browseResultsChangedHandler = { [weak self] results, _ in
+            self?.onLog?(CWL("发现 {1} 个 CarPlay 控制服务", [String(describing: results.count)]))
+            for result in results { self?.onLog?(CWL("CarPlay 控制端点：{1}", [String(describing: result.endpoint)])) }
+        }
+        browser.start(queue: .main)
+    }
+    func stop() { browser?.cancel(); browser = nil }
+}
+
+/// Explicitly choose a TDS Car Kit
+/// receiver, then use the source iPhone's accessory transport to request that display.
+final class TDSCarKitReceiverBrowser: NSObject, NetServiceBrowserDelegate, NetServiceDelegate {
+    struct Target: Equatable {
+        let name: String
+        let address: String
+        let port: UInt16
+        let deviceID: String
+    }
+    private var browser: NetServiceBrowser?
+    private var services: [NetService] = []
+    private var resolved: [ObjectIdentifier: Target] = [:]
+    var onTargets: (([Target]) -> Void)?
+    var onLog: ((String) -> Void)?
+    func start() {
+        stop()
+        let browser = NetServiceBrowser(); self.browser = browser; browser.delegate = self
+        browser.searchForServices(ofType: ReceiverConfiguration.discoveryType, inDomain: "local.")
+    }
+    func stop() {
+        browser?.delegate = nil; browser?.stop(); browser = nil
+        services.forEach { $0.delegate = nil; $0.stop() }; services = []; resolved = [:]
+    }
+    func netServiceBrowser(_ browser: NetServiceBrowser, didFind service: NetService, moreComing: Bool) {
+        guard browser === self.browser else { return }
+        services.append(service); service.delegate = self; service.resolve(withTimeout: 8)
+    }
+    func netServiceBrowser(_ browser: NetServiceBrowser, didRemove service: NetService, moreComing: Bool) {
+        guard browser === self.browser else { return }
+        let removed = services.filter { $0.name == service.name && $0.type == service.type && $0.domain == service.domain }
+        removed.forEach { resolved.removeValue(forKey: ObjectIdentifier($0)); $0.delegate = nil; $0.stop() }
+        services.removeAll { candidate in removed.contains { $0 === candidate } }; publish()
+    }
+    func netServiceBrowser(_ browser: NetServiceBrowser, didNotSearch errorDict: [String: NSNumber]) {
+        onLog?(CWL("接收端发现失败：{1}", [String(describing: errorDict)]))
+    }
+    func netServiceDidResolveAddress(_ sender: NetService) {
+        guard services.contains(where: { $0 === sender }), let txtData = sender.txtRecordData() else { return }
+        let txt = NetService.dictionary(fromTXTRecord: txtData)
+        guard txt["app"] == Data("TDSCarKit".utf8),
+              let deviceID = txt["deviceid"].flatMap({ String(data: $0, encoding: .utf8) }),
+              deviceID.range(of: "^[0-9A-Fa-f]{2}(:[0-9A-Fa-f]{2}){5}$", options: .regularExpression) != nil,
+              deviceID.caseInsensitiveCompare(ReceiverConfiguration.persistentDeviceID()) != .orderedSame,
+              let port = UInt16(exactly: sender.port), port > 0 else { return }
+        for data in sender.addresses ?? [] {
+            var address = sockaddr_in()
+            guard data.count >= MemoryLayout<sockaddr_in>.size else { continue }
+            _ = withUnsafeMutableBytes(of: &address) { data.copyBytes(to: $0, count: MemoryLayout<sockaddr_in>.size) }
+            guard address.sin_family == sa_family_t(AF_INET) else { continue }
+            let numeric = UInt32(bigEndian: address.sin_addr.s_addr)
+            guard numeric >> 24 != 0, numeric >> 24 != 127, numeric >> 24 < 224 else { continue }
+            var buffer = [CChar](repeating: 0, count: Int(INET_ADDRSTRLEN))
+            guard inet_ntop(AF_INET, &address.sin_addr, &buffer, socklen_t(buffer.count)) != nil else { continue }
+            let target = Target(name: sender.name, address: String(cString: buffer), port: port, deviceID: deviceID)
+            resolved[ObjectIdentifier(sender)] = target
+            onLog?(CWL("发现接收端 {1}，地址 {2}:{3}", [String(describing: target.name), String(describing: target.address), String(describing: target.port)]))
+            publish(); return
+        }
+    }
+    private func publish() {
+        var unique: [String: Target] = [:]
+        resolved.values.forEach { unique[$0.deviceID.uppercased()] = $0 }
+        onTargets?(unique.values.sorted { $0.name < $1.name })
+    }
+}

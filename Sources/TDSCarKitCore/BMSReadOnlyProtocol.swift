@@ -1,1 +1,243 @@
-Ly8gUmVhZC1vbmx5IFN3aWZ0IGFkYXB0YXRpb24gb2YgbWFpYm1zIHByb3RvY29sL2JvYXJkIGFuZCBwcm90b2NvbC9tZXRlciwgTUlULg0KLy8gU291cmNlIHBpbm5lZCB0byA2YmJiNWQ2NGVmODIzMzg1ZGY1ZjViOGRkNTQ1ODA1OTRhNjA0YmE1LiBTZWUgTElDRU5TRVMvbWFpYm1zLU1JVC50eHQuDQppbXBvcnQgRm91bmRhdGlvbg0KDQovLy8gTWFpbi1xdWV1ZSBzZXNzaW9uIGVuZ2luZS4gT25lIHJlcXVlc3QgaW4gZmxpZ2h0OyBubyBzZXR0ZXJzLCBjYWxpYnJhdGlvbiBvciBNT1MgY29tbWFuZHMuDQpwdWJsaWMgZmluYWwgY2xhc3MgQk1TUmVhZE9ubHlQcm90b2NvbCB7DQogICAgcHVibGljIGxldCBmYW1pbHk6IEJNU0ZhbWlseQ0KICAgIHB1YmxpYyBpbnRlcm5hbChzZXQpIHZhciBlcnJvcjogU3RyaW5nPw0KICAgIHZhciBhbnQgPSBBTlRCTVNQcm90b2NvbCgpDQogICAgcHJpdmF0ZSB2YXIgYW50UHJvYmU6IEFOVEJNU1Byb3RvY29sLkZvcm1hdCA9IC5tb2Rlcm4NCiAgICBwcml2YXRlIHZhciBkbDogQk1TRExTZXNzaW9uPw0KICAgIHZhciBidWZmZXI6IFtVSW50OF0gPSBbXQ0KICAgIHZhciBwZW5kaW5nOiBJbnQ/DQogICAgdmFyIHNlbnRBdCA9IDAuMA0KICAgIHZhciBsYXN0RnJhZ21lbnQgPSAwLjANCiAgICB2YXIgbmV4dEF0ID0gMC4wDQogICAgdmFyIHN0ZXAgPSAwDQogICAgdmFyIHZhbHVlcyA9IEJNU1ZhbHVlcygpDQogICAgdmFyIGF1eGlsaWFyeUF0ID0gLURvdWJsZS5pbmZpbml0eQ0KICAgIHZhciBtYWluQXQgPSAtRG91YmxlLmluZmluaXR5DQogICAgdmFyIHZlcnNpb246IEludD8NCiAgICB2YXIgamswNDogQm9vbD8NCiAgICB2YXIgamswNENvdW50OiBJbnQ/DQogICAgdmFyIHl5TGF5b3V0ID0gMCAvLyAwIHByb2JlLCAxIEIsIDIgbGVnYWN5IEENCiAgICB2YXIgeXlBZGRyZXNzID0gMQ0KICAgIHZhciB5eVByb2JlID0gMA0KICAgIHZhciB5eUFkZHJlc3NUcmllZCA9IGZhbHNlDQogICAgdmFyIHl5VGhlcm1hbCA9IHRydWUNCiAgICB2YXIgeXlDZWxscyA9IDANCiAgICB2YXIgeXlTZW5zb3JzID0gKDAsIDAsIDApDQogICAgdmFyIGx1eGluZ1JlbGF5OiBbU3RyaW5nOiBTdHJpbmddID0gWzpdDQogICAgdmFyIGx1eGluZ0N5Y2xlczogSW50Pw0KICAgIHZhciBsdXhpbmdSZWxheUF0ID0gLURvdWJsZS5pbmZpbml0eQ0KICAgIHZhciBsdXhpbmdDeWNsZXNBdCA9IC1Eb3VibGUuaW5maW5pdHkNCiAgICB2YXIgbGFuYmFvTWF0Y2g6IFtVSW50OF0gPSBbNiwgNiwgNiwgNiwgNiwgNl0NCiAgICB2YXIgYWNjZXNzUGFzc3dvcmQ6IFtVSW50OF0/DQogICAgdmFyIGFjY2Vzc01BQzogW1VJbnQ4XT8NCiAgICB2YXIgYXV0aFN0YWdlID0gMCAvLyAwIG9yZGluYXJ5IHJlYWQsIDEgZGlyZWN0LCAyIGFwcCBwcm9iZSwgMyBjaGFsbGVuZ2UsIDQgbG9naW4sIDUgdmVyaWZpZWQNCiAgICB2YXIgYXV0aFRyaWVkID0gZmFsc2UNCiAgICB2YXIgbGVnYWN5QXV0aFRyaWVkID0gZmFsc2UNCiAgICB2YXIgY2hhbGxlbmdlOiBVSW50OCA9IDANCiAgICB2YXIgaGFsdGVkID0gZmFsc2UNCg0KICAgIHB1YmxpYyBpbml0KGZhbWlseTogQk1TRmFtaWx5LCBwYXNzd29yZDogU3RyaW5nPyA9IG5pbCwgbWFjOiBTdHJpbmc/ID0gbmlsKSB7DQogICAgICAgIHNlbGYuZmFtaWx5ID0gZmFtaWx5DQogICAgICAgIGlmIGZhbWlseSA9PSAuZGwgeyBkbCA9IEJNU0RMU2Vzc2lvbigpIH0NCiAgICAgICAgaWYgZmFtaWx5ID09IC5sYW5iYW8sIGxldCBwYXNzd29yZCB7DQogICAgICAgICAgICBpZiBwYXNzd29yZC5jb3VudCA9PSA2LCBwYXNzd29yZC51dGY4LmFsbFNhdGlzZnkoeyAoNDguLi41NykuY29udGFpbnMoJDApIH0pIHsNCiAgICAgICAgICAgICAgICBsYW5iYW9NYXRjaCA9IHBhc3N3b3JkLnV0ZjgubWFwIHsgJDAgLSA0OCB9DQogICAgICAgICAgICB9IGVsc2UgaWYgbGV0IGhleCA9IFNlbGYuaGV4KHBhc3N3b3JkLnJlcGxhY2luZ09jY3VycmVuY2VzKG9mOiAiICIsIHdpdGg6ICIiKSksIGhleC5jb3VudCA9PSA2IHsNCiAgICAgICAgICAgICAgICBsYW5iYW9NYXRjaCA9IGhleA0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIGlmIGZhbWlseSA9PSAuamJkLCBsZXQgcGFzc3dvcmQsIHBhc3N3b3JkLnV0ZjguY291bnQgPT0gNiwNCiAgICAgICAgICAgcGFzc3dvcmQudXRmOC5hbGxTYXRpc2Z5KHsgKDMyLi4uMTI2KS5jb250YWlucygkMCkgfSkgeyBhY2Nlc3NQYXNzd29yZCA9IEFycmF5KHBhc3N3b3JkLnV0ZjgpIH0NCiAgICAgICAgaWYgbGV0IG1hYywgbGV0IGRhdGEgPSBTZWxmLmhleChtYWMucmVwbGFjaW5nT2NjdXJyZW5jZXMob2Y6ICI6Iiwgd2l0aDogIiIpKSwgZGF0YS5jb3VudCA9PSA2IHsgYWNjZXNzTUFDID0gZGF0YSB9DQogICAgfQ0KICAgIHN0YXRpYyBmdW5jIGhleChfIHM6IFN0cmluZykgLT4gW1VJbnQ4XT8gew0KICAgICAgICBsZXQgY2hhcnMgPSBBcnJheShzLnV0ZjgpDQogICAgICAgIGd1YXJkIGNoYXJzLmNvdW50ICUgMiA9PSAwLCBjaGFycy5jb3VudCA8PSAyMDQ4IGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgdmFyIHJlc3VsdDogW1VJbnQ4XSA9IFtdDQogICAgICAgIGZ1bmMgZGlnaXQoXyBiOiBVSW50OCkgLT4gVUludDg/IHsNCiAgICAgICAgICAgIHN3aXRjaCBiIHsgY2FzZSA0OC4uLjU3OiBiIC0gNDg7IGNhc2UgNjUuLi43MDogYiAtIDU1OyBjYXNlIDk3Li4uMTAyOiBiIC0gODc7IGRlZmF1bHQ6IG5pbCB9DQogICAgICAgIH0NCiAgICAgICAgZm9yIGkgaW4gc3RyaWRlKGZyb206IDAsIHRvOiBjaGFycy5jb3VudCwgYnk6IDIpIHsNCiAgICAgICAgICAgIGd1YXJkIGxldCBoaSA9IGRpZ2l0KGNoYXJzW2ldKSwgbGV0IGxvID0gZGlnaXQoY2hhcnNbaSArIDFdKSBlbHNlIHsgcmV0dXJuIG5pbCB9DQogICAgICAgICAgICByZXN1bHQuYXBwZW5kKGhpIDw8IDQgfCBsbykNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gcmVzdWx0DQogICAgfQ0KICAgIHN0YXRpYyBmdW5jIGNyYyhfIGJ5dGVzOiBbVUludDhdLCBwb2x5bm9taWFsOiBVSW50MTYgPSAweGEwMDEpIC0+IFVJbnQxNiB7DQogICAgICAgIGJ5dGVzLnJlZHVjZShVSW50MTYubWF4KSB7IGNyYywgYnl0ZSBpbg0KICAgICAgICAgICAgdmFyIHZhbHVlID0gY3JjIF4gVUludDE2KGJ5dGUpDQogICAgICAgICAgICBmb3IgXyBpbiAwLi48OCB7IHZhbHVlID0gdmFsdWUgJiAxID09IDAgPyB2YWx1ZSA+PiAxIDogKHZhbHVlID4+IDEpIF4gcG9seW5vbWlhbCB9DQogICAgICAgICAgICByZXR1cm4gdmFsdWUNCiAgICAgICAgfQ0KICAgIH0NCiAgICBzdGF0aWMgZnVuYyB3aXRoQ1JDKF8gYnl0ZXM6IFtVSW50OF0sIHBvbHlub21pYWw6IFVJbnQxNiA9IDB4YTAwMSwgYmlnRW5kaWFuOiBCb29sID0gZmFsc2UpIC0+IFtVSW50OF0gew0KICAgICAgICBsZXQgY3JjID0gY3JjKGJ5dGVzLCBwb2x5bm9taWFsOiBwb2x5bm9taWFsKQ0KICAgICAgICBsZXQgbG8gPSBVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IGNyYyksIGhpID0gVUludDgoY3JjID4+IDgpDQogICAgICAgIHJldHVybiBieXRlcyArIChiaWdFbmRpYW4gPyBbaGksIGxvXSA6IFtsbywgaGldKQ0KICAgIH0NCiAgICBzdGF0aWMgZnVuYyBqa1JlcXVlc3QoXyBjb21tYW5kOiBVSW50OCkgLT4gW1VJbnQ4XSB7DQogICAgICAgIGxldCBieXRlczogW1VJbnQ4XSA9IFsweGFhLCAweDU1LCAweDkwLCAweGViLCBjb21tYW5kXSArIFtVSW50OF0ocmVwZWF0aW5nOiAwLCBjb3VudDogMTQpDQogICAgICAgIHJldHVybiBieXRlcyArIFtieXRlcy5yZWR1Y2UoMCwgJispXQ0KICAgIH0NCiAgICBmdW5jIHRpbWVkT3V0KF8gbm93OiBEb3VibGUpIHsNCiAgICAgICAgZ3VhcmQgbGV0IGNvbW1hbmQgPSBwZW5kaW5nLCBub3cgLSBzZW50QXQgPj0gMywNCiAgICAgICAgICAgICAgIShmYW1pbHkgPT0gLnlhbnlhbmcgJiYgIWJ1ZmZlci5pc0VtcHR5ICYmIG5vdyAtIGxhc3RGcmFnbWVudCA8IDMgJiYgbm93IC0gc2VudEF0IDwgMTApIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBwZW5kaW5nID0gbmlsOyBidWZmZXIucmVtb3ZlQWxsKCkNCiAgICAgICAgZXJyb3IgPSAiXChmYW1pbHkuc2hvcnROYW1lKSDor7vlj5botoXml7YiDQogICAgICAgIHN3aXRjaCBmYW1pbHkgew0KICAgICAgICBjYXNlIC5hbnQgd2hlcmUgYW50LmZvcm1hdCA9PSBuaWw6DQogICAgICAgICAgICBhbnRQcm9iZSA9IGFudFByb2JlID09IC5tb2Rlcm4gPyAubGVnYWN5IDogLm1vZGVybg0KICAgICAgICBjYXNlIC55YW55YW5nOg0KICAgICAgICAgICAgaWYgeXlMYXlvdXQgPT0gMCB7DQogICAgICAgICAgICAgICAgaWYgY29tbWFuZCA9PSA2MyB7IHl5UHJvYmUgKz0gMSB9DQogICAgICAgICAgICAgICAgZWxzZSBpZiBjb21tYW5kID09IDEgJiYgIXl5QWRkcmVzc1RyaWVkIHsgeXlBZGRyZXNzVHJpZWQgPSB0cnVlOyBzdGVwID0gLTEgfQ0KICAgICAgICAgICAgICAgIGVsc2UgeyB5eUxheW91dCA9IDI7IHN0ZXAgPSAwIH0NCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgLy8gUmVzdW1lIHdpdGggbGl2ZSB0ZWxlbWV0cnkgZXZlbiBpZiBhbiBhdXhpbGlhcnkgYmxvY2sgc3RvcHMgcmVzcG9uZGluZy4NCiAgICAgICAgICAgICAgICBzdGVwID0gMA0KICAgICAgICAgICAgfQ0KICAgICAgICBjYXNlIC5sdXhpbmc6IHN0ZXAgPSAoc3RlcCArIDEpICUgNA0KICAgICAgICBjYXNlIC5qYmQ6IGF1dGhGYWlsZWQoY29tbWFuZDogY29tbWFuZCkNCiAgICAgICAgZGVmYXVsdDogYnJlYWsNCiAgICAgICAgfQ0KICAgIH0NCiAgICBmdW5jIGF1dGhGYWlsZWQoY29tbWFuZDogSW50KSB7DQogICAgICAgIGlmIGNvbW1hbmQgPT0gMywgIWF1dGhUcmllZCwgYWNjZXNzUGFzc3dvcmQgIT0gbmlsIHsgYXV0aFRyaWVkID0gdHJ1ZTsgYXV0aFN0YWdlID0gMSB9DQogICAgICAgIGVsc2UgaWYgYWNjZXNzTUFDICE9IG5pbCwgIWxlZ2FjeUF1dGhUcmllZCwgYXV0aFRyaWVkIHsNCiAgICAgICAgICAgIGxlZ2FjeUF1dGhUcmllZCA9IHRydWU7IGF1dGhTdGFnZSA9IDINCiAgICAgICAgfSBlbHNlIGlmIGNvbW1hbmQgPj0gMHgxNSB8fCBhdXRoVHJpZWQgeyBoYWx0ZWQgPSB0cnVlOyBlcnJvciA9ICJKQkQg55m75b2V5aSx6LSl77yM6K+35qC45a+55bey5pyJ5a+G56CB5LiO55yf5a6eIE1BQ++8m+acquS/ruaUueiuvuWkh+WvhueggSIgfQ0KICAgIH0NCiAgICBwdWJsaWMgZnVuYyBuZXh0UmVxdWVzdChub3c6IFRpbWVJbnRlcnZhbCkgLT4gRGF0YT8gew0KICAgICAgICBpZiBsZXQgZGwgew0KICAgICAgICAgICAgbGV0IHJlc3VsdCA9IGRsLm5leHRSZXF1ZXN0KG5vdzogbm93KTsgZXJyb3IgPSBkbC5lcnJvcjsgaGFsdGVkID0gZGwuaGFsdGVkOyByZXR1cm4gcmVzdWx0DQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgZmFtaWx5LnN1cHBvcnRzR0FUVCwgIWhhbHRlZCBlbHNlIHsgcmV0dXJuIG5pbCB9DQogICAgICAgIHRpbWVkT3V0KG5vdykNCiAgICAgICAgZ3VhcmQgcGVuZGluZyA9PSBuaWwsICFoYWx0ZWQsIG5vdyA+PSBuZXh0QXQgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBsZXQgYnl0ZXM6IFtVSW50OF07IGxldCBjb21tYW5kOiBJbnQNCiAgICAgICAgc3dpdGNoIGZhbWlseSB7DQogICAgICAgIGNhc2UgLmFudDoNCiAgICAgICAgICAgIGxldCBmb3JtYXQgPSBhbnQuZm9ybWF0ID8/IGFudFByb2JlDQogICAgICAgICAgICBieXRlcyA9IEFycmF5KGZvcm1hdCA9PSAubW9kZXJuID8gQU5UQk1TUHJvdG9jb2wucmVhbHRpbWVSZXF1ZXN0IDogQU5UQk1TUHJvdG9jb2wubGVnYWN5UmVhbHRpbWVSZXF1ZXN0KQ0KICAgICAgICAgICAgY29tbWFuZCA9IDENCiAgICAgICAgY2FzZSAuamJkOg0KICAgICAgICAgICAgaWYgKDEuLi40KS5jb250YWlucyhhdXRoU3RhZ2UpIHsNCiAgICAgICAgICAgICAgICBjb21tYW5kID0gWzAsIDB4MTUsIDB4MTUsIDB4MTcsIDB4MThdW2F1dGhTdGFnZV0NCiAgICAgICAgICAgICAgICB2YXIgcGF5bG9hZCA9IGF1dGhTdGFnZSA9PSAyID8gQXJyYXkoIjAwMDAwMCIudXRmOCkgOiAoYWNjZXNzUGFzc3dvcmQgPz8gW10pDQogICAgICAgICAgICAgICAgaWYgYXV0aFN0YWdlID09IDMgeyBwYXlsb2FkID0gW10gfQ0KICAgICAgICAgICAgICAgIGlmIGF1dGhTdGFnZSA9PSA0LCBsZXQgbWFjID0gYWNjZXNzTUFDLCBsZXQgcGFzc3dvcmQgPSBhY2Nlc3NQYXNzd29yZCB7DQogICAgICAgICAgICAgICAgICAgIHBheWxvYWQgPSB6aXAobWFjLCBwYXNzd29yZCkubWFwIHsgKCQwIF4gJDEpICYrIGNoYWxsZW5nZSB9DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGxldCBib2R5ID0gW1VJbnQ4KGNvbW1hbmQpLCBVSW50OChwYXlsb2FkLmNvdW50KV0gKyBwYXlsb2FkDQogICAgICAgICAgICAgICAgYnl0ZXMgPSBbMHhmZiwgMHhhYV0gKyBib2R5ICsgW2JvZHkucmVkdWNlKDAsICYrKV0NCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgY29tbWFuZCA9IHN0ZXAgPT0gMCA/IDMgOiBzdGVwICUgNSA9PSA0ID8gNSA6IDQNCiAgICAgICAgICAgICAgICAvLyBBbHRlcm5hdGUgYmFzaWMgYW5kIGNlbGxzLCB3aXRoIG9jY2FzaW9uYWwgbW9kZWwgaW5mb3JtYXRpb24uDQogICAgICAgICAgICAgICAgbGV0IGNtZCA9IFVJbnQ4KGNvbW1hbmQpDQogICAgICAgICAgICAgICAgYnl0ZXMgPSBbMHhkZCwgMHhhNSwgY21kLCAwLCAweGZmLCBVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IC1jb21tYW5kKSwgMHg3N10NCiAgICAgICAgICAgIH0NCiAgICAgICAgY2FzZSAuamlrb25nOg0KICAgICAgICAgICAgY29tbWFuZCA9IHZlcnNpb24gPT0gbmlsID8gMHg5NyA6IDB4OTY7IGJ5dGVzID0gU2VsZi5qa1JlcXVlc3QoVUludDgoY29tbWFuZCkpDQogICAgICAgIGNhc2UgLnlhbnlhbmc6DQogICAgICAgICAgICBsZXQgY291bnQ6IEludA0KICAgICAgICAgICAgaWYgc3RlcCA9PSAtMSB7IGNvbW1hbmQgPSAwOyBjb3VudCA9IDEgfQ0KICAgICAgICAgICAgZWxzZSBpZiB5eUxheW91dCA9PSAwICYmIHl5UHJvYmUgPCAyIHsgY29tbWFuZCA9IDYzOyBjb3VudCA9IDQgfQ0KICAgICAgICAgICAgZWxzZSBpZiB5eUxheW91dCA9PSAyIHsNCiAgICAgICAgICAgICAgICAoY29tbWFuZCwgY291bnQpID0gc3RlcCAlIDMgPT0gMCA/ICgxLDQ3KSA6IHN0ZXAgJSAzID09IDEgPyAoNDgsNDIpIDogKDkwLDIyKQ0KICAgICAgICAgICAgfSBlbHNlIHsgKGNvbW1hbmQsIGNvdW50KSA9IHN0ZXAgJSAyID09IDAgPyAoMSw3OSkgOiAoODAsODApIH0NCiAgICAgICAgICAgIGxldCBhZGRyZXNzID0gY29tbWFuZCA9PSAwID8gMCA6IHl5QWRkcmVzcw0KICAgICAgICAgICAgYnl0ZXMgPSBTZWxmLndpdGhDUkMoW1VJbnQ4KGFkZHJlc3MpLCAzLCBVSW50OChjb21tYW5kID4+IDgpLCBVSW50OChjb21tYW5kICYgMjU1KSwgVUludDgoY291bnQgPj4gOCksIFVJbnQ4KGNvdW50ICYgMjU1KV0pDQogICAgICAgIGNhc2UgLmx1eGluZzoNCiAgICAgICAgICAgIGxldCBibG9jayA9IFNlbGYubHV4aW5nQmxvY2tzW3N0ZXAgJSA0XQ0KICAgICAgICAgICAgY29tbWFuZCA9IGJsb2NrLmxlbmd0aA0KICAgICAgICAgICAgYnl0ZXMgPSBTZWxmLndpdGhDUkMoWzEsIDMsIFVJbnQ4KGJsb2NrLmFkZHJlc3MgPj4gOCksIFVJbnQ4KGJsb2NrLmFkZHJlc3MgJiAyNTUpLCAwLCBVSW50OChibG9jay5jb3VudCldKQ0KICAgICAgICBjYXNlIC5sYW5iYW86DQogICAgICAgICAgICBjb21tYW5kID0gc3RlcCAlIDUgPT0gNCA/IDIgOiAxDQogICAgICAgICAgICBieXRlcyA9IFNlbGYud2l0aENSQyhbMHhmYSwweDUwLDB4MjgsMHhhMCwweDE1LDAsOV0gKyBsYW5iYW9NYXRjaCArIFtVSW50OChjb21tYW5kKSwwLFVJbnQ4KGNvbW1hbmQgPT0gMSA/IDExMSA6IDEzNCldLCBwb2x5bm9taWFsOiAweGMzMjgsIGJpZ0VuZGlhbjogdHJ1ZSkgKyBbMHhlNV0NCiAgICAgICAgY2FzZSAuZGwsIC54aWFvaGE6IHJldHVybiBuaWwgLy8gREwgaXMgaGFuZGxlZCBieSBpdHMgc2Vzc2lvbjsgWGlhb2hhIG5ldmVyIHNlbmRzIEdBVFQgcmVxdWVzdHMuDQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgU2VsZi5wZXJtaXRzKERhdGEoYnl0ZXMpLCBmYW1pbHk6IGZhbWlseSkgZWxzZSB7IGhhbHRlZCA9IHRydWU7IGVycm9yID0gIuWPquivu+WRveS7pOagoemqjOWksei0pSI7IHJldHVybiBuaWwgfQ0KICAgICAgICBwZW5kaW5nID0gY29tbWFuZDsgc2VudEF0ID0gbm93OyBuZXh0QXQgPSBub3cgKyAoZmFtaWx5ID09IC5hbnQgPyAxIDogMC4zKQ0KICAgICAgICBidWZmZXIucmVtb3ZlQWxsKGtlZXBpbmdDYXBhY2l0eTogdHJ1ZSkNCiAgICAgICAgcmV0dXJuIERhdGEoYnl0ZXMpDQogICAgfQ0KICAgIC8vLyBTZXNzaW9uLWF3YXJlIHZhbGlkYXRpb24gaXMgbWFuZGF0b3J5IGZvciBETCBlbmNyeXB0ZWQgcmVxdWVzdHMuDQogICAgcHVibGljIGZ1bmMgcGVybWl0c1JlcXVlc3QoXyBkYXRhOiBEYXRhKSAtPiBCb29sIHsNCiAgICAgICAgaWYgbGV0IGRsIHsgcmV0dXJuIGRsLnBlcm1pdHMoZGF0YSkgfQ0KICAgICAgICByZXR1cm4gU2VsZi5wZXJtaXRzKGRhdGEsIGZhbWlseTogZmFtaWx5KQ0KICAgIH0NCiAgICAvLy8gVmVyaWZ5IGV2ZXJ5IG91dGJvdW5kIGZyYW1lIGFnYWluIGF0IHRoZSBCTEUgYm91bmRhcnkuDQogICAgcHVibGljIHN0YXRpYyBmdW5jIHBlcm1pdHMoXyBkYXRhOiBEYXRhLCBmYW1pbHk6IEJNU0ZhbWlseSkgLT4gQm9vbCB7DQogICAgICAgIGxldCBiID0gW1VJbnQ4XShkYXRhKQ0KICAgICAgICBzd2l0Y2ggZmFtaWx5IHsNCiAgICAgICAgY2FzZSAueGlhb2hhOiByZXR1cm4gZmFsc2UNCiAgICAgICAgY2FzZSAuZGw6IHJldHVybiBCTVNETFNlc3Npb24ucGVybWl0c0hhbmRzaGFrZShkYXRhKQ0KICAgICAgICBjYXNlIC5hbnQ6IHJldHVybiBkYXRhID09IEFOVEJNU1Byb3RvY29sLnJlYWx0aW1lUmVxdWVzdCB8fCBkYXRhID09IEFOVEJNU1Byb3RvY29sLmxlZ2FjeVJlYWx0aW1lUmVxdWVzdA0KICAgICAgICBjYXNlIC5qYmQ6DQogICAgICAgICAgICBpZiBiLmNvdW50ID09IDcsIGJbMF0gPT0gMHhkZCwgYlsxXSA9PSAweGE1LCAoMy4uLjUpLmNvbnRhaW5zKGJbMl0pIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gYiA9PSBbMHhkZCwweGE1LGJbMl0sMCwweGZmLFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogLUludChiWzJdKSksMHg3N10NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGd1YXJkIGIuY291bnQgPj0gNSwgYlswLi4uMV0gPT0gWzB4ZmYsMHhhYV0sIGIuY291bnQgPT0gSW50KGJbM10pICsgNSwNCiAgICAgICAgICAgICAgICAgIGIuZHJvcEZpcnN0KDIpLmRyb3BMYXN0KCkucmVkdWNlKFVJbnQ4KDApLCAmKykgPT0gYi5sYXN0IGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICAgICAgcmV0dXJuIGJbMl0gPT0gMHgxNSAmJiBiWzNdID09IDYgJiYgYls0Li48MTBdLmFsbFNhdGlzZnkgeyAoMzIuLi4xMjYpLmNvbnRhaW5zKCQwKSB9DQogICAgICAgICAgICAgICAgfHwgYlsyXSA9PSAweDE3ICYmIGJbM10gPT0gMCB8fCBiWzJdID09IDB4MTggJiYgYlszXSA9PSA2DQogICAgICAgIGNhc2UgLmppa29uZzogcmV0dXJuIGIuY291bnQgPT0gMjAgJiYgWzB4OTYsMHg5N10uY29udGFpbnMoYls0XSkgJiYgYiA9PSBqa1JlcXVlc3QoYls0XSkNCiAgICAgICAgY2FzZSAubHV4aW5nOg0KICAgICAgICAgICAgcmV0dXJuIFNlbGYubHV4aW5nQmxvY2tzLmNvbnRhaW5zIHsgYmxvY2sgaW4NCiAgICAgICAgICAgICAgICBiID09IFNlbGYud2l0aENSQyhbMSwgMywgVUludDgoYmxvY2suYWRkcmVzcyA+PiA4KSwgVUludDgoYmxvY2suYWRkcmVzcyAmIDI1NSksIDAsIFVJbnQ4KGJsb2NrLmNvdW50KV0pDQogICAgICAgICAgICB9DQogICAgICAgIGNhc2UgLnlhbnlhbmc6DQogICAgICAgICAgICBndWFyZCBiLmNvdW50ID09IDgsIGJbMF0gPD0gMjQ3LCBiWzFdID09IDMsIFNlbGYud2l0aENSQyhBcnJheShiLnByZWZpeCg2KSkpID09IGIgZWxzZSB7IHJldHVybiBmYWxzZSB9DQogICAgICAgICAgICBsZXQgeCA9IEJNU0J5dGVzKGIpLCBwYWlyID0gKHguYmUxNigyKSwgeC5iZTE2KDQpKQ0KICAgICAgICAgICAgaWYgYlswXSA9PSAwIHsgcmV0dXJuIHBhaXIgPT0gKDAsMSkgfQ0KICAgICAgICAgICAgcmV0dXJuIFsoNjMsNCksKDEsNzkpLCg4MCw4MCksKDEsNDcpLCg0OCw0MiksKDkwLDIyKV0uY29udGFpbnMgeyAkMCA9PSBwYWlyIH0NCiAgICAgICAgY2FzZSAubGFuYmFvOg0KICAgICAgICAgICAgcmV0dXJuIGIuY291bnQgPT0gMTkgJiYgQXJyYXkoYi5wcmVmaXgoNykpID09IFsweGZhLDB4NTAsMHgyOCwweGEwLDB4MTUsMCw5XQ0KICAgICAgICAgICAgICAgICYmIChiWzEzXSA9PSAxICYmIGJbMTVdID09IDExMSB8fCBiWzEzXSA9PSAyICYmIGJbMTVdID09IDEzNCkgJiYgYlsxNF0gPT0gMA0KICAgICAgICAgICAgICAgICYmIFNlbGYud2l0aENSQyhBcnJheShiLnByZWZpeCgxNikpLHBvbHlub21pYWw6MHhjMzI4LGJpZ0VuZGlhbjp0cnVlKStbMHhlNV0gPT0gYg0KICAgICAgICB9DQogICAgfQ0KICAgIHB1YmxpYyBmdW5jIGFwcGVuZChfIGRhdGE6IERhdGEsIG5vdzogVGltZUludGVydmFsKSAtPiBbQU5UQk1TUmVhZGluZ10gew0KICAgICAgICBpZiBsZXQgZGwgew0KICAgICAgICAgICAgbGV0IHJlc3VsdCA9IGRsLmFwcGVuZChkYXRhLCBub3c6IG5vdyk7IGVycm9yID0gZGwuZXJyb3I7IGhhbHRlZCA9IGRsLmhhbHRlZDsgcmV0dXJuIHJlc3VsdA0KICAgICAgICB9DQogICAgICAgIGlmIGZhbWlseSA9PSAuYW50IHsNCiAgICAgICAgICAgIGxldCByZXN1bHQgPSBhbnQuYXBwZW5kKGRhdGEpDQogICAgICAgICAgICBpZiAhcmVzdWx0LmlzRW1wdHkgeyBwZW5kaW5nID0gbmlsOyBlcnJvciA9IG5pbCB9DQogICAgICAgICAgICByZXR1cm4gcmVzdWx0DQogICAgICAgIH0NCiAgICAgICAgdGltZWRPdXQobm93KQ0KICAgICAgICBndWFyZCBmYW1pbHkuc3VwcG9ydHNHQVRULCAhaGFsdGVkIGVsc2UgeyByZXR1cm4gW10gfQ0KICAgICAgICBsYXN0RnJhZ21lbnQgPSBub3cNCiAgICAgICAgLy8gQm91bmRlZCBwYXJzaW5nIGV2ZW4gZm9yIGNvYWxlc2NlZCBub3RpZmljYXRpb25zOyBkcmFpbiBiZWZvcmUgYWNjZXB0aW5nIG1vcmUuDQogICAgICAgIHZhciByZXN1bHQ6IFtBTlRCTVNSZWFkaW5nXSA9IFtdDQogICAgICAgIGZvciBieXRlIGluIGRhdGEuc3VmZml4KDgxOTIpIHsNCiAgICAgICAgICAgIGlmIGJ1ZmZlci5jb3VudCA+PSA0MDk2IHsgYnVmZmVyLnJlbW92ZUZpcnN0KCk7IGVycm9yID0gIuaOpeaUtue8k+WGsuW3sua7oSIgfQ0KICAgICAgICAgICAgYnVmZmVyLmFwcGVuZChieXRlKQ0KICAgICAgICAgICAgLy8gQSByZWplY3RlZCBmcmFtZSBjYW4gbGVhdmUgbm9pc2UgYmVmb3JlIHRoZSBuZXh0IHZhbGlkIGhlYWRlci4NCiAgICAgICAgICAgIC8vIERyYWluIGFsbCBwcm92ZW4taW52YWxpZCBwcmVmaXhlcyBub3csIGV2ZW4gYXQgdGhlIGVuZCBvZiBhIG5vdGlmaWNhdGlvbi4NCiAgICAgICAgICAgIHdoaWxlICFidWZmZXIuaXNFbXB0eSB7DQogICAgICAgICAgICAgICAgbGV0IHByZXZpb3VzQ291bnQgPSBidWZmZXIuY291bnQNCiAgICAgICAgICAgICAgICByZXN1bHQgKz0gZHJhaW4obm93OiBub3cpDQogICAgICAgICAgICAgICAgaWYgYnVmZmVyLmNvdW50ID09IHByZXZpb3VzQ291bnQgeyBicmVhayB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHJlc3VsdA0KICAgIH0NCiAgICBmdW5jIGNvbXBsZXRlKG5vdzogRG91YmxlKSB7IHBlbmRpbmcgPSBuaWw7IGVycm9yID0gbmlsOyBuZXh0QXQgPSBub3cgKyAwLjMgfQ0KICAgIGZ1bmMgZHJhaW4obm93OiBEb3VibGUpIC0+IFtBTlRCTVNSZWFkaW5nXSB7DQogICAgICAgIHN3aXRjaCBmYW1pbHkgew0KICAgICAgICBjYXNlIC5qYmQ6IHJldHVybiBkcmFpbkpCRChub3cpDQogICAgICAgIGNhc2UgLmppa29uZzogcmV0dXJuIGRyYWluSksobm93KQ0KICAgICAgICBjYXNlIC55YW55YW5nOiByZXR1cm4gZHJhaW5ZWShub3cpDQogICAgICAgIGNhc2UgLmxhbmJhbzogcmV0dXJuIGRyYWluTGFuYmFvKG5vdykNCiAgICAgICAgY2FzZSAubHV4aW5nOiByZXR1cm4gZHJhaW5MdVhpbmcobm93KQ0KICAgICAgICBkZWZhdWx0OiByZXR1cm4gW10NCiAgICAgICAgfQ0KICAgIH0NCn0NCg==
+// Read-only Swift adaptation of maibms protocol/board and protocol/meter, MIT.
+// Source pinned to 6bbb5d64ef823385df5f5b8dd54580594a604ba5. See LICENSES/maibms-MIT.txt.
+import Foundation
+
+/// Main-queue session engine. One request in flight; no setters, calibration or MOS commands.
+public final class BMSReadOnlyProtocol {
+    public let family: BMSFamily
+    public internal(set) var error: String?
+    var ant = ANTBMSProtocol()
+    private var antProbe: ANTBMSProtocol.Format = .modern
+    private var dl: BMSDLSession?
+    var buffer: [UInt8] = []
+    var pending: Int?
+    var sentAt = 0.0
+    var lastFragment = 0.0
+    var nextAt = 0.0
+    var step = 0
+    var values = BMSValues()
+    var auxiliaryAt = -Double.infinity
+    var mainAt = -Double.infinity
+    var version: Int?
+    var jk04: Bool?
+    var jk04Count: Int?
+    var yyLayout = 0 // 0 probe, 1 B, 2 legacy A
+    var yyAddress = 1
+    var yyProbe = 0
+    var yyAddressTried = false
+    var yyThermal = true
+    var yyCells = 0
+    var yySensors = (0, 0, 0)
+    var luxingRelay: [String: String] = [:]
+    var luxingCycles: Int?
+    var luxingRelayAt = -Double.infinity
+    var luxingCyclesAt = -Double.infinity
+    var lanbaoMatch: [UInt8] = [6, 6, 6, 6, 6, 6]
+    var accessPassword: [UInt8]?
+    var accessMAC: [UInt8]?
+    var authStage = 0 // 0 ordinary read, 1 direct, 2 app probe, 3 challenge, 4 login, 5 verified
+    var authTried = false
+    var legacyAuthTried = false
+    var challenge: UInt8 = 0
+    var halted = false
+
+    public init(family: BMSFamily, password: String? = nil, mac: String? = nil) {
+        self.family = family
+        if family == .dl { dl = BMSDLSession() }
+        if family == .lanbao, let password {
+            if password.count == 6, password.utf8.allSatisfy({ (48...57).contains($0) }) {
+                lanbaoMatch = password.utf8.map { $0 - 48 }
+            } else if let hex = Self.hex(password.replacingOccurrences(of: " ", with: "")), hex.count == 6 {
+                lanbaoMatch = hex
+            }
+        }
+        if family == .jbd, let password, password.utf8.count == 6,
+           password.utf8.allSatisfy({ (32...126).contains($0) }) { accessPassword = Array(password.utf8) }
+        if let mac, let data = Self.hex(mac.replacingOccurrences(of: ":", with: "")), data.count == 6 { accessMAC = data }
+    }
+    static func hex(_ s: String) -> [UInt8]? {
+        let chars = Array(s.utf8)
+        guard chars.count % 2 == 0, chars.count <= 2048 else { return nil }
+        var result: [UInt8] = []
+        func digit(_ b: UInt8) -> UInt8? {
+            switch b { case 48...57: b - 48; case 65...70: b - 55; case 97...102: b - 87; default: nil }
+        }
+        for i in stride(from: 0, to: chars.count, by: 2) {
+            guard let hi = digit(chars[i]), let lo = digit(chars[i + 1]) else { return nil }
+            result.append(hi << 4 | lo)
+        }
+        return result
+    }
+    static func crc(_ bytes: [UInt8], polynomial: UInt16 = 0xa001) -> UInt16 {
+        bytes.reduce(UInt16.max) { crc, byte in
+            var value = crc ^ UInt16(byte)
+            for _ in 0..<8 { value = value & 1 == 0 ? value >> 1 : (value >> 1) ^ polynomial }
+            return value
+        }
+    }
+    static func withCRC(_ bytes: [UInt8], polynomial: UInt16 = 0xa001, bigEndian: Bool = false) -> [UInt8] {
+        let crc = crc(bytes, polynomial: polynomial)
+        let lo = UInt8(truncatingIfNeeded: crc), hi = UInt8(crc >> 8)
+        return bytes + (bigEndian ? [hi, lo] : [lo, hi])
+    }
+    static func jkRequest(_ command: UInt8) -> [UInt8] {
+        let bytes: [UInt8] = [0xaa, 0x55, 0x90, 0xeb, command] + [UInt8](repeating: 0, count: 14)
+        return bytes + [bytes.reduce(0, &+)]
+    }
+    func timedOut(_ now: Double) {
+        guard let command = pending, now - sentAt >= 3,
+              !(family == .yanyang && !buffer.isEmpty && now - lastFragment < 3 && now - sentAt < 10) else { return }
+        pending = nil; buffer.removeAll()
+        error = "\(family.shortName) 读取超时"
+        switch family {
+        case .ant where ant.format == nil:
+            antProbe = antProbe == .modern ? .legacy : .modern
+        case .yanyang:
+            if yyLayout == 0 {
+                if command == 63 { yyProbe += 1 }
+                else if command == 1 && !yyAddressTried { yyAddressTried = true; step = -1 }
+                else { yyLayout = 2; step = 0 }
+            } else {
+                // Resume with live telemetry even if an auxiliary block stops responding.
+                step = 0
+            }
+        case .luxing: step = (step + 1) % 4
+        case .jbd: authFailed(command: command)
+        default: break
+        }
+    }
+    func authFailed(command: Int) {
+        if command == 3, !authTried, accessPassword != nil { authTried = true; authStage = 1 }
+        else if accessMAC != nil, !legacyAuthTried, authTried {
+            legacyAuthTried = true; authStage = 2
+        } else if command >= 0x15 || authTried { halted = true; error = "JBD 登录失败，请核对已有密码与真实 MAC；未修改设备密码" }
+    }
+    public func nextRequest(now: TimeInterval) -> Data? {
+        if let dl {
+            let result = dl.nextRequest(now: now); error = dl.error; halted = dl.halted; return result
+        }
+        guard family.supportsGATT, !halted else { return nil }
+        timedOut(now)
+        guard pending == nil, !halted, now >= nextAt else { return nil }
+        let bytes: [UInt8]; let command: Int
+        switch family {
+        case .ant:
+            let format = ant.format ?? antProbe
+            bytes = Array(format == .modern ? ANTBMSProtocol.realtimeRequest : ANTBMSProtocol.legacyRealtimeRequest)
+            command = 1
+        case .jbd:
+            if (1...4).contains(authStage) {
+                command = [0, 0x15, 0x15, 0x17, 0x18][authStage]
+                var payload = authStage == 2 ? Array("000000".utf8) : (accessPassword ?? [])
+                if authStage == 3 { payload = [] }
+                if authStage == 4, let mac = accessMAC, let password = accessPassword {
+                    payload = zip(mac, password).map { ($0 ^ $1) &+ challenge }
+                }
+                let body = [UInt8(command), UInt8(payload.count)] + payload
+                bytes = [0xff, 0xaa] + body + [body.reduce(0, &+)]
+            } else {
+                command = step == 0 ? 3 : step % 5 == 4 ? 5 : 4
+                // Alternate basic and cells, with occasional model information.
+                let cmd = UInt8(command)
+                bytes = [0xdd, 0xa5, cmd, 0, 0xff, UInt8(truncatingIfNeeded: -command), 0x77]
+            }
+        case .jikong:
+            command = version == nil ? 0x97 : 0x96; bytes = Self.jkRequest(UInt8(command))
+        case .yanyang:
+            let count: Int
+            if step == -1 { command = 0; count = 1 }
+            else if yyLayout == 0 && yyProbe < 2 { command = 63; count = 4 }
+            else if yyLayout == 2 {
+                (command, count) = step % 3 == 0 ? (1,47) : step % 3 == 1 ? (48,42) : (90,22)
+            } else { (command, count) = step % 2 == 0 ? (1,79) : (80,80) }
+            let address = command == 0 ? 0 : yyAddress
+            bytes = Self.withCRC([UInt8(address), 3, UInt8(command >> 8), UInt8(command & 255), UInt8(count >> 8), UInt8(count & 255)])
+        case .luxing:
+            let block = Self.luxingBlocks[step % 4]
+            command = block.length
+            bytes = Self.withCRC([1, 3, UInt8(block.address >> 8), UInt8(block.address & 255), 0, UInt8(block.count)])
+        case .lanbao:
+            command = step % 5 == 4 ? 2 : 1
+            bytes = Self.withCRC([0xfa,0x50,0x28,0xa0,0x15,0,9] + lanbaoMatch + [UInt8(command),0,UInt8(command == 1 ? 111 : 134)], polynomial: 0xc328, bigEndian: true) + [0xe5]
+        case .dl, .xiaoha: return nil // DL is handled by its session; Xiaoha never sends GATT requests.
+        }
+        guard Self.permits(Data(bytes), family: family) else { halted = true; error = "只读命令校验失败"; return nil }
+        pending = command; sentAt = now; nextAt = now + (family == .ant ? 1 : 0.3)
+        buffer.removeAll(keepingCapacity: true)
+        return Data(bytes)
+    }
+    /// Session-aware validation is mandatory for DL encrypted requests.
+    public func permitsRequest(_ data: Data) -> Bool {
+        if let dl { return dl.permits(data) }
+        return Self.permits(data, family: family)
+    }
+    /// Verify every outbound frame again at the BLE boundary.
+    public static func permits(_ data: Data, family: BMSFamily) -> Bool {
+        let b = [UInt8](data)
+        switch family {
+        case .xiaoha: return false
+        case .dl: return BMSDLSession.permitsHandshake(data)
+        case .ant: return data == ANTBMSProtocol.realtimeRequest || data == ANTBMSProtocol.legacyRealtimeRequest
+        case .jbd:
+            if b.count == 7, b[0] == 0xdd, b[1] == 0xa5, (3...5).contains(b[2]) {
+                return b == [0xdd,0xa5,b[2],0,0xff,UInt8(truncatingIfNeeded: -Int(b[2])),0x77]
+            }
+            guard b.count >= 5, b[0...1] == [0xff,0xaa], b.count == Int(b[3]) + 5,
+                  b.dropFirst(2).dropLast().reduce(UInt8(0), &+) == b.last else { return false }
+            return b[2] == 0x15 && b[3] == 6 && b[4..<10].allSatisfy { (32...126).contains($0) }
+                || b[2] == 0x17 && b[3] == 0 || b[2] == 0x18 && b[3] == 6
+        case .jikong: return b.count == 20 && [0x96,0x97].contains(b[4]) && b == jkRequest(b[4])
+        case .luxing:
+            return Self.luxingBlocks.contains { block in
+                b == Self.withCRC([1, 3, UInt8(block.address >> 8), UInt8(block.address & 255), 0, UInt8(block.count)])
+            }
+        case .yanyang:
+            guard b.count == 8, b[0] <= 247, b[1] == 3, Self.withCRC(Array(b.prefix(6))) == b else { return false }
+            let x = BMSBytes(b), pair = (x.be16(2), x.be16(4))
+            if b[0] == 0 { return pair == (0,1) }
+            return [(63,4),(1,79),(80,80),(1,47),(48,42),(90,22)].contains { $0 == pair }
+        case .lanbao:
+            return b.count == 19 && Array(b.prefix(7)) == [0xfa,0x50,0x28,0xa0,0x15,0,9]
+                && (b[13] == 1 && b[15] == 111 || b[13] == 2 && b[15] == 134) && b[14] == 0
+                && Self.withCRC(Array(b.prefix(16)),polynomial:0xc328,bigEndian:true)+[0xe5] == b
+        }
+    }
+    public func append(_ data: Data, now: TimeInterval) -> [ANTBMSReading] {
+        if let dl {
+            let result = dl.append(data, now: now); error = dl.error; halted = dl.halted; return result
+        }
+        if family == .ant {
+            let result = ant.append(data)
+            if !result.isEmpty { pending = nil; error = nil }
+            return result
+        }
+        timedOut(now)
+        guard family.supportsGATT, !halted else { return [] }
+        lastFragment = now
+        // Bounded parsing even for coalesced notifications; drain before accepting more.
+        var result: [ANTBMSReading] = []
+        for byte in data.suffix(8192) {
+            if buffer.count >= 4096 { buffer.removeFirst(); error = "接收缓冲已满" }
+            buffer.append(byte)
+            // A rejected frame can leave noise before the next valid header.
+            // Drain all proven-invalid prefixes now, even at the end of a notification.
+            while !buffer.isEmpty {
+                let previousCount = buffer.count
+                result += drain(now: now)
+                if buffer.count == previousCount { break }
+            }
+        }
+        return result
+    }
+    func complete(now: Double) { pending = nil; error = nil; nextAt = now + 0.3 }
+    func drain(now: Double) -> [ANTBMSReading] {
+        switch family {
+        case .jbd: return drainJBD(now)
+        case .jikong: return drainJK(now)
+        case .yanyang: return drainYY(now)
+        case .lanbao: return drainLanbao(now)
+        case .luxing: return drainLuXing(now)
+        default: return []
+        }
+    }
+}

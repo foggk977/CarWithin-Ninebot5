@@ -1,1 +1,367 @@
-LyogQ29weXJpZ2h0IDIwMTQsIEtlbm5ldGggTWFjS2F5LiBMaWNlbnNlZCB1bmRlciB0aGUgQlNEIDItY2xhdXNlIGxpY2Vuc2UuICovDQoNCiNpZm5kZWYgX1VFQ0NfSF8NCiNkZWZpbmUgX1VFQ0NfSF8NCg0KI2luY2x1ZGUgPHN0ZGludC5oPg0KDQovKiBQbGF0Zm9ybSBzZWxlY3Rpb24gb3B0aW9ucy4NCklmIHVFQ0NfUExBVEZPUk0gaXMgbm90IGRlZmluZWQsIHRoZSBjb2RlIHdpbGwgdHJ5IHRvIGd1ZXNzIGl0IGJhc2VkIG9uIGNvbXBpbGVyIG1hY3Jvcy4NClBvc3NpYmxlIHZhbHVlcyBmb3IgdUVDQ19QTEFURk9STSBhcmUgZGVmaW5lZCBiZWxvdzogKi8NCiNkZWZpbmUgdUVDQ19hcmNoX290aGVyIDANCiNkZWZpbmUgdUVDQ194ODYgICAgICAgIDENCiNkZWZpbmUgdUVDQ194ODZfNjQgICAgIDINCiNkZWZpbmUgdUVDQ19hcm0gICAgICAgIDMNCiNkZWZpbmUgdUVDQ19hcm1fdGh1bWIgIDQNCiNkZWZpbmUgdUVDQ19hcm1fdGh1bWIyIDUNCiNkZWZpbmUgdUVDQ19hcm02NCAgICAgIDYNCiNkZWZpbmUgdUVDQ19hdnIgICAgICAgIDcNCg0KLyogSWYgZGVzaXJlZCwgeW91IGNhbiBkZWZpbmUgdUVDQ19XT1JEX1NJWkUgYXMgYXBwcm9wcmlhdGUgZm9yIHlvdXIgcGxhdGZvcm0gKDEsIDQsIG9yIDggYnl0ZXMpLg0KSWYgdUVDQ19XT1JEX1NJWkUgaXMgbm90IGV4cGxpY2l0bHkgZGVmaW5lZCB0aGVuIGl0IHdpbGwgYmUgYXV0b21hdGljYWxseSBzZXQgYmFzZWQgb24geW91cg0KcGxhdGZvcm0uICovDQoNCi8qIE9wdGltaXphdGlvbiBsZXZlbDsgdHJhZGUgc3BlZWQgZm9yIGNvZGUgc2l6ZS4NCiAgIExhcmdlciB2YWx1ZXMgcHJvZHVjZSBjb2RlIHRoYXQgaXMgZmFzdGVyIGJ1dCBsYXJnZXIuDQogICBDdXJyZW50bHkgc3VwcG9ydGVkIHZhbHVlcyBhcmUgMCAtIDQ7IDAgaXMgdW51c2FibHkgc2xvdyBmb3IgbW9zdCBhcHBsaWNhdGlvbnMuDQogICBPcHRpbWl6YXRpb24gbGV2ZWwgNCBjdXJyZW50bHkgb25seSBoYXMgYW4gZWZmZWN0IEFSTSBwbGF0Zm9ybXMgd2hlcmUgbW9yZSB0aGFuIG9uZQ0KICAgY3VydmUgaXMgZW5hYmxlZC4gKi8NCiNpZm5kZWYgdUVDQ19PUFRJTUlaQVRJT05fTEVWRUwNCiAgICAjZGVmaW5lIHVFQ0NfT1BUSU1JWkFUSU9OX0xFVkVMIDINCiNlbmRpZg0KDQovKiB1RUNDX1NRVUFSRV9GVU5DIC0gSWYgZW5hYmxlZCAoZGVmaW5lZCBhcyBub256ZXJvKSwgdGhpcyB3aWxsIGNhdXNlIGEgc3BlY2lmaWMgZnVuY3Rpb24gdG8gYmUNCnVzZWQgZm9yIChzY2FsYXIpIHNxdWFyaW5nIGluc3RlYWQgb2YgdGhlIGdlbmVyaWMgbXVsdGlwbGljYXRpb24gZnVuY3Rpb24uIFRoaXMgY2FuIG1ha2UgdGhpbmdzDQpmYXN0ZXIgc29tZXdoYXQgZmFzdGVyLCBidXQgaW5jcmVhc2VzIHRoZSBjb2RlIHNpemUuICovDQojaWZuZGVmIHVFQ0NfU1FVQVJFX0ZVTkMNCiAgICAjZGVmaW5lIHVFQ0NfU1FVQVJFX0ZVTkMgMA0KI2VuZGlmDQoNCi8qIHVFQ0NfVkxJX05BVElWRV9MSVRUTEVfRU5ESUFOIC0gSWYgZW5hYmxlZCAoZGVmaW5lZCBhcyBub256ZXJvKSwgdGhpcyB3aWxsIHN3aXRjaCB0byBuYXRpdmUNCmxpdHRsZS1lbmRpYW4gZm9ybWF0IGZvciAqYWxsKiBhcnJheXMgcGFzc2VkIGluIGFuZCBvdXQgb2YgdGhlIHB1YmxpYyBBUEkuIFRoaXMgaW5jbHVkZXMgcHVibGljDQphbmQgcHJpdmF0ZSBrZXlzLCBzaGFyZWQgc2VjcmV0cywgc2lnbmF0dXJlcyBhbmQgbWVzc2FnZSBoYXNoZXMuDQpVc2luZyB0aGlzIHN3aXRjaCByZWR1Y2VzIHRoZSBhbW91bnQgb2YgY2FsbCBzdGFjayBtZW1vcnkgdXNlZCBieSB1RUNDLCBzaW5jZSBsZXNzIGludGVybWVkaWF0ZQ0KdHJhbnNsYXRpb25zIGFyZSByZXF1aXJlZC4NCk5vdGUgdGhhdCB0aGlzIHdpbGwgKm9ubHkqIHdvcmsgb24gbmF0aXZlIGxpdHRsZS1lbmRpYW4gcHJvY2Vzc29ycyBhbmQgaXQgd2lsbCB0cmVhdCB0aGUgdWludDhfdA0KYXJyYXlzIHBhc3NlZCBpbnRvIHRoZSBwdWJsaWMgQVBJIGFzIHdvcmQgYXJyYXlzLCB0aGVyZWZvcmUgcmVxdWlyaW5nIHRoZSBwcm92aWRlZCBieXRlIGFycmF5cw0KdG8gYmUgd29yZCBhbGlnbmVkIG9uIGFyY2hpdGVjdHVyZXMgdGhhdCBkbyBub3Qgc3VwcG9ydCB1bmFsaWduZWQgYWNjZXNzZXMuDQpJTVBPUlRBTlQ6IEtleXMgYW5kIHNpZ25hdHVyZXMgZ2VuZXJhdGVkIHdpdGggdUVDQ19WTElfTkFUSVZFX0xJVFRMRV9FTkRJQU49MSBhcmUgaW5jb21wYXRpYmxlDQp3aXRoIGtleXMgYW5kIHNpZ25hdHVyZXMgZ2VuZXJhdGVkIHdpdGggdUVDQ19WTElfTkFUSVZFX0xJVFRMRV9FTkRJQU49MDsgYWxsIHBhcnRpZXMgbXVzdCB1c2UNCnRoZSBzYW1lIGVuZGlhbm5lc3MuICovDQojaWZuZGVmIHVFQ0NfVkxJX05BVElWRV9MSVRUTEVfRU5ESUFODQogICAgI2RlZmluZSB1RUNDX1ZMSV9OQVRJVkVfTElUVExFX0VORElBTiAwDQojZW5kaWYNCg0KLyogQ3VydmUgc3VwcG9ydCBzZWxlY3Rpb24uIFNldCB0byAwIHRvIHJlbW92ZSB0aGF0IGN1cnZlLiAqLw0KI2lmbmRlZiB1RUNDX1NVUFBPUlRTX3NlY3AxNjByMQ0KICAgICNkZWZpbmUgdUVDQ19TVVBQT1JUU19zZWNwMTYwcjEgMQ0KI2VuZGlmDQojaWZuZGVmIHVFQ0NfU1VQUE9SVFNfc2VjcDE5MnIxDQogICAgI2RlZmluZSB1RUNDX1NVUFBPUlRTX3NlY3AxOTJyMSAxDQojZW5kaWYNCiNpZm5kZWYgdUVDQ19TVVBQT1JUU19zZWNwMjI0cjENCiAgICAjZGVmaW5lIHVFQ0NfU1VQUE9SVFNfc2VjcDIyNHIxIDENCiNlbmRpZg0KI2lmbmRlZiB1RUNDX1NVUFBPUlRTX3NlY3AyNTZyMQ0KICAgICNkZWZpbmUgdUVDQ19TVVBQT1JUU19zZWNwMjU2cjEgMQ0KI2VuZGlmDQojaWZuZGVmIHVFQ0NfU1VQUE9SVFNfc2VjcDI1NmsxDQogICAgI2RlZmluZSB1RUNDX1NVUFBPUlRTX3NlY3AyNTZrMSAxDQojZW5kaWYNCg0KLyogU3BlY2lmaWVzIHdoZXRoZXIgY29tcHJlc3NlZCBwb2ludCBmb3JtYXQgaXMgc3VwcG9ydGVkLg0KICAgU2V0IHRvIDAgdG8gZGlzYWJsZSBwb2ludCBjb21wcmVzc2lvbi9kZWNvbXByZXNzaW9uIGZ1bmN0aW9ucy4gKi8NCiNpZm5kZWYgdUVDQ19TVVBQT1JUX0NPTVBSRVNTRURfUE9JTlQNCiAgICAjZGVmaW5lIHVFQ0NfU1VQUE9SVF9DT01QUkVTU0VEX1BPSU5UIDENCiNlbmRpZg0KDQpzdHJ1Y3QgdUVDQ19DdXJ2ZV90Ow0KdHlwZWRlZiBjb25zdCBzdHJ1Y3QgdUVDQ19DdXJ2ZV90ICogdUVDQ19DdXJ2ZTsNCg0KI2lmZGVmIF9fY3BsdXNwbHVzDQpleHRlcm4gIkMiDQp7DQojZW5kaWYNCg0KI2lmIHVFQ0NfU1VQUE9SVFNfc2VjcDE2MHIxDQp1RUNDX0N1cnZlIHVFQ0Nfc2VjcDE2MHIxKHZvaWQpOw0KI2VuZGlmDQojaWYgdUVDQ19TVVBQT1JUU19zZWNwMTkycjENCnVFQ0NfQ3VydmUgdUVDQ19zZWNwMTkycjEodm9pZCk7DQojZW5kaWYNCiNpZiB1RUNDX1NVUFBPUlRTX3NlY3AyMjRyMQ0KdUVDQ19DdXJ2ZSB1RUNDX3NlY3AyMjRyMSh2b2lkKTsNCiNlbmRpZg0KI2lmIHVFQ0NfU1VQUE9SVFNfc2VjcDI1NnIxDQp1RUNDX0N1cnZlIHVFQ0Nfc2VjcDI1NnIxKHZvaWQpOw0KI2VuZGlmDQojaWYgdUVDQ19TVVBQT1JUU19zZWNwMjU2azENCnVFQ0NfQ3VydmUgdUVDQ19zZWNwMjU2azEodm9pZCk7DQojZW5kaWYNCg0KLyogdUVDQ19STkdfRnVuY3Rpb24gdHlwZQ0KVGhlIFJORyBmdW5jdGlvbiBzaG91bGQgZmlsbCAnc2l6ZScgcmFuZG9tIGJ5dGVzIGludG8gJ2Rlc3QnLiBJdCBzaG91bGQgcmV0dXJuIDEgaWYNCidkZXN0JyB3YXMgZmlsbGVkIHdpdGggcmFuZG9tIGRhdGEsIG9yIDAgaWYgdGhlIHJhbmRvbSBkYXRhIGNvdWxkIG5vdCBiZSBnZW5lcmF0ZWQuDQpUaGUgZmlsbGVkLWluIHZhbHVlcyBzaG91bGQgYmUgZWl0aGVyIHRydWx5IHJhbmRvbSwgb3IgZnJvbSBhIGNyeXB0b2dyYXBoaWNhbGx5LXNlY3VyZSBQUk5HLg0KDQpBIGNvcnJlY3RseSBmdW5jdGlvbmluZyBSTkcgZnVuY3Rpb24gbXVzdCBiZSBzZXQgKHVzaW5nIHVFQ0Nfc2V0X3JuZygpKSBiZWZvcmUgY2FsbGluZw0KdUVDQ19tYWtlX2tleSgpIG9yIHVFQ0Nfc2lnbigpLg0KDQpTZXR0aW5nIGEgY29ycmVjdGx5IGZ1bmN0aW9uaW5nIFJORyBmdW5jdGlvbiBpbXByb3ZlcyB0aGUgcmVzaXN0YW5jZSB0byBzaWRlLWNoYW5uZWwgYXR0YWNrcw0KZm9yIHVFQ0Nfc2hhcmVkX3NlY3JldCgpIGFuZCB1RUNDX3NpZ25fZGV0ZXJtaW5pc3RpYygpLg0KDQpBIGNvcnJlY3QgUk5HIGZ1bmN0aW9uIGlzIHNldCBieSBkZWZhdWx0IHdoZW4gYnVpbGRpbmcgZm9yIFdpbmRvd3MsIExpbnV4LCBvciBPUyBYLg0KSWYgeW91IGFyZSBidWlsZGluZyBvbiBhbm90aGVyIFBPU0lYLWNvbXBsaWFudCBzeXN0ZW0gdGhhdCBzdXBwb3J0cyAvZGV2L3JhbmRvbSBvciAvZGV2L3VyYW5kb20sDQp5b3UgY2FuIGRlZmluZSB1RUNDX1BPU0lYIHRvIHVzZSB0aGUgcHJlZGVmaW5lZCBSTkcuIEZvciBlbWJlZGRlZCBwbGF0Zm9ybXMgdGhlcmUgaXMgbm8gcHJlZGVmaW5lZA0KUk5HIGZ1bmN0aW9uOyB5b3UgbXVzdCBwcm92aWRlIHlvdXIgb3duLg0KKi8NCnR5cGVkZWYgaW50ICgqdUVDQ19STkdfRnVuY3Rpb24pKHVpbnQ4X3QgKmRlc3QsIHVuc2lnbmVkIHNpemUpOw0KDQovKiB1RUNDX3NldF9ybmcoKSBmdW5jdGlvbi4NClNldCB0aGUgZnVuY3Rpb24gdGhhdCB3aWxsIGJlIHVzZWQgdG8gZ2VuZXJhdGUgcmFuZG9tIGJ5dGVzLiBUaGUgUk5HIGZ1bmN0aW9uIHNob3VsZA0KcmV0dXJuIDEgaWYgdGhlIHJhbmRvbSBkYXRhIHdhcyBnZW5lcmF0ZWQsIG9yIDAgaWYgdGhlIHJhbmRvbSBkYXRhIGNvdWxkIG5vdCBiZSBnZW5lcmF0ZWQuDQoNCk9uIHBsYXRmb3JtcyB3aGVyZSB0aGVyZSBpcyBubyBwcmVkZWZpbmVkIFJORyBmdW5jdGlvbiAoZWcgZW1iZWRkZWQgcGxhdGZvcm1zKSwgdGhpcyBtdXN0DQpiZSBjYWxsZWQgYmVmb3JlIHVFQ0NfbWFrZV9rZXkoKSBvciB1RUNDX3NpZ24oKSBhcmUgdXNlZC4NCg0KSW5wdXRzOg0KICAgIHJuZ19mdW5jdGlvbiAtIFRoZSBmdW5jdGlvbiB0aGF0IHdpbGwgYmUgdXNlZCB0byBnZW5lcmF0ZSByYW5kb20gYnl0ZXMuDQoqLw0Kdm9pZCB1RUNDX3NldF9ybmcodUVDQ19STkdfRnVuY3Rpb24gcm5nX2Z1bmN0aW9uKTsNCg0KLyogdUVDQ19nZXRfcm5nKCkgZnVuY3Rpb24uDQoNClJldHVybnMgdGhlIGZ1bmN0aW9uIHRoYXQgd2lsbCBiZSB1c2VkIHRvIGdlbmVyYXRlIHJhbmRvbSBieXRlcy4NCiovDQp1RUNDX1JOR19GdW5jdGlvbiB1RUNDX2dldF9ybmcodm9pZCk7DQoNCi8qIHVFQ0NfY3VydmVfcHJpdmF0ZV9rZXlfc2l6ZSgpIGZ1bmN0aW9uLg0KDQpSZXR1cm5zIHRoZSBzaXplIG9mIGEgcHJpdmF0ZSBrZXkgZm9yIHRoZSBjdXJ2ZSBpbiBieXRlcy4NCiovDQppbnQgdUVDQ19jdXJ2ZV9wcml2YXRlX2tleV9zaXplKHVFQ0NfQ3VydmUgY3VydmUpOw0KDQovKiB1RUNDX2N1cnZlX3B1YmxpY19rZXlfc2l6ZSgpIGZ1bmN0aW9uLg0KDQpSZXR1cm5zIHRoZSBzaXplIG9mIGEgcHVibGljIGtleSBmb3IgdGhlIGN1cnZlIGluIGJ5dGVzLg0KKi8NCmludCB1RUNDX2N1cnZlX3B1YmxpY19rZXlfc2l6ZSh1RUNDX0N1cnZlIGN1cnZlKTsNCg0KLyogdUVDQ19tYWtlX2tleSgpIGZ1bmN0aW9uLg0KQ3JlYXRlIGEgcHVibGljL3ByaXZhdGUga2V5IHBhaXIuDQoNCk91dHB1dHM6DQogICAgcHVibGljX2tleSAgLSBXaWxsIGJlIGZpbGxlZCBpbiB3aXRoIHRoZSBwdWJsaWMga2V5LiBNdXN0IGJlIGF0IGxlYXN0IDIgKiB0aGUgY3VydmUgc2l6ZQ0KICAgICAgICAgICAgICAgICAgKGluIGJ5dGVzKSBsb25nLiBGb3IgZXhhbXBsZSwgaWYgdGhlIGN1cnZlIGlzIHNlY3AyNTZyMSwgcHVibGljX2tleSBtdXN0IGJlIDY0DQogICAgICAgICAgICAgICAgICBieXRlcyBsb25nLg0KICAgIHByaXZhdGVfa2V5IC0gV2lsbCBiZSBmaWxsZWQgaW4gd2l0aCB0aGUgcHJpdmF0ZSBrZXkuIE11c3QgYmUgYXMgbG9uZyBhcyB0aGUgY3VydmUgb3JkZXI7IHRoaXMNCiAgICAgICAgICAgICAgICAgIGlzIHR5cGljYWxseSB0aGUgc2FtZSBhcyB0aGUgY3VydmUgc2l6ZSwgZXhjZXB0IGZvciBzZWNwMTYwcjEuIEZvciBleGFtcGxlLCBpZiB0aGUNCiAgICAgICAgICAgICAgICAgIGN1cnZlIGlzIHNlY3AyNTZyMSwgcHJpdmF0ZV9rZXkgbXVzdCBiZSAzMiBieXRlcyBsb25nLg0KDQogICAgICAgICAgICAgICAgICBGb3Igc2VjcDE2MHIxLCBwcml2YXRlX2tleSBtdXN0IGJlIDIxIGJ5dGVzIGxvbmchIE5vdGUgdGhhdCB0aGUgZmlyc3QgYnl0ZSB3aWxsDQogICAgICAgICAgICAgICAgICBhbG1vc3QgYWx3YXlzIGJlIDAgKHRoZXJlIGlzIGFib3V0IGEgMSBpbiAyXjgwIGNoYW5jZSBvZiBpdCBiZWluZyBub24temVybykuDQoNClJldHVybnMgMSBpZiB0aGUga2V5IHBhaXIgd2FzIGdlbmVyYXRlZCBzdWNjZXNzZnVsbHksIDAgaWYgYW4gZXJyb3Igb2NjdXJyZWQuDQoqLw0KaW50IHVFQ0NfbWFrZV9rZXkodWludDhfdCAqcHVibGljX2tleSwgdWludDhfdCAqcHJpdmF0ZV9rZXksIHVFQ0NfQ3VydmUgY3VydmUpOw0KDQovKiB1RUNDX3NoYXJlZF9zZWNyZXQoKSBmdW5jdGlvbi4NCkNvbXB1dGUgYSBzaGFyZWQgc2VjcmV0IGdpdmVuIHlvdXIgc2VjcmV0IGtleSBhbmQgc29tZW9uZSBlbHNlJ3MgcHVibGljIGtleS4gSWYgdGhlIHB1YmxpYyBrZXkNCmlzIG5vdCBmcm9tIGEgdHJ1c3RlZCBzb3VyY2UgYW5kIGhhcyBub3QgYmVlbiBwcmV2aW91c2x5IHZlcmlmaWVkLCB5b3Ugc2hvdWxkIHZlcmlmeSBpdCBmaXJzdA0KdXNpbmcgdUVDQ192YWxpZF9wdWJsaWNfa2V5KCkuDQpOb3RlOiBJdCBpcyByZWNvbW1lbmRlZCB0aGF0IHlvdSBoYXNoIHRoZSByZXN1bHQgb2YgdUVDQ19zaGFyZWRfc2VjcmV0KCkgYmVmb3JlIHVzaW5nIGl0IGZvcg0Kc3ltbWV0cmljIGVuY3J5cHRpb24gb3IgSE1BQy4NCg0KSW5wdXRzOg0KICAgIHB1YmxpY19rZXkgIC0gVGhlIHB1YmxpYyBrZXkgb2YgdGhlIHJlbW90ZSBwYXJ0eS4NCiAgICBwcml2YXRlX2tleSAtIFlvdXIgcHJpdmF0ZSBrZXkuDQoNCk91dHB1dHM6DQogICAgc2VjcmV0IC0gV2lsbCBiZSBmaWxsZWQgaW4gd2l0aCB0aGUgc2hhcmVkIHNlY3JldCB2YWx1ZS4gTXVzdCBiZSB0aGUgc2FtZSBzaXplIGFzIHRoZQ0KICAgICAgICAgICAgIGN1cnZlIHNpemU7IGZvciBleGFtcGxlLCBpZiB0aGUgY3VydmUgaXMgc2VjcDI1NnIxLCBzZWNyZXQgbXVzdCBiZSAzMiBieXRlcyBsb25nLg0KDQpSZXR1cm5zIDEgaWYgdGhlIHNoYXJlZCBzZWNyZXQgd2FzIGdlbmVyYXRlZCBzdWNjZXNzZnVsbHksIDAgaWYgYW4gZXJyb3Igb2NjdXJyZWQuDQoqLw0KaW50IHVFQ0Nfc2hhcmVkX3NlY3JldChjb25zdCB1aW50OF90ICpwdWJsaWNfa2V5LA0KICAgICAgICAgICAgICAgICAgICAgICBjb25zdCB1aW50OF90ICpwcml2YXRlX2tleSwNCiAgICAgICAgICAgICAgICAgICAgICAgdWludDhfdCAqc2VjcmV0LA0KICAgICAgICAgICAgICAgICAgICAgICB1RUNDX0N1cnZlIGN1cnZlKTsNCg0KI2lmIHVFQ0NfU1VQUE9SVF9DT01QUkVTU0VEX1BPSU5UDQovKiB1RUNDX2NvbXByZXNzKCkgZnVuY3Rpb24uDQpDb21wcmVzcyBhIHB1YmxpYyBrZXkuDQoNCklucHV0czoNCiAgICBwdWJsaWNfa2V5IC0gVGhlIHB1YmxpYyBrZXkgdG8gY29tcHJlc3MuDQoNCk91dHB1dHM6DQogICAgY29tcHJlc3NlZCAtIFdpbGwgYmUgZmlsbGVkIGluIHdpdGggdGhlIGNvbXByZXNzZWQgcHVibGljIGtleS4gTXVzdCBiZSBhdCBsZWFzdA0KICAgICAgICAgICAgICAgICAoY3VydmUgc2l6ZSArIDEpIGJ5dGVzIGxvbmc7IGZvciBleGFtcGxlLCBpZiB0aGUgY3VydmUgaXMgc2VjcDI1NnIxLA0KICAgICAgICAgICAgICAgICBjb21wcmVzc2VkIG11c3QgYmUgMzMgYnl0ZXMgbG9uZy4NCiovDQp2b2lkIHVFQ0NfY29tcHJlc3MoY29uc3QgdWludDhfdCAqcHVibGljX2tleSwgdWludDhfdCAqY29tcHJlc3NlZCwgdUVDQ19DdXJ2ZSBjdXJ2ZSk7DQoNCi8qIHVFQ0NfZGVjb21wcmVzcygpIGZ1bmN0aW9uLg0KRGVjb21wcmVzcyBhIGNvbXByZXNzZWQgcHVibGljIGtleS4NCg0KSW5wdXRzOg0KICAgIGNvbXByZXNzZWQgLSBUaGUgY29tcHJlc3NlZCBwdWJsaWMga2V5Lg0KDQpPdXRwdXRzOg0KICAgIHB1YmxpY19rZXkgLSBXaWxsIGJlIGZpbGxlZCBpbiB3aXRoIHRoZSBkZWNvbXByZXNzZWQgcHVibGljIGtleS4NCiovDQp2b2lkIHVFQ0NfZGVjb21wcmVzcyhjb25zdCB1aW50OF90ICpjb21wcmVzc2VkLCB1aW50OF90ICpwdWJsaWNfa2V5LCB1RUNDX0N1cnZlIGN1cnZlKTsNCiNlbmRpZiAvKiB1RUNDX1NVUFBPUlRfQ09NUFJFU1NFRF9QT0lOVCAqLw0KDQovKiB1RUNDX3ZhbGlkX3B1YmxpY19rZXkoKSBmdW5jdGlvbi4NCkNoZWNrIHRvIHNlZSBpZiBhIHB1YmxpYyBrZXkgaXMgdmFsaWQuDQoNCk5vdGUgdGhhdCB5b3UgYXJlIG5vdCByZXF1aXJlZCB0byBjaGVjayBmb3IgYSB2YWxpZCBwdWJsaWMga2V5IGJlZm9yZSB1c2luZyBhbnkgb3RoZXIgdUVDQw0KZnVuY3Rpb25zLiBIb3dldmVyLCB5b3UgbWF5IHdpc2ggdG8gYXZvaWQgc3BlbmRpbmcgQ1BVIHRpbWUgY29tcHV0aW5nIGEgc2hhcmVkIHNlY3JldCBvcg0KdmVyaWZ5aW5nIGEgc2lnbmF0dXJlIHVzaW5nIGFuIGludmFsaWQgcHVibGljIGtleS4NCg0KSW5wdXRzOg0KICAgIHB1YmxpY19rZXkgLSBUaGUgcHVibGljIGtleSB0byBjaGVjay4NCg0KUmV0dXJucyAxIGlmIHRoZSBwdWJsaWMga2V5IGlzIHZhbGlkLCAwIGlmIGl0IGlzIGludmFsaWQuDQoqLw0KaW50IHVFQ0NfdmFsaWRfcHVibGljX2tleShjb25zdCB1aW50OF90ICpwdWJsaWNfa2V5LCB1RUNDX0N1cnZlIGN1cnZlKTsNCg0KLyogdUVDQ19jb21wdXRlX3B1YmxpY19rZXkoKSBmdW5jdGlvbi4NCkNvbXB1dGUgdGhlIGNvcnJlc3BvbmRpbmcgcHVibGljIGtleSBmb3IgYSBwcml2YXRlIGtleS4NCg0KSW5wdXRzOg0KICAgIHByaXZhdGVfa2V5IC0gVGhlIHByaXZhdGUga2V5IHRvIGNvbXB1dGUgdGhlIHB1YmxpYyBrZXkgZm9yDQoNCk91dHB1dHM6DQogICAgcHVibGljX2tleSAtIFdpbGwgYmUgZmlsbGVkIGluIHdpdGggdGhlIGNvcnJlc3BvbmRpbmcgcHVibGljIGtleQ0KDQpSZXR1cm5zIDEgaWYgdGhlIGtleSB3YXMgY29tcHV0ZWQgc3VjY2Vzc2Z1bGx5LCAwIGlmIGFuIGVycm9yIG9jY3VycmVkLg0KKi8NCmludCB1RUNDX2NvbXB1dGVfcHVibGljX2tleShjb25zdCB1aW50OF90ICpwcml2YXRlX2tleSwgdWludDhfdCAqcHVibGljX2tleSwgdUVDQ19DdXJ2ZSBjdXJ2ZSk7DQoNCi8qIHVFQ0Nfc2lnbigpIGZ1bmN0aW9uLg0KR2VuZXJhdGUgYW4gRUNEU0Egc2lnbmF0dXJlIGZvciBhIGdpdmVuIGhhc2ggdmFsdWUuDQoNClVzYWdlOiBDb21wdXRlIGEgaGFzaCBvZiB0aGUgZGF0YSB5b3Ugd2lzaCB0byBzaWduIChTSEEtMiBpcyByZWNvbW1lbmRlZCkgYW5kIHBhc3MgaXQgaW4gdG8NCnRoaXMgZnVuY3Rpb24gYWxvbmcgd2l0aCB5b3VyIHByaXZhdGUga2V5Lg0KDQpJbnB1dHM6DQogICAgcHJpdmF0ZV9rZXkgIC0gWW91ciBwcml2YXRlIGtleS4NCiAgICBtZXNzYWdlX2hhc2ggLSBUaGUgaGFzaCBvZiB0aGUgbWVzc2FnZSB0byBzaWduLg0KICAgIGhhc2hfc2l6ZSAgICAtIFRoZSBzaXplIG9mIG1lc3NhZ2VfaGFzaCBpbiBieXRlcy4NCg0KT3V0cHV0czoNCiAgICBzaWduYXR1cmUgLSBXaWxsIGJlIGZpbGxlZCBpbiB3aXRoIHRoZSBzaWduYXR1cmUgdmFsdWUuIE11c3QgYmUgYXQgbGVhc3QgMiAqIGN1cnZlIHNpemUgbG9uZy4NCiAgICAgICAgICAgICAgICBGb3IgZXhhbXBsZSwgaWYgdGhlIGN1cnZlIGlzIHNlY3AyNTZyMSwgc2lnbmF0dXJlIG11c3QgYmUgNjQgYnl0ZXMgbG9uZy4NCg0KUmV0dXJucyAxIGlmIHRoZSBzaWduYXR1cmUgZ2VuZXJhdGVkIHN1Y2Nlc3NmdWxseSwgMCBpZiBhbiBlcnJvciBvY2N1cnJlZC4NCiovDQppbnQgdUVDQ19zaWduKGNvbnN0IHVpbnQ4X3QgKnByaXZhdGVfa2V5LA0KICAgICAgICAgICAgICBjb25zdCB1aW50OF90ICptZXNzYWdlX2hhc2gsDQogICAgICAgICAgICAgIHVuc2lnbmVkIGhhc2hfc2l6ZSwNCiAgICAgICAgICAgICAgdWludDhfdCAqc2lnbmF0dXJlLA0KICAgICAgICAgICAgICB1RUNDX0N1cnZlIGN1cnZlKTsNCg0KLyogdUVDQ19IYXNoQ29udGV4dCBzdHJ1Y3R1cmUuDQpUaGlzIGlzIHVzZWQgdG8gcGFzcyBpbiBhbiBhcmJpdHJhcnkgaGFzaCBmdW5jdGlvbiB0byB1RUNDX3NpZ25fZGV0ZXJtaW5pc3RpYygpLg0KVGhlIHN0cnVjdHVyZSB3aWxsIGJlIHVzZWQgZm9yIG11bHRpcGxlIGhhc2ggY29tcHV0YXRpb25zOyBlYWNoIHRpbWUgYSBuZXcgaGFzaA0KaXMgY29tcHV0ZWQsIGluaXRfaGFzaCgpIHdpbGwgYmUgY2FsbGVkLCBmb2xsb3dlZCBieSBvbmUgb3IgbW9yZSBjYWxscyB0bw0KdXBkYXRlX2hhc2goKSwgYW5kIGZpbmFsbHkgYSBjYWxsIHRvIGZpbmlzaF9oYXNoKCkgdG8gcHJvZHVjZSB0aGUgcmVzdWx0aW5nIGhhc2guDQoNClRoZSBpbnRlbnRpb24gaXMgdGhhdCB5b3Ugd2lsbCBjcmVhdGUgYSBzdHJ1Y3R1cmUgdGhhdCBpbmNsdWRlcyB1RUNDX0hhc2hDb250ZXh0DQpmb2xsb3dlZCBieSBhbnkgaGFzaC1zcGVjaWZpYyBkYXRhLiBGb3IgZXhhbXBsZToNCg0KdHlwZWRlZiBzdHJ1Y3QgU0hBMjU2X0hhc2hDb250ZXh0IHsNCiAgICB1RUNDX0hhc2hDb250ZXh0IHVFQ0M7DQogICAgU0hBMjU2X0NUWCBjdHg7DQp9IFNIQTI1Nl9IYXNoQ29udGV4dDsNCg0Kdm9pZCBpbml0X1NIQTI1Nih1RUNDX0hhc2hDb250ZXh0ICpiYXNlKSB7DQogICAgU0hBMjU2X0hhc2hDb250ZXh0ICpjb250ZXh0ID0gKFNIQTI1Nl9IYXNoQ29udGV4dCAqKWJhc2U7DQogICAgU0hBMjU2X0luaXQoJmNvbnRleHQtPmN0eCk7DQp9DQoNCnZvaWQgdXBkYXRlX1NIQTI1Nih1RUNDX0hhc2hDb250ZXh0ICpiYXNlLA0KICAgICAgICAgICAgICAgICAgIGNvbnN0IHVpbnQ4X3QgKm1lc3NhZ2UsDQogICAgICAgICAgICAgICAgICAgdW5zaWduZWQgbWVzc2FnZV9zaXplKSB7DQogICAgU0hBMjU2X0hhc2hDb250ZXh0ICpjb250ZXh0ID0gKFNIQTI1Nl9IYXNoQ29udGV4dCAqKWJhc2U7DQogICAgU0hBMjU2X1VwZGF0ZSgmY29udGV4dC0+Y3R4LCBtZXNzYWdlLCBtZXNzYWdlX3NpemUpOw0KfQ0KDQp2b2lkIGZpbmlzaF9TSEEyNTYodUVDQ19IYXNoQ29udGV4dCAqYmFzZSwgdWludDhfdCAqaGFzaF9yZXN1bHQpIHsNCiAgICBTSEEyNTZfSGFzaENvbnRleHQgKmNvbnRleHQgPSAoU0hBMjU2X0hhc2hDb250ZXh0ICopYmFzZTsNCiAgICBTSEEyNTZfRmluYWwoaGFzaF9yZXN1bHQsICZjb250ZXh0LT5jdHgpOw0KfQ0KDQouLi4gd2hlbiBzaWduaW5nIC4uLg0Kew0KICAgIHVpbnQ4X3QgdG1wWzMyICsgMzIgKyA2NF07DQogICAgU0hBMjU2X0hhc2hDb250ZXh0IGN0eCA9IHt7JmluaXRfU0hBMjU2LCAmdXBkYXRlX1NIQTI1NiwgJmZpbmlzaF9TSEEyNTYsIDY0LCAzMiwgdG1wfX07DQogICAgdUVDQ19zaWduX2RldGVybWluaXN0aWMoa2V5LCBtZXNzYWdlX2hhc2gsICZjdHgudUVDQywgc2lnbmF0dXJlKTsNCn0NCiovDQp0eXBlZGVmIHN0cnVjdCB1RUNDX0hhc2hDb250ZXh0IHsNCiAgICB2b2lkICgqaW5pdF9oYXNoKShjb25zdCBzdHJ1Y3QgdUVDQ19IYXNoQ29udGV4dCAqY29udGV4dCk7DQogICAgdm9pZCAoKnVwZGF0ZV9oYXNoKShjb25zdCBzdHJ1Y3QgdUVDQ19IYXNoQ29udGV4dCAqY29udGV4dCwNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IHVpbnQ4X3QgKm1lc3NhZ2UsDQogICAgICAgICAgICAgICAgICAgICAgICB1bnNpZ25lZCBtZXNzYWdlX3NpemUpOw0KICAgIHZvaWQgKCpmaW5pc2hfaGFzaCkoY29uc3Qgc3RydWN0IHVFQ0NfSGFzaENvbnRleHQgKmNvbnRleHQsIHVpbnQ4X3QgKmhhc2hfcmVzdWx0KTsNCiAgICB1bnNpZ25lZCBibG9ja19zaXplOyAvKiBIYXNoIGZ1bmN0aW9uIGJsb2NrIHNpemUgaW4gYnl0ZXMsIGVnIDY0IGZvciBTSEEtMjU2LiAqLw0KICAgIHVuc2lnbmVkIHJlc3VsdF9zaXplOyAvKiBIYXNoIGZ1bmN0aW9uIHJlc3VsdCBzaXplIGluIGJ5dGVzLCBlZyAzMiBmb3IgU0hBLTI1Ni4gKi8NCiAgICB1aW50OF90ICp0bXA7IC8qIE11c3QgcG9pbnQgdG8gYSBidWZmZXIgb2YgYXQgbGVhc3QgKDIgKiByZXN1bHRfc2l6ZSArIGJsb2NrX3NpemUpIGJ5dGVzLiAqLw0KfSB1RUNDX0hhc2hDb250ZXh0Ow0KDQovKiB1RUNDX3NpZ25fZGV0ZXJtaW5pc3RpYygpIGZ1bmN0aW9uLg0KR2VuZXJhdGUgYW4gRUNEU0Egc2lnbmF0dXJlIGZvciBhIGdpdmVuIGhhc2ggdmFsdWUsIHVzaW5nIGEgZGV0ZXJtaW5pc3RpYyBhbGdvcml0aG0NCihzZWUgUkZDIDY5NzkpLiBZb3UgZG8gbm90IG5lZWQgdG8gc2V0IHRoZSBSTkcgdXNpbmcgdUVDQ19zZXRfcm5nKCkgYmVmb3JlIGNhbGxpbmcNCnRoaXMgZnVuY3Rpb247IGhvd2V2ZXIsIGlmIHRoZSBSTkcgaXMgZGVmaW5lZCBpdCB3aWxsIGltcHJvdmUgcmVzaXN0YW5jZSB0byBzaWRlLWNoYW5uZWwNCmF0dGFja3MuDQoNClVzYWdlOiBDb21wdXRlIGEgaGFzaCBvZiB0aGUgZGF0YSB5b3Ugd2lzaCB0byBzaWduIChTSEEtMiBpcyByZWNvbW1lbmRlZCkgYW5kIHBhc3MgaXQgdG8NCnRoaXMgZnVuY3Rpb24gYWxvbmcgd2l0aCB5b3VyIHByaXZhdGUga2V5IGFuZCBhIGhhc2ggY29udGV4dC4gTm90ZSB0aGF0IHRoZSBtZXNzYWdlX2hhc2gNCmRvZXMgbm90IG5lZWQgdG8gYmUgY29tcHV0ZWQgd2l0aCB0aGUgc2FtZSBoYXNoIGZ1bmN0aW9uIHVzZWQgYnkgaGFzaF9jb250ZXh0Lg0KDQpJbnB1dHM6DQogICAgcHJpdmF0ZV9rZXkgIC0gWW91ciBwcml2YXRlIGtleS4NCiAgICBtZXNzYWdlX2hhc2ggLSBUaGUgaGFzaCBvZiB0aGUgbWVzc2FnZSB0byBzaWduLg0KICAgIGhhc2hfc2l6ZSAgICAtIFRoZSBzaXplIG9mIG1lc3NhZ2VfaGFzaCBpbiBieXRlcy4NCiAgICBoYXNoX2NvbnRleHQgLSBBIGhhc2ggY29udGV4dCB0byB1c2UuDQoNCk91dHB1dHM6DQogICAgc2lnbmF0dXJlIC0gV2lsbCBiZSBmaWxsZWQgaW4gd2l0aCB0aGUgc2lnbmF0dXJlIHZhbHVlLg0KDQpSZXR1cm5zIDEgaWYgdGhlIHNpZ25hdHVyZSBnZW5lcmF0ZWQgc3VjY2Vzc2Z1bGx5LCAwIGlmIGFuIGVycm9yIG9jY3VycmVkLg0KKi8NCmludCB1RUNDX3NpZ25fZGV0ZXJtaW5pc3RpYyhjb25zdCB1aW50OF90ICpwcml2YXRlX2tleSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb25zdCB1aW50OF90ICptZXNzYWdlX2hhc2gsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdW5zaWduZWQgaGFzaF9zaXplLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN0IHVFQ0NfSGFzaENvbnRleHQgKmhhc2hfY29udGV4dCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB1aW50OF90ICpzaWduYXR1cmUsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdUVDQ19DdXJ2ZSBjdXJ2ZSk7DQoNCi8qIHVFQ0NfdmVyaWZ5KCkgZnVuY3Rpb24uDQpWZXJpZnkgYW4gRUNEU0Egc2lnbmF0dXJlLg0KDQpVc2FnZTogQ29tcHV0ZSB0aGUgaGFzaCBvZiB0aGUgc2lnbmVkIGRhdGEgdXNpbmcgdGhlIHNhbWUgaGFzaCBhcyB0aGUgc2lnbmVyIGFuZA0KcGFzcyBpdCB0byB0aGlzIGZ1bmN0aW9uIGFsb25nIHdpdGggdGhlIHNpZ25lcidzIHB1YmxpYyBrZXkgYW5kIHRoZSBzaWduYXR1cmUgdmFsdWVzIChyIGFuZCBzKS4NCg0KSW5wdXRzOg0KICAgIHB1YmxpY19rZXkgICAtIFRoZSBzaWduZXIncyBwdWJsaWMga2V5Lg0KICAgIG1lc3NhZ2VfaGFzaCAtIFRoZSBoYXNoIG9mIHRoZSBzaWduZWQgZGF0YS4NCiAgICBoYXNoX3NpemUgICAgLSBUaGUgc2l6ZSBvZiBtZXNzYWdlX2hhc2ggaW4gYnl0ZXMuDQogICAgc2lnbmF0dXJlICAgIC0gVGhlIHNpZ25hdHVyZSB2YWx1ZS4NCg0KUmV0dXJucyAxIGlmIHRoZSBzaWduYXR1cmUgaXMgdmFsaWQsIDAgaWYgaXQgaXMgaW52YWxpZC4NCiovDQppbnQgdUVDQ192ZXJpZnkoY29uc3QgdWludDhfdCAqcHVibGljX2tleSwNCiAgICAgICAgICAgICAgICBjb25zdCB1aW50OF90ICptZXNzYWdlX2hhc2gsDQogICAgICAgICAgICAgICAgdW5zaWduZWQgaGFzaF9zaXplLA0KICAgICAgICAgICAgICAgIGNvbnN0IHVpbnQ4X3QgKnNpZ25hdHVyZSwNCiAgICAgICAgICAgICAgICB1RUNDX0N1cnZlIGN1cnZlKTsNCg0KI2lmZGVmIF9fY3BsdXNwbHVzDQp9IC8qIGVuZCBvZiBleHRlcm4gIkMiICovDQojZW5kaWYNCg0KI2VuZGlmIC8qIF9VRUNDX0hfICovDQo=
+/* Copyright 2014, Kenneth MacKay. Licensed under the BSD 2-clause license. */
+
+#ifndef _UECC_H_
+#define _UECC_H_
+
+#include <stdint.h>
+
+/* Platform selection options.
+If uECC_PLATFORM is not defined, the code will try to guess it based on compiler macros.
+Possible values for uECC_PLATFORM are defined below: */
+#define uECC_arch_other 0
+#define uECC_x86        1
+#define uECC_x86_64     2
+#define uECC_arm        3
+#define uECC_arm_thumb  4
+#define uECC_arm_thumb2 5
+#define uECC_arm64      6
+#define uECC_avr        7
+
+/* If desired, you can define uECC_WORD_SIZE as appropriate for your platform (1, 4, or 8 bytes).
+If uECC_WORD_SIZE is not explicitly defined then it will be automatically set based on your
+platform. */
+
+/* Optimization level; trade speed for code size.
+   Larger values produce code that is faster but larger.
+   Currently supported values are 0 - 4; 0 is unusably slow for most applications.
+   Optimization level 4 currently only has an effect ARM platforms where more than one
+   curve is enabled. */
+#ifndef uECC_OPTIMIZATION_LEVEL
+    #define uECC_OPTIMIZATION_LEVEL 2
+#endif
+
+/* uECC_SQUARE_FUNC - If enabled (defined as nonzero), this will cause a specific function to be
+used for (scalar) squaring instead of the generic multiplication function. This can make things
+faster somewhat faster, but increases the code size. */
+#ifndef uECC_SQUARE_FUNC
+    #define uECC_SQUARE_FUNC 0
+#endif
+
+/* uECC_VLI_NATIVE_LITTLE_ENDIAN - If enabled (defined as nonzero), this will switch to native
+little-endian format for *all* arrays passed in and out of the public API. This includes public
+and private keys, shared secrets, signatures and message hashes.
+Using this switch reduces the amount of call stack memory used by uECC, since less intermediate
+translations are required.
+Note that this will *only* work on native little-endian processors and it will treat the uint8_t
+arrays passed into the public API as word arrays, therefore requiring the provided byte arrays
+to be word aligned on architectures that do not support unaligned accesses.
+IMPORTANT: Keys and signatures generated with uECC_VLI_NATIVE_LITTLE_ENDIAN=1 are incompatible
+with keys and signatures generated with uECC_VLI_NATIVE_LITTLE_ENDIAN=0; all parties must use
+the same endianness. */
+#ifndef uECC_VLI_NATIVE_LITTLE_ENDIAN
+    #define uECC_VLI_NATIVE_LITTLE_ENDIAN 0
+#endif
+
+/* Curve support selection. Set to 0 to remove that curve. */
+#ifndef uECC_SUPPORTS_secp160r1
+    #define uECC_SUPPORTS_secp160r1 1
+#endif
+#ifndef uECC_SUPPORTS_secp192r1
+    #define uECC_SUPPORTS_secp192r1 1
+#endif
+#ifndef uECC_SUPPORTS_secp224r1
+    #define uECC_SUPPORTS_secp224r1 1
+#endif
+#ifndef uECC_SUPPORTS_secp256r1
+    #define uECC_SUPPORTS_secp256r1 1
+#endif
+#ifndef uECC_SUPPORTS_secp256k1
+    #define uECC_SUPPORTS_secp256k1 1
+#endif
+
+/* Specifies whether compressed point format is supported.
+   Set to 0 to disable point compression/decompression functions. */
+#ifndef uECC_SUPPORT_COMPRESSED_POINT
+    #define uECC_SUPPORT_COMPRESSED_POINT 1
+#endif
+
+struct uECC_Curve_t;
+typedef const struct uECC_Curve_t * uECC_Curve;
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+#if uECC_SUPPORTS_secp160r1
+uECC_Curve uECC_secp160r1(void);
+#endif
+#if uECC_SUPPORTS_secp192r1
+uECC_Curve uECC_secp192r1(void);
+#endif
+#if uECC_SUPPORTS_secp224r1
+uECC_Curve uECC_secp224r1(void);
+#endif
+#if uECC_SUPPORTS_secp256r1
+uECC_Curve uECC_secp256r1(void);
+#endif
+#if uECC_SUPPORTS_secp256k1
+uECC_Curve uECC_secp256k1(void);
+#endif
+
+/* uECC_RNG_Function type
+The RNG function should fill 'size' random bytes into 'dest'. It should return 1 if
+'dest' was filled with random data, or 0 if the random data could not be generated.
+The filled-in values should be either truly random, or from a cryptographically-secure PRNG.
+
+A correctly functioning RNG function must be set (using uECC_set_rng()) before calling
+uECC_make_key() or uECC_sign().
+
+Setting a correctly functioning RNG function improves the resistance to side-channel attacks
+for uECC_shared_secret() and uECC_sign_deterministic().
+
+A correct RNG function is set by default when building for Windows, Linux, or OS X.
+If you are building on another POSIX-compliant system that supports /dev/random or /dev/urandom,
+you can define uECC_POSIX to use the predefined RNG. For embedded platforms there is no predefined
+RNG function; you must provide your own.
+*/
+typedef int (*uECC_RNG_Function)(uint8_t *dest, unsigned size);
+
+/* uECC_set_rng() function.
+Set the function that will be used to generate random bytes. The RNG function should
+return 1 if the random data was generated, or 0 if the random data could not be generated.
+
+On platforms where there is no predefined RNG function (eg embedded platforms), this must
+be called before uECC_make_key() or uECC_sign() are used.
+
+Inputs:
+    rng_function - The function that will be used to generate random bytes.
+*/
+void uECC_set_rng(uECC_RNG_Function rng_function);
+
+/* uECC_get_rng() function.
+
+Returns the function that will be used to generate random bytes.
+*/
+uECC_RNG_Function uECC_get_rng(void);
+
+/* uECC_curve_private_key_size() function.
+
+Returns the size of a private key for the curve in bytes.
+*/
+int uECC_curve_private_key_size(uECC_Curve curve);
+
+/* uECC_curve_public_key_size() function.
+
+Returns the size of a public key for the curve in bytes.
+*/
+int uECC_curve_public_key_size(uECC_Curve curve);
+
+/* uECC_make_key() function.
+Create a public/private key pair.
+
+Outputs:
+    public_key  - Will be filled in with the public key. Must be at least 2 * the curve size
+                  (in bytes) long. For example, if the curve is secp256r1, public_key must be 64
+                  bytes long.
+    private_key - Will be filled in with the private key. Must be as long as the curve order; this
+                  is typically the same as the curve size, except for secp160r1. For example, if the
+                  curve is secp256r1, private_key must be 32 bytes long.
+
+                  For secp160r1, private_key must be 21 bytes long! Note that the first byte will
+                  almost always be 0 (there is about a 1 in 2^80 chance of it being non-zero).
+
+Returns 1 if the key pair was generated successfully, 0 if an error occurred.
+*/
+int uECC_make_key(uint8_t *public_key, uint8_t *private_key, uECC_Curve curve);
+
+/* uECC_shared_secret() function.
+Compute a shared secret given your secret key and someone else's public key. If the public key
+is not from a trusted source and has not been previously verified, you should verify it first
+using uECC_valid_public_key().
+Note: It is recommended that you hash the result of uECC_shared_secret() before using it for
+symmetric encryption or HMAC.
+
+Inputs:
+    public_key  - The public key of the remote party.
+    private_key - Your private key.
+
+Outputs:
+    secret - Will be filled in with the shared secret value. Must be the same size as the
+             curve size; for example, if the curve is secp256r1, secret must be 32 bytes long.
+
+Returns 1 if the shared secret was generated successfully, 0 if an error occurred.
+*/
+int uECC_shared_secret(const uint8_t *public_key,
+                       const uint8_t *private_key,
+                       uint8_t *secret,
+                       uECC_Curve curve);
+
+#if uECC_SUPPORT_COMPRESSED_POINT
+/* uECC_compress() function.
+Compress a public key.
+
+Inputs:
+    public_key - The public key to compress.
+
+Outputs:
+    compressed - Will be filled in with the compressed public key. Must be at least
+                 (curve size + 1) bytes long; for example, if the curve is secp256r1,
+                 compressed must be 33 bytes long.
+*/
+void uECC_compress(const uint8_t *public_key, uint8_t *compressed, uECC_Curve curve);
+
+/* uECC_decompress() function.
+Decompress a compressed public key.
+
+Inputs:
+    compressed - The compressed public key.
+
+Outputs:
+    public_key - Will be filled in with the decompressed public key.
+*/
+void uECC_decompress(const uint8_t *compressed, uint8_t *public_key, uECC_Curve curve);
+#endif /* uECC_SUPPORT_COMPRESSED_POINT */
+
+/* uECC_valid_public_key() function.
+Check to see if a public key is valid.
+
+Note that you are not required to check for a valid public key before using any other uECC
+functions. However, you may wish to avoid spending CPU time computing a shared secret or
+verifying a signature using an invalid public key.
+
+Inputs:
+    public_key - The public key to check.
+
+Returns 1 if the public key is valid, 0 if it is invalid.
+*/
+int uECC_valid_public_key(const uint8_t *public_key, uECC_Curve curve);
+
+/* uECC_compute_public_key() function.
+Compute the corresponding public key for a private key.
+
+Inputs:
+    private_key - The private key to compute the public key for
+
+Outputs:
+    public_key - Will be filled in with the corresponding public key
+
+Returns 1 if the key was computed successfully, 0 if an error occurred.
+*/
+int uECC_compute_public_key(const uint8_t *private_key, uint8_t *public_key, uECC_Curve curve);
+
+/* uECC_sign() function.
+Generate an ECDSA signature for a given hash value.
+
+Usage: Compute a hash of the data you wish to sign (SHA-2 is recommended) and pass it in to
+this function along with your private key.
+
+Inputs:
+    private_key  - Your private key.
+    message_hash - The hash of the message to sign.
+    hash_size    - The size of message_hash in bytes.
+
+Outputs:
+    signature - Will be filled in with the signature value. Must be at least 2 * curve size long.
+                For example, if the curve is secp256r1, signature must be 64 bytes long.
+
+Returns 1 if the signature generated successfully, 0 if an error occurred.
+*/
+int uECC_sign(const uint8_t *private_key,
+              const uint8_t *message_hash,
+              unsigned hash_size,
+              uint8_t *signature,
+              uECC_Curve curve);
+
+/* uECC_HashContext structure.
+This is used to pass in an arbitrary hash function to uECC_sign_deterministic().
+The structure will be used for multiple hash computations; each time a new hash
+is computed, init_hash() will be called, followed by one or more calls to
+update_hash(), and finally a call to finish_hash() to produce the resulting hash.
+
+The intention is that you will create a structure that includes uECC_HashContext
+followed by any hash-specific data. For example:
+
+typedef struct SHA256_HashContext {
+    uECC_HashContext uECC;
+    SHA256_CTX ctx;
+} SHA256_HashContext;
+
+void init_SHA256(uECC_HashContext *base) {
+    SHA256_HashContext *context = (SHA256_HashContext *)base;
+    SHA256_Init(&context->ctx);
+}
+
+void update_SHA256(uECC_HashContext *base,
+                   const uint8_t *message,
+                   unsigned message_size) {
+    SHA256_HashContext *context = (SHA256_HashContext *)base;
+    SHA256_Update(&context->ctx, message, message_size);
+}
+
+void finish_SHA256(uECC_HashContext *base, uint8_t *hash_result) {
+    SHA256_HashContext *context = (SHA256_HashContext *)base;
+    SHA256_Final(hash_result, &context->ctx);
+}
+
+... when signing ...
+{
+    uint8_t tmp[32 + 32 + 64];
+    SHA256_HashContext ctx = {{&init_SHA256, &update_SHA256, &finish_SHA256, 64, 32, tmp}};
+    uECC_sign_deterministic(key, message_hash, &ctx.uECC, signature);
+}
+*/
+typedef struct uECC_HashContext {
+    void (*init_hash)(const struct uECC_HashContext *context);
+    void (*update_hash)(const struct uECC_HashContext *context,
+                        const uint8_t *message,
+                        unsigned message_size);
+    void (*finish_hash)(const struct uECC_HashContext *context, uint8_t *hash_result);
+    unsigned block_size; /* Hash function block size in bytes, eg 64 for SHA-256. */
+    unsigned result_size; /* Hash function result size in bytes, eg 32 for SHA-256. */
+    uint8_t *tmp; /* Must point to a buffer of at least (2 * result_size + block_size) bytes. */
+} uECC_HashContext;
+
+/* uECC_sign_deterministic() function.
+Generate an ECDSA signature for a given hash value, using a deterministic algorithm
+(see RFC 6979). You do not need to set the RNG using uECC_set_rng() before calling
+this function; however, if the RNG is defined it will improve resistance to side-channel
+attacks.
+
+Usage: Compute a hash of the data you wish to sign (SHA-2 is recommended) and pass it to
+this function along with your private key and a hash context. Note that the message_hash
+does not need to be computed with the same hash function used by hash_context.
+
+Inputs:
+    private_key  - Your private key.
+    message_hash - The hash of the message to sign.
+    hash_size    - The size of message_hash in bytes.
+    hash_context - A hash context to use.
+
+Outputs:
+    signature - Will be filled in with the signature value.
+
+Returns 1 if the signature generated successfully, 0 if an error occurred.
+*/
+int uECC_sign_deterministic(const uint8_t *private_key,
+                            const uint8_t *message_hash,
+                            unsigned hash_size,
+                            const uECC_HashContext *hash_context,
+                            uint8_t *signature,
+                            uECC_Curve curve);
+
+/* uECC_verify() function.
+Verify an ECDSA signature.
+
+Usage: Compute the hash of the signed data using the same hash as the signer and
+pass it to this function along with the signer's public key and the signature values (r and s).
+
+Inputs:
+    public_key   - The signer's public key.
+    message_hash - The hash of the signed data.
+    hash_size    - The size of message_hash in bytes.
+    signature    - The signature value.
+
+Returns 1 if the signature is valid, 0 if it is invalid.
+*/
+int uECC_verify(const uint8_t *public_key,
+                const uint8_t *message_hash,
+                unsigned hash_size,
+                const uint8_t *signature,
+                uECC_Curve curve);
+
+#ifdef __cplusplus
+} /* end of extern "C" */
+#endif
+
+#endif /* _UECC_H_ */

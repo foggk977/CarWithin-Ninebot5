@@ -1,1 +1,70 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0Kc3RydWN0IFdpRmlQcmVzZXQ6IENvZGFibGUsIEVxdWF0YWJsZSB7DQogICAgbGV0IHNzaWQ6IFN0cmluZw0KICAgIHZhciBjaGFubmVsOiBVSW50OA0KICAgIHZhciBpc09wZW46IEJvb2wNCn0NCg0KZW51bSBXaUZpUHJlc2V0U3RvcmUgew0KICAgIHByaXZhdGUgc3RhdGljIGxldCBwcmVzZXRzS2V5ID0gIndpZmlQcmVzZXRzLnYxIg0KICAgIHByaXZhdGUgc3RhdGljIGxldCBzZWxlY3RlZEtleSA9ICJzZWxlY3RlZFdpRmlQcmVzZXQiDQoNCiAgICBzdGF0aWMgZnVuYyBwcmVzZXRzKCkgLT4gW1dpRmlQcmVzZXRdIHsNCiAgICAgICAgdmFyIHZhbHVlczogW1dpRmlQcmVzZXRdID0gW10NCiAgICAgICAgaWYgbGV0IGRhdGEgPSBVc2VyRGVmYXVsdHMuc3RhbmRhcmQuZGF0YShmb3JLZXk6IHByZXNldHNLZXkpLA0KICAgICAgICAgICBsZXQgZGVjb2RlZCA9IHRyeT8gSlNPTkRlY29kZXIoKS5kZWNvZGUoW1dpRmlQcmVzZXRdLnNlbGYsIGZyb206IGRhdGEpIHsNCiAgICAgICAgICAgIHZhbHVlcyA9IGRlY29kZWQNCiAgICAgICAgfQ0KICAgICAgICBpZiBVc2VyRGVmYXVsdHMuc3RhbmRhcmQuZGF0YShmb3JLZXk6IHByZXNldHNLZXkpID09IG5pbCwgbGV0IGxlZ2FjeSA9IFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5zdHJpbmcoZm9yS2V5OiAid2lmaVNTSUQiKSwgIWxlZ2FjeS5pc0VtcHR5IHsNCiAgICAgICAgICAgIGxldCBjaGFubmVsID0gVUludDgoVXNlckRlZmF1bHRzLnN0YW5kYXJkLm9iamVjdChmb3JLZXk6ICJ3aWZpQ2hhbm5lbCIpIGFzPyBJbnQgPz8gMzYpDQogICAgICAgICAgICB2YWx1ZXMgPSBbV2lGaVByZXNldChzc2lkOiBsZWdhY3ksIGNoYW5uZWw6IGNoYW5uZWwsIGlzT3BlbjogZmFsc2UpXQ0KICAgICAgICAgICAgcGVyc2lzdCh2YWx1ZXMpDQogICAgICAgICAgICBVc2VyRGVmYXVsdHMuc3RhbmRhcmQuc2V0KGxlZ2FjeSwgZm9yS2V5OiBzZWxlY3RlZEtleSkNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gdmFsdWVzLnNvcnRlZCB7ICQwLnNzaWQubG9jYWxpemVkU3RhbmRhcmRDb21wYXJlKCQxLnNzaWQpID09IC5vcmRlcmVkQXNjZW5kaW5nIH0NCiAgICB9DQoNCiAgICBzdGF0aWMgZnVuYyBzZWxlY3RlZCgpIC0+IFdpRmlQcmVzZXQ/IHsNCiAgICAgICAgbGV0IHZhbHVlcyA9IHByZXNldHMoKQ0KICAgICAgICBndWFyZCAhdmFsdWVzLmlzRW1wdHkgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBsZXQgc2VsZWN0ZWQgPSBVc2VyRGVmYXVsdHMuc3RhbmRhcmQuc3RyaW5nKGZvcktleTogc2VsZWN0ZWRLZXkpDQogICAgICAgIHJldHVybiB2YWx1ZXMuZmlyc3QgeyAkMC5zc2lkID09IHNlbGVjdGVkIH0gPz8gdmFsdWVzLmZpcnN0DQogICAgfQ0KDQogICAgc3RhdGljIGZ1bmMgdXBzZXJ0KHNzaWQ6IFN0cmluZywgY2hhbm5lbDogVUludDgsIGlzT3BlbjogQm9vbCkgew0KICAgICAgICB2YXIgdmFsdWVzID0gcHJlc2V0cygpDQogICAgICAgIGlmIGxldCBpbmRleCA9IHZhbHVlcy5maXJzdEluZGV4KHdoZXJlOiB7ICQwLnNzaWQgPT0gc3NpZCB9KSB7DQogICAgICAgICAgICB2YWx1ZXNbaW5kZXhdLmNoYW5uZWwgPSBjaGFubmVsOyB2YWx1ZXNbaW5kZXhdLmlzT3BlbiA9IGlzT3Blbg0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgdmFsdWVzLmFwcGVuZChXaUZpUHJlc2V0KHNzaWQ6IHNzaWQsIGNoYW5uZWw6IGNoYW5uZWwsIGlzT3BlbjogaXNPcGVuKSkNCiAgICAgICAgfQ0KICAgICAgICBwZXJzaXN0KHZhbHVlcykNCiAgICAgICAgVXNlckRlZmF1bHRzLnN0YW5kYXJkLnNldChzc2lkLCBmb3JLZXk6ICJ3aWZpU1NJRCIpDQogICAgICAgIFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5zZXQoSW50KGNoYW5uZWwpLCBmb3JLZXk6ICJ3aWZpQ2hhbm5lbCIpDQogICAgICAgIFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5zZXQoc3NpZCwgZm9yS2V5OiBzZWxlY3RlZEtleSkNCiAgICB9DQoNCiAgICBzdGF0aWMgZnVuYyBzZWxlY3QoXyBzc2lkOiBTdHJpbmcpIHsNCiAgICAgICAgZ3VhcmQgcHJlc2V0cygpLmNvbnRhaW5zKHdoZXJlOiB7ICQwLnNzaWQgPT0gc3NpZCB9KSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgVXNlckRlZmF1bHRzLnN0YW5kYXJkLnNldChzc2lkLCBmb3JLZXk6IHNlbGVjdGVkS2V5KQ0KICAgIH0NCg0KICAgIHN0YXRpYyBmdW5jIHJlbW92ZShfIHNzaWQ6IFN0cmluZykgew0KICAgICAgICBsZXQgdmFsdWVzID0gcHJlc2V0cygpLmZpbHRlciB7ICQwLnNzaWQgIT0gc3NpZCB9DQogICAgICAgIHBlcnNpc3QodmFsdWVzKQ0KICAgICAgICBpZiBVc2VyRGVmYXVsdHMuc3RhbmRhcmQuc3RyaW5nKGZvcktleTogIndpZmlTU0lEIikgPT0gc3NpZCB7DQogICAgICAgICAgICBVc2VyRGVmYXVsdHMuc3RhbmRhcmQucmVtb3ZlT2JqZWN0KGZvcktleTogIndpZmlTU0lEIikNCiAgICAgICAgICAgIFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5yZW1vdmVPYmplY3QoZm9yS2V5OiAid2lmaUNoYW5uZWwiKQ0KICAgICAgICB9DQogICAgICAgIGlmIFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5zdHJpbmcoZm9yS2V5OiBzZWxlY3RlZEtleSkgPT0gc3NpZCB7DQogICAgICAgICAgICBVc2VyRGVmYXVsdHMuc3RhbmRhcmQuc2V0KHZhbHVlcy5maXJzdD8uc3NpZCwgZm9yS2V5OiBzZWxlY3RlZEtleSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgcGVyc2lzdChfIHZhbHVlczogW1dpRmlQcmVzZXRdKSB7DQogICAgICAgIGlmIGxldCBkYXRhID0gdHJ5PyBKU09ORW5jb2RlcigpLmVuY29kZSh2YWx1ZXMpIHsNCiAgICAgICAgICAgIFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5zZXQoZGF0YSwgZm9yS2V5OiBwcmVzZXRzS2V5KQ0KICAgICAgICB9DQogICAgfQ0KfQ0K
+import Foundation
+
+struct WiFiPreset: Codable, Equatable {
+    let ssid: String
+    var channel: UInt8
+    var isOpen: Bool
+}
+
+enum WiFiPresetStore {
+    private static let presetsKey = "wifiPresets.v1"
+    private static let selectedKey = "selectedWiFiPreset"
+
+    static func presets() -> [WiFiPreset] {
+        var values: [WiFiPreset] = []
+        if let data = UserDefaults.standard.data(forKey: presetsKey),
+           let decoded = try? JSONDecoder().decode([WiFiPreset].self, from: data) {
+            values = decoded
+        }
+        if UserDefaults.standard.data(forKey: presetsKey) == nil, let legacy = UserDefaults.standard.string(forKey: "wifiSSID"), !legacy.isEmpty {
+            let channel = UInt8(UserDefaults.standard.object(forKey: "wifiChannel") as? Int ?? 36)
+            values = [WiFiPreset(ssid: legacy, channel: channel, isOpen: false)]
+            persist(values)
+            UserDefaults.standard.set(legacy, forKey: selectedKey)
+        }
+        return values.sorted { $0.ssid.localizedStandardCompare($1.ssid) == .orderedAscending }
+    }
+
+    static func selected() -> WiFiPreset? {
+        let values = presets()
+        guard !values.isEmpty else { return nil }
+        let selected = UserDefaults.standard.string(forKey: selectedKey)
+        return values.first { $0.ssid == selected } ?? values.first
+    }
+
+    static func upsert(ssid: String, channel: UInt8, isOpen: Bool) {
+        var values = presets()
+        if let index = values.firstIndex(where: { $0.ssid == ssid }) {
+            values[index].channel = channel; values[index].isOpen = isOpen
+        } else {
+            values.append(WiFiPreset(ssid: ssid, channel: channel, isOpen: isOpen))
+        }
+        persist(values)
+        UserDefaults.standard.set(ssid, forKey: "wifiSSID")
+        UserDefaults.standard.set(Int(channel), forKey: "wifiChannel")
+        UserDefaults.standard.set(ssid, forKey: selectedKey)
+    }
+
+    static func select(_ ssid: String) {
+        guard presets().contains(where: { $0.ssid == ssid }) else { return }
+        UserDefaults.standard.set(ssid, forKey: selectedKey)
+    }
+
+    static func remove(_ ssid: String) {
+        let values = presets().filter { $0.ssid != ssid }
+        persist(values)
+        if UserDefaults.standard.string(forKey: "wifiSSID") == ssid {
+            UserDefaults.standard.removeObject(forKey: "wifiSSID")
+            UserDefaults.standard.removeObject(forKey: "wifiChannel")
+        }
+        if UserDefaults.standard.string(forKey: selectedKey) == ssid {
+            UserDefaults.standard.set(values.first?.ssid, forKey: selectedKey)
+        }
+    }
+
+    private static func persist(_ values: [WiFiPreset]) {
+        if let data = try? JSONEncoder().encode(values) {
+            UserDefaults.standard.set(data, forKey: presetsKey)
+        }
+    }
+}

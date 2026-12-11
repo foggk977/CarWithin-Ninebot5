@@ -1,1 +1,202 @@
-Ly8NCi8vICBXb3JkcyBhbmQgQml0cy5zd2lmdA0KLy8gIEJpZ0ludA0KLy8NCi8vICBDcmVhdGVkIGJ5IEvDoXJvbHkgTMWRcmVudGV5IG9uIDIwMTctMDgtMTEuDQovLyAgQ29weXJpZ2h0IMKpIDIwMTYtMjAxNyBLw6Fyb2x5IEzFkXJlbnRleS4NCi8vDQoNCmV4dGVuc2lvbiBBcnJheSB3aGVyZSBFbGVtZW50ID09IFVJbnQgew0KICAgIG11dGF0aW5nIGZ1bmMgdHdvc0NvbXBsZW1lbnQoKSB7DQogICAgICAgIHZhciBpbmNyZW1lbnQgPSB0cnVlDQogICAgICAgIGZvciBpIGluIDAgLi48IHNlbGYuY291bnQgew0KICAgICAgICAgICAgaWYgaW5jcmVtZW50IHsNCiAgICAgICAgICAgICAgICAoc2VsZltpXSwgaW5jcmVtZW50KSA9ICh+c2VsZltpXSkuYWRkaW5nUmVwb3J0aW5nT3ZlcmZsb3coMSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGVsc2Ugew0KICAgICAgICAgICAgICAgIHNlbGZbaV0gPSB+c2VsZltpXQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnVUludCB7DQogICAgcHVibGljIHN1YnNjcmlwdChiaXRBdCBpbmRleDogSW50KSAtPiBCb29sIHsNCiAgICAgICAgZ2V0IHsNCiAgICAgICAgICAgIHByZWNvbmRpdGlvbihpbmRleCA+PSAwKQ0KICAgICAgICAgICAgbGV0IChpLCBqKSA9IGluZGV4LnF1b3RpZW50QW5kUmVtYWluZGVyKGRpdmlkaW5nQnk6IFdvcmQuYml0V2lkdGgpDQogICAgICAgICAgICByZXR1cm4gc2VsZltpXSAmICgxIDw8IGopICE9IDANCiAgICAgICAgfQ0KICAgICAgICBzZXQgew0KICAgICAgICAgICAgcHJlY29uZGl0aW9uKGluZGV4ID49IDApDQogICAgICAgICAgICBsZXQgKGksIGopID0gaW5kZXgucXVvdGllbnRBbmRSZW1haW5kZXIoZGl2aWRpbmdCeTogV29yZC5iaXRXaWR0aCkNCiAgICAgICAgICAgIGlmIG5ld1ZhbHVlIHsNCiAgICAgICAgICAgICAgICBzZWxmW2ldIHw9IDEgPDwgag0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgZWxzZSB7DQogICAgICAgICAgICAgICAgc2VsZltpXSAmPSB+KDEgPDwgaikNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIEJpZ1VJbnQgew0KICAgIC8vLyBUaGUgbWluaW11bSBudW1iZXIgb2YgYml0cyByZXF1aXJlZCB0byByZXByZXNlbnQgdGhpcyBpbnRlZ2VyIGluIGJpbmFyeS4NCiAgICAvLy8NCiAgICAvLy8gLSBSZXR1cm5zOiBmbG9vcihsb2cyKDIgKiBzZWxmICsgMSkpDQogICAgLy8vIC0gQ29tcGxleGl0eTogTygxKQ0KICAgIHB1YmxpYyB2YXIgYml0V2lkdGg6IEludCB7DQogICAgICAgIGd1YXJkIGNvdW50ID4gMCBlbHNlIHsgcmV0dXJuIDAgfQ0KICAgICAgICByZXR1cm4gY291bnQgKiBXb3JkLmJpdFdpZHRoIC0gc2VsZltjb3VudCAtIDFdLmxlYWRpbmdaZXJvQml0Q291bnQNCiAgICB9DQoNCiAgICAvLy8gVGhlIG51bWJlciBvZiBsZWFkaW5nIHplcm8gYml0cyBpbiB0aGUgYmluYXJ5IHJlcHJlc2VudGF0aW9uIG9mIHRoaXMgaW50ZWdlciBpbiBiYXNlIGAyXihXb3JkLmJpdFdpZHRoKWAuDQogICAgLy8vIFRoaXMgaXMgdXNlZnVsIHdoZW4geW91IG5lZWQgdG8gbm9ybWFsaXplIGEgYEJpZ1VJbnRgIHN1Y2ggdGhhdCB0aGUgdG9wIGJpdCBvZiBpdHMgbW9zdCBzaWduaWZpY2FudCB3b3JkIGlzIDEuDQogICAgLy8vDQogICAgLy8vIC0gTm90ZTogMCBpcyBjb25zaWRlcmVkIHRvIGhhdmUgemVybyBsZWFkaW5nIHplcm8gYml0cy4NCiAgICAvLy8gLSBSZXR1cm5zOiBBIHZhbHVlIGluIGAwLi4uKFdvcmQuYml0V2lkdGggLSAxKWAuDQogICAgLy8vIC0gU2VlQWxzbzogd2lkdGgNCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKDEpDQogICAgcHVibGljIHZhciBsZWFkaW5nWmVyb0JpdENvdW50OiBJbnQgew0KICAgICAgICBndWFyZCBjb3VudCA+IDAgZWxzZSB7IHJldHVybiAwIH0NCiAgICAgICAgcmV0dXJuIHNlbGZbY291bnQgLSAxXS5sZWFkaW5nWmVyb0JpdENvdW50DQogICAgfQ0KDQogICAgLy8vIFRoZSBudW1iZXIgb2YgdHJhaWxpbmcgemVybyBiaXRzIGluIHRoZSBiaW5hcnkgcmVwcmVzZW50YXRpb24gb2YgdGhpcyBpbnRlZ2VyLg0KICAgIC8vLw0KICAgIC8vLyAtIE5vdGU6IDAgaXMgY29uc2lkZXJlZCB0byBoYXZlIHplcm8gdHJhaWxpbmcgemVybyBiaXRzLg0KICAgIC8vLyAtIFJldHVybnM6IEEgdmFsdWUgaW4gYDAuLi53aWR0aGAuDQogICAgLy8vIC0gQ29tcGxleGl0eTogTyhjb3VudCkNCiAgICBwdWJsaWMgdmFyIHRyYWlsaW5nWmVyb0JpdENvdW50OiBJbnQgew0KICAgICAgICBndWFyZCBjb3VudCA+IDAgZWxzZSB7IHJldHVybiAwIH0NCiAgICAgICAgbGV0IGkgPSBzZWxmLndvcmRzLmZpcnN0SW5kZXggeyAkMCAhPSAwIH0hDQogICAgICAgIHJldHVybiBpICogV29yZC5iaXRXaWR0aCArIHNlbGZbaV0udHJhaWxpbmdaZXJvQml0Q291bnQNCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBCaWdJbnQgew0KICAgIHB1YmxpYyB2YXIgYml0V2lkdGg6IEludCB7DQogICAgICAgIGd1YXJkICFtYWduaXR1ZGUuaXNaZXJvIGVsc2UgeyByZXR1cm4gMCB9DQogICAgICAgIHJldHVybiBtYWduaXR1ZGUuYml0V2lkdGggKyAxDQogICAgfQ0KDQogICAgcHVibGljIHZhciB0cmFpbGluZ1plcm9CaXRDb3VudDogSW50IHsNCiAgICAgICAgLy8gQW1hemluZ2x5LCB0aGlzIHdvcmtzIGZpbmUgZm9yIG5lZ2F0aXZlIG51bWJlcnMNCiAgICAgICAgcmV0dXJuIG1hZ25pdHVkZS50cmFpbGluZ1plcm9CaXRDb3VudA0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIEJpZ1VJbnQgew0KICAgIHB1YmxpYyBzdHJ1Y3QgV29yZHM6IFJhbmRvbUFjY2Vzc0NvbGxlY3Rpb24gew0KICAgICAgICBwcml2YXRlIGxldCB2YWx1ZTogQmlnVUludA0KDQogICAgICAgIGZpbGVwcml2YXRlIGluaXQoXyB2YWx1ZTogQmlnVUludCkgeyBzZWxmLnZhbHVlID0gdmFsdWUgfQ0KDQogICAgICAgIHB1YmxpYyB2YXIgc3RhcnRJbmRleDogSW50IHsgcmV0dXJuIDAgfQ0KICAgICAgICBwdWJsaWMgdmFyIGVuZEluZGV4OiBJbnQgeyByZXR1cm4gdmFsdWUuY291bnQgfQ0KDQogICAgICAgIHB1YmxpYyBzdWJzY3JpcHQoXyBpbmRleDogSW50KSAtPiBXb3JkIHsNCiAgICAgICAgICAgIHJldHVybiB2YWx1ZVtpbmRleF0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHB1YmxpYyB2YXIgd29yZHM6IFdvcmRzIHsgcmV0dXJuIFdvcmRzKHNlbGYpIH0NCg0KICAgIHB1YmxpYyBpbml0PFdvcmRzOiBTZXF1ZW5jZT4od29yZHM6IFdvcmRzKSB3aGVyZSBXb3Jkcy5FbGVtZW50ID09IFdvcmQgew0KICAgICAgICBsZXQgdWMgPSB3b3Jkcy51bmRlcmVzdGltYXRlZENvdW50DQogICAgICAgIGlmIHVjID4gMiB7DQogICAgICAgICAgICBzZWxmLmluaXQod29yZHM6IEFycmF5KHdvcmRzKSkNCiAgICAgICAgfQ0KICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgIHZhciBpdCA9IHdvcmRzLm1ha2VJdGVyYXRvcigpDQogICAgICAgICAgICBndWFyZCBsZXQgdzAgPSBpdC5uZXh0KCkgZWxzZSB7DQogICAgICAgICAgICAgICAgc2VsZi5pbml0KCkNCiAgICAgICAgICAgICAgICByZXR1cm4NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGd1YXJkIGxldCB3MSA9IGl0Lm5leHQoKSBlbHNlIHsNCiAgICAgICAgICAgICAgICBzZWxmLmluaXQod29yZDogdzApDQogICAgICAgICAgICAgICAgcmV0dXJuDQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiBsZXQgdzIgPSBpdC5uZXh0KCkgew0KICAgICAgICAgICAgICAgIHZhciB3b3JkczogW1VJbnRdID0gW10NCiAgICAgICAgICAgICAgICB3b3Jkcy5yZXNlcnZlQ2FwYWNpdHkoU3dpZnQubWF4KDMsIHVjKSkNCiAgICAgICAgICAgICAgICB3b3Jkcy5hcHBlbmQodzApDQogICAgICAgICAgICAgICAgd29yZHMuYXBwZW5kKHcxKQ0KICAgICAgICAgICAgICAgIHdvcmRzLmFwcGVuZCh3MikNCiAgICAgICAgICAgICAgICB3aGlsZSBsZXQgd29yZCA9IGl0Lm5leHQoKSB7DQogICAgICAgICAgICAgICAgICAgIHdvcmRzLmFwcGVuZCh3b3JkKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBzZWxmLmluaXQod29yZHM6IHdvcmRzKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgZWxzZSB7DQogICAgICAgICAgICAgICAgc2VsZi5pbml0KGxvdzogdzAsIGhpZ2g6IHcxKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnSW50IHsNCiAgICBwdWJsaWMgc3RydWN0IFdvcmRzOiBSYW5kb21BY2Nlc3NDb2xsZWN0aW9uIHsNCiAgICAgICAgcHVibGljIHR5cGVhbGlhcyBJbmRpY2VzID0gQ291bnRhYmxlUmFuZ2U8SW50Pg0KDQogICAgICAgIHByaXZhdGUgbGV0IHZhbHVlOiBCaWdJbnQNCiAgICAgICAgcHJpdmF0ZSBsZXQgZGVjcmVtZW50TGltaXQ6IEludA0KDQogICAgICAgIGZpbGVwcml2YXRlIGluaXQoXyB2YWx1ZTogQmlnSW50KSB7DQogICAgICAgICAgICBzZWxmLnZhbHVlID0gdmFsdWUNCiAgICAgICAgICAgIHN3aXRjaCB2YWx1ZS5zaWduIHsNCiAgICAgICAgICAgIGNhc2UgLnBsdXM6DQogICAgICAgICAgICAgICAgc2VsZi5kZWNyZW1lbnRMaW1pdCA9IDANCiAgICAgICAgICAgIGNhc2UgLm1pbnVzOg0KICAgICAgICAgICAgICAgIGFzc2VydCghdmFsdWUubWFnbml0dWRlLmlzWmVybykNCiAgICAgICAgICAgICAgICBzZWxmLmRlY3JlbWVudExpbWl0ID0gdmFsdWUubWFnbml0dWRlLndvcmRzLmZpcnN0SW5kZXgod2hlcmU6IHsgJDAgIT0gMCB9KSENCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIHB1YmxpYyB2YXIgY291bnQ6IEludCB7DQogICAgICAgICAgICBzd2l0Y2ggdmFsdWUuc2lnbiB7DQogICAgICAgICAgICBjYXNlIC5wbHVzOg0KICAgICAgICAgICAgICAgIGlmIGxldCBoaWdoID0gdmFsdWUubWFnbml0dWRlLndvcmRzLmxhc3QsIGhpZ2ggPj4gKFdvcmQuYml0V2lkdGggLSAxKSAhPSAwIHsNCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHZhbHVlLm1hZ25pdHVkZS5jb3VudCArIDENCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgcmV0dXJuIHZhbHVlLm1hZ25pdHVkZS5jb3VudA0KICAgICAgICAgICAgY2FzZSAubWludXM6DQogICAgICAgICAgICAgICAgbGV0IGhpZ2ggPSB2YWx1ZS5tYWduaXR1ZGUud29yZHMubGFzdCENCiAgICAgICAgICAgICAgICBpZiBoaWdoID4+IChXb3JkLmJpdFdpZHRoIC0gMSkgIT0gMCB7DQogICAgICAgICAgICAgICAgICAgIHJldHVybiB2YWx1ZS5tYWduaXR1ZGUuY291bnQgKyAxDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIHJldHVybiB2YWx1ZS5tYWduaXR1ZGUuY291bnQNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIHB1YmxpYyB2YXIgaW5kaWNlczogSW5kaWNlcyB7IHJldHVybiAwIC4uPCBjb3VudCB9DQogICAgICAgIHB1YmxpYyB2YXIgc3RhcnRJbmRleDogSW50IHsgcmV0dXJuIDAgfQ0KICAgICAgICBwdWJsaWMgdmFyIGVuZEluZGV4OiBJbnQgeyByZXR1cm4gY291bnQgfQ0KDQogICAgICAgIHB1YmxpYyBzdWJzY3JpcHQoXyBpbmRleDogSW50KSAtPiBVSW50IHsNCiAgICAgICAgICAgIC8vIE5vdGUgdGhhdCBpbmRpY2VzIGFib3ZlIGBlbmRJbmRleGAgYXJlIGFjY2VwdGVkLg0KICAgICAgICAgICAgaWYgdmFsdWUuc2lnbiA9PSAucGx1cyB7DQogICAgICAgICAgICAgICAgcmV0dXJuIHZhbHVlLm1hZ25pdHVkZVtpbmRleF0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIGluZGV4IDw9IGRlY3JlbWVudExpbWl0IHsNCiAgICAgICAgICAgICAgICByZXR1cm4gfih2YWx1ZS5tYWduaXR1ZGVbaW5kZXhdICYtIDEpDQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gfnZhbHVlLm1hZ25pdHVkZVtpbmRleF0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHB1YmxpYyB2YXIgd29yZHM6IFdvcmRzIHsNCiAgICAgICAgcmV0dXJuIFdvcmRzKHNlbGYpDQogICAgfQ0KDQogICAgcHVibGljIGluaXQ8UzogU2VxdWVuY2U+KHdvcmRzOiBTKSB3aGVyZSBTLkVsZW1lbnQgPT0gV29yZCB7DQogICAgICAgIHZhciB3b3JkcyA9IEFycmF5KHdvcmRzKQ0KICAgICAgICBpZiAod29yZHMubGFzdCA/PyAwKSA+PiAoV29yZC5iaXRXaWR0aCAtIDEpID09IDAgew0KICAgICAgICAgICAgc2VsZi5pbml0KHNpZ246IC5wbHVzLCBtYWduaXR1ZGU6IEJpZ1VJbnQod29yZHM6IHdvcmRzKSkNCiAgICAgICAgfQ0KICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgIHdvcmRzLnR3b3NDb21wbGVtZW50KCkNCiAgICAgICAgICAgIHNlbGYuaW5pdChzaWduOiAubWludXMsIG1hZ25pdHVkZTogQmlnVUludCh3b3Jkczogd29yZHMpKQ0KICAgICAgICB9DQogICAgfQ0KfQ0K
+//
+//  Words and Bits.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2017-08-11.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+extension Array where Element == UInt {
+    mutating func twosComplement() {
+        var increment = true
+        for i in 0 ..< self.count {
+            if increment {
+                (self[i], increment) = (~self[i]).addingReportingOverflow(1)
+            }
+            else {
+                self[i] = ~self[i]
+            }
+        }
+    }
+}
+
+extension BigUInt {
+    public subscript(bitAt index: Int) -> Bool {
+        get {
+            precondition(index >= 0)
+            let (i, j) = index.quotientAndRemainder(dividingBy: Word.bitWidth)
+            return self[i] & (1 << j) != 0
+        }
+        set {
+            precondition(index >= 0)
+            let (i, j) = index.quotientAndRemainder(dividingBy: Word.bitWidth)
+            if newValue {
+                self[i] |= 1 << j
+            }
+            else {
+                self[i] &= ~(1 << j)
+            }
+        }
+    }
+}
+
+extension BigUInt {
+    /// The minimum number of bits required to represent this integer in binary.
+    ///
+    /// - Returns: floor(log2(2 * self + 1))
+    /// - Complexity: O(1)
+    public var bitWidth: Int {
+        guard count > 0 else { return 0 }
+        return count * Word.bitWidth - self[count - 1].leadingZeroBitCount
+    }
+
+    /// The number of leading zero bits in the binary representation of this integer in base `2^(Word.bitWidth)`.
+    /// This is useful when you need to normalize a `BigUInt` such that the top bit of its most significant word is 1.
+    ///
+    /// - Note: 0 is considered to have zero leading zero bits.
+    /// - Returns: A value in `0...(Word.bitWidth - 1)`.
+    /// - SeeAlso: width
+    /// - Complexity: O(1)
+    public var leadingZeroBitCount: Int {
+        guard count > 0 else { return 0 }
+        return self[count - 1].leadingZeroBitCount
+    }
+
+    /// The number of trailing zero bits in the binary representation of this integer.
+    ///
+    /// - Note: 0 is considered to have zero trailing zero bits.
+    /// - Returns: A value in `0...width`.
+    /// - Complexity: O(count)
+    public var trailingZeroBitCount: Int {
+        guard count > 0 else { return 0 }
+        let i = self.words.firstIndex { $0 != 0 }!
+        return i * Word.bitWidth + self[i].trailingZeroBitCount
+    }
+}
+
+extension BigInt {
+    public var bitWidth: Int {
+        guard !magnitude.isZero else { return 0 }
+        return magnitude.bitWidth + 1
+    }
+
+    public var trailingZeroBitCount: Int {
+        // Amazingly, this works fine for negative numbers
+        return magnitude.trailingZeroBitCount
+    }
+}
+
+extension BigUInt {
+    public struct Words: RandomAccessCollection {
+        private let value: BigUInt
+
+        fileprivate init(_ value: BigUInt) { self.value = value }
+
+        public var startIndex: Int { return 0 }
+        public var endIndex: Int { return value.count }
+
+        public subscript(_ index: Int) -> Word {
+            return value[index]
+        }
+    }
+
+    public var words: Words { return Words(self) }
+
+    public init<Words: Sequence>(words: Words) where Words.Element == Word {
+        let uc = words.underestimatedCount
+        if uc > 2 {
+            self.init(words: Array(words))
+        }
+        else {
+            var it = words.makeIterator()
+            guard let w0 = it.next() else {
+                self.init()
+                return
+            }
+            guard let w1 = it.next() else {
+                self.init(word: w0)
+                return
+            }
+            if let w2 = it.next() {
+                var words: [UInt] = []
+                words.reserveCapacity(Swift.max(3, uc))
+                words.append(w0)
+                words.append(w1)
+                words.append(w2)
+                while let word = it.next() {
+                    words.append(word)
+                }
+                self.init(words: words)
+            }
+            else {
+                self.init(low: w0, high: w1)
+            }
+        }
+    }
+}
+
+extension BigInt {
+    public struct Words: RandomAccessCollection {
+        public typealias Indices = CountableRange<Int>
+
+        private let value: BigInt
+        private let decrementLimit: Int
+
+        fileprivate init(_ value: BigInt) {
+            self.value = value
+            switch value.sign {
+            case .plus:
+                self.decrementLimit = 0
+            case .minus:
+                assert(!value.magnitude.isZero)
+                self.decrementLimit = value.magnitude.words.firstIndex(where: { $0 != 0 })!
+            }
+        }
+
+        public var count: Int {
+            switch value.sign {
+            case .plus:
+                if let high = value.magnitude.words.last, high >> (Word.bitWidth - 1) != 0 {
+                    return value.magnitude.count + 1
+                }
+                return value.magnitude.count
+            case .minus:
+                let high = value.magnitude.words.last!
+                if high >> (Word.bitWidth - 1) != 0 {
+                    return value.magnitude.count + 1
+                }
+                return value.magnitude.count
+            }
+        }
+
+        public var indices: Indices { return 0 ..< count }
+        public var startIndex: Int { return 0 }
+        public var endIndex: Int { return count }
+
+        public subscript(_ index: Int) -> UInt {
+            // Note that indices above `endIndex` are accepted.
+            if value.sign == .plus {
+                return value.magnitude[index]
+            }
+            if index <= decrementLimit {
+                return ~(value.magnitude[index] &- 1)
+            }
+            return ~value.magnitude[index]
+        }
+    }
+
+    public var words: Words {
+        return Words(self)
+    }
+
+    public init<S: Sequence>(words: S) where S.Element == Word {
+        var words = Array(words)
+        if (words.last ?? 0) >> (Word.bitWidth - 1) == 0 {
+            self.init(sign: .plus, magnitude: BigUInt(words: words))
+        }
+        else {
+            words.twosComplement()
+            self.init(sign: .minus, magnitude: BigUInt(words: words))
+        }
+    }
+}

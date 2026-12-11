@@ -1,1 +1,41 @@
-aW1wb3J0IFhDVGVzdA0KQHRlc3RhYmxlIGltcG9ydCBURFNDYXJLaXRDb3JlDQoNCmZpbmFsIGNsYXNzIEJNU0NhcGFjaXR5VGVzdHM6IFhDVGVzdENhc2Ugew0KICAgIGZ1bmMgdGVzdFJlcG9ydGVkWmVyb1JlbWFpbnNBdmFpbGFibGVBbmRNaXNzaW5nRGF0YVJlbWFpbnNVbmtub3duKCkgew0KICAgICAgICB2YXIgdmFsdWVzID0gQk1TVmFsdWVzKCk7IHZhbHVlcy5jYXBhY2l0eSA9IDE3MDsgdmFsdWVzLnJlbWFpbmluZyA9IDANCiAgICAgICAgbGV0IHJlYWRpbmcgPSB2YWx1ZXMucmVhZGluZyguYW50KQ0KICAgICAgICB2YXIgY2FwYWJpbGl0aWVzID0gQk1TRmllbGRDYXBhYmlsaXRpZXMoZmFtaWx5OiAuYW50KQ0KICAgICAgICBjYXBhYmlsaXRpZXMub2JzZXJ2ZShyZWFkaW5nKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChjYXBhYmlsaXRpZXMuYXZhaWxhYmlsaXR5KG9mOiAuY2FwYWNpdHksIHJlYWRpbmc6IHJlYWRpbmcpLCAuYXZhaWxhYmxlKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChjYXBhYmlsaXRpZXMuYXZhaWxhYmlsaXR5KG9mOiAucmVtYWluaW5nLCByZWFkaW5nOiByZWFkaW5nKSwgLmF2YWlsYWJsZSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uRmllbGQuY2FwYWNpdHkudGV4dChyZWFkaW5nKSwgIjE3MC4wMEFoIikNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uRmllbGQucmVtYWluaW5nLnRleHQocmVhZGluZyksICIwLjAwQWgiKQ0KICAgICAgICBsZXQgbWlzc2luZyA9IEJNU1ZhbHVlcygpLnJlYWRpbmcoLmFudCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoY2FwYWJpbGl0aWVzLmF2YWlsYWJpbGl0eShvZjogLnJlbWFpbmluZywgcmVhZGluZzogbWlzc2luZyksIC50ZW1wb3JhcmlseU1pc3NpbmcpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKEFOVEJNU0NhcmRDb25maWd1cmF0aW9uLkZpZWxkLnJlbWFpbmluZy50ZXh0KG1pc3NpbmcpLCAiLS1BaCIpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKGNhcGFiaWxpdGllcy5hdmFpbGFiaWxpdHkob2Y6IC5yZW1haW5pbmcsIHJlYWRpbmc6IG5pbCksIC50ZW1wb3JhcmlseU1pc3NpbmcpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0Q2FwYWNpdHlTb3VyY2VBbmRDYWxjdWxhdGVkUmVtYWluaW5nRXhwbGFuYXRpb25TdGF5RXhwbGljaXQoKSB7DQogICAgICAgIHZhciB2YWx1ZXMgPSBCTVNWYWx1ZXMoKTsgdmFsdWVzLmNhcGFjaXR5ID0gMTcwOyB2YWx1ZXMucmVtYWluaW5nID0gODUNCiAgICAgICAgdmFsdWVzLmRldGFpbHNbIuWJqeS9meWuuemHj+adpea6kCJdID0gIlNPQyDDlyDpop3lrprlrrnph4/vvIjorqHnrpflgLzvvIkiDQogICAgICAgIGxldCByZWFkaW5nID0gdmFsdWVzLnJlYWRpbmcoLmx1eGluZykNCiAgICAgICAgbGV0IGNhcGFiaWxpdGllcyA9IEJNU0ZpZWxkQ2FwYWJpbGl0aWVzKGZhbWlseTogLmx1eGluZykNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoY2FwYWJpbGl0aWVzLmV4cGxhbmF0aW9uKG9mOiAuY2FwYWNpdHksIHJlYWRpbmc6IHJlYWRpbmcpLCAi6K6+5aSH5o+Q5L6b55qE6aKd5a6a5oiW6YWN572u5a656YeP77yM5LiN5Luj6KGo5a6e5rWL5YGl5bq35a656YePIikNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoY2FwYWJpbGl0aWVzLmV4cGxhbmF0aW9uKG9mOiAucmVtYWluaW5nLCByZWFkaW5nOiByZWFkaW5nKSwgIlNPQyDDlyDpop3lrprlrrnph4/vvIjorqHnrpflgLzvvIkiKQ0KICAgICAgICBsZXQgcmVwb3J0ZWQgPSB2YWx1ZXMucmVhZGluZyguYW50KQ0KICAgICAgICB2YXIgZGlyZWN0ID0gcmVwb3J0ZWQ7IGRpcmVjdC5leHRyYURldGFpbHMucmVtb3ZlVmFsdWUoZm9yS2V5OiAi5Ymp5L2Z5a656YeP5p2l5rqQIikNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoQk1TRmllbGRDYXBhYmlsaXRpZXMoZmFtaWx5OiAuYW50KS5leHBsYW5hdGlvbihvZjogLnJlbWFpbmluZywgcmVhZGluZzogZGlyZWN0KSwgIuiuvuWkh+aKpeWRiueahOWJqeS9meWuuemHjyIpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0TGVnYWN5UHJvdG9jb2xzRG9Ob3RBZHZlcnRpc2VVbnN1cHBvcnRlZENhcGFjaXR5KCkgew0KICAgICAgICBmb3IgKGZhbWlseSwgdmFyaWFudCkgaW4gWyhCTVNGYW1pbHkuamlrb25nLCAiSkswNCIpLCAoLnlhbnlhbmcsICLml6cgQSIpXSB7DQogICAgICAgICAgICB2YXIgdmFsdWVzID0gQk1TVmFsdWVzKCk7IHZhbHVlcy52b2x0YWdlID0gODA7IHZhbHVlcy5kZXRhaWxzWyLljY/orq4iXSA9IHZhcmlhbnQNCiAgICAgICAgICAgIGxldCByZWFkaW5nID0gdmFsdWVzLnJlYWRpbmcoZmFtaWx5KQ0KICAgICAgICAgICAgdmFyIGNhcGFiaWxpdGllcyA9IEJNU0ZpZWxkQ2FwYWJpbGl0aWVzKGZhbWlseTogZmFtaWx5KTsgY2FwYWJpbGl0aWVzLm9ic2VydmUocmVhZGluZykNCiAgICAgICAgICAgIFhDVEFzc2VydEVxdWFsKGNhcGFiaWxpdGllcy5hdmFpbGFiaWxpdHkob2Y6IC5jYXBhY2l0eSwgcmVhZGluZzogcmVhZGluZyksIC5ub3RQcm92aWRlZCkNCiAgICAgICAgICAgIFhDVEFzc2VydEVxdWFsKGNhcGFiaWxpdGllcy5hdmFpbGFiaWxpdHkob2Y6IC5yZW1haW5pbmcsIHJlYWRpbmc6IHJlYWRpbmcpLCAubm90UHJvdmlkZWQpDQogICAgICAgIH0NCiAgICB9DQp9DQo=
+import XCTest
+@testable import TDSCarKitCore
+
+final class BMSCapacityTests: XCTestCase {
+    func testReportedZeroRemainsAvailableAndMissingDataRemainsUnknown() {
+        var values = BMSValues(); values.capacity = 170; values.remaining = 0
+        let reading = values.reading(.ant)
+        var capabilities = BMSFieldCapabilities(family: .ant)
+        capabilities.observe(reading)
+        XCTAssertEqual(capabilities.availability(of: .capacity, reading: reading), .available)
+        XCTAssertEqual(capabilities.availability(of: .remaining, reading: reading), .available)
+        XCTAssertEqual(ANTBMSCardConfiguration.Field.capacity.text(reading), "170.00Ah")
+        XCTAssertEqual(ANTBMSCardConfiguration.Field.remaining.text(reading), "0.00Ah")
+        let missing = BMSValues().reading(.ant)
+        XCTAssertEqual(capabilities.availability(of: .remaining, reading: missing), .temporarilyMissing)
+        XCTAssertEqual(ANTBMSCardConfiguration.Field.remaining.text(missing), "--Ah")
+        XCTAssertEqual(capabilities.availability(of: .remaining, reading: nil), .temporarilyMissing)
+    }
+
+    func testCapacitySourceAndCalculatedRemainingExplanationStayExplicit() {
+        var values = BMSValues(); values.capacity = 170; values.remaining = 85
+        values.details["剩余容量来源"] = "SOC × 额定容量（计算值）"
+        let reading = values.reading(.luxing)
+        let capabilities = BMSFieldCapabilities(family: .luxing)
+        XCTAssertEqual(capabilities.explanation(of: .capacity, reading: reading), "设备提供的额定或配置容量，不代表实测健康容量")
+        XCTAssertEqual(capabilities.explanation(of: .remaining, reading: reading), "SOC × 额定容量（计算值）")
+        let reported = values.reading(.ant)
+        var direct = reported; direct.extraDetails.removeValue(forKey: "剩余容量来源")
+        XCTAssertEqual(BMSFieldCapabilities(family: .ant).explanation(of: .remaining, reading: direct), "设备报告的剩余容量")
+    }
+
+    func testLegacyProtocolsDoNotAdvertiseUnsupportedCapacity() {
+        for (family, variant) in [(BMSFamily.jikong, "JK04"), (.yanyang, "旧 A")] {
+            var values = BMSValues(); values.voltage = 80; values.details["协议"] = variant
+            let reading = values.reading(family)
+            var capabilities = BMSFieldCapabilities(family: family); capabilities.observe(reading)
+            XCTAssertEqual(capabilities.availability(of: .capacity, reading: reading), .notProvided)
+            XCTAssertEqual(capabilities.availability(of: .remaining, reading: reading), .notProvided)
+        }
+    }
+}

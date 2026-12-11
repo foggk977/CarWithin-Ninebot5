@@ -1,1 +1,74 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIEJ1dHRvbnMgQ2FyV2l0aGluIGNhbiBwcmVzcyBvbiB0aGUgaVBob25lJ3MgYmVoYWxmLiBSYXcgdmFsdWVzIGFyZSB0aGUgYnJvd3NlciBtZXNzYWdlIG5hbWVzLg0KZW51bSBDYXJQbGF5Q29udHJvbDogU3RyaW5nLCBDYXNlSXRlcmFibGUgew0KICAgIGNhc2UgaG9tZSwgYmFjaywgc2VsZWN0LCBrbm9iUHJldmlvdXMsIGtub2JOZXh0DQogICAgY2FzZSBwcmV2aW91cywgcGxheVBhdXNlLCBuZXh0DQogICAgY2FzZSBzaXJpLCBob29rU3dpdGNoDQoNCiAgICB2YXIgdGl0bGU6IFN0cmluZyB7DQogICAgICAgIHN3aXRjaCBzZWxmIHsNCiAgICAgICAgY2FzZSAuaG9tZTogQ1dMKCLkuLvpobUiKQ0KICAgICAgICBjYXNlIC5iYWNrOiBDV0woIui/lOWbniIpDQogICAgICAgIGNhc2UgLnNlbGVjdDogQ1dMKCLpgInmi6kiKQ0KICAgICAgICBjYXNlIC5rbm9iUHJldmlvdXM6IENXTCgi5LiK5LiA6aG5IikNCiAgICAgICAgY2FzZSAua25vYk5leHQ6IENXTCgi5LiL5LiA6aG5IikNCiAgICAgICAgY2FzZSAucHJldmlvdXM6IENXTCgi5LiK5LiA5puyIikNCiAgICAgICAgY2FzZSAucGxheVBhdXNlOiBDV0woIuaSreaUvi/mmoLlgZwiKQ0KICAgICAgICBjYXNlIC5uZXh0OiBDV0woIuS4i+S4gOabsiIpDQogICAgICAgIGNhc2UgLnNpcmk6ICJTaXJpIg0KICAgICAgICBjYXNlIC5ob29rU3dpdGNoOiBDV0woIuaOpeWQrC/mjILmlq0iKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgdmFyIHN5bWJvbDogU3RyaW5nIHsNCiAgICAgICAgc3dpdGNoIHNlbGYgew0KICAgICAgICBjYXNlIC5ob21lOiAiaG91c2UuZmlsbCINCiAgICAgICAgY2FzZSAuYmFjazogImNoZXZyb24uYmFja3dhcmQiDQogICAgICAgIGNhc2UgLnNlbGVjdDogInNtYWxsY2lyY2xlLmZpbGxlZC5jaXJjbGUiDQogICAgICAgIGNhc2UgLmtub2JQcmV2aW91czogImNoZXZyb24udXAiDQogICAgICAgIGNhc2UgLmtub2JOZXh0OiAiY2hldnJvbi5kb3duIg0KICAgICAgICBjYXNlIC5wcmV2aW91czogImJhY2t3YXJkLmZpbGwiDQogICAgICAgIGNhc2UgLnBsYXlQYXVzZTogInBsYXlwYXVzZS5maWxsIg0KICAgICAgICBjYXNlIC5uZXh0OiAiZm9yd2FyZC5maWxsIg0KICAgICAgICBjYXNlIC5zaXJpOiAibWljLmZpbGwiDQogICAgICAgIGNhc2UgLmhvb2tTd2l0Y2g6ICJwaG9uZS5maWxsIg0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovLy8gQSBmaW5nZXIgaW4gbm9ybWFsaXplZCBkaXNwbGF5IGNvb3JkaW5hdGVzICgw4oCmMSkuIGBpZGAgaXMgdW5pcXVlIHBlciBzb3VyY2Ugd2hpbGUgaGVsZC4NCnN0cnVjdCBUb3VjaFBvaW50OiBFcXVhdGFibGUgeyBsZXQgaWQ6IEludDsgbGV0IHg6IERvdWJsZTsgbGV0IHk6IERvdWJsZSB9DQoNCi8vLyBLZWVwcyBlYWNoIGZpbmdlciBpbiBvbmUgSElEIHNsb3QgZnJvbSBwcmVzcyB0byByZWxlYXNlLiBTZXZlcmFsIHNvdXJjZXMgKHRoaXMgaVBob25lLA0KLy8vIGJyb3dzZXIgdmlld2Vycykgc2hhcmUgdGhlIHR3byBDYXJQbGF5IHNsb3RzOyBhIGZpbmdlciBiZXlvbmQgdGhlIGZyZWUgc2xvdHMgaXMgaWdub3JlZC4NCi8vLyBBIHJlbGVhc2VkIGZpbmdlciBpcyByZXBvcnRlZCB1cCBhdCBpdHMgbGFzdCBwb3NpdGlvbiwgbmV2ZXIgYXQgKDAsMCksIHdoaWNoIHdvdWxkIGZpcnN0DQovLy8gZHJhZyBpdCBpbnRvIHRoZSBjb3JuZXIuDQpzdHJ1Y3QgVG91Y2hTbG90cyB7DQogICAgcHJpdmF0ZSBzdHJ1Y3QgSGVsZCB7IGxldCBzb3VyY2U6IFN0cmluZzsgbGV0IGlkOiBJbnQ7IHZhciB4OiBEb3VibGU7IHZhciB5OiBEb3VibGUgfQ0KICAgIHByaXZhdGUgdmFyIHNsb3RzOiBbSGVsZD9dDQogICAgaW5pdChjb3VudDogSW50KSB7IHNsb3RzID0gQXJyYXkocmVwZWF0aW5nOiBuaWwsIGNvdW50OiBjb3VudCkgfQ0KDQogICAgLy8vIFJlcGxhY2VzIGV2ZXJ5IGZpbmdlciBvZiBgc291cmNlYCB3aXRoIGBwb2ludHNgIGFuZCByZXR1cm5zIHRoZSByZXBvcnQgY29udGVudHM6DQogICAgLy8vIChzbG90LCB4LCB5LCBkb3duKSBmb3IgZWFjaCBzbG90IHRoYXQgaXMgb3IganVzdCB3YXMgaW4gdXNlLg0KICAgIG11dGF0aW5nIGZ1bmMgdXBkYXRlKHNvdXJjZTogU3RyaW5nLCBwb2ludHM6IFtUb3VjaFBvaW50XSkgLT4gWyhzbG90OiBJbnQsIHg6IERvdWJsZSwgeTogRG91YmxlLCBkb3duOiBCb29sKV0gew0KICAgICAgICB2YXIgcmVsZWFzZWQ6IFsoSW50LCBIZWxkKV0gPSBbXQ0KICAgICAgICBmb3IgKHNsb3QsIGhlbGQpIGluIHNsb3RzLmVudW1lcmF0ZWQoKSB7DQogICAgICAgICAgICBndWFyZCBsZXQgaGVsZCwgaGVsZC5zb3VyY2UgPT0gc291cmNlLCAhcG9pbnRzLmNvbnRhaW5zKHdoZXJlOiB7ICQwLmlkID09IGhlbGQuaWQgfSkgZWxzZSB7IGNvbnRpbnVlIH0NCiAgICAgICAgICAgIHJlbGVhc2VkLmFwcGVuZCgoc2xvdCwgaGVsZCkpOyBzbG90c1tzbG90XSA9IG5pbA0KICAgICAgICB9DQogICAgICAgIGZvciBwb2ludCBpbiBwb2ludHMgew0KICAgICAgICAgICAgaWYgbGV0IHNsb3QgPSBzbG90cy5maXJzdEluZGV4KHdoZXJlOiB7ICQwPy5zb3VyY2UgPT0gc291cmNlICYmICQwPy5pZCA9PSBwb2ludC5pZCB9KSB7DQogICAgICAgICAgICAgICAgc2xvdHNbc2xvdF0/LnggPSBwb2ludC54OyBzbG90c1tzbG90XT8ueSA9IHBvaW50LnkNCiAgICAgICAgICAgIH0gZWxzZSBpZiBsZXQgZnJlZSA9IHNsb3RzLmZpcnN0SW5kZXgod2hlcmU6IHsgJDAgPT0gbmlsIH0pIHsNCiAgICAgICAgICAgICAgICBzbG90c1tmcmVlXSA9IEhlbGQoc291cmNlOiBzb3VyY2UsIGlkOiBwb2ludC5pZCwgeDogcG9pbnQueCwgeTogcG9pbnQueSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICB2YXIgcmVwb3J0ID0gc2xvdHMuZW51bWVyYXRlZCgpLmNvbXBhY3RNYXAgeyBzbG90LCBoZWxkIGluIGhlbGQubWFwIHsgKHNsb3QsICQwLngsICQwLnksIHRydWUpIH0gfQ0KICAgICAgICByZXBvcnQgKz0gcmVsZWFzZWQubWFwIHsgKCQwLjAsICQwLjEueCwgJDAuMS55LCBmYWxzZSkgfQ0KICAgICAgICByZXR1cm4gcmVwb3J0DQogICAgfQ0KDQogICAgdmFyIGlzRW1wdHk6IEJvb2wgeyBzbG90cy5hbGxTYXRpc2Z5IHsgJDAgPT0gbmlsIH0gfQ0KICAgIG11dGF0aW5nIGZ1bmMgcmVzZXQoKSB7IHNsb3RzID0gQXJyYXkocmVwZWF0aW5nOiBuaWwsIGNvdW50OiBzbG90cy5jb3VudCkgfQ0KfQ0K
+import Foundation
+
+/// Buttons CarWithin can press on the iPhone's behalf. Raw values are the browser message names.
+enum CarPlayControl: String, CaseIterable {
+    case home, back, select, knobPrevious, knobNext
+    case previous, playPause, next
+    case siri, hookSwitch
+
+    var title: String {
+        switch self {
+        case .home: CWL("主页")
+        case .back: CWL("返回")
+        case .select: CWL("选择")
+        case .knobPrevious: CWL("上一项")
+        case .knobNext: CWL("下一项")
+        case .previous: CWL("上一曲")
+        case .playPause: CWL("播放/暂停")
+        case .next: CWL("下一曲")
+        case .siri: "Siri"
+        case .hookSwitch: CWL("接听/挂断")
+        }
+    }
+
+    var symbol: String {
+        switch self {
+        case .home: "house.fill"
+        case .back: "chevron.backward"
+        case .select: "smallcircle.filled.circle"
+        case .knobPrevious: "chevron.up"
+        case .knobNext: "chevron.down"
+        case .previous: "backward.fill"
+        case .playPause: "playpause.fill"
+        case .next: "forward.fill"
+        case .siri: "mic.fill"
+        case .hookSwitch: "phone.fill"
+        }
+    }
+}
+
+/// A finger in normalized display coordinates (0…1). `id` is unique per source while held.
+struct TouchPoint: Equatable { let id: Int; let x: Double; let y: Double }
+
+/// Keeps each finger in one HID slot from press to release. Several sources (this iPhone,
+/// browser viewers) share the two CarPlay slots; a finger beyond the free slots is ignored.
+/// A released finger is reported up at its last position, never at (0,0), which would first
+/// drag it into the corner.
+struct TouchSlots {
+    private struct Held { let source: String; let id: Int; var x: Double; var y: Double }
+    private var slots: [Held?]
+    init(count: Int) { slots = Array(repeating: nil, count: count) }
+
+    /// Replaces every finger of `source` with `points` and returns the report contents:
+    /// (slot, x, y, down) for each slot that is or just was in use.
+    mutating func update(source: String, points: [TouchPoint]) -> [(slot: Int, x: Double, y: Double, down: Bool)] {
+        var released: [(Int, Held)] = []
+        for (slot, held) in slots.enumerated() {
+            guard let held, held.source == source, !points.contains(where: { $0.id == held.id }) else { continue }
+            released.append((slot, held)); slots[slot] = nil
+        }
+        for point in points {
+            if let slot = slots.firstIndex(where: { $0?.source == source && $0?.id == point.id }) {
+                slots[slot]?.x = point.x; slots[slot]?.y = point.y
+            } else if let free = slots.firstIndex(where: { $0 == nil }) {
+                slots[free] = Held(source: source, id: point.id, x: point.x, y: point.y)
+            }
+        }
+        var report = slots.enumerated().compactMap { slot, held in held.map { (slot, $0.x, $0.y, true) } }
+        report += released.map { ($0.0, $0.1.x, $0.1.y, false) }
+        return report
+    }
+
+    var isEmpty: Bool { slots.allSatisfy { $0 == nil } }
+    mutating func reset() { slots = Array(repeating: nil, count: slots.count) }
+}

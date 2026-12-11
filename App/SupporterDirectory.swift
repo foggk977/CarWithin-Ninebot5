@@ -1,1 +1,133 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIFNoYXJlZCBwdWJsaWMgZm9ybWF0LiBQYXltZW50IGV2aWRlbmNlIGFuZCB0cmFuc2FjdGlvbiBpZGVudGlmaWVycyBuZXZlciBiZWxvbmcgaW4gdGhpcyBmaWxlLg0Kc3RydWN0IFN1cHBvcnRlckRpcmVjdG9yeTogQ29kYWJsZSB7DQogICAgbGV0IHNjaGVtYVZlcnNpb246IEludA0KICAgIGxldCByZXZpc2lvbjogSW50DQogICAgbGV0IHVwZGF0ZWRBdDogU3RyaW5nDQogICAgbGV0IHN1cHBvcnRlcnM6IFtTdXBwb3J0ZXJdDQogICAgbGV0IGNvbnRyaWJ1dG9yczogW0NvbnRyaWJ1dG9yXQ0KDQogICAgZW51bSBDb2RpbmdLZXlzOiBTdHJpbmcsIENvZGluZ0tleSB7DQogICAgICAgIGNhc2Ugc2NoZW1hVmVyc2lvbiA9ICJzY2hlbWFfdmVyc2lvbiIsIHJldmlzaW9uLCB1cGRhdGVkQXQgPSAidXBkYXRlZF9hdCIsIHN1cHBvcnRlcnMsIGNvbnRyaWJ1dG9ycw0KICAgIH0NCg0KICAgIHN0cnVjdCBTdXBwb3J0ZXI6IENvZGFibGUgew0KICAgICAgICBsZXQgaWQ6IFN0cmluZw0KICAgICAgICBsZXQgbmFtZTogU3RyaW5nDQogICAgICAgIGxldCBjb2xvcjogQ29sb3INCiAgICAgICAgZW51bSBDb2xvcjogU3RyaW5nLCBDb2RhYmxlIHsNCiAgICAgICAgICAgIGNhc2Ugc3RhbmRhcmQsIGdyZWVuLCBibHVlLCBwdXJwbGUsIGdvbGQNCiAgICAgICAgICAgIHZhciByYW5rOiBJbnQgew0KICAgICAgICAgICAgICAgIHN3aXRjaCBzZWxmIHsNCiAgICAgICAgICAgICAgICBjYXNlIC5zdGFuZGFyZDogcmV0dXJuIDENCiAgICAgICAgICAgICAgICBjYXNlIC5ncmVlbjogcmV0dXJuIDINCiAgICAgICAgICAgICAgICBjYXNlIC5ibHVlOiByZXR1cm4gMw0KICAgICAgICAgICAgICAgIGNhc2UgLnB1cnBsZTogcmV0dXJuIDQNCiAgICAgICAgICAgICAgICBjYXNlIC5nb2xkOiByZXR1cm4gNQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICB2YXIgdGllcjogSW50IHsgY29sb3IucmFuayB9DQogICAgfQ0KDQogICAgc3RydWN0IENvbnRyaWJ1dG9yOiBDb2RhYmxlIHsNCiAgICAgICAgbGV0IG5hbWU6IFN0cmluZw0KICAgICAgICBsZXQgY29udHJpYnV0aW9uOiBTdHJpbmcNCiAgICAgICAgbGV0IGNhdGVnb3J5OiBTdHJpbmcNCiAgICAgICAgdmFyIGdpdGh1YjogU3RyaW5nPyA9IG5pbA0KICAgIH0NCg0KICAgIC8vIENvZGUgY29udHJpYnV0aW9ucyBzaGlwIHdpdGggdGhlIGFwcCBhbmQgcmVtYWluIHZpc2libGUgYWNyb3NzIHN1cHBvcnRlci1saXN0IHJlZnJlc2hlcy4NCiAgICB2YXIgYXBwQ29udHJpYnV0b3JzOiBbQ29udHJpYnV0b3JdIHsNCiAgICAgICAgbGV0IGJ1bmRsZWQgPSBbDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAieWlxdWNoYW5nZ2UxIiwgY29udHJpYnV0aW9uOiAi5p6B5qC4IFNFKyA1LzUuNSDlr7jpgILphY0iLCBjYXRlZ29yeTogImNvZGUiLCBnaXRodWI6ICJ5aXF1Y2hhbmdnZTEiKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICLmrabmsYkiLCBjb250cmlidXRpb246ICLmnoHmoLggQUUyIFBybyA1IOWvuOmAgumFjSIsIGNhdGVnb3J5OiAiY29kZSIsIGdpdGh1YjogInl1bGlhbmctc2h1amkiKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJCb29zNDcyMSIsIGNvbnRyaWJ1dGlvbjogIuWkmuWTgeeJjCBCTVPjgIHljaHniYfluIPlsYDjgIHnlLXlsq3lj6ror7vkuI7lsI/lk4jlub/mkq3nlLXph48iLCBjYXRlZ29yeTogImNvZGUiLCBnaXRodWI6ICJCb29zNDcyMSIpLA0KICAgICAgICAgICAgQ29udHJpYnV0b3IobmFtZTogIuaJq+avkuWNleS9jSIsIGNvbnRyaWJ1dGlvbjogIuaYpemjjiA1LzYuMiDlr7jpgILphY0iLCBjYXRlZ29yeTogImNvZGUiLCBnaXRodWI6ICJTRERXMDA3IiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAicmFuY2hlbi1sb3ZlIiwgY29udHJpYnV0aW9uOiAi5pil6aOOIDUg5a+45Y2P5ZWG44CB5pat57q/5oGi5aSN5LiO6Ieq5Yqo5ZCv5YqoIiwgY2F0ZWdvcnk6ICJjb2RlIiwgZ2l0aHViOiAicmFuY2hlbi1sb3ZlIiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAi6aOe5oms5aSn5aSnIiwgY29udHJpYnV0aW9uOiAi5p6B5qC4IEFFNGkgUHJvKyA2LjIg5a+46YCC6YWN5LiO5a6e6L2m5rWL6K+VIiwgY2F0ZWdvcnk6ICJjb2RlIiwgZ2l0aHViOiAiRjMxQy03M0JEIiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAiWmFOZ1ZWQiIsIGNvbnRyaWJ1dGlvbjogIuS5neWPtyA0LjMg5a+46JOd54mZ6YWN5a+55LiO6Ieq5Yqo5ZSk6YaS6YCC6YWNIiwgY2F0ZWdvcnk6ICJjb2RlIiwgZ2l0aHViOiAiWmFOZ1ZWQiIpLA0KICAgICAgICAgICAgQ29udHJpYnV0b3IobmFtZTogIk1hcmdlbGUiLCBjb250cmlidXRpb246ICLkuZ3lj7fmnKzmnLrovabovobphY3lr7nkuI7oh6rliqjlr7zoiKrnmoTljp/lp4vlrp7njrAiLCBjYXRlZ29yeTogImNvZGUiLCBnaXRodWI6ICJNYXJnZWxlIiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAiY2hhbmc3OTciLCBjb250cmlidXRpb246ICLkuZ3lj7flj5HluKfjgIHpppbluKfph43or5XjgIFBTlQg6YCa6YGT5LiO5a6e5pe25bin5YW85a6544CB6YeN6L+e5Y+K6L2m6L6G6JOd54mZ5b+r5o235oyH5LukIiwgY2F0ZWdvcnk6ICJjb2RlIiwgZ2l0aHViOiAiY2hhbmc3OTciKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJpZGtkbnNuc2pzIiwgY29udHJpYnV0aW9uOiAi6Ieq5a6a5LmJIENhclBsYXkg5pi+56S65Yy65Z+fIiwgY2F0ZWdvcnk6ICJjb2RlIiwgZ2l0aHViOiAiaWRrZG5zbnNqcyIpLA0KICAgICAgICAgICAgQ29udHJpYnV0b3IobmFtZTogIndpbmRpbnZhZGUiLCBjb250cmlidXRpb246ICLlvKDpm6ogNTAwUlIgMjXvvI8yNiDmrL7lrp7pqozpooTorr4iLCBjYXRlZ29yeTogImNvZGUiLCBnaXRodWI6ICJ3aW5kaW52YWRlIiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAiYWppYW44NjI4MTM0NTEiLCBjb250cmlidXRpb246ICJBTlQgQk1TIOWuuemHj+aYvuekuuS4juaegeaguOWunui9pua1i+ivlSIsIGNhdGVnb3J5OiAiY29kZSIsIGdpdGh1YjogImFqaWFuODYyODEzNDUxIiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAieWluODA4NiIsIGNvbnRyaWJ1dGlvbjogIuacrOeUsCBOUzE1MExBIOmAgumFjeS4juWunui9pua1i+ivlSIsIGNhdGVnb3J5OiAiY29kZSIsIGdpdGh1YjogInlpbjgwODYiKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJnYW4tamliYW1hbyIsIGNvbnRyaWJ1dGlvbjogIuacrOeUsCBOUzEyNUxBIGlPUyDpgILphY3kuI7lrp7ovabmtYvor5UiLCBjYXRlZ29yeTogImNvZGUiLCBnaXRodWI6ICJnYW4tamliYW1hbyIpLA0KICAgICAgICAgICAgQ29udHJpYnV0b3IobmFtZTogInpzMTIxMSIsIGNvbnRyaWJ1dGlvbjogIuacrOeUsCBOUzEyNUxBIOWNj+iurui1hOaWmSIsIGNhdGVnb3J5OiAicmVzZWFyY2giLCBnaXRodWI6ICJ6czEyMTEiKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJEYXZpZFBpc2NlcyIsIGNvbnRyaWJ1dGlvbjogIueUu+S4reeUu+WFs+mXreWQjumHjeW8gOS4juaBouWkjeS/ruWkjSIsIGNhdGVnb3J5OiAiY29kZSIsIGdpdGh1YjogIkRhdmlkUGlzY2VzIiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAi5ZyW5ZyW8J+al/Cfk7EiLCBjb250cmlidXRpb246ICLpppbpqbHku6rooajpgILphY3kuI7lrp7ovabmtYvor5UiLCBjYXRlZ29yeTogInRlc3QiKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJsbnV5Z2FoIiwgY29udHJpYnV0aW9uOiAi5pys55SwIE5TMTUwR1jvvIgyNSDmrL7vvInpgILphY3kuI7lrp7ovabmtYvor5UiLCBjYXRlZ29yeTogImNvZGUiLCBnaXRodWI6ICJsbnV5Z2FoIiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAiQ29vbFRpYW4yMCIsIGNvbnRyaWJ1dGlvbjogIui1m+enkem+mSBSVDE1MEUg56uW5bGP5qGj5L2NIiwgY2F0ZWdvcnk6ICJjb2RlIiwgZ2l0aHViOiAiQ29vbFRpYW4yMCIpLA0KICAgICAgICAgICAgQ29udHJpYnV0b3IobmFtZTogInNoYWRvMTExMXciLCBjb250cmlidXRpb246ICLmnoHmoLggQUU1aSBQcm8gNi4yIOWvuOaho+S9jSIsIGNhdGVnb3J5OiAiY29kZSIsIGdpdGh1YjogInNoYWRvMTExMXciKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJ4eGp0b25nIiwgY29udHJpYnV0aW9uOiAi5Yev6LaKIDgwMFgg56Gs5rGJ5Luq6KGo6YCC6YWN5rqQ56CB5LiO5a6e6L2m5rWL6K+VIiwgY2F0ZWdvcnk6ICJjb2RlIiwgZ2l0aHViOiAieHhqdG9uZyIpLA0KICAgICAgICAgICAgQ29udHJpYnV0b3IobmFtZTogInF3ZXIyeSIsIGNvbnRyaWJ1dGlvbjogIuWHr+i2iiA0NTBSUiDmm7zlspvihaEgSC4yNjQg6YCC6YWN44CB5pat57q/5oGi5aSN5LiO5a6e6L2m5rWL6K+VIiwgY2F0ZWdvcnk6ICJjb2RlIiwgZ2l0aHViOiAicXdlcjJ5IiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAiam05aDV6NDd0bS1kZXYiLCBjb250cmlidXRpb246ICLmnoHmoLggQUU0aSBQcm8rIOaPoeaJi+S/ruWkjeS4jiBBRTYgUHJvIOi9puaKiuaMiemUruWunua1iyIsIGNhdGVnb3J5OiAiY29kZSIsIGdpdGh1YjogImptOWg1ejQ3dG0tZGV2IiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAiTGVvbiIsIGNvbnRyaWJ1dGlvbjogIuaPkOS+myAxMCDkuKrlrp7pqozku6rooajmoaPkvY3nmoTpgILphY3mupDnoIEiLCBjYXRlZ29yeTogImNvZGUiKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJYaUFuLUphY2tNYSIsIGNvbnRyaWJ1dGlvbjogIui9puaKiumfs+mHj+mUruaYoOWwhOOAgeiHquWKqOaLqOWbnuS4juaYpemjjiAxNTBTQ0Yg5a6e5rWLIiwgY2F0ZWdvcnk6ICJjb2RlIiwgZ2l0aHViOiAiWGlBbi1KYWNrTWEiKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJKZXJyeUZha2UiLCBjb250cmlidXRpb246ICLlvKDpm6ogODIwUiDku6rooajpgILphY3kuI7lrp7ovabmtYvor5UiLCBjYXRlZ29yeTogImNvZGUiLCBnaXRodWI6ICJKZXJyeUZha2UiKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJuZngzNjM2MjQ1ODc3LWRvdGNvbSIsIGNvbnRyaWJ1dGlvbjogIkJNUyDlkI7lj7DljaHniYfmuLLmn5PjgIFBTlQg5Zue5YmN5Y+w6YeN6L+e5LiO5a6e6L2m5Y+N6aaIIiwgY2F0ZWdvcnk6ICJjb2RlIiwgZ2l0aHViOiAibmZ4MzYzNjI0NTg3Ny1kb3Rjb20iKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJrYW5lbjMyMSIsIGNvbnRyaWJ1dGlvbjogIuaYpemjjiA4MDBNVC1YIOS7quihqOmAgumFjeOAgeWPjOmAmumBk+S/nea0u+S4juerluWxj+eUu+W5hSIsIGNhdGVnb3J5OiAiY29kZSIsIGdpdGh1YjogImthbmVuMzIxIiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAic2lsYXMtem9uZXMiLCBjb250cmlidXRpb246ICLml6DmnoEgMjUwUlIg5Luq6KGo6YCC6YWN5Y+K5a6e6L2m5rWL6K+V5Zu+5qGI6aqM6K+BIiwgY2F0ZWdvcnk6ICJjb2RlIiwgZ2l0aHViOiAic2lsYXMtem9uZXMiKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJGQU5waW5nYW4iLCBjb250cmlidXRpb246ICJBbmRyb2lkIOiNo+iAgCBDYXJMaWZlIOi9rOaNouebkui/nuaOpeS/ruWkjSIsIGNhdGVnb3J5OiAiY29kZSIsIGdpdGh1YjogIkZBTnBpbmdhbiIpLA0KICAgICAgICAgICAgQ29udHJpYnV0b3IobmFtZTogIllvbnQ1MDIiLCBjb250cmlidXRpb246ICLmnoHmoLggQUUz77yPQUUzaSDkupTlr7jmoaPkvY3kuI7ljY/orq7pqozor4EiLCBjYXRlZ29yeTogImNvZGUiLCBnaXRodWI6ICJZb250NTAyIiksDQogICAgICAgICAgICBDb250cmlidXRvcihuYW1lOiAiemhhbnhpbi14dSIsIGNvbnRyaWJ1dGlvbjogIkFuZHJvaWQg5Yev6LaKIDQ1MFJSIOabvOWym+S4gOS7o+OAgeS6v+i/nuiTneeJmeWSjOmrmOW+t+WujOaVtOWcsOWbvumAgumFjSIsIGNhdGVnb3J5OiAiY29kZSIsIGdpdGh1YjogInpoYW54aW4teHUiKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJsem1kcHMiLCBjb250cmlidXRpb246ICJBbmRyb2lkIE9QUE8gQ2FyKyDnmoTpq5jlvrflrozmlbTlnLDlm77pgILphY0iLCBjYXRlZ29yeTogImNvZGUiLCBnaXRodWI6ICJsem1kcHMiKSwNCiAgICAgICAgICAgIENvbnRyaWJ1dG9yKG5hbWU6ICJ6enc3NTcwMjYxMTItb3NzIiwgY29udHJpYnV0aW9uOiAiQ2FyV2l0aGluUHJvIOeahCBpT1MgMTYg5ZCv5Yqo5pe25bqP5L+u5aSN5Y+C6ICDIiwgY2F0ZWdvcnk6ICJyZXNlYXJjaCIsIGdpdGh1YjogInp6dzc1NzAyNjExMi1vc3MiKQ0KICAgICAgICBdDQogICAgICAgIHJldHVybiBidW5kbGVkICsgY29udHJpYnV0b3JzLmZpbHRlciB7IHBlcnNvbiBpbg0KICAgICAgICAgICAgIWJ1bmRsZWQuY29udGFpbnMgeyAkMC5uYW1lID09IHBlcnNvbi5uYW1lIHx8IChwZXJzb24uZ2l0aHViICE9IG5pbCAmJiAkMC5naXRodWIgPT0gcGVyc29uLmdpdGh1YikgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgc3RhdGljIGZ1bmMgZGVjb2RlKF8gZGF0YTogRGF0YSkgdGhyb3dzIC0+IFNlbGYgew0KICAgICAgICBndWFyZCBkYXRhLmNvdW50IDw9IDFfMDQ4XzU3NiBlbHNlIHsgdGhyb3cgRGlyZWN0b3J5RXJyb3IuaW52YWxpZCB9DQogICAgICAgIGxldCBkaXJlY3RvcnkgPSB0cnkgSlNPTkRlY29kZXIoKS5kZWNvZGUoU2VsZi5zZWxmLCBmcm9tOiBkYXRhKQ0KICAgICAgICBndWFyZCBkaXJlY3Rvcnkuc2NoZW1hVmVyc2lvbiA9PSAyLCBkaXJlY3RvcnkucmV2aXNpb24gPiAwLA0KICAgICAgICAgICAgICBkaXJlY3Rvcnkuc3VwcG9ydGVycy5jb3VudCA8PSA1MDAwLCBkaXJlY3RvcnkuY29udHJpYnV0b3JzLmNvdW50IDw9IDEwMDAsDQogICAgICAgICAgICAgIFNldChkaXJlY3Rvcnkuc3VwcG9ydGVycy5tYXAoXC5pZCkpLmNvdW50ID09IGRpcmVjdG9yeS5zdXBwb3J0ZXJzLmNvdW50LA0KICAgICAgICAgICAgICBkaXJlY3RvcnkudXBkYXRlZEF0LnJhbmdlKG9mOiAjIl5cZHs0fS1cZHsyfS1cZHsyfSQiIywgb3B0aW9uczogLnJlZ3VsYXJFeHByZXNzaW9uKSAhPSBuaWwsDQogICAgICAgICAgICAgIGRpcmVjdG9yeS5zdXBwb3J0ZXJzLmFsbFNhdGlzZnkoeyAhJDAuaWQuaXNFbXB0eSAmJiAhJDAubmFtZS50cmltbWluZ0NoYXJhY3RlcnMoaW46IC53aGl0ZXNwYWNlc0FuZE5ld2xpbmVzKS5pc0VtcHR5ICYmICQwLm5hbWUuY291bnQgPD0gMTIwIH0pDQogICAgICAgIGVsc2UgeyB0aHJvdyBEaXJlY3RvcnlFcnJvci5pbnZhbGlkIH0NCiAgICAgICAgcmV0dXJuIGRpcmVjdG9yeQ0KICAgIH0NCiAgICBlbnVtIERpcmVjdG9yeUVycm9yOiBFcnJvciB7IGNhc2UgaW52YWxpZCB9DQp9DQoNCi8vLyBSZW5kZXIgYnVuZGxlZC9jYWNoZWQgY29udGVudCBpbW1lZGlhdGVseSwgYW5kIHJlcGxhY2Ugb25seSBhZnRlciBhIHZhbGlkYXRlZCBuZXdlciBkb3dubG9hZC4NCkBNYWluQWN0b3IgZmluYWwgY2xhc3MgU3VwcG9ydGVyRGlyZWN0b3J5U3RvcmUgew0KICAgIC8vIEEgbWlzc2luZyBvciBpbnZhbGlkIHB1YmxpYyBmaWxlIGxlYXZlcyB0aGUgYnVuZGxlZC9jYWNoZWQgZGlyZWN0b3J5IGF2YWlsYWJsZS4NCiAgICBzdGF0aWMgbGV0IHB1Ymxpc2hlZFVSTCA9IFVSTChzdHJpbmc6ICJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20veG16Mjgvc3VwcG9ydC9tYWluL3N1cHBvcnRlcnMuanNvbiIpIQ0KICAgIHByaXZhdGUgbGV0IHJlbW90ZVVSTDogVVJMPw0KICAgIHByaXZhdGUgbGV0IGNhY2hlVVJMOiBVUkwNCiAgICBwcml2YXRlKHNldCkgdmFyIGRpcmVjdG9yeTogU3VwcG9ydGVyRGlyZWN0b3J5Pw0KDQogICAgaW5pdChyZW1vdGVVUkw6IFVSTD8gPSBuaWwpIHsNCiAgICAgICAgc2VsZi5yZW1vdGVVUkwgPSByZW1vdGVVUkwgPz8gU2VsZi5wdWJsaXNoZWRVUkwNCiAgICAgICAgY2FjaGVVUkwgPSBGaWxlTWFuYWdlci5kZWZhdWx0LnVybHMoZm9yOiAuY2FjaGVzRGlyZWN0b3J5LCBpbjogLnVzZXJEb21haW5NYXNrKVswXQ0KICAgICAgICAgICAgLmFwcGVuZGluZ1BhdGhDb21wb25lbnQoIlN1cHBvcnRlcnMiLCBpc0RpcmVjdG9yeTogdHJ1ZSkuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgiZGlyZWN0b3J5Lmpzb24iKQ0KICAgICAgICBsZXQgYnVuZGxlZCA9IEJ1bmRsZS5tYWluLnVybChmb3JSZXNvdXJjZTogInN1cHBvcnRlcnMiLCB3aXRoRXh0ZW5zaW9uOiAianNvbiIpDQogICAgICAgICAgICAuZmxhdE1hcCB7IHRyeT8gRGF0YShjb250ZW50c09mOiAkMCkgfS5mbGF0TWFwIHsgdHJ5PyBTdXBwb3J0ZXJEaXJlY3RvcnkuZGVjb2RlKCQwKSB9DQogICAgICAgIGxldCBjYWNoZWQgPSAodHJ5PyBEYXRhKGNvbnRlbnRzT2Y6IGNhY2hlVVJMKSkuZmxhdE1hcCB7IHRyeT8gU3VwcG9ydGVyRGlyZWN0b3J5LmRlY29kZSgkMCkgfQ0KICAgICAgICBkaXJlY3RvcnkgPSBbYnVuZGxlZCwgY2FjaGVkXS5jb21wYWN0TWFwIHsgJDAgfS5tYXgoYnk6IHsgJDAucmV2aXNpb24gPCAkMS5yZXZpc2lvbiB9KQ0KICAgIH0NCg0KICAgIGZ1bmMgcmVmcmVzaCgpIGFzeW5jIC0+IEJvb2wgew0KICAgICAgICBndWFyZCBsZXQgcmVtb3RlVVJMLCByZW1vdGVVUkwuc2NoZW1lID09ICJodHRwcyIgZWxzZSB7IHJldHVybiBmYWxzZSB9DQogICAgICAgIHZhciByZXF1ZXN0ID0gVVJMUmVxdWVzdCh1cmw6IHJlbW90ZVVSTCwgY2FjaGVQb2xpY3k6IC5yZWxvYWRJZ25vcmluZ0xvY2FsQ2FjaGVEYXRhLCB0aW1lb3V0SW50ZXJ2YWw6IDEwKQ0KICAgICAgICByZXF1ZXN0LnNldFZhbHVlKCJhcHBsaWNhdGlvbi9qc29uIiwgZm9ySFRUUEhlYWRlckZpZWxkOiAiQWNjZXB0IikNCiAgICAgICAgZG8gew0KICAgICAgICAgICAgbGV0IChkYXRhLCByZXNwb25zZSkgPSB0cnkgYXdhaXQgVVJMU2Vzc2lvbi5zaGFyZWQuZGF0YShmb3I6IHJlcXVlc3QpDQogICAgICAgICAgICBndWFyZCAhVGFzay5pc0NhbmNlbGxlZCwgbGV0IHJlc3BvbnNlID0gcmVzcG9uc2UgYXM/IEhUVFBVUkxSZXNwb25zZSwNCiAgICAgICAgICAgICAgICAgIHJlc3BvbnNlLnN0YXR1c0NvZGUgPT0gMjAwIGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICAgICAgbGV0IG5leHQgPSB0cnkgU3VwcG9ydGVyRGlyZWN0b3J5LmRlY29kZShkYXRhKQ0KICAgICAgICAgICAgZ3VhcmQgbmV4dC5yZXZpc2lvbiA+IChkaXJlY3Rvcnk/LnJldmlzaW9uID8/IDApIGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICAgICAgLy8gTWVtb3J5IGNhbiBzdGlsbCB1cGRhdGUgaWYgc3RvcmFnZSBpcyB1bmF2YWlsYWJsZTsgZXhpc3RpbmcgY2FjaGUgaXMgbmV2ZXIgcmVwbGFjZWQgYnkgYmFkIGRhdGEuDQogICAgICAgICAgICBkaXJlY3RvcnkgPSBuZXh0DQogICAgICAgICAgICB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQuY3JlYXRlRGlyZWN0b3J5KGF0OiBjYWNoZVVSTC5kZWxldGluZ0xhc3RQYXRoQ29tcG9uZW50KCksIHdpdGhJbnRlcm1lZGlhdGVEaXJlY3RvcmllczogdHJ1ZSkNCiAgICAgICAgICAgIHRyeT8gZGF0YS53cml0ZSh0bzogY2FjaGVVUkwsIG9wdGlvbnM6IC5hdG9taWMpDQogICAgICAgICAgICByZXR1cm4gdHJ1ZQ0KICAgICAgICB9IGNhdGNoIHsgcmV0dXJuIGZhbHNlIH0NCiAgICB9DQp9DQo=
+import Foundation
+
+/// Shared public format. Payment evidence and transaction identifiers never belong in this file.
+struct SupporterDirectory: Codable {
+    let schemaVersion: Int
+    let revision: Int
+    let updatedAt: String
+    let supporters: [Supporter]
+    let contributors: [Contributor]
+
+    enum CodingKeys: String, CodingKey {
+        case schemaVersion = "schema_version", revision, updatedAt = "updated_at", supporters, contributors
+    }
+
+    struct Supporter: Codable {
+        let id: String
+        let name: String
+        let color: Color
+        enum Color: String, Codable {
+            case standard, green, blue, purple, gold
+            var rank: Int {
+                switch self {
+                case .standard: return 1
+                case .green: return 2
+                case .blue: return 3
+                case .purple: return 4
+                case .gold: return 5
+                }
+            }
+        }
+        var tier: Int { color.rank }
+    }
+
+    struct Contributor: Codable {
+        let name: String
+        let contribution: String
+        let category: String
+        var github: String? = nil
+    }
+
+    // Code contributions ship with the app and remain visible across supporter-list refreshes.
+    var appContributors: [Contributor] {
+        let bundled = [
+            Contributor(name: "yiquchangge1", contribution: "极核 SE+ 5/5.5 寸适配", category: "code", github: "yiquchangge1"),
+            Contributor(name: "武汉", contribution: "极核 AE2 Pro 5 寸适配", category: "code", github: "yuliang-shuji"),
+            Contributor(name: "Boos4721", contribution: "多品牌 BMS、卡片布局、电岭只读与小哈广播电量", category: "code", github: "Boos4721"),
+            Contributor(name: "扫毒单位", contribution: "春风 5/6.2 寸适配", category: "code", github: "SDDW007"),
+            Contributor(name: "ranchen-love", contribution: "春风 5 寸协商、断线恢复与自动启动", category: "code", github: "ranchen-love"),
+            Contributor(name: "飞扬大大", contribution: "极核 AE4i Pro+ 6.2 寸适配与实车测试", category: "code", github: "F31C-73BD"),
+            Contributor(name: "ZaNgVVB", contribution: "九号 4.3 寸蓝牙配对与自动唤醒适配", category: "code", github: "ZaNgVVB"),
+            Contributor(name: "Margele", contribution: "九号本机车辆配对与自动导航的原始实现", category: "code", github: "Margele"),
+            Contributor(name: "chang797", contribution: "九号发帧、首帧重试、ANT 通道与实时帧兼容、重连及车辆蓝牙快捷指令", category: "code", github: "chang797"),
+            Contributor(name: "idkdnsnsjs", contribution: "自定义 CarPlay 显示区域", category: "code", github: "idkdnsnsjs"),
+            Contributor(name: "windinvade", contribution: "张雪 500RR 25／26 款实验预设", category: "code", github: "windinvade"),
+            Contributor(name: "ajian862813451", contribution: "ANT BMS 容量显示与极核实车测试", category: "code", github: "ajian862813451"),
+            Contributor(name: "yin8086", contribution: "本田 NS150LA 适配与实车测试", category: "code", github: "yin8086"),
+            Contributor(name: "gan-jibamao", contribution: "本田 NS125LA iOS 适配与实车测试", category: "code", github: "gan-jibamao"),
+            Contributor(name: "zs1211", contribution: "本田 NS125LA 协议资料", category: "research", github: "zs1211"),
+            Contributor(name: "DavidPisces", contribution: "画中画关闭后重开与恢复修复", category: "code", github: "DavidPisces"),
+            Contributor(name: "圖圖🚗📱", contribution: "首驱仪表适配与实车测试", category: "test"),
+            Contributor(name: "lnuygah", contribution: "本田 NS150GX（25 款）适配与实车测试", category: "code", github: "lnuygah"),
+            Contributor(name: "CoolTian20", contribution: "赛科龙 RT150E 竖屏档位", category: "code", github: "CoolTian20"),
+            Contributor(name: "shado1111w", contribution: "极核 AE5i Pro 6.2 寸档位", category: "code", github: "shado1111w"),
+            Contributor(name: "xxjtong", contribution: "凯越 800X 硬汉仪表适配源码与实车测试", category: "code", github: "xxjtong"),
+            Contributor(name: "qwer2y", contribution: "凯越 450RR 曼岛Ⅱ H.264 适配、断线恢复与实车测试", category: "code", github: "qwer2y"),
+            Contributor(name: "jm9h5z47tm-dev", contribution: "极核 AE4i Pro+ 握手修复与 AE6 Pro 车把按键实测", category: "code", github: "jm9h5z47tm-dev"),
+            Contributor(name: "Leon", contribution: "提供 10 个实验仪表档位的适配源码", category: "code"),
+            Contributor(name: "XiAn-JackMa", contribution: "车把音量键映射、自动拨回与春风 150SCF 实测", category: "code", github: "XiAn-JackMa"),
+            Contributor(name: "JerryFake", contribution: "张雪 820R 仪表适配与实车测试", category: "code", github: "JerryFake"),
+            Contributor(name: "nfx3636245877-dotcom", contribution: "BMS 后台卡片渲染、ANT 回前台重连与实车反馈", category: "code", github: "nfx3636245877-dotcom"),
+            Contributor(name: "kanen321", contribution: "春风 800MT-X 仪表适配、双通道保活与竖屏画幅", category: "code", github: "kanen321"),
+            Contributor(name: "silas-zones", contribution: "无极 250RR 仪表适配及实车测试图案验证", category: "code", github: "silas-zones"),
+            Contributor(name: "FANpingan", contribution: "Android 荣耀 CarLife 转换盒连接修复", category: "code", github: "FANpingan"),
+            Contributor(name: "Yont502", contribution: "极核 AE3／AE3i 五寸档位与协议验证", category: "code", github: "Yont502"),
+            Contributor(name: "zhanxin-xu", contribution: "Android 凯越 450RR 曼岛一代、亿连蓝牙和高德完整地图适配", category: "code", github: "zhanxin-xu"),
+            Contributor(name: "lzmdps", contribution: "Android OPPO Car+ 的高德完整地图适配", category: "code", github: "lzmdps"),
+            Contributor(name: "zzw757026112-oss", contribution: "CarWithinPro 的 iOS 16 启动时序修复参考", category: "research", github: "zzw757026112-oss")
+        ]
+        return bundled + contributors.filter { person in
+            !bundled.contains { $0.name == person.name || (person.github != nil && $0.github == person.github) }
+        }
+    }
+
+    static func decode(_ data: Data) throws -> Self {
+        guard data.count <= 1_048_576 else { throw DirectoryError.invalid }
+        let directory = try JSONDecoder().decode(Self.self, from: data)
+        guard directory.schemaVersion == 2, directory.revision > 0,
+              directory.supporters.count <= 5000, directory.contributors.count <= 1000,
+              Set(directory.supporters.map(\.id)).count == directory.supporters.count,
+              directory.updatedAt.range(of: #"^\d{4}-\d{2}-\d{2}$"#, options: .regularExpression) != nil,
+              directory.supporters.allSatisfy({ !$0.id.isEmpty && !$0.name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty && $0.name.count <= 120 })
+        else { throw DirectoryError.invalid }
+        return directory
+    }
+    enum DirectoryError: Error { case invalid }
+}
+
+/// Render bundled/cached content immediately, and replace only after a validated newer download.
+@MainActor final class SupporterDirectoryStore {
+    // A missing or invalid public file leaves the bundled/cached directory available.
+    static let publishedURL = URL(string: "https://raw.githubusercontent.com/xmz28/support/main/supporters.json")!
+    private let remoteURL: URL?
+    private let cacheURL: URL
+    private(set) var directory: SupporterDirectory?
+
+    init(remoteURL: URL? = nil) {
+        self.remoteURL = remoteURL ?? Self.publishedURL
+        cacheURL = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
+            .appendingPathComponent("Supporters", isDirectory: true).appendingPathComponent("directory.json")
+        let bundled = Bundle.main.url(forResource: "supporters", withExtension: "json")
+            .flatMap { try? Data(contentsOf: $0) }.flatMap { try? SupporterDirectory.decode($0) }
+        let cached = (try? Data(contentsOf: cacheURL)).flatMap { try? SupporterDirectory.decode($0) }
+        directory = [bundled, cached].compactMap { $0 }.max(by: { $0.revision < $1.revision })
+    }
+
+    func refresh() async -> Bool {
+        guard let remoteURL, remoteURL.scheme == "https" else { return false }
+        var request = URLRequest(url: remoteURL, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 10)
+        request.setValue("application/json", forHTTPHeaderField: "Accept")
+        do {
+            let (data, response) = try await URLSession.shared.data(for: request)
+            guard !Task.isCancelled, let response = response as? HTTPURLResponse,
+                  response.statusCode == 200 else { return false }
+            let next = try SupporterDirectory.decode(data)
+            guard next.revision > (directory?.revision ?? 0) else { return false }
+            // Memory can still update if storage is unavailable; existing cache is never replaced by bad data.
+            directory = next
+            try? FileManager.default.createDirectory(at: cacheURL.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try? data.write(to: cacheURL, options: .atomic)
+            return true
+        } catch { return false }
+    }
+}

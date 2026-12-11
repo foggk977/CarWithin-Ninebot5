@@ -1,1 +1,91 @@
-Ly8gU1BEWC1MaWNlbnNlLUlkZW50aWZpZXI6IEdQTC0zLjAtb3ItbGF0ZXINCi8vIEFpclBsYXkgUlRQIGF1ZGlvIGxheW91dCBhZGFwdGVkIGZyb20gUGxheVBvcnQgQXVkaW9TdHJlYW0ua3QuDQppbXBvcnQgRm91bmRhdGlvbg0KaW1wb3J0IENyeXB0b0tpdA0KDQpwdWJsaWMgc3RydWN0IFBDTUZvcm1hdCB7DQogICAgcHVibGljIGxldCBzYW1wbGVSYXRlOiBJbnQNCiAgICBwdWJsaWMgbGV0IGNoYW5uZWxzOiBJbnQNCiAgICBwdWJsaWMgaW5pdChiaXRzOiBVSW50NjQpIHRocm93cyB7DQogICAgICAgIGxldCBmb3JtYXRzOiBbVUludDY0OiAoSW50LCBJbnQpXSA9IFs0Oig4MDAwLDEpLDg6KDgwMDAsMiksMTY6KDE2MDAwLDEpLDMyOigxNjAwMCwyKSwNCiAgICAgICAgICAgIDY0OigyNDAwMCwxKSwxMjg6KDI0MDAwLDIpLDI1NjooMzIwMDAsMSksNTEyOigzMjAwMCwyKSwxMDI0Oig0NDEwMCwxKSwyMDQ4Oig0NDEwMCwyKSwNCiAgICAgICAgICAgIDE2Mzg0Oig0ODAwMCwxKSwzMjc2ODooNDgwMDAsMildDQogICAgICAgIGd1YXJkIGxldCBmb3JtYXQgPSBmb3JtYXRzW2JpdHNdIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgidW5zdXBwb3J0ZWQgUENNIGZvcm1hdCBcKGJpdHMpIikgfQ0KICAgICAgICBzYW1wbGVSYXRlID0gZm9ybWF0LjA7IGNoYW5uZWxzID0gZm9ybWF0LjENCiAgICB9DQp9DQoNCi8vLyBGb3JtYXRzIHN1cHBvcnRlZCBieSB0aGUgcmVjZWl2ZXIsIGluY2x1ZGluZyB3aXJlbGVzcyBtdXNpYydzIEFBQy1MQyBzdHJlYW0uDQpwdWJsaWMgc3RydWN0IFJlY2VpdmVyQXVkaW9Gb3JtYXQgew0KICAgIHB1YmxpYyBsZXQgc2FtcGxlUmF0ZTogSW50DQogICAgcHVibGljIGxldCBjaGFubmVsczogSW50DQogICAgcHVibGljIGxldCBpc0FBQzogQm9vbA0KICAgIHB1YmxpYyBsZXQgaXNPcHVzOiBCb29sDQogICAgcHVibGljIHZhciBuYW1lOiBTdHJpbmcgeyBpc0FBQyA/ICJBQUMtTEMiIDogaXNPcHVzID8gIk9wdXMiIDogIlBDTSIgfQ0KICAgIHB1YmxpYyBpbml0KGJpdHM6IFVJbnQ2NCkgdGhyb3dzIHsNCiAgICAgICAgaWYgYml0cyA9PSAweDQwMDAwMCB8fCBiaXRzID09IDB4ODAwMDAwIHsNCiAgICAgICAgICAgIHNhbXBsZVJhdGUgPSBiaXRzID09IDB4NDAwMDAwID8gNDQxMDAgOiA0ODAwMDsgY2hhbm5lbHMgPSAyOyBpc0FBQyA9IHRydWU7IGlzT3B1cyA9IGZhbHNlDQogICAgICAgIH0gZWxzZSBpZiBsZXQgcmF0ZSA9IFtVSW50NjQoMHgxMDAwMDAwMCk6IDE2MDAwLCAweDIwMDAwMDAwOiAyNDAwMCwgMHg0MDAwMDAwMDogNDgwMDBdW2JpdHNdIHsNCiAgICAgICAgICAgIHNhbXBsZVJhdGUgPSByYXRlOyBjaGFubmVscyA9IDE7IGlzQUFDID0gZmFsc2U7IGlzT3B1cyA9IHRydWUNCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIGxldCBwY20gPSB0cnkgUENNRm9ybWF0KGJpdHM6IGJpdHMpDQogICAgICAgICAgICBzYW1wbGVSYXRlID0gcGNtLnNhbXBsZVJhdGU7IGNoYW5uZWxzID0gcGNtLmNoYW5uZWxzOyBpc0FBQyA9IGZhbHNlOyBpc09wdXMgPSBmYWxzZQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQpwdWJsaWMgZmluYWwgY2xhc3MgQXVkaW9TdHJlYW0gew0KICAgIHB1YmxpYyBzdHJ1Y3QgUGFja2V0IHsgcHVibGljIGxldCB0aW1lc3RhbXA6IFVJbnQzMjsgcHVibGljIGxldCBzYW1wbGVzOiBEYXRhIH0NCiAgICBwcml2YXRlIGxldCBrZXk6IFN5bW1ldHJpY0tleQ0KICAgIHByaXZhdGUgdmFyIGhpZ2hlc3ROb25jZTogVUludDY0Pw0KICAgIHByaXZhdGUgdmFyIHNlZW46IFVJbnQ2NCA9IDANCiAgICBwdWJsaWMgaW5pdChzZWNyZXQ6IFN5bW1ldHJpY0tleSwgY29ubmVjdGlvbklEOiBVSW50NjQpIHsNCiAgICAgICAga2V5ID0gUGFpclZlcmlmeS5kZXJpdmUoc2VjcmV0LCBzYWx0OiAiRGF0YVN0cmVhbS1TYWx0XChjb25uZWN0aW9uSUQpIiwgaW5mbzogIkRhdGFTdHJlYW0tT3V0cHV0LUVuY3J5cHRpb24tS2V5IikNCiAgICB9DQogICAgLy8vIEFjY2VwdHMgYXV0aGVudGljYXRlZCwgcG9zc2libHkgcmVvcmRlcmVkIHBhY2tldHMgd2l0aGluIGEgNjQtcGFja2V0IHJlcGxheSB3aW5kb3cuDQogICAgcHVibGljIGZ1bmMgcmVjZWl2ZShfIGRhdGE6IERhdGEpIHRocm93cyAtPiBQYWNrZXQgew0KICAgICAgICBndWFyZCAoMzYuLi42NTUwNykuY29udGFpbnMoZGF0YS5jb3VudCksIGRhdGEuYnl0ZSgwKSA9PSAweDgwIGVsc2Ugew0KICAgICAgICAgICAgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoImF1ZGlvIFJUUCBoZWFkZXIiKQ0KICAgICAgICB9DQogICAgICAgIGxldCBzaG9ydE5vbmNlID0gRGF0YShkYXRhLnN1ZmZpeCg4KSkNCiAgICAgICAgbGV0IG5vbmNlID0gKDAuLjw4KS5yZWR1Y2UoVUludDY0KDApKSB7ICQwIHwgKFVJbnQ2NChzaG9ydE5vbmNlLmJ5dGUoJDEpKSA8PCAoJDEgKiA4KSkgfQ0KICAgICAgICBpZiBsZXQgaGlnaGVzdE5vbmNlLCBub25jZSA8PSBoaWdoZXN0Tm9uY2Ugew0KICAgICAgICAgICAgbGV0IGRpc3RhbmNlID0gaGlnaGVzdE5vbmNlIC0gbm9uY2UNCiAgICAgICAgICAgIGd1YXJkIGRpc3RhbmNlIDwgNjQsIHNlZW4gJiAoVUludDY0KDEpIDw8IGRpc3RhbmNlKSA9PSAwIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgicmVwbGF5ZWQgYXVkaW8gcGFja2V0IikgfQ0KICAgICAgICB9DQogICAgICAgIGxldCBjaXBoZXJ0ZXh0ID0gZGF0YS5kcm9wRmlyc3QoMTIpLmRyb3BMYXN0KDI0KQ0KICAgICAgICBsZXQgdGFnID0gZGF0YS5kcm9wTGFzdCg4KS5zdWZmaXgoMTYpDQogICAgICAgIGxldCBib3ggPSB0cnkgQ2hhQ2hhUG9seS5TZWFsZWRCb3gobm9uY2U6IC5pbml0KGRhdGE6IERhdGEoY291bnQ6IDQpICsgc2hvcnROb25jZSksIGNpcGhlcnRleHQ6IGNpcGhlcnRleHQsIHRhZzogdGFnKQ0KICAgICAgICBsZXQgc2FtcGxlcyA9IHRyeSBDaGFDaGFQb2x5Lm9wZW4oYm94LCB1c2luZzoga2V5LCBhdXRoZW50aWNhdGluZzogZGF0YS5zdWJkYXRhKGluOiA0Li48MTIpKQ0KICAgICAgICBpZiBsZXQgaGlnaGVzdE5vbmNlIHsNCiAgICAgICAgICAgIGlmIG5vbmNlID4gaGlnaGVzdE5vbmNlIHsNCiAgICAgICAgICAgICAgICBsZXQgZGlzdGFuY2UgPSBub25jZSAtIGhpZ2hlc3ROb25jZQ0KICAgICAgICAgICAgICAgIHNlZW4gPSBkaXN0YW5jZSA+PSA2NCA/IDEgOiAoc2VlbiA8PCBkaXN0YW5jZSkgfCAxOyBzZWxmLmhpZ2hlc3ROb25jZSA9IG5vbmNlDQogICAgICAgICAgICB9IGVsc2UgeyBzZWVuIHw9IFVJbnQ2NCgxKSA8PCAoaGlnaGVzdE5vbmNlIC0gbm9uY2UpIH0NCiAgICAgICAgfSBlbHNlIHsgaGlnaGVzdE5vbmNlID0gbm9uY2U7IHNlZW4gPSAxIH0NCiAgICAgICAgcmV0dXJuIFBhY2tldCh0aW1lc3RhbXA6IGRhdGEuYmUzMig0KSwgc2FtcGxlczogc2FtcGxlcykNCiAgICB9DQp9DQoNCi8vLyBQQ00gb3IgT3B1cyBtaWNyb3Bob25lIFJUUCB1cGxpbmsuIElucHV0IGFuZCBvdXRwdXQgdXNlIGRpZmZlcmVudCBIS0RGIGtleXMvY291bnRlcnMuDQpwdWJsaWMgZmluYWwgY2xhc3MgTWljcm9waG9uZVBhY2tldGl6ZXIgew0KICAgIHByaXZhdGUgbGV0IGtleTogU3ltbWV0cmljS2V5DQogICAgcHJpdmF0ZSB2YXIgc2VxdWVuY2U6IFVJbnQxNiA9IDANCiAgICBwcml2YXRlIHZhciB0aW1lc3RhbXA6IFVJbnQzMiA9IDANCiAgICBwcml2YXRlIHZhciBjb3VudGVyOiBVSW50NjQgPSAwDQogICAgcHVibGljIGluaXQoc2VjcmV0OiBTeW1tZXRyaWNLZXksIGNvbm5lY3Rpb25JRDogVUludDY0KSB7DQogICAgICAgIGtleSA9IFBhaXJWZXJpZnkuZGVyaXZlKHNlY3JldCwgc2FsdDogIkRhdGFTdHJlYW0tU2FsdFwoY29ubmVjdGlvbklEKSIsIGluZm86ICJEYXRhU3RyZWFtLUlucHV0LUVuY3J5cHRpb24tS2V5IikNCiAgICB9DQogICAgcHVibGljIGZ1bmMgc2VhbChfIHBjbTogRGF0YSwgZnJhbWVzOiBVSW50MzIpIHRocm93cyAtPiBEYXRhIHsNCiAgICAgICAgZ3VhcmQgIXBjbS5pc0VtcHR5LCBwY20uY291bnQgPD0gNjQwMDAsIGZyYW1lcyA+IDAsIGNvdW50ZXIgPCBVSW50NjQubWF4IGVsc2Ugew0KICAgICAgICAgICAgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoIm1pY3JvcGhvbmUgcGFja2V0IHNpemUvY291bnRlciIpDQogICAgICAgIH0NCiAgICAgICAgbGV0IGhlYWRlciA9IERhdGEoWzB4ODAsIDEwMCwgVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiBzZXF1ZW5jZSA+PiA4KSwgVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiBzZXF1ZW5jZSksDQogICAgICAgICAgICBVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IHRpbWVzdGFtcCA+PiAyNCksIFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogdGltZXN0YW1wID4+IDE2KSwNCiAgICAgICAgICAgIFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogdGltZXN0YW1wID4+IDgpLCBVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IHRpbWVzdGFtcCksIDAsIDAsIDAsIDBdKQ0KICAgICAgICBsZXQgbm9uY2UgPSBEYXRhKHN0cmlkZShmcm9tOiAwLCB0aHJvdWdoOiA1NiwgYnk6IDgpLm1hcCB7IFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogY291bnRlciA+PiAkMCkgfSkNCiAgICAgICAgbGV0IGJveCA9IHRyeSBDaGFDaGFQb2x5LnNlYWwocGNtLCB1c2luZzoga2V5LCBub25jZTogLmluaXQoZGF0YTogRGF0YShjb3VudDogNCkgKyBub25jZSksIGF1dGhlbnRpY2F0aW5nOiBoZWFkZXIuc3VmZml4KDgpKQ0KICAgICAgICBjb3VudGVyICs9IDE7IHNlcXVlbmNlICYrPSAxOyB0aW1lc3RhbXAgJis9IGZyYW1lcw0KICAgICAgICByZXR1cm4gaGVhZGVyICsgYm94LmNpcGhlcnRleHQgKyBib3gudGFnICsgbm9uY2UNCiAgICB9DQp9DQo=
+// SPDX-License-Identifier: GPL-3.0-or-later
+// AirPlay RTP audio layout adapted from PlayPort AudioStream.kt.
+import Foundation
+import CryptoKit
+
+public struct PCMFormat {
+    public let sampleRate: Int
+    public let channels: Int
+    public init(bits: UInt64) throws {
+        let formats: [UInt64: (Int, Int)] = [4:(8000,1),8:(8000,2),16:(16000,1),32:(16000,2),
+            64:(24000,1),128:(24000,2),256:(32000,1),512:(32000,2),1024:(44100,1),2048:(44100,2),
+            16384:(48000,1),32768:(48000,2)]
+        guard let format = formats[bits] else { throw ProtocolError.malformed("unsupported PCM format \(bits)") }
+        sampleRate = format.0; channels = format.1
+    }
+}
+
+/// Formats supported by the receiver, including wireless music's AAC-LC stream.
+public struct ReceiverAudioFormat {
+    public let sampleRate: Int
+    public let channels: Int
+    public let isAAC: Bool
+    public let isOpus: Bool
+    public var name: String { isAAC ? "AAC-LC" : isOpus ? "Opus" : "PCM" }
+    public init(bits: UInt64) throws {
+        if bits == 0x400000 || bits == 0x800000 {
+            sampleRate = bits == 0x400000 ? 44100 : 48000; channels = 2; isAAC = true; isOpus = false
+        } else if let rate = [UInt64(0x10000000): 16000, 0x20000000: 24000, 0x40000000: 48000][bits] {
+            sampleRate = rate; channels = 1; isAAC = false; isOpus = true
+        } else {
+            let pcm = try PCMFormat(bits: bits)
+            sampleRate = pcm.sampleRate; channels = pcm.channels; isAAC = false; isOpus = false
+        }
+    }
+}
+
+public final class AudioStream {
+    public struct Packet { public let timestamp: UInt32; public let samples: Data }
+    private let key: SymmetricKey
+    private var highestNonce: UInt64?
+    private var seen: UInt64 = 0
+    public init(secret: SymmetricKey, connectionID: UInt64) {
+        key = PairVerify.derive(secret, salt: "DataStream-Salt\(connectionID)", info: "DataStream-Output-Encryption-Key")
+    }
+    /// Accepts authenticated, possibly reordered packets within a 64-packet replay window.
+    public func receive(_ data: Data) throws -> Packet {
+        guard (36...65507).contains(data.count), data.byte(0) == 0x80 else {
+            throw ProtocolError.malformed("audio RTP header")
+        }
+        let shortNonce = Data(data.suffix(8))
+        let nonce = (0..<8).reduce(UInt64(0)) { $0 | (UInt64(shortNonce.byte($1)) << ($1 * 8)) }
+        if let highestNonce, nonce <= highestNonce {
+            let distance = highestNonce - nonce
+            guard distance < 64, seen & (UInt64(1) << distance) == 0 else { throw ProtocolError.malformed("replayed audio packet") }
+        }
+        let ciphertext = data.dropFirst(12).dropLast(24)
+        let tag = data.dropLast(8).suffix(16)
+        let box = try ChaChaPoly.SealedBox(nonce: .init(data: Data(count: 4) + shortNonce), ciphertext: ciphertext, tag: tag)
+        let samples = try ChaChaPoly.open(box, using: key, authenticating: data.subdata(in: 4..<12))
+        if let highestNonce {
+            if nonce > highestNonce {
+                let distance = nonce - highestNonce
+                seen = distance >= 64 ? 1 : (seen << distance) | 1; self.highestNonce = nonce
+            } else { seen |= UInt64(1) << (highestNonce - nonce) }
+        } else { highestNonce = nonce; seen = 1 }
+        return Packet(timestamp: data.be32(4), samples: samples)
+    }
+}
+
+/// PCM or Opus microphone RTP uplink. Input and output use different HKDF keys/counters.
+public final class MicrophonePacketizer {
+    private let key: SymmetricKey
+    private var sequence: UInt16 = 0
+    private var timestamp: UInt32 = 0
+    private var counter: UInt64 = 0
+    public init(secret: SymmetricKey, connectionID: UInt64) {
+        key = PairVerify.derive(secret, salt: "DataStream-Salt\(connectionID)", info: "DataStream-Input-Encryption-Key")
+    }
+    public func seal(_ pcm: Data, frames: UInt32) throws -> Data {
+        guard !pcm.isEmpty, pcm.count <= 64000, frames > 0, counter < UInt64.max else {
+            throw ProtocolError.malformed("microphone packet size/counter")
+        }
+        let header = Data([0x80, 100, UInt8(truncatingIfNeeded: sequence >> 8), UInt8(truncatingIfNeeded: sequence),
+            UInt8(truncatingIfNeeded: timestamp >> 24), UInt8(truncatingIfNeeded: timestamp >> 16),
+            UInt8(truncatingIfNeeded: timestamp >> 8), UInt8(truncatingIfNeeded: timestamp), 0, 0, 0, 0])
+        let nonce = Data(stride(from: 0, through: 56, by: 8).map { UInt8(truncatingIfNeeded: counter >> $0) })
+        let box = try ChaChaPoly.seal(pcm, using: key, nonce: .init(data: Data(count: 4) + nonce), authenticating: header.suffix(8))
+        counter += 1; sequence &+= 1; timestamp &+= frames
+        return header + box.ciphertext + box.tag + nonce
+    }
+}

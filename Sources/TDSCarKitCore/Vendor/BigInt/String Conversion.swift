@@ -1,1 +1,240 @@
-Ly8NCi8vICBTdHJpbmcgQ29udmVyc2lvbi5zd2lmdA0KLy8gIEJpZ0ludA0KLy8NCi8vICBDcmVhdGVkIGJ5IEvDoXJvbHkgTMWRcmVudGV5IG9uIDIwMTYtMDEtMDMuDQovLyAgQ29weXJpZ2h0IMKpIDIwMTYtMjAxNyBLw6Fyb2x5IEzFkXJlbnRleS4NCi8vDQoNCmV4dGVuc2lvbiBCaWdVSW50IHsNCg0KICAgIC8vTUFSSzogU3RyaW5nIENvbnZlcnNpb24NCg0KICAgIC8vLyBDYWxjdWxhdGVzIHRoZSBudW1iZXIgb2YgbnVtZXJhbHMgaW4gYSBnaXZlbiByYWRpeCB0aGF0IGZpdCBpbnNpZGUgYSBzaW5nbGUgYFdvcmRgLg0KICAgIC8vLw0KICAgIC8vLyAtIFJldHVybnM6IChjaGFycywgcG93ZXIpIHdoZXJlIGBjaGFyc2AgaXMgaGlnaGVzdCB0aGF0IHNhdGlzZnkgYHJhZGl4XmNoYXJzIDw9IDJeV29yZC5iaXRXaWR0aGAuIGBwb3dlcmAgaXMgemVybw0KICAgIC8vLyAgIGlmIHJhZGl4IGlzIGEgcG93ZXIgb2YgdHdvOyBvdGhlcndpc2UgYHBvd2VyID09IHJhZGl4XmNoYXJzYC4NCiAgICBmaWxlcHJpdmF0ZSBzdGF0aWMgZnVuYyBjaGFyc1BlcldvcmQoZm9yUmFkaXggcmFkaXg6IEludCkgLT4gKGNoYXJzOiBJbnQsIHBvd2VyOiBXb3JkKSB7DQogICAgICAgIHZhciBwb3dlcjogV29yZCA9IDENCiAgICAgICAgdmFyIG92ZXJmbG93ID0gZmFsc2UNCiAgICAgICAgdmFyIGNvdW50ID0gMA0KICAgICAgICB3aGlsZSAhb3ZlcmZsb3cgew0KICAgICAgICAgICAgbGV0IChoaWdoLGxvdykgPSBwb3dlci5tdWx0aXBsaWVkRnVsbFdpZHRoKGJ5OiBXb3JkKHJhZGl4KSkNCiAgICAgICAgICAgIGlmIGhpZ2ggPiAwIHsNCiAgICAgICAgICAgICAgb3ZlcmZsb3cgPSB0cnVlDQogICAgICAgICAgICB9DQogICAgICAgICAgICANCiAgICAgICAgICAgIGlmICFvdmVyZmxvdyB8fCAoaGlnaCA9PSAxICYmIGxvdyA9PSAwKSB7DQogICAgICAgICAgICAgICAgY291bnQgKz0gMQ0KICAgICAgICAgICAgICAgIHBvd2VyID0gbG93DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIChjb3VudCwgcG93ZXIpDQogICAgfQ0KDQogICAgLy8vIEluaXRpYWxpemUgYSBiaWcgaW50ZWdlciBmcm9tIGFuIEFTQ0lJIHJlcHJlc2VudGF0aW9uIGluIGEgZ2l2ZW4gcmFkaXguIE51bWVyYWxzIGFib3ZlIGA5YCBhcmUgcmVwcmVzZW50ZWQgYnkNCiAgICAvLy8gbGV0dGVycyBmcm9tIHRoZSBFbmdsaXNoIGFscGhhYmV0Lg0KICAgIC8vLw0KICAgIC8vLyAtIFJlcXVpcmVzOiBgcmFkaXggPiAxICYmIHJhZGl4IDwgMzZgDQogICAgLy8vIC0gUGFyYW1ldGVyIGB0ZXh0YDogQSBzdHJpbmcgY29uc2lzdGluZyBvZiBjaGFyYWN0ZXJzIGNvcnJlc3BvbmRpbmcgdG8gbnVtZXJhbHMgaW4gdGhlIGdpdmVuIHJhZGl4LiAoMC05LCBhLXosIEEtWikNCiAgICAvLy8gLSBQYXJhbWV0ZXIgYHJhZGl4YDogVGhlIGJhc2Ugb2YgdGhlIG51bWJlciBzeXN0ZW0gdG8gdXNlLCBvciAxMCBpZiB1bnNwZWNpZmllZC4NCiAgICAvLy8gLSBSZXR1cm5zOiBUaGUgaW50ZWdlciByZXByZXNlbnRlZCBieSBgdGV4dGAsIG9yIG5pbCBpZiBgdGV4dGAgY29udGFpbnMgYSBjaGFyYWN0ZXIgdGhhdCBkb2VzIG5vdCByZXByZXNlbnQgYSBudW1lcmFsIGluIGByYWRpeGAuDQogICAgcHVibGljIGluaXQ/PFM6IFN0cmluZ1Byb3RvY29sPihfIHRleHQ6IFMsIHJhZGl4OiBJbnQgPSAxMCkgew0KICAgICAgICBwcmVjb25kaXRpb24ocmFkaXggPiAxICYmIHJhZGl4IDwgMzYpDQogICAgICAgIGd1YXJkICF0ZXh0LmlzRW1wdHkgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBsZXQgKGNoYXJzUGVyV29yZCwgcG93ZXIpID0gQmlnVUludC5jaGFyc1BlcldvcmQoZm9yUmFkaXg6IHJhZGl4KQ0KDQogICAgICAgIHZhciB3b3JkczogW1dvcmRdID0gW10NCiAgICAgICAgdmFyIGVuZCA9IHRleHQuZW5kSW5kZXgNCiAgICAgICAgdmFyIHN0YXJ0ID0gZW5kDQogICAgICAgIHZhciBjb3VudCA9IDANCiAgICAgICAgd2hpbGUgc3RhcnQgIT0gdGV4dC5zdGFydEluZGV4IHsNCiAgICAgICAgICAgIHN0YXJ0ID0gdGV4dC5pbmRleChiZWZvcmU6IHN0YXJ0KQ0KICAgICAgICAgICAgY291bnQgKz0gMQ0KICAgICAgICAgICAgaWYgY291bnQgPT0gY2hhcnNQZXJXb3JkIHsNCiAgICAgICAgICAgICAgICBndWFyZCBsZXQgZCA9IFdvcmQuaW5pdCh0ZXh0W3N0YXJ0IC4uPCBlbmRdLCByYWRpeDogcmFkaXgpIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgICAgICAgICB3b3Jkcy5hcHBlbmQoZCkNCiAgICAgICAgICAgICAgICBlbmQgPSBzdGFydA0KICAgICAgICAgICAgICAgIGNvdW50ID0gMA0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIGlmIHN0YXJ0ICE9IGVuZCB7DQogICAgICAgICAgICBndWFyZCBsZXQgZCA9IFdvcmQuaW5pdCh0ZXh0W3N0YXJ0IC4uPCBlbmRdLCByYWRpeDogcmFkaXgpIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgICAgIHdvcmRzLmFwcGVuZChkKQ0KICAgICAgICB9DQoNCiAgICAgICAgaWYgcG93ZXIgPT0gMCB7DQogICAgICAgICAgICBzZWxmLmluaXQod29yZHM6IHdvcmRzKQ0KICAgICAgICB9DQogICAgICAgIGVsc2Ugew0KICAgICAgICAgICAgc2VsZi5pbml0KCkNCiAgICAgICAgICAgIGZvciBkIGluIHdvcmRzLnJldmVyc2VkKCkgew0KICAgICAgICAgICAgICAgIHNlbGYubXVsdGlwbHkoYnlXb3JkOiBwb3dlcikNCiAgICAgICAgICAgICAgICBzZWxmLmFkZFdvcmQoZCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIEJpZ0ludCB7DQogICAgLy8vIEluaXRpYWxpemUgYSBiaWcgaW50ZWdlciBmcm9tIGFuIEFTQ0lJIHJlcHJlc2VudGF0aW9uIGluIGEgZ2l2ZW4gcmFkaXguIE51bWVyYWxzIGFib3ZlIGA5YCBhcmUgcmVwcmVzZW50ZWQgYnkNCiAgICAvLy8gbGV0dGVycyBmcm9tIHRoZSBFbmdsaXNoIGFscGhhYmV0Lg0KICAgIC8vLw0KICAgIC8vLyAtIFJlcXVpcmVzOiBgcmFkaXggPiAxICYmIHJhZGl4IDwgMzZgDQogICAgLy8vIC0gUGFyYW1ldGVyIGB0ZXh0YDogQSBzdHJpbmcgb3B0aW9uYWxseSBzdGFydGluZyB3aXRoICItIiBvciAiKyIgZm9sbG93ZWQgYnkgY2hhcmFjdGVycyBjb3JyZXNwb25kaW5nIHRvIG51bWVyYWxzIGluIHRoZSBnaXZlbiByYWRpeC4gKDAtOSwgYS16LCBBLVopDQogICAgLy8vIC0gUGFyYW1ldGVyIGByYWRpeGA6IFRoZSBiYXNlIG9mIHRoZSBudW1iZXIgc3lzdGVtIHRvIHVzZSwgb3IgMTAgaWYgdW5zcGVjaWZpZWQuDQogICAgLy8vIC0gUmV0dXJuczogVGhlIGludGVnZXIgcmVwcmVzZW50ZWQgYnkgYHRleHRgLCBvciBuaWwgaWYgYHRleHRgIGNvbnRhaW5zIGEgY2hhcmFjdGVyIHRoYXQgZG9lcyBub3QgcmVwcmVzZW50IGEgbnVtZXJhbCBpbiBgcmFkaXhgLg0KICAgIHB1YmxpYyBpbml0PzxTOiBTdHJpbmdQcm90b2NvbD4oXyB0ZXh0OiBTLCByYWRpeDogSW50ID0gMTApIHsNCiAgICAgICAgdmFyIG1hZ25pdHVkZTogQmlnVUludD8NCiAgICAgICAgdmFyIHNpZ246IFNpZ24gPSAucGx1cw0KICAgICAgICBpZiB0ZXh0LmZpcnN0ID09ICItIiB7DQogICAgICAgICAgICBzaWduID0gLm1pbnVzDQogICAgICAgICAgICBsZXQgdGV4dCA9IHRleHQuZHJvcEZpcnN0KCkNCiAgICAgICAgICAgIG1hZ25pdHVkZSA9IEJpZ1VJbnQodGV4dCwgcmFkaXg6IHJhZGl4KQ0KICAgICAgICB9DQogICAgICAgIGVsc2UgaWYgdGV4dC5maXJzdCA9PSAiKyIgew0KICAgICAgICAgICAgbGV0IHRleHQgPSB0ZXh0LmRyb3BGaXJzdCgpDQogICAgICAgICAgICBtYWduaXR1ZGUgPSBCaWdVSW50KHRleHQsIHJhZGl4OiByYWRpeCkNCiAgICAgICAgfQ0KICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgIG1hZ25pdHVkZSA9IEJpZ1VJbnQodGV4dCwgcmFkaXg6IHJhZGl4KQ0KICAgICAgICB9DQogICAgICAgIGd1YXJkIGxldCBtID0gbWFnbml0dWRlIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgc2VsZi5tYWduaXR1ZGUgPSBtDQogICAgICAgIHNlbGYuc2lnbiA9IG0uaXNaZXJvID8gLnBsdXMgOiBzaWduDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gU3RyaW5nIHsNCiAgICAvLy8gSW5pdGlhbGl6ZSBhIG5ldyBzdHJpbmcgd2l0aCB0aGUgYmFzZS0xMCByZXByZXNlbnRhdGlvbiBvZiBhbiB1bnNpZ25lZCBiaWcgaW50ZWdlci4NCiAgICAvLy8NCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKHYuY291bnReMikNCiAgICBwdWJsaWMgaW5pdChfIHY6IEJpZ1VJbnQpIHsgc2VsZi5pbml0KHYsIHJhZGl4OiAxMCwgdXBwZXJjYXNlOiBmYWxzZSkgfQ0KDQogICAgLy8vIEluaXRpYWxpemUgYSBuZXcgc3RyaW5nIHJlcHJlc2VudGluZyBhbiB1bnNpZ25lZCBiaWcgaW50ZWdlciBpbiB0aGUgZ2l2ZW4gcmFkaXggKGJhc2UpLg0KICAgIC8vLw0KICAgIC8vLyBOdW1lcmFscyBncmVhdGVyIHRoYW4gOSBhcmUgcmVwcmVzZW50ZWQgYXMgbGV0dGVycyBmcm9tIHRoZSBFbmdsaXNoIGFscGhhYmV0LA0KICAgIC8vLyBzdGFydGluZyB3aXRoIGBhYCBpZiBgdXBwZXJjYXNlYCBpcyBmYWxzZSBvciBgQWAgb3RoZXJ3aXNlLg0KICAgIC8vLw0KICAgIC8vLyAtIFJlcXVpcmVzOiByYWRpeCA+IDEgJiYgcmFkaXggPD0gMzYNCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50KSB3aGVuIHJhZGl4IGlzIGEgcG93ZXIgb2YgdHdvOyBvdGhlcndpc2UgTyhjb3VudF4yKS4NCiAgICBwdWJsaWMgaW5pdChfIHY6IEJpZ1VJbnQsIHJhZGl4OiBJbnQsIHVwcGVyY2FzZTogQm9vbCA9IGZhbHNlKSB7DQogICAgICAgIHByZWNvbmRpdGlvbihyYWRpeCA+IDEpDQogICAgICAgIGxldCAoY2hhcnNQZXJXb3JkLCBwb3dlcikgPSBCaWdVSW50LmNoYXJzUGVyV29yZChmb3JSYWRpeDogcmFkaXgpDQoNCiAgICAgICAgZ3VhcmQgIXYuaXNaZXJvIGVsc2UgeyBzZWxmID0gIjAiOyByZXR1cm4gfQ0KDQogICAgICAgIHZhciBwYXJ0czogW1N0cmluZ10NCiAgICAgICAgaWYgcG93ZXIgPT0gMCB7DQogICAgICAgICAgICBwYXJ0cyA9IHYud29yZHMubWFwIHsgU3RyaW5nKCQwLCByYWRpeDogcmFkaXgsIHVwcGVyY2FzZTogdXBwZXJjYXNlKSB9DQogICAgICAgIH0NCiAgICAgICAgZWxzZSB7DQogICAgICAgICAgICBwYXJ0cyA9IFtdDQogICAgICAgICAgICB2YXIgcmVzdCA9IHYNCiAgICAgICAgICAgIHdoaWxlICFyZXN0LmlzWmVybyB7DQogICAgICAgICAgICAgICAgbGV0IG1vZCA9IHJlc3QuZGl2aWRlKGJ5V29yZDogcG93ZXIpDQogICAgICAgICAgICAgICAgcGFydHMuYXBwZW5kKFN0cmluZyhtb2QsIHJhZGl4OiByYWRpeCwgdXBwZXJjYXNlOiB1cHBlcmNhc2UpKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIGFzc2VydCghcGFydHMuaXNFbXB0eSkNCg0KICAgICAgICBzZWxmID0gIiINCiAgICAgICAgdmFyIGZpcnN0ID0gdHJ1ZQ0KICAgICAgICBmb3IgcGFydCBpbiBwYXJ0cy5yZXZlcnNlZCgpIHsNCiAgICAgICAgICAgIGxldCB6ZXJvZXMgPSBjaGFyc1BlcldvcmQgLSBwYXJ0LmNvdW50DQogICAgICAgICAgICBhc3NlcnQoemVyb2VzID49IDApDQogICAgICAgICAgICBpZiAhZmlyc3QgJiYgemVyb2VzID4gMCB7DQogICAgICAgICAgICAgICAgLy8gSW5zZXJ0IGxlYWRpbmcgemVyb2VzIGZvciBtaWQtV29yZHMNCiAgICAgICAgICAgICAgICBzZWxmICs9IFN0cmluZyhyZXBlYXRpbmc6ICIwIiwgY291bnQ6IHplcm9lcykNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGZpcnN0ID0gZmFsc2UNCiAgICAgICAgICAgIHNlbGYgKz0gcGFydA0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8vIEluaXRpYWxpemUgYSBuZXcgc3RyaW5nIHJlcHJlc2VudGluZyBhIHNpZ25lZCBiaWcgaW50ZWdlciBpbiB0aGUgZ2l2ZW4gcmFkaXggKGJhc2UpLg0KICAgIC8vLw0KICAgIC8vLyBOdW1lcmFscyBncmVhdGVyIHRoYW4gOSBhcmUgcmVwcmVzZW50ZWQgYXMgbGV0dGVycyBmcm9tIHRoZSBFbmdsaXNoIGFscGhhYmV0LA0KICAgIC8vLyBzdGFydGluZyB3aXRoIGBhYCBpZiBgdXBwZXJjYXNlYCBpcyBmYWxzZSBvciBgQWAgb3RoZXJ3aXNlLg0KICAgIC8vLw0KICAgIC8vLyAtIFJlcXVpcmVzOiByYWRpeCA+IDEgJiYgcmFkaXggPD0gMzYNCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50KSB3aGVuIHJhZGl4IGlzIGEgcG93ZXIgb2YgdHdvOyBvdGhlcndpc2UgTyhjb3VudF4yKS4NCiAgICBwdWJsaWMgaW5pdChfIHZhbHVlOiBCaWdJbnQsIHJhZGl4OiBJbnQgPSAxMCwgdXBwZXJjYXNlOiBCb29sID0gZmFsc2UpIHsNCiAgICAgICAgc2VsZiA9IFN0cmluZyh2YWx1ZS5tYWduaXR1ZGUsIHJhZGl4OiByYWRpeCwgdXBwZXJjYXNlOiB1cHBlcmNhc2UpDQogICAgICAgIGlmIHZhbHVlLnNpZ24gPT0gLm1pbnVzIHsNCiAgICAgICAgICAgIHNlbGYgPSAiLSIgKyBzZWxmDQogICAgICAgIH0NCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBCaWdVSW50OiBFeHByZXNzaWJsZUJ5U3RyaW5nTGl0ZXJhbCB7DQogICAgLy8vIEluaXRpYWxpemUgYSBuZXcgYmlnIGludGVnZXIgZnJvbSBhIFVuaWNvZGUgc2NhbGFyLg0KICAgIC8vLyBUaGUgc2NhbGFyIG11c3QgcmVwcmVzZW50IGEgZGVjaW1hbCBkaWdpdC4NCiAgICBwdWJsaWMgaW5pdCh1bmljb2RlU2NhbGFyTGl0ZXJhbCB2YWx1ZTogVW5pY29kZVNjYWxhcikgew0KICAgICAgICBzZWxmID0gQmlnVUludChTdHJpbmcodmFsdWUpLCByYWRpeDogMTApIQ0KICAgIH0NCg0KICAgIC8vLyBJbml0aWFsaXplIGEgbmV3IGJpZyBpbnRlZ2VyIGZyb20gYW4gZXh0ZW5kZWQgZ3JhcGhlbWUgY2x1c3Rlci4NCiAgICAvLy8gVGhlIGNsdXN0ZXIgbXVzdCBjb25zaXN0IG9mIGEgZGVjaW1hbCBkaWdpdC4NCiAgICBwdWJsaWMgaW5pdChleHRlbmRlZEdyYXBoZW1lQ2x1c3RlckxpdGVyYWwgdmFsdWU6IFN0cmluZykgew0KICAgICAgICBzZWxmID0gQmlnVUludCh2YWx1ZSwgcmFkaXg6IDEwKSENCiAgICB9DQoNCiAgICAvLy8gSW5pdGlhbGl6ZSBhIG5ldyBiaWcgaW50ZWdlciBmcm9tIGEgZGVjaW1hbCBudW1iZXIgcmVwcmVzZW50ZWQgYnkgYSBzdHJpbmcgbGl0ZXJhbCBvZiBhcmJpdHJhcnkgbGVuZ3RoLg0KICAgIC8vLyBUaGUgc3RyaW5nIG11c3QgY29udGFpbiBvbmx5IGRlY2ltYWwgZGlnaXRzLg0KICAgIHB1YmxpYyBpbml0KHN0cmluZ0xpdGVyYWwgdmFsdWU6IFN0cmluZ0xpdGVyYWxUeXBlKSB7DQogICAgICAgIHNlbGYgPSBCaWdVSW50KHZhbHVlLCByYWRpeDogMTApIQ0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIEJpZ0ludDogRXhwcmVzc2libGVCeVN0cmluZ0xpdGVyYWwgew0KICAgIC8vLyBJbml0aWFsaXplIGEgbmV3IGJpZyBpbnRlZ2VyIGZyb20gYSBVbmljb2RlIHNjYWxhci4NCiAgICAvLy8gVGhlIHNjYWxhciBtdXN0IHJlcHJlc2VudCBhIGRlY2ltYWwgZGlnaXQuDQogICAgcHVibGljIGluaXQodW5pY29kZVNjYWxhckxpdGVyYWwgdmFsdWU6IFVuaWNvZGVTY2FsYXIpIHsNCiAgICAgICAgc2VsZiA9IEJpZ0ludChTdHJpbmcodmFsdWUpLCByYWRpeDogMTApIQ0KICAgIH0NCg0KICAgIC8vLyBJbml0aWFsaXplIGEgbmV3IGJpZyBpbnRlZ2VyIGZyb20gYW4gZXh0ZW5kZWQgZ3JhcGhlbWUgY2x1c3Rlci4NCiAgICAvLy8gVGhlIGNsdXN0ZXIgbXVzdCBjb25zaXN0IG9mIGEgZGVjaW1hbCBkaWdpdC4NCiAgICBwdWJsaWMgaW5pdChleHRlbmRlZEdyYXBoZW1lQ2x1c3RlckxpdGVyYWwgdmFsdWU6IFN0cmluZykgew0KICAgICAgICBzZWxmID0gQmlnSW50KHZhbHVlLCByYWRpeDogMTApIQ0KICAgIH0NCg0KICAgIC8vLyBJbml0aWFsaXplIGEgbmV3IGJpZyBpbnRlZ2VyIGZyb20gYSBkZWNpbWFsIG51bWJlciByZXByZXNlbnRlZCBieSBhIHN0cmluZyBsaXRlcmFsIG9mIGFyYml0cmFyeSBsZW5ndGguDQogICAgLy8vIFRoZSBzdHJpbmcgbXVzdCBjb250YWluIG9ubHkgZGVjaW1hbCBkaWdpdHMuDQogICAgcHVibGljIGluaXQoc3RyaW5nTGl0ZXJhbCB2YWx1ZTogU3RyaW5nTGl0ZXJhbFR5cGUpIHsNCiAgICAgICAgc2VsZiA9IEJpZ0ludCh2YWx1ZSwgcmFkaXg6IDEwKSENCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBCaWdVSW50OiBDdXN0b21TdHJpbmdDb252ZXJ0aWJsZSB7DQogICAgLy8vIFJldHVybiB0aGUgZGVjaW1hbCByZXByZXNlbnRhdGlvbiBvZiB0aGlzIGludGVnZXIuDQogICAgcHVibGljIHZhciBkZXNjcmlwdGlvbjogU3RyaW5nIHsNCiAgICAgICAgcmV0dXJuIFN0cmluZyhzZWxmLCByYWRpeDogMTApDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnSW50OiBDdXN0b21TdHJpbmdDb252ZXJ0aWJsZSB7DQogICAgLy8vIFJldHVybiB0aGUgZGVjaW1hbCByZXByZXNlbnRhdGlvbiBvZiB0aGlzIGludGVnZXIuDQogICAgcHVibGljIHZhciBkZXNjcmlwdGlvbjogU3RyaW5nIHsNCiAgICAgICAgcmV0dXJuIFN0cmluZyhzZWxmLCByYWRpeDogMTApDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnVUludDogQ3VzdG9tUGxheWdyb3VuZERpc3BsYXlDb252ZXJ0aWJsZSB7DQoNCiAgICAvLy8gUmV0dXJuIHRoZSBwbGF5Z3JvdW5kIHF1aWNrIGxvb2sgcmVwcmVzZW50YXRpb24gb2YgdGhpcyBpbnRlZ2VyLg0KICAgIHB1YmxpYyB2YXIgcGxheWdyb3VuZERlc2NyaXB0aW9uOiBBbnkgew0KICAgICAgICBsZXQgdGV4dCA9IFN0cmluZyhzZWxmKQ0KICAgICAgICByZXR1cm4gdGV4dCArICIgKFwoc2VsZi5iaXRXaWR0aCkgYml0cykiDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnSW50OiBDdXN0b21QbGF5Z3JvdW5kRGlzcGxheUNvbnZlcnRpYmxlIHsNCg0KICAgIC8vLyBSZXR1cm4gdGhlIHBsYXlncm91bmQgcXVpY2sgbG9vayByZXByZXNlbnRhdGlvbiBvZiB0aGlzIGludGVnZXIuDQogICAgcHVibGljIHZhciBwbGF5Z3JvdW5kRGVzY3JpcHRpb246IEFueSB7DQogICAgICAgIGxldCB0ZXh0ID0gU3RyaW5nKHNlbGYpDQogICAgICAgIHJldHVybiB0ZXh0ICsgIiAoXChzZWxmLm1hZ25pdHVkZS5iaXRXaWR0aCkgYml0cykiDQogICAgfQ0KfQ0K
+//
+//  String Conversion.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2016-01-03.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+extension BigUInt {
+
+    //MARK: String Conversion
+
+    /// Calculates the number of numerals in a given radix that fit inside a single `Word`.
+    ///
+    /// - Returns: (chars, power) where `chars` is highest that satisfy `radix^chars <= 2^Word.bitWidth`. `power` is zero
+    ///   if radix is a power of two; otherwise `power == radix^chars`.
+    fileprivate static func charsPerWord(forRadix radix: Int) -> (chars: Int, power: Word) {
+        var power: Word = 1
+        var overflow = false
+        var count = 0
+        while !overflow {
+            let (high,low) = power.multipliedFullWidth(by: Word(radix))
+            if high > 0 {
+              overflow = true
+            }
+            
+            if !overflow || (high == 1 && low == 0) {
+                count += 1
+                power = low
+            }
+        }
+        return (count, power)
+    }
+
+    /// Initialize a big integer from an ASCII representation in a given radix. Numerals above `9` are represented by
+    /// letters from the English alphabet.
+    ///
+    /// - Requires: `radix > 1 && radix < 36`
+    /// - Parameter `text`: A string consisting of characters corresponding to numerals in the given radix. (0-9, a-z, A-Z)
+    /// - Parameter `radix`: The base of the number system to use, or 10 if unspecified.
+    /// - Returns: The integer represented by `text`, or nil if `text` contains a character that does not represent a numeral in `radix`.
+    public init?<S: StringProtocol>(_ text: S, radix: Int = 10) {
+        precondition(radix > 1 && radix < 36)
+        guard !text.isEmpty else { return nil }
+        let (charsPerWord, power) = BigUInt.charsPerWord(forRadix: radix)
+
+        var words: [Word] = []
+        var end = text.endIndex
+        var start = end
+        var count = 0
+        while start != text.startIndex {
+            start = text.index(before: start)
+            count += 1
+            if count == charsPerWord {
+                guard let d = Word.init(text[start ..< end], radix: radix) else { return nil }
+                words.append(d)
+                end = start
+                count = 0
+            }
+        }
+        if start != end {
+            guard let d = Word.init(text[start ..< end], radix: radix) else { return nil }
+            words.append(d)
+        }
+
+        if power == 0 {
+            self.init(words: words)
+        }
+        else {
+            self.init()
+            for d in words.reversed() {
+                self.multiply(byWord: power)
+                self.addWord(d)
+            }
+        }
+    }
+}
+
+extension BigInt {
+    /// Initialize a big integer from an ASCII representation in a given radix. Numerals above `9` are represented by
+    /// letters from the English alphabet.
+    ///
+    /// - Requires: `radix > 1 && radix < 36`
+    /// - Parameter `text`: A string optionally starting with "-" or "+" followed by characters corresponding to numerals in the given radix. (0-9, a-z, A-Z)
+    /// - Parameter `radix`: The base of the number system to use, or 10 if unspecified.
+    /// - Returns: The integer represented by `text`, or nil if `text` contains a character that does not represent a numeral in `radix`.
+    public init?<S: StringProtocol>(_ text: S, radix: Int = 10) {
+        var magnitude: BigUInt?
+        var sign: Sign = .plus
+        if text.first == "-" {
+            sign = .minus
+            let text = text.dropFirst()
+            magnitude = BigUInt(text, radix: radix)
+        }
+        else if text.first == "+" {
+            let text = text.dropFirst()
+            magnitude = BigUInt(text, radix: radix)
+        }
+        else {
+            magnitude = BigUInt(text, radix: radix)
+        }
+        guard let m = magnitude else { return nil }
+        self.magnitude = m
+        self.sign = m.isZero ? .plus : sign
+    }
+}
+
+extension String {
+    /// Initialize a new string with the base-10 representation of an unsigned big integer.
+    ///
+    /// - Complexity: O(v.count^2)
+    public init(_ v: BigUInt) { self.init(v, radix: 10, uppercase: false) }
+
+    /// Initialize a new string representing an unsigned big integer in the given radix (base).
+    ///
+    /// Numerals greater than 9 are represented as letters from the English alphabet,
+    /// starting with `a` if `uppercase` is false or `A` otherwise.
+    ///
+    /// - Requires: radix > 1 && radix <= 36
+    /// - Complexity: O(count) when radix is a power of two; otherwise O(count^2).
+    public init(_ v: BigUInt, radix: Int, uppercase: Bool = false) {
+        precondition(radix > 1)
+        let (charsPerWord, power) = BigUInt.charsPerWord(forRadix: radix)
+
+        guard !v.isZero else { self = "0"; return }
+
+        var parts: [String]
+        if power == 0 {
+            parts = v.words.map { String($0, radix: radix, uppercase: uppercase) }
+        }
+        else {
+            parts = []
+            var rest = v
+            while !rest.isZero {
+                let mod = rest.divide(byWord: power)
+                parts.append(String(mod, radix: radix, uppercase: uppercase))
+            }
+        }
+        assert(!parts.isEmpty)
+
+        self = ""
+        var first = true
+        for part in parts.reversed() {
+            let zeroes = charsPerWord - part.count
+            assert(zeroes >= 0)
+            if !first && zeroes > 0 {
+                // Insert leading zeroes for mid-Words
+                self += String(repeating: "0", count: zeroes)
+            }
+            first = false
+            self += part
+        }
+    }
+
+    /// Initialize a new string representing a signed big integer in the given radix (base).
+    ///
+    /// Numerals greater than 9 are represented as letters from the English alphabet,
+    /// starting with `a` if `uppercase` is false or `A` otherwise.
+    ///
+    /// - Requires: radix > 1 && radix <= 36
+    /// - Complexity: O(count) when radix is a power of two; otherwise O(count^2).
+    public init(_ value: BigInt, radix: Int = 10, uppercase: Bool = false) {
+        self = String(value.magnitude, radix: radix, uppercase: uppercase)
+        if value.sign == .minus {
+            self = "-" + self
+        }
+    }
+}
+
+extension BigUInt: ExpressibleByStringLiteral {
+    /// Initialize a new big integer from a Unicode scalar.
+    /// The scalar must represent a decimal digit.
+    public init(unicodeScalarLiteral value: UnicodeScalar) {
+        self = BigUInt(String(value), radix: 10)!
+    }
+
+    /// Initialize a new big integer from an extended grapheme cluster.
+    /// The cluster must consist of a decimal digit.
+    public init(extendedGraphemeClusterLiteral value: String) {
+        self = BigUInt(value, radix: 10)!
+    }
+
+    /// Initialize a new big integer from a decimal number represented by a string literal of arbitrary length.
+    /// The string must contain only decimal digits.
+    public init(stringLiteral value: StringLiteralType) {
+        self = BigUInt(value, radix: 10)!
+    }
+}
+
+extension BigInt: ExpressibleByStringLiteral {
+    /// Initialize a new big integer from a Unicode scalar.
+    /// The scalar must represent a decimal digit.
+    public init(unicodeScalarLiteral value: UnicodeScalar) {
+        self = BigInt(String(value), radix: 10)!
+    }
+
+    /// Initialize a new big integer from an extended grapheme cluster.
+    /// The cluster must consist of a decimal digit.
+    public init(extendedGraphemeClusterLiteral value: String) {
+        self = BigInt(value, radix: 10)!
+    }
+
+    /// Initialize a new big integer from a decimal number represented by a string literal of arbitrary length.
+    /// The string must contain only decimal digits.
+    public init(stringLiteral value: StringLiteralType) {
+        self = BigInt(value, radix: 10)!
+    }
+}
+
+extension BigUInt: CustomStringConvertible {
+    /// Return the decimal representation of this integer.
+    public var description: String {
+        return String(self, radix: 10)
+    }
+}
+
+extension BigInt: CustomStringConvertible {
+    /// Return the decimal representation of this integer.
+    public var description: String {
+        return String(self, radix: 10)
+    }
+}
+
+extension BigUInt: CustomPlaygroundDisplayConvertible {
+
+    /// Return the playground quick look representation of this integer.
+    public var playgroundDescription: Any {
+        let text = String(self)
+        return text + " (\(self.bitWidth) bits)"
+    }
+}
+
+extension BigInt: CustomPlaygroundDisplayConvertible {
+
+    /// Return the playground quick look representation of this integer.
+    public var playgroundDescription: Any {
+        let text = String(self)
+        return text + " (\(self.magnitude.bitWidth) bits)"
+    }
+}

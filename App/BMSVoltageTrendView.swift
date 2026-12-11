@@ -1,1 +1,164 @@
-aW1wb3J0IFVJS2l0DQoNCmZpbmFsIGNsYXNzIEJNU1ZvbHRhZ2VUcmVuZFZpZXc6IFVJVmlldywgVUlHZXN0dXJlUmVjb2duaXplckRlbGVnYXRlIHsNCiAgICBwcml2YXRlIHZhciBzZWxlY3RlZEVsYXBzZWQ6IFRpbWVJbnRlcnZhbD8NCiAgICB2YXIgcG9pbnRzOiBbQU5UQk1TU2Vzc2lvblN0YXRpc3RpY3MuUG9pbnRdID0gW10gew0KICAgICAgICBkaWRTZXQgew0KICAgICAgICAgICAgaWYgIXBvaW50cy5jb250YWlucyh3aGVyZTogeyAkMC5lbGFwc2VkID09IHNlbGVjdGVkRWxhcHNlZCB9KSB7IHNlbGVjdGVkRWxhcHNlZCA9IG5pbCB9DQogICAgICAgICAgICByZWZyZXNoQWNjZXNzaWJpbGl0eVZhbHVlKCkNCiAgICAgICAgICAgIHNldE5lZWRzRGlzcGxheSgpDQogICAgICAgIH0NCiAgICB9DQogICAgcHJpdmF0ZSBmdW5jIHJlZnJlc2hBY2Nlc3NpYmlsaXR5VmFsdWUoKSB7DQogICAgICAgIGlmIGxldCBwb2ludCA9IHBvaW50cy5maXJzdCh3aGVyZTogeyAkMC5lbGFwc2VkID09IHNlbGVjdGVkRWxhcHNlZCB9KSB7DQogICAgICAgICAgICBhY2Nlc3NpYmlsaXR5VmFsdWUgPSBzZWxlY3Rpb25EZXNjcmlwdGlvbihwb2ludCkNCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIGlmIGxldCBsb3cgPSBwb2ludHMubWFwKFwubG93ZXJWb2x0YWdlKS5taW4oKSwgbGV0IGhpZ2ggPSBwb2ludHMubWFwKFwudXBwZXJWb2x0YWdlKS5tYXgoKSB7DQogICAgICAgICAgICAgICAgbGV0IHNvdXJjZSA9IHBvaW50cy5hbGxTYXRpc2Z5IHsgJDAubWluaW11bVZvbHRhZ2UgIT0gbmlsIH0gPyBDV0woIuWMheWQq+WMuumXtOaegeWAvCIpIDogQ1dMKCLml6fniYjmir3moLfvvIzlj6/og73pgZfmvI/nnqzml7bljovpmY0iKQ0KICAgICAgICAgICAgICAgIGFjY2Vzc2liaWxpdHlWYWx1ZSA9IFN0cmluZyhmb3JtYXQ6ICLmm7Lnur/ojIPlm7QgJS4yZiDoh7MgJS4yZiDkvI/vvIwlQCIsIGxvdywgaGlnaCwgc291cmNlKQ0KICAgICAgICAgICAgfSBlbHNlIHsgYWNjZXNzaWJpbGl0eVZhbHVlID0gQ1dMKCLnrYnlvoXnlLXljovmlbDmja4iKSB9DQogICAgICAgIH0NCiAgICB9DQogICAgb3ZlcnJpZGUgaW5pdChmcmFtZTogQ0dSZWN0KSB7DQogICAgICAgIHN1cGVyLmluaXQoZnJhbWU6IGZyYW1lKQ0KICAgICAgICBpc09wYXF1ZSA9IGZhbHNlOyBpc0FjY2Vzc2liaWxpdHlFbGVtZW50ID0gdHJ1ZTsgYWNjZXNzaWJpbGl0eUxhYmVsID0gQ1dMKCLmnKzmrKHnlLXljovotovlir8iKQ0KICAgICAgICBhY2Nlc3NpYmlsaXR5VHJhaXRzLmluc2VydCguYWRqdXN0YWJsZSkNCiAgICAgICAgYWNjZXNzaWJpbGl0eUhpbnQgPSAi5bem5Y+z5ruR5Yqo5p+l55yL5Yy66Ze077ybVm9pY2VPdmVyIOS4i+WQkeS4iuaIluWQkeS4i+i9u+aJq+WIh+aNouWMuumXtOOAgiINCiAgICAgICAgaGVpZ2h0QW5jaG9yLmNvbnN0cmFpbnQoZXF1YWxUb0NvbnN0YW50OiAyNTApLmlzQWN0aXZlID0gdHJ1ZQ0KICAgICAgICBhZGRHZXN0dXJlUmVjb2duaXplcihVSVRhcEdlc3R1cmVSZWNvZ25pemVyKHRhcmdldDogc2VsZiwgYWN0aW9uOiAjc2VsZWN0b3Ioc2VsZWN0SW50ZXJ2YWwoXzopKSkpDQogICAgICAgIGxldCBwYW4gPSBVSVBhbkdlc3R1cmVSZWNvZ25pemVyKHRhcmdldDogc2VsZiwgYWN0aW9uOiAjc2VsZWN0b3Ioc2NydWJJbnRlcnZhbChfOikpKQ0KICAgICAgICBwYW4uZGVsZWdhdGUgPSBzZWxmDQogICAgICAgIGFkZEdlc3R1cmVSZWNvZ25pemVyKHBhbikNCiAgICB9DQogICAgcmVxdWlyZWQgaW5pdD8oY29kZXI6IE5TQ29kZXIpIHsgZmF0YWxFcnJvcigiaW5pdChjb2RlcjopIGlzIG5vdCBzdXBwb3J0ZWQiKSB9DQoNCiAgICBAb2JqYyBwcml2YXRlIGZ1bmMgc2VsZWN0SW50ZXJ2YWwoXyByZWNvZ25pemVyOiBVSVRhcEdlc3R1cmVSZWNvZ25pemVyKSB7DQogICAgICAgIGxldCBwb3NpdGlvbiA9IHJlY29nbml6ZXIubG9jYXRpb24oaW46IHNlbGYpDQogICAgICAgIGd1YXJkIGJvdW5kcy5pbnNldChieTogVUlFZGdlSW5zZXRzKHRvcDogMzAsIGxlZnQ6IDQ4LCBib3R0b206IDEwMCwgcmlnaHQ6IDgpKS5jb250YWlucyhwb3NpdGlvbikgZWxzZSB7IHJldHVybiB9DQogICAgICAgIHNlbGVjdEludGVydmFsKGF0OiBwb3NpdGlvbiwgYW5ub3VuY2U6IHRydWUpDQogICAgfQ0KDQogICAgQG9iamMgcHJpdmF0ZSBmdW5jIHNjcnViSW50ZXJ2YWwoXyByZWNvZ25pemVyOiBVSVBhbkdlc3R1cmVSZWNvZ25pemVyKSB7DQogICAgICAgIHNlbGVjdEludGVydmFsKGF0OiByZWNvZ25pemVyLmxvY2F0aW9uKGluOiBzZWxmKSwgYW5ub3VuY2U6IHJlY29nbml6ZXIuc3RhdGUgPT0gLmVuZGVkKQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1bmMgZ2VzdHVyZVJlY29nbml6ZXJTaG91bGRCZWdpbihfIGdlc3R1cmVSZWNvZ25pemVyOiBVSUdlc3R1cmVSZWNvZ25pemVyKSAtPiBCb29sIHsNCiAgICAgICAgZ3VhcmQgbGV0IHBhbiA9IGdlc3R1cmVSZWNvZ25pemVyIGFzPyBVSVBhbkdlc3R1cmVSZWNvZ25pemVyIGVsc2UgeyByZXR1cm4gdHJ1ZSB9DQogICAgICAgIGxldCB2ZWxvY2l0eSA9IHBhbi52ZWxvY2l0eShpbjogc2VsZikNCiAgICAgICAgbGV0IGFyZWEgPSBib3VuZHMuaW5zZXQoYnk6IFVJRWRnZUluc2V0cyh0b3A6IDMwLCBsZWZ0OiA0OCwgYm90dG9tOiAxMDAsIHJpZ2h0OiA4KSkNCiAgICAgICAgcmV0dXJuIGFicyh2ZWxvY2l0eS54KSA+IGFicyh2ZWxvY2l0eS55KSAmJiBhcmVhLmNvbnRhaW5zKHBhbi5sb2NhdGlvbihpbjogc2VsZikpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIHNlbGVjdEludGVydmFsKGF0IHBvc2l0aW9uOiBDR1BvaW50LCBhbm5vdW5jZTogQm9vbCkgew0KICAgICAgICBndWFyZCBsZXQgZmlyc3QgPSBwb2ludHMuZmlyc3QsIGxldCBsYXN0ID0gcG9pbnRzLmxhc3QgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGxldCBhcmVhID0gYm91bmRzLmluc2V0KGJ5OiBVSUVkZ2VJbnNldHModG9wOiAzMCwgbGVmdDogNDgsIGJvdHRvbTogMTAwLCByaWdodDogOCkpDQogICAgICAgIGd1YXJkIGFyZWEud2lkdGggPiAwIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBsZXQgZnJhY3Rpb24gPSBEb3VibGUobWluKDEsIG1heCgwLCAocG9zaXRpb24ueCAtIGFyZWEubWluWCkgLyBhcmVhLndpZHRoKSkpDQogICAgICAgIGxldCB0aW1lID0gZmlyc3QuZWxhcHNlZCArIGZyYWN0aW9uICogbWF4KDEsIGxhc3QubGF0ZXN0RWxhcHNlZCAtIGZpcnN0LmVsYXBzZWQpDQogICAgICAgIGxldCBwb2ludCA9IHBvaW50cy5maXJzdCB7IHRpbWUgPj0gJDAuZWxhcHNlZCAmJiB0aW1lIDw9ICQwLmxhdGVzdEVsYXBzZWQgfQ0KICAgICAgICAgICAgPz8gcG9pbnRzLm1pbiB7IGFicygkMC5sYXRlc3RFbGFwc2VkIC0gdGltZSkgPCBhYnMoJDEubGF0ZXN0RWxhcHNlZCAtIHRpbWUpIH0NCiAgICAgICAgc2VsZWN0KHBvaW50LCBhbm5vdW5jZTogYW5ub3VuY2UpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIHNlbGVjdGlvbkRlc2NyaXB0aW9uKF8gcG9pbnQ6IEFOVEJNU1Nlc3Npb25TdGF0aXN0aWNzLlBvaW50KSAtPiBTdHJpbmcgew0KICAgICAgICBpZiBwb2ludC5taW5pbXVtVm9sdGFnZSA9PSBuaWwgew0KICAgICAgICAgICAgcmV0dXJuIFN0cmluZyhmb3JtYXQ6ICLnrKwgJS4wZiDnp5LvvIzmir3moLcgJS4yZiDkvI/vvIzmnKrkv53lrZjljLrpl7TmnoHlgLwiLCBwb2ludC5lbGFwc2VkLCBwb2ludC52b2x0YWdlKQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBTdHJpbmcoZm9ybWF0OiAi56ysICUuMGYg6IezICUuMGYg56eS77yM5pyA5L2OICUuMmYg5LyP77yM5pyA6auYICUuMmYg5LyP77yM5pyA5pawICUuMmYg5LyPIiwNCiAgICAgICAgICAgIHBvaW50LmVsYXBzZWQsIHBvaW50LmxhdGVzdEVsYXBzZWQsIHBvaW50Lmxvd2VyVm9sdGFnZSwgcG9pbnQudXBwZXJWb2x0YWdlLCBwb2ludC52b2x0YWdlKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuYyBzZWxlY3QoXyBwb2ludDogQU5UQk1TU2Vzc2lvblN0YXRpc3RpY3MuUG9pbnQ/LCBhbm5vdW5jZTogQm9vbCkgew0KICAgICAgICBndWFyZCBsZXQgcG9pbnQgZWxzZSB7IHJldHVybiB9DQogICAgICAgIHNlbGVjdGVkRWxhcHNlZCA9IHBvaW50LmVsYXBzZWQNCiAgICAgICAgcmVmcmVzaEFjY2Vzc2liaWxpdHlWYWx1ZSgpDQogICAgICAgIHNldE5lZWRzRGlzcGxheSgpDQogICAgICAgIGlmIGFubm91bmNlIHsgVUlBY2Nlc3NpYmlsaXR5LnBvc3Qobm90aWZpY2F0aW9uOiAuYW5ub3VuY2VtZW50LCBhcmd1bWVudDogc2VsZWN0aW9uRGVzY3JpcHRpb24ocG9pbnQpKSB9DQogICAgfQ0KDQogICAgb3ZlcnJpZGUgZnVuYyBhY2Nlc3NpYmlsaXR5SW5jcmVtZW50KCkgeyBzdGVwU2VsZWN0aW9uKDEpIH0NCiAgICBvdmVycmlkZSBmdW5jIGFjY2Vzc2liaWxpdHlEZWNyZW1lbnQoKSB7IHN0ZXBTZWxlY3Rpb24oLTEpIH0NCiAgICBwcml2YXRlIGZ1bmMgc3RlcFNlbGVjdGlvbihfIHN0ZXA6IEludCkgew0KICAgICAgICBndWFyZCAhcG9pbnRzLmlzRW1wdHkgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGlmIGxldCBpbmRleCA9IHBvaW50cy5maXJzdEluZGV4KHdoZXJlOiB7ICQwLmVsYXBzZWQgPT0gc2VsZWN0ZWRFbGFwc2VkIH0pIHsNCiAgICAgICAgICAgIHNlbGVjdChwb2ludHNbbWluKHBvaW50cy5jb3VudCAtIDEsIG1heCgwLCBpbmRleCArIHN0ZXApKV0sIGFubm91bmNlOiBmYWxzZSkNCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIHNlbGVjdChzdGVwID4gMCA/IHBvaW50cy5maXJzdCA6IHBvaW50cy5sYXN0LCBhbm5vdW5jZTogZmFsc2UpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBvdmVycmlkZSBmdW5jIGRyYXcoXyByZWN0OiBDR1JlY3QpIHsNCiAgICAgICAgbGV0IGF0dHJpYnV0ZXM6IFtOU0F0dHJpYnV0ZWRTdHJpbmcuS2V5OiBBbnldID0gWw0KICAgICAgICAgICAgLmZvbnQ6IFVJRm9udC5tb25vc3BhY2VkRGlnaXRTeXN0ZW1Gb250KG9mU2l6ZTogMTIsIHdlaWdodDogLnJlZ3VsYXIpLA0KICAgICAgICAgICAgLmZvcmVncm91bmRDb2xvcjogVUlDb2xvci5zZWNvbmRhcnlMYWJlbF0NCiAgICAgICAgZ3VhcmQgbGV0IGZpcnN0ID0gcG9pbnRzLmZpcnN0LCBsZXQgbGFzdCA9IHBvaW50cy5sYXN0LA0KICAgICAgICAgICAgICBsZXQgbWluaW11bSA9IHBvaW50cy5tYXAoXC5sb3dlclZvbHRhZ2UpLm1pbigpLCBsZXQgbWF4aW11bSA9IHBvaW50cy5tYXAoXC51cHBlclZvbHRhZ2UpLm1heCgpIGVsc2Ugew0KICAgICAgICAgICAgKENXTCgi5pS25Yiw5pWw5o2u5ZCO5pi+56S655S15Y6L6LaL5Yq/IikgYXMgTlNTdHJpbmcpLmRyYXcoYXQ6IENHUG9pbnQoeDogOCwgeTogODApLCB3aXRoQXR0cmlidXRlczogYXR0cmlidXRlcykNCiAgICAgICAgICAgIHJldHVybg0KICAgICAgICB9DQogICAgICAgIGxldCBoYXNFeHRyZW1hID0gcG9pbnRzLmFsbFNhdGlzZnkgeyAkMC5taW5pbXVtVm9sdGFnZSAhPSBuaWwgJiYgJDAubWF4aW11bVZvbHRhZ2UgIT0gbmlsIH0NCiAgICAgICAgbGV0IHRpdGxlID0gU3RyaW5nKGZvcm1hdDogaGFzRXh0cmVtYSA/ICLotovlir/ojIPlm7QgJS4yZuKAkyUuMmYgViIgOiAi5pen54mI5oq95qC3ICUuMmbigJMlLjJmIFYiLCBtaW5pbXVtLCBtYXhpbXVtKQ0KICAgICAgICAodGl0bGUgYXMgTlNTdHJpbmcpLmRyYXcoYXQ6IENHUG9pbnQoeDogNCwgeTogNCksIHdpdGhBdHRyaWJ1dGVzOiBhdHRyaWJ1dGVzKQ0KICAgICAgICBsZXQgcGFkZGluZyA9IG1heCgwLjA1LCAobWF4aW11bSAtIG1pbmltdW0pICogMC4wOCkNCiAgICAgICAgbGV0IGxvdyA9IG1pbmltdW0gLSBwYWRkaW5nLCBoaWdoID0gbWF4aW11bSArIHBhZGRpbmcNCiAgICAgICAgbGV0IGFyZWEgPSBib3VuZHMuaW5zZXQoYnk6IFVJRWRnZUluc2V0cyh0b3A6IDMwLCBsZWZ0OiA0OCwgYm90dG9tOiAxMDAsIHJpZ2h0OiA4KSkNCiAgICAgICAgZ3VhcmQgYXJlYS53aWR0aCA+IDAsIGFyZWEuaGVpZ2h0ID4gMCBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgbGV0IGR1cmF0aW9uID0gbWF4KGxhc3QubGF0ZXN0RWxhcHNlZCAtIGZpcnN0LmVsYXBzZWQsIDEpDQogICAgICAgIGZ1bmMgeChfIGVsYXBzZWQ6IERvdWJsZSkgLT4gQ0dGbG9hdCB7DQogICAgICAgICAgICBhcmVhLm1pblggKyBDR0Zsb2F0KChlbGFwc2VkIC0gZmlyc3QuZWxhcHNlZCkgLyBkdXJhdGlvbikgKiBhcmVhLndpZHRoDQogICAgICAgIH0NCiAgICAgICAgZnVuYyB5KF8gdm9sdGFnZTogRG91YmxlKSAtPiBDR0Zsb2F0IHsNCiAgICAgICAgICAgIGFyZWEubWF4WSAtIENHRmxvYXQoKHZvbHRhZ2UgLSBsb3cpIC8gKGhpZ2ggLSBsb3cpKSAqIGFyZWEuaGVpZ2h0DQogICAgICAgIH0NCiAgICAgICAgZm9yIHZvbHRhZ2UgaW4gW2hpZ2gsIChoaWdoICsgbG93KSAvIDIsIGxvd10gew0KICAgICAgICAgICAgbGV0IGxpbmUgPSBVSUJlemllclBhdGgoKQ0KICAgICAgICAgICAgbGluZS5tb3ZlKHRvOiBDR1BvaW50KHg6IGFyZWEubWluWCwgeTogeSh2b2x0YWdlKSkpDQogICAgICAgICAgICBsaW5lLmFkZExpbmUodG86IENHUG9pbnQoeDogYXJlYS5tYXhYLCB5OiB5KHZvbHRhZ2UpKSkNCiAgICAgICAgICAgIFVJQ29sb3Iuc2VwYXJhdG9yLndpdGhBbHBoYUNvbXBvbmVudCgwLjM1KS5zZXRTdHJva2UoKTsgbGluZS5saW5lV2lkdGggPSAwLjU7IGxpbmUuc3Ryb2tlKCkNCiAgICAgICAgICAgIChTdHJpbmcoZm9ybWF0OiAiJS4yZiIsIHZvbHRhZ2UpIGFzIE5TU3RyaW5nKQ0KICAgICAgICAgICAgICAgIC5kcmF3KGF0OiBDR1BvaW50KHg6IDAsIHk6IHkodm9sdGFnZSkgLSA3KSwgd2l0aEF0dHJpYnV0ZXM6IGF0dHJpYnV0ZXMpDQogICAgICAgIH0NCiAgICAgICAgbGV0IHBhdGggPSBVSUJlemllclBhdGgoKQ0KICAgICAgICB2YXIgcHJldmlvdXM6IEFOVEJNU1Nlc3Npb25TdGF0aXN0aWNzLlBvaW50Pw0KICAgICAgICBmb3IgcG9pbnQgaW4gcG9pbnRzIHsNCiAgICAgICAgICAgIGxldCBwb3NpdGlvbiA9IENHUG9pbnQoeDogeChwb2ludC5sYXRlc3RFbGFwc2VkKSwgeTogeShwb2ludC52b2x0YWdlKSkNCiAgICAgICAgICAgIGlmIHByZXZpb3VzID09IG5pbCB8fCBwb2ludC5zdGFydHNTZWdtZW50ID09IHRydWUNCiAgICAgICAgICAgICAgICB8fCBwb2ludC5lbGFwc2VkIC0gcHJldmlvdXMhLmxhdGVzdEVsYXBzZWQgPiAxMCB7IHBhdGgubW92ZSh0bzogcG9zaXRpb24pIH0NCiAgICAgICAgICAgIGVsc2UgeyBwYXRoLmFkZExpbmUodG86IHBvc2l0aW9uKSB9DQogICAgICAgICAgICBpZiBwb2ludC5taW5pbXVtVm9sdGFnZSAhPSBuaWwgew0KICAgICAgICAgICAgICAgIGxldCByYW5nZSA9IFVJQmV6aWVyUGF0aCgpDQogICAgICAgICAgICAgICAgcmFuZ2UubW92ZSh0bzogQ0dQb2ludCh4OiBwb3NpdGlvbi54LCB5OiB5KHBvaW50Lmxvd2VyVm9sdGFnZSkpKQ0KICAgICAgICAgICAgICAgIHJhbmdlLmFkZExpbmUodG86IENHUG9pbnQoeDogcG9zaXRpb24ueCwgeTogeShwb2ludC51cHBlclZvbHRhZ2UpKSkNCiAgICAgICAgICAgICAgICBVSUNvbG9yLnN5c3RlbUJsdWUud2l0aEFscGhhQ29tcG9uZW50KDAuMzUpLnNldFN0cm9rZSgpDQogICAgICAgICAgICAgICAgcmFuZ2UubGluZVdpZHRoID0gbWluKDYsIG1heCgyLCBhcmVhLndpZHRoIC8gQ0dGbG9hdChwb2ludHMuY291bnQpICogMC4zNSkpDQogICAgICAgICAgICAgICAgcmFuZ2UubGluZUNhcFN0eWxlID0gLnJvdW5kDQogICAgICAgICAgICAgICAgcmFuZ2Uuc3Ryb2tlKCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHByZXZpb3VzID0gcG9pbnQNCiAgICAgICAgfQ0KICAgICAgICBVSUNvbG9yLnN5c3RlbUJsdWUuc2V0U3Ryb2tlKCk7IHBhdGgubGluZVdpZHRoID0gMjsgcGF0aC5zdHJva2UoKQ0KICAgICAgICBVSUNvbG9yLnN5c3RlbUJsdWUuc2V0RmlsbCgpDQogICAgICAgIFVJQmV6aWVyUGF0aChvdmFsSW46IENHUmVjdCh4OiB4KGxhc3QubGF0ZXN0RWxhcHNlZCkgLSAyLjUsIHk6IHkobGFzdC52b2x0YWdlKSAtIDIuNSwgd2lkdGg6IDUsIGhlaWdodDogNSkpLmZpbGwoKQ0KICAgICAgICBpZiBsZXQgcG9pbnQgPSBwb2ludHMuZmlyc3Qod2hlcmU6IHsgJDAuZWxhcHNlZCA9PSBzZWxlY3RlZEVsYXBzZWQgfSkgew0KICAgICAgICAgICAgbGV0IGN1cnNvciA9IFVJQmV6aWVyUGF0aCgpDQogICAgICAgICAgICBjdXJzb3IubW92ZSh0bzogQ0dQb2ludCh4OiB4KHBvaW50LmxhdGVzdEVsYXBzZWQpLCB5OiBhcmVhLm1pblkpKQ0KICAgICAgICAgICAgY3Vyc29yLmFkZExpbmUodG86IENHUG9pbnQoeDogeChwb2ludC5sYXRlc3RFbGFwc2VkKSwgeTogYXJlYS5tYXhZKSkNCiAgICAgICAgICAgIFVJQ29sb3IubGFiZWwud2l0aEFscGhhQ29tcG9uZW50KDAuNSkuc2V0U3Ryb2tlKCk7IGN1cnNvci5saW5lV2lkdGggPSAxOyBjdXJzb3Iuc3Ryb2tlKCkNCiAgICAgICAgICAgIGxldCBkZXRhaWwgPSBwb2ludC5taW5pbXVtVm9sdGFnZSA9PSBuaWwNCiAgICAgICAgICAgICAgICA/IFN0cmluZyhmb3JtYXQ6ICLnrKwgJS4wZiDnp5Igwrcg5oq95qC3ICUuMmYgViIsIHBvaW50LmVsYXBzZWQsIHBvaW50LnZvbHRhZ2UpDQogICAgICAgICAgICAgICAgOiBTdHJpbmcoZm9ybWF0OiAiJS4wZuKAkyUuMGYg56eSIMK3IOacgOS9jiAlLjJmIFYgwrcg5pyA6auYICUuMmYgVlxu5pyA5pawICUuMmYgViIsIHBvaW50LmVsYXBzZWQsDQogICAgICAgICAgICAgICAgICAgIHBvaW50LmxhdGVzdEVsYXBzZWQsIHBvaW50Lmxvd2VyVm9sdGFnZSwgcG9pbnQudXBwZXJWb2x0YWdlLCBwb2ludC52b2x0YWdlKQ0KICAgICAgICAgICAgKGRldGFpbCBhcyBOU1N0cmluZykuZHJhdyhpbjogQ0dSZWN0KHg6IDQsIHk6IGJvdW5kcy5oZWlnaHQgLSA2Niwgd2lkdGg6IGJvdW5kcy53aWR0aCAtIDgsIGhlaWdodDogNDIpLCB3aXRoQXR0cmlidXRlczogYXR0cmlidXRlcykNCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICgi6L2754K55oiW5bem5Y+z5ruR5Yqo5p+l55yL5Yy66Ze055S15Y6LIiBhcyBOU1N0cmluZykuZHJhdyhhdDogQ0dQb2ludCh4OiA0LCB5OiBib3VuZHMuaGVpZ2h0IC0gNTgpLCB3aXRoQXR0cmlidXRlczogYXR0cmlidXRlcykNCiAgICAgICAgfQ0KICAgICAgICBmdW5jIGVsYXBzZWRMYWJlbChfIHNlY29uZHM6IERvdWJsZSkgLT4gTlNTdHJpbmcgew0KICAgICAgICAgICAgU3RyaW5nKGZvcm1hdDogIiUwMmQ6JTAyZCIsIEludChzZWNvbmRzKSAvIDYwLCBJbnQoc2Vjb25kcykgJSA2MCkgYXMgTlNTdHJpbmcNCiAgICAgICAgfQ0KICAgICAgICBsZXQgc3RhcnQgPSBlbGFwc2VkTGFiZWwoZmlyc3QuZWxhcHNlZCksIGVuZCA9IGVsYXBzZWRMYWJlbChsYXN0LmxhdGVzdEVsYXBzZWQpDQogICAgICAgIHN0YXJ0LmRyYXcoYXQ6IENHUG9pbnQoeDogYXJlYS5taW5YLCB5OiBhcmVhLm1heFkgKyA1KSwgd2l0aEF0dHJpYnV0ZXM6IGF0dHJpYnV0ZXMpDQogICAgICAgIGVuZC5kcmF3KGF0OiBDR1BvaW50KHg6IG1heChhcmVhLm1pblgsIGFyZWEubWF4WCAtIGVuZC5zaXplKHdpdGhBdHRyaWJ1dGVzOiBhdHRyaWJ1dGVzKS53aWR0aCksIHk6IGFyZWEubWF4WSArIDUpLCB3aXRoQXR0cmlidXRlczogYXR0cmlidXRlcykNCiAgICAgICAgbGV0IG5vdGUgPSBoYXNFeHRyZW1hID8gIuiTnee6v++8muWMuumXtOacgOaWsOeUteWOiyDCtyDnq5bmnaHvvJrmnIDkvY7oh7PmnIDpq5giIDogIuaXp+iusOW9leS7heS/neWtmOaKveagt++8jOaXoOazleihpeWbnueerOaXtuWOi+mZjSINCiAgICAgICAgKG5vdGUgYXMgTlNTdHJpbmcpLmRyYXcoaW46IENHUmVjdCh4OiA0LCB5OiBib3VuZHMuaGVpZ2h0IC0gMjIsIHdpZHRoOiBib3VuZHMud2lkdGggLSA4LCBoZWlnaHQ6IDIwKSwgd2l0aEF0dHJpYnV0ZXM6IGF0dHJpYnV0ZXMpDQogICAgfQ0KfQ0K
+import UIKit
+
+final class BMSVoltageTrendView: UIView, UIGestureRecognizerDelegate {
+    private var selectedElapsed: TimeInterval?
+    var points: [ANTBMSSessionStatistics.Point] = [] {
+        didSet {
+            if !points.contains(where: { $0.elapsed == selectedElapsed }) { selectedElapsed = nil }
+            refreshAccessibilityValue()
+            setNeedsDisplay()
+        }
+    }
+    private func refreshAccessibilityValue() {
+        if let point = points.first(where: { $0.elapsed == selectedElapsed }) {
+            accessibilityValue = selectionDescription(point)
+        } else {
+            if let low = points.map(\.lowerVoltage).min(), let high = points.map(\.upperVoltage).max() {
+                let source = points.allSatisfy { $0.minimumVoltage != nil } ? CWL("包含区间极值") : CWL("旧版抽样，可能遗漏瞬时压降")
+                accessibilityValue = String(format: "曲线范围 %.2f 至 %.2f 伏，%@", low, high, source)
+            } else { accessibilityValue = CWL("等待电压数据") }
+        }
+    }
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        isOpaque = false; isAccessibilityElement = true; accessibilityLabel = CWL("本次电压趋势")
+        accessibilityTraits.insert(.adjustable)
+        accessibilityHint = "左右滑动查看区间；VoiceOver 下向上或向下轻扫切换区间。"
+        heightAnchor.constraint(equalToConstant: 250).isActive = true
+        addGestureRecognizer(UITapGestureRecognizer(target: self, action: #selector(selectInterval(_:))))
+        let pan = UIPanGestureRecognizer(target: self, action: #selector(scrubInterval(_:)))
+        pan.delegate = self
+        addGestureRecognizer(pan)
+    }
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not supported") }
+
+    @objc private func selectInterval(_ recognizer: UITapGestureRecognizer) {
+        let position = recognizer.location(in: self)
+        guard bounds.inset(by: UIEdgeInsets(top: 30, left: 48, bottom: 100, right: 8)).contains(position) else { return }
+        selectInterval(at: position, announce: true)
+    }
+
+    @objc private func scrubInterval(_ recognizer: UIPanGestureRecognizer) {
+        selectInterval(at: recognizer.location(in: self), announce: recognizer.state == .ended)
+    }
+
+    override func gestureRecognizerShouldBegin(_ gestureRecognizer: UIGestureRecognizer) -> Bool {
+        guard let pan = gestureRecognizer as? UIPanGestureRecognizer else { return true }
+        let velocity = pan.velocity(in: self)
+        let area = bounds.inset(by: UIEdgeInsets(top: 30, left: 48, bottom: 100, right: 8))
+        return abs(velocity.x) > abs(velocity.y) && area.contains(pan.location(in: self))
+    }
+
+    private func selectInterval(at position: CGPoint, announce: Bool) {
+        guard let first = points.first, let last = points.last else { return }
+        let area = bounds.inset(by: UIEdgeInsets(top: 30, left: 48, bottom: 100, right: 8))
+        guard area.width > 0 else { return }
+        let fraction = Double(min(1, max(0, (position.x - area.minX) / area.width)))
+        let time = first.elapsed + fraction * max(1, last.latestElapsed - first.elapsed)
+        let point = points.first { time >= $0.elapsed && time <= $0.latestElapsed }
+            ?? points.min { abs($0.latestElapsed - time) < abs($1.latestElapsed - time) }
+        select(point, announce: announce)
+    }
+
+    private func selectionDescription(_ point: ANTBMSSessionStatistics.Point) -> String {
+        if point.minimumVoltage == nil {
+            return String(format: "第 %.0f 秒，抽样 %.2f 伏，未保存区间极值", point.elapsed, point.voltage)
+        }
+        return String(format: "第 %.0f 至 %.0f 秒，最低 %.2f 伏，最高 %.2f 伏，最新 %.2f 伏",
+            point.elapsed, point.latestElapsed, point.lowerVoltage, point.upperVoltage, point.voltage)
+    }
+
+    private func select(_ point: ANTBMSSessionStatistics.Point?, announce: Bool) {
+        guard let point else { return }
+        selectedElapsed = point.elapsed
+        refreshAccessibilityValue()
+        setNeedsDisplay()
+        if announce { UIAccessibility.post(notification: .announcement, argument: selectionDescription(point)) }
+    }
+
+    override func accessibilityIncrement() { stepSelection(1) }
+    override func accessibilityDecrement() { stepSelection(-1) }
+    private func stepSelection(_ step: Int) {
+        guard !points.isEmpty else { return }
+        if let index = points.firstIndex(where: { $0.elapsed == selectedElapsed }) {
+            select(points[min(points.count - 1, max(0, index + step))], announce: false)
+        } else {
+            select(step > 0 ? points.first : points.last, announce: false)
+        }
+    }
+
+    override func draw(_ rect: CGRect) {
+        let attributes: [NSAttributedString.Key: Any] = [
+            .font: UIFont.monospacedDigitSystemFont(ofSize: 12, weight: .regular),
+            .foregroundColor: UIColor.secondaryLabel]
+        guard let first = points.first, let last = points.last,
+              let minimum = points.map(\.lowerVoltage).min(), let maximum = points.map(\.upperVoltage).max() else {
+            (CWL("收到数据后显示电压趋势") as NSString).draw(at: CGPoint(x: 8, y: 80), withAttributes: attributes)
+            return
+        }
+        let hasExtrema = points.allSatisfy { $0.minimumVoltage != nil && $0.maximumVoltage != nil }
+        let title = String(format: hasExtrema ? "趋势范围 %.2f–%.2f V" : "旧版抽样 %.2f–%.2f V", minimum, maximum)
+        (title as NSString).draw(at: CGPoint(x: 4, y: 4), withAttributes: attributes)
+        let padding = max(0.05, (maximum - minimum) * 0.08)
+        let low = minimum - padding, high = maximum + padding
+        let area = bounds.inset(by: UIEdgeInsets(top: 30, left: 48, bottom: 100, right: 8))
+        guard area.width > 0, area.height > 0 else { return }
+        let duration = max(last.latestElapsed - first.elapsed, 1)
+        func x(_ elapsed: Double) -> CGFloat {
+            area.minX + CGFloat((elapsed - first.elapsed) / duration) * area.width
+        }
+        func y(_ voltage: Double) -> CGFloat {
+            area.maxY - CGFloat((voltage - low) / (high - low)) * area.height
+        }
+        for voltage in [high, (high + low) / 2, low] {
+            let line = UIBezierPath()
+            line.move(to: CGPoint(x: area.minX, y: y(voltage)))
+            line.addLine(to: CGPoint(x: area.maxX, y: y(voltage)))
+            UIColor.separator.withAlphaComponent(0.35).setStroke(); line.lineWidth = 0.5; line.stroke()
+            (String(format: "%.2f", voltage) as NSString)
+                .draw(at: CGPoint(x: 0, y: y(voltage) - 7), withAttributes: attributes)
+        }
+        let path = UIBezierPath()
+        var previous: ANTBMSSessionStatistics.Point?
+        for point in points {
+            let position = CGPoint(x: x(point.latestElapsed), y: y(point.voltage))
+            if previous == nil || point.startsSegment == true
+                || point.elapsed - previous!.latestElapsed > 10 { path.move(to: position) }
+            else { path.addLine(to: position) }
+            if point.minimumVoltage != nil {
+                let range = UIBezierPath()
+                range.move(to: CGPoint(x: position.x, y: y(point.lowerVoltage)))
+                range.addLine(to: CGPoint(x: position.x, y: y(point.upperVoltage)))
+                UIColor.systemBlue.withAlphaComponent(0.35).setStroke()
+                range.lineWidth = min(6, max(2, area.width / CGFloat(points.count) * 0.35))
+                range.lineCapStyle = .round
+                range.stroke()
+            }
+            previous = point
+        }
+        UIColor.systemBlue.setStroke(); path.lineWidth = 2; path.stroke()
+        UIColor.systemBlue.setFill()
+        UIBezierPath(ovalIn: CGRect(x: x(last.latestElapsed) - 2.5, y: y(last.voltage) - 2.5, width: 5, height: 5)).fill()
+        if let point = points.first(where: { $0.elapsed == selectedElapsed }) {
+            let cursor = UIBezierPath()
+            cursor.move(to: CGPoint(x: x(point.latestElapsed), y: area.minY))
+            cursor.addLine(to: CGPoint(x: x(point.latestElapsed), y: area.maxY))
+            UIColor.label.withAlphaComponent(0.5).setStroke(); cursor.lineWidth = 1; cursor.stroke()
+            let detail = point.minimumVoltage == nil
+                ? String(format: "第 %.0f 秒 · 抽样 %.2f V", point.elapsed, point.voltage)
+                : String(format: "%.0f–%.0f 秒 · 最低 %.2f V · 最高 %.2f V\n最新 %.2f V", point.elapsed,
+                    point.latestElapsed, point.lowerVoltage, point.upperVoltage, point.voltage)
+            (detail as NSString).draw(in: CGRect(x: 4, y: bounds.height - 66, width: bounds.width - 8, height: 42), withAttributes: attributes)
+        } else {
+            ("轻点或左右滑动查看区间电压" as NSString).draw(at: CGPoint(x: 4, y: bounds.height - 58), withAttributes: attributes)
+        }
+        func elapsedLabel(_ seconds: Double) -> NSString {
+            String(format: "%02d:%02d", Int(seconds) / 60, Int(seconds) % 60) as NSString
+        }
+        let start = elapsedLabel(first.elapsed), end = elapsedLabel(last.latestElapsed)
+        start.draw(at: CGPoint(x: area.minX, y: area.maxY + 5), withAttributes: attributes)
+        end.draw(at: CGPoint(x: max(area.minX, area.maxX - end.size(withAttributes: attributes).width), y: area.maxY + 5), withAttributes: attributes)
+        let note = hasExtrema ? "蓝线：区间最新电压 · 竖条：最低至最高" : "旧记录仅保存抽样，无法补回瞬时压降"
+        (note as NSString).draw(in: CGRect(x: 4, y: bounds.height - 22, width: bounds.width - 8, height: 20), withAttributes: attributes)
+    }
+}

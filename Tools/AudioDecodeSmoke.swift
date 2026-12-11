@@ -1,1 +1,60 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBBVkZvdW5kYXRpb24NCg0KQG1haW4NCnN0cnVjdCBBdWRpb0RlY29kZVNtb2tlIHsNCiAgICBzdGF0aWMgZnVuYyBtYWluKCkgdGhyb3dzIHsNCiAgICAgICAgZm9yIChuYW1lLCByYXRlLCBiaXRzKSBpbiBbKCI0NDEwMCIsIDQ0MTAwLCBVSW50NjQoMHg0MDAwMDApKSwgKCI0ODAwMCIsIDQ4MDAwLCBVSW50NjQoMHg4MDAwMDApKV0gew0KICAgICAgICAgICAgbGV0IGRlY29kZXIgPSB0cnkgTmF0aXZlQXVkaW9EZWNvZGVyKGZvcm1hdDogUmVjZWl2ZXJBdWRpb0Zvcm1hdChiaXRzOiBiaXRzKSkNCiAgICAgICAgICAgIGxldCB3aXJlID0gW1VJbnQ4XSh0cnkgRGF0YShjb250ZW50c09mOiBVUkwoZmlsZVVSTFdpdGhQYXRoOiBDb21tYW5kTGluZS5hcmd1bWVudHNbMV0pLmFwcGVuZGluZ1BhdGhDb21wb25lbnQobmFtZSArICIuYWFjIikpKQ0KICAgICAgICAgICAgdmFyIG9mZnNldCA9IDAsIGZyYW1lcyA9IDAsIGVuZXJneSA9IFtEb3VibGVdKHJlcGVhdGluZzogMCwgY291bnQ6IDIpDQogICAgICAgICAgICB3aGlsZSBvZmZzZXQgKyA3IDw9IHdpcmUuY291bnQgew0KICAgICAgICAgICAgICAgIGd1YXJkIHdpcmVbb2Zmc2V0XSA9PSAweGZmLCB3aXJlW29mZnNldCArIDFdICYgMHhmNiA9PSAweGYwIGVsc2UgeyBmYXRhbEVycm9yKCJJbnZhbGlkIEFEVFMgZml4dHVyZSIpIH0NCiAgICAgICAgICAgICAgICBsZXQgbGVuZ3RoID0gKEludCh3aXJlW29mZnNldCArIDNdICYgMykgPDwgMTEpIHwgKEludCh3aXJlW29mZnNldCArIDRdKSA8PCAzKSB8IEludCh3aXJlW29mZnNldCArIDVdID4+IDUpDQogICAgICAgICAgICAgICAgbGV0IGhlYWRlciA9IHdpcmVbb2Zmc2V0ICsgMV0gJiAxID09IDEgPyA3IDogOQ0KICAgICAgICAgICAgICAgIGd1YXJkIGxlbmd0aCA+IGhlYWRlciwgb2Zmc2V0ICsgbGVuZ3RoIDw9IHdpcmUuY291bnQgZWxzZSB7IGZhdGFsRXJyb3IoIlRydW5jYXRlZCBmaXh0dXJlIikgfQ0KICAgICAgICAgICAgICAgIGlmIGxldCBwY20gPSB0cnkgZGVjb2Rlci5kZWNvZGUoRGF0YSh3aXJlWyhvZmZzZXQgKyBoZWFkZXIpLi48KG9mZnNldCArIGxlbmd0aCldKSksIGxldCBjaGFubmVscyA9IHBjbS5mbG9hdENoYW5uZWxEYXRhIHsNCiAgICAgICAgICAgICAgICAgICAgZm9yIGNoYW5uZWwgaW4gMC4uPDIgew0KICAgICAgICAgICAgICAgICAgICAgICAgZm9yIGZyYW1lIGluIDAuLjxJbnQocGNtLmZyYW1lTGVuZ3RoKSB7IGVuZXJneVtjaGFubmVsXSArPSBwb3coRG91YmxlKGNoYW5uZWxzW2NoYW5uZWxdW2ZyYW1lXSksIDIpIH0NCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICBmcmFtZXMgKz0gSW50KHBjbS5mcmFtZUxlbmd0aCkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgb2Zmc2V0ICs9IGxlbmd0aA0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgLy8gSW5kZXBlbmRlbnRseSBlbmNvZGVkIG9uZS1zZWNvbmQgc2luZSwgbGVmdCAwLjUgYW1wbGl0dWRlLCByaWdodCAwLjI1Lg0KICAgICAgICAgICAgZ3VhcmQgZnJhbWVzID49IHJhdGUsIGZyYW1lcyA8IHJhdGUgKyA4MTkyIGVsc2UgeyBmYXRhbEVycm9yKCJVbmV4cGVjdGVkIEFBQyBzYW1wbGUgY291bnQ6IFwoZnJhbWVzKSIpIH0NCiAgICAgICAgICAgIGxldCBybXMgPSBlbmVyZ3kubWFwIHsgc3FydCgkMCAvIERvdWJsZShmcmFtZXMpKSB9DQogICAgICAgICAgICBndWFyZCAoMC4zMC4uLjAuMzgpLmNvbnRhaW5zKHJtc1swXSksICgwLjE1Li4uMC4yMCkuY29udGFpbnMocm1zWzFdKSBlbHNlIHsgZmF0YWxFcnJvcigiV3JvbmcgZGVjb2RlZCBjaGFubmVscy9hbXBsaXR1ZGU6IFwocm1zKSIpIH0NCiAgICAgICAgICAgIHByaW50KCJQQVNTOiBBQUMtTEMgXChyYXRlKSBIeiBzdGVyZW8gZGVjb2RlZCBcKGZyYW1lcykgZnJhbWVzOyBSTVMgXChybXMpIikNCiAgICAgICAgfQ0KICAgICAgICBmb3IgKGJpdHMsIHJhdGUpIGluIFsoVUludDY0KDB4MTAwMDAwMDApLCAxNjAwMCksIChVSW50NjQoMHgyMDAwMDAwMCksIDI0MDAwKSwgKFVJbnQ2NCgweDQwMDAwMDAwKSwgNDgwMDApXSB7DQogICAgICAgICAgICBsZXQgZW5jb2RlciA9IHRyeSBOYXRpdmVPcHVzRW5jb2RlcihyYXRlOiByYXRlKQ0KICAgICAgICAgICAgbGV0IGRlY29kZXIgPSB0cnkgTmF0aXZlQXVkaW9EZWNvZGVyKGZvcm1hdDogUmVjZWl2ZXJBdWRpb0Zvcm1hdChiaXRzOiBiaXRzKSkNCiAgICAgICAgICAgIHZhciB0b3RhbCA9IDAsIGVuZXJneSA9IDAuMCwgcGFja2V0cyA9IDANCiAgICAgICAgICAgIGZvciBwYWNrZXRJbmRleCBpbiAwLi48NTAgew0KICAgICAgICAgICAgICAgIHZhciBpbnB1dCA9IERhdGEoKQ0KICAgICAgICAgICAgICAgIGZvciBmcmFtZSBpbiAwLi48KHJhdGUgLyA1MCkgew0KICAgICAgICAgICAgICAgICAgICBsZXQgdCA9IERvdWJsZShwYWNrZXRJbmRleCAqIChyYXRlIC8gNTApICsgZnJhbWUpIC8gRG91YmxlKHJhdGUpDQogICAgICAgICAgICAgICAgICAgIGxldCBzYW1wbGUgPSBVSW50MTYoYml0UGF0dGVybjogSW50MTYoc2luKHQgKiAyICogLnBpICogNDQwKSAqIDE2Mzg0KSkNCiAgICAgICAgICAgICAgICAgICAgaW5wdXQuYXBwZW5kKFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogc2FtcGxlID4+IDgpKTsgaW5wdXQuYXBwZW5kKFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogc2FtcGxlKSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgaWYgbGV0IHBheWxvYWQgPSB0cnkgZW5jb2Rlci5lbmNvZGUoaW5wdXQpIHsNCiAgICAgICAgICAgICAgICAgICAgcGFja2V0cyArPSAxDQogICAgICAgICAgICAgICAgICAgIGlmIGxldCBkZWNvZGVkID0gdHJ5IGRlY29kZXIuZGVjb2RlKHBheWxvYWQpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIHRvdGFsICs9IEludChkZWNvZGVkLmZyYW1lTGVuZ3RoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgZm9yIGZyYW1lIGluIDAuLjxJbnQoZGVjb2RlZC5mcmFtZUxlbmd0aCkgeyBlbmVyZ3kgKz0gcG93KERvdWJsZShkZWNvZGVkLmZsb2F0Q2hhbm5lbERhdGEhWzBdW2ZyYW1lXSksIDIpIH0NCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGxldCBybXMgPSBzcXJ0KGVuZXJneSAvIERvdWJsZSh0b3RhbCkpDQogICAgICAgICAgICBndWFyZCBwYWNrZXRzID09IDUwLCB0b3RhbCA+PSByYXRlICogOSAvIDEwLCB0b3RhbCA8PSByYXRlLA0KICAgICAgICAgICAgICAgICAgKDAuMzAuLi4wLjM5KS5jb250YWlucyhybXMpIGVsc2UgeyBmYXRhbEVycm9yKCJPcHVzIFwocmF0ZSkgZmFpbGVkOiBcKHBhY2tldHMpIHBhY2tldHMsIFwodG90YWwpIGZyYW1lcywgUk1TIFwocm1zKSIpIH0NCiAgICAgICAgICAgIHByaW50KCJQQVNTOiBPcHVzIFwocmF0ZSkgSHogbW9ubzogXChwYWNrZXRzKSByYXcgcGFja2V0cywgXCh0b3RhbCkgZGVjb2RlZCBmcmFtZXM7IFJNUyBcKHJtcykiKQ0KICAgICAgICB9DQogICAgICAgIGxldCBwY20gPSB0cnkgTmF0aXZlQXVkaW9EZWNvZGVyKGZvcm1hdDogUmVjZWl2ZXJBdWRpb0Zvcm1hdChiaXRzOiAweDgwMDApKQ0KICAgICAgICBsZXQgYnVmZmVyID0gdHJ5IHBjbS5kZWNvZGUoRGF0YShbMHg3ZiwweGZmLDB4ODAsMHgwMF0pKSENCiAgICAgICAgZ3VhcmQgYnVmZmVyLmZyYW1lTGVuZ3RoID09IDEsIGJ1ZmZlci5mbG9hdENoYW5uZWxEYXRhIVswXVswXSA+IDAuOTksIGJ1ZmZlci5mbG9hdENoYW5uZWxEYXRhIVsxXVswXSA9PSAtMSBlbHNlIHsgZmF0YWxFcnJvcigiUENNIGVuZGlhbm5lc3MvY2hhbm5lbCByZWdyZXNzaW9uIikgfQ0KICAgICAgICBkbyB7IF8gPSB0cnkgcGNtLmRlY29kZShEYXRhKFsxXSkpOyBmYXRhbEVycm9yKCJBY2NlcHRlZCBwYXJ0aWFsIFBDTSBmcmFtZSIpIH0gY2F0Y2gge30NCiAgICAgICAgcHJpbnQoIlBBU1M6IFBDTSBieXRlIG9yZGVyLCBzdGVyZW8gY2hhbm5lbHMgYW5kIHBhcnRpYWwtZnJhbWUgcmVqZWN0aW9uIikNCiAgICB9DQp9DQo=
+import Foundation
+import AVFoundation
+
+@main
+struct AudioDecodeSmoke {
+    static func main() throws {
+        for (name, rate, bits) in [("44100", 44100, UInt64(0x400000)), ("48000", 48000, UInt64(0x800000))] {
+            let decoder = try NativeAudioDecoder(format: ReceiverAudioFormat(bits: bits))
+            let wire = [UInt8](try Data(contentsOf: URL(fileURLWithPath: CommandLine.arguments[1]).appendingPathComponent(name + ".aac")))
+            var offset = 0, frames = 0, energy = [Double](repeating: 0, count: 2)
+            while offset + 7 <= wire.count {
+                guard wire[offset] == 0xff, wire[offset + 1] & 0xf6 == 0xf0 else { fatalError("Invalid ADTS fixture") }
+                let length = (Int(wire[offset + 3] & 3) << 11) | (Int(wire[offset + 4]) << 3) | Int(wire[offset + 5] >> 5)
+                let header = wire[offset + 1] & 1 == 1 ? 7 : 9
+                guard length > header, offset + length <= wire.count else { fatalError("Truncated fixture") }
+                if let pcm = try decoder.decode(Data(wire[(offset + header)..<(offset + length)])), let channels = pcm.floatChannelData {
+                    for channel in 0..<2 {
+                        for frame in 0..<Int(pcm.frameLength) { energy[channel] += pow(Double(channels[channel][frame]), 2) }
+                    }
+                    frames += Int(pcm.frameLength)
+                }
+                offset += length
+            }
+            // Independently encoded one-second sine, left 0.5 amplitude, right 0.25.
+            guard frames >= rate, frames < rate + 8192 else { fatalError("Unexpected AAC sample count: \(frames)") }
+            let rms = energy.map { sqrt($0 / Double(frames)) }
+            guard (0.30...0.38).contains(rms[0]), (0.15...0.20).contains(rms[1]) else { fatalError("Wrong decoded channels/amplitude: \(rms)") }
+            print("PASS: AAC-LC \(rate) Hz stereo decoded \(frames) frames; RMS \(rms)")
+        }
+        for (bits, rate) in [(UInt64(0x10000000), 16000), (UInt64(0x20000000), 24000), (UInt64(0x40000000), 48000)] {
+            let encoder = try NativeOpusEncoder(rate: rate)
+            let decoder = try NativeAudioDecoder(format: ReceiverAudioFormat(bits: bits))
+            var total = 0, energy = 0.0, packets = 0
+            for packetIndex in 0..<50 {
+                var input = Data()
+                for frame in 0..<(rate / 50) {
+                    let t = Double(packetIndex * (rate / 50) + frame) / Double(rate)
+                    let sample = UInt16(bitPattern: Int16(sin(t * 2 * .pi * 440) * 16384))
+                    input.append(UInt8(truncatingIfNeeded: sample >> 8)); input.append(UInt8(truncatingIfNeeded: sample))
+                }
+                if let payload = try encoder.encode(input) {
+                    packets += 1
+                    if let decoded = try decoder.decode(payload) {
+                        total += Int(decoded.frameLength)
+                        for frame in 0..<Int(decoded.frameLength) { energy += pow(Double(decoded.floatChannelData![0][frame]), 2) }
+                    }
+                }
+            }
+            let rms = sqrt(energy / Double(total))
+            guard packets == 50, total >= rate * 9 / 10, total <= rate,
+                  (0.30...0.39).contains(rms) else { fatalError("Opus \(rate) failed: \(packets) packets, \(total) frames, RMS \(rms)") }
+            print("PASS: Opus \(rate) Hz mono: \(packets) raw packets, \(total) decoded frames; RMS \(rms)")
+        }
+        let pcm = try NativeAudioDecoder(format: ReceiverAudioFormat(bits: 0x8000))
+        let buffer = try pcm.decode(Data([0x7f,0xff,0x80,0x00]))!
+        guard buffer.frameLength == 1, buffer.floatChannelData![0][0] > 0.99, buffer.floatChannelData![1][0] == -1 else { fatalError("PCM endianness/channel regression") }
+        do { _ = try pcm.decode(Data([1])); fatalError("Accepted partial PCM frame") } catch {}
+        print("PASS: PCM byte order, stereo channels and partial-frame rejection")
+    }
+}

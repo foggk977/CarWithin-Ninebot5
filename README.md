@@ -1,1 +1,68 @@
-IyBDYXJXaXRoaW7vvIjnsr7nroDniYjvvJrmtY/op4jlmaggKyDkuZ3lj7cgNSDlr7jvvIkNCg0KW0VuZ2xpc2hdKFJFQURNRS5lbi5tZCkgwrcgKirnroDkvZPkuK3mlocqKg0KDQpbIVtQbGF0Zm9ybTogaU9TIDE2LjArXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL2lPUy0xNi4wJTJCLWJsdWUpXSgj5LiL6L295LiO5a6J6KOFKSBbIVtPdXRwdXRzXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL+i+k+WHui3mtY/op4jlmaglMjAlMkIlMjDkuZ3lj7c15a+4LWJyaWdodGdyZWVuKV0oI+W9k+WJjei+k+WHuikNCg0KPiDov5nmmK/ku44gW3htejI4L0NhcldpdGhpbl0oaHR0cHM6Ly9naXRodWIuY29tL3htejI4L0NhcldpdGhpbikg57K+566A6ICM5p2l55qE5YiG5pSv77yaKirlvZPliY3ovpPlh7rlj6rkv53nlZnjgIzmtY/op4jlmajjgI3lkozjgIzkuZ3lj7cgNSDlr7jjgI0qKu+8jOWFtuS9mei9puWei+OAgeWTgeeJjOS4juWNj+iurui+k+WHuu+8iOaYpemjjuOAgeaegeaguOOAgeWPsOmTg+OAgeWHr+i2iuOAgeacrOeUsOOAgeaXoOaegeOAgeWNh+S7leOAgemSseaxn+OAgemmlumpseOAgei1m+enkem+meOAgeixqueIteOAgeW8oOmbquOAgei0nee6s+WIqeOAgeaRqeaJmOiOq+mHjOWwvO+8jOS7peWPiiBDYXJMaWZlIC8gQ2FyTGluayAvIEFpclBsYXnvvInlnYflt7Lku47mupDnoIHjgIHlt6XnqIvmlofku7bkuI7mlofmoaPkuK3liKDpmaTjgIINCg0K5L+d55WZ55qE6IO95Yqb77ya5Lmd5Y+3IDUg5a+4IEguMjY0IOaKleWxj++8iDg0OMOXNDgwIC8gMzAgRlBTIC8gVURQIDUwMTLCtzUwMTPvvInjgIHkuZ3lj7fok53niZnphY3lr7nkuI7oh6rliqjllKTphpLjgIFCTVMg55S15rGg5Y2h54mH5ZCI5oiQ44CB5a6e5pe25rS75Yqo77yITGl2ZSBBY3Rpdml0ee+8ieOAgea1j+iniOWZqOWxgOWfn+e9keaKleWxj++8iEhUVFAgLyBIVFRQU++8ieOAgVdpLUZpIOmihOiuvuOAgeiviuaWreaXpeW/l+S4juabtOaWsOajgOafpeOAgg0KDQojIyDlvZPliY3ovpPlh7oNCg0KfCDovpPlh7ogfCDnlKjpgJQgfCDlhbPplK7or7TmmI4gfA0KfCAtLS0gfCAtLS0gfCAtLS0gfA0KfCAqKua1j+iniOWZqCoqIHwg5Zyo5ZCM5LiA5bGA5Z+f572R55qE5bmz5p2/IC8g55S16ISRIC8g6L2m5py65rWP6KeI5Zmo5o6l5pS255S76Z2iIHwgSFRUUCA5ODg477yITVNF77yJ44CBSFRUUFMgOTg4Oe+8iFdlYkNvZGVjc++8ie+8jOaUr+aMgeinpuaOp+WbnuS8oOS4jiBXaS1GaSDkvLTpn7MgfA0KfCAqKuS5neWPtyA1IOWvuCoqIHwg5oqV5bGP5Yiw5Lmd5Y+3IDUg5a+45Luq6KGoIHwgODQ4w5c0ODDjgIFILjI2NCBCYXNlbGluZeOAgTMwIEZQU++8jFVEUCA1MDEyIC8gNTAxM++8m+WPr+WQiOaIkCBCTVMg55S15rGg5Y2h54mHIHwNCg0K44CM6K6+572uIOKGkiDlvZPliY3ovpPlh7rjgI3kuK3lj6rmnInov5nkuKTkuKrpgInpobnvvIzliIbliKvlr7nlupTmjIHkuYXlgLwgYDBg77yI5rWP6KeI5Zmo77yJ5LiOIGA1YO+8iOS5neWPtyA1IOWvuO+8ieKAlOKAlOS/neeVmeaXp+WAvOS7peWFjeWNh+e6p+WQjumAieaLqemUmeS5seOAgg0KDQohW0NhcldpdGhpbiDov57mjqXnpLrmhI/lm75dKGRvY3MvaW1hZ2VzL2NhcndpdGhpbi1jb25uZWN0aW9ucy16aC5wbmcpDQoNCiMjIOS4i+i9veS4juWuieijhQ0KDQrku47mnKzku5PlupPnmoQgW0dpdEh1YiBSZWxlYXNlc10oaHR0cHM6Ly9naXRodWIuY29tL3htejI4L0NhcldpdGhpbi9yZWxlYXNlcykg6I635Y+WIElQQeOAguW9k+WJjeS7o+eggeS4uueyvueugOWIhuaUr++8jOiLpemcgOimgeWumOaWueWkmui9puWei+eJiOacrOivt+S9v+eUqOS4iua4uOWPkeW4g+WMheOAgg0KDQotIOS4i+i9vSBgQ2FyV2l0aGluLTEuMS4yLXVuc2lnbmVkLmlwYWDvvIznlKjkvaDnmoTkvqfovb3lt6Xlhbfnrb7lkI3lronoo4XjgIIqKuimhuebluabtOaWsOaXtuayv+eUqOWOn+adpeeahCBCdW5kbGUgSUQg5LiO562+5ZCN6YWN572uKirvvIzku6Xkv53nlZkgV2ktRmkg6aKE6K6+5LiO6L2m6L6G6K6w5b2V44CCDQotIOacgOS9jiBpT1MgLyBpUGFkT1MgMTYuMO+8iGFybTY077yJ44CCQXBwIOS9v+eUqCBpT1Mg56eB5pyJ5o6l5Y+j77yM57O757uf5Y2H57qn5ZCO5Y+v6IO96ZyA6KaB6YeN5paw6aqM6K+B5YW85a655oCn44CCDQoNCiMjIOS4ieatpeW8gOWniw0KDQoxLiAqKuWKoOWFpSBXaS1GaSoq77ya5Lu75L2V5qih5byP6YO96KaB5rGC6L+Q6KGMIENhcldpdGhpbiDnmoQgaVBob25lIOWFiOWKoOWFpeS4gOS4qiBXaS1Gae+8iOaXoOmcgOS6kuiBlOe9ke+8m+aKleWxj+WIsOS5neWPt+S7quihqOaXtuebtOaOpei/nuS7quihqOiHqui6q+eahOeDreeCueWNs+WPr++8ieOAguWcqOOAjFdpLUZpIOS4jue9kee7nOOAjeS/neWtmOe9kee7nOWQjeensOS4juWvhueggeOAgg0KMi4gKirpgInmi6novpPlh7rlubblkK/liqgqKu+8mg0KICAgLSAqKua1j+iniOWZqCoq77ya6YCJ44CM5rWP6KeI5Zmo44CN77yM5omT5byA44CM5bGA5Z+f572R5o6l5pS26aG144CN77yM5ZCv5YqoIENhclBsYXkg5ZCO55So5o6l5pS26K6+5aSH6K6/6ZeuIEFwcCDmmL7npLrnmoQgSFRUUCDlnLDlnYDjgIINCiAgIC0gKirkuZ3lj7cgNSDlr7gqKu+8mumAieOAjOS5neWPtyA1IOWvuOOAje+8jOWKoOWFpeS7quihqCBXaS1GaSDlkI7lnKjjgIzovpPlh7rorr7nva7jgI3loavlhpnku6rooaggSVDvvIjpu5jorqQgYDE5Mi4xNjguMS4xYO+8ie+8jOmmluasoeS9v+eUqOWPr+WcqOOAjOS5neWPt+i9pui+humFjeWvueOAjeWujOaIkOiTneeJmemFjeWvueS7peWQr+eUqOiHquWKqOWUpOmGku+8jOeEtuWQjuWQr+WKqCBDYXJQbGF544CCDQozLiAqKuWBnOatouWFseS6qyoq77ya5bGA5Z+f572R5o6l5pS26aG15rKh5pyJ55m75b2V5qCh6aqM77yM5Y+v5L+h572R57uc5L2/55So77yM55So5a6M5Y+K5pe25YGc5q2iIENhclBsYXnjgIINCg0KIyMg5rWP6KeI5Zmo77yaSFRUUOOAgUhUVFBTIOS4juWjsOmfsw0KDQp8IOaWueW8jyB8IOmAgueUqOWcuuaZryB8IOm7mOiupOerr+WPoyB8DQp8IC0tLSB8IC0tLSB8IC0tLSB8DQp8IEhUVFAgfCDpppbmrKHov57mjqXjgIHmjpLmn6XnvZHnu5zvvIxNU0Ug5YW85a655pKt5pS+IHwgYDk4ODhgIHwNCnwgSFRUUFMgfCDmtY/op4jlmajmlK/mjIEgV2ViQ29kZWNz77yM5pu05L2O5bu26L+fIHwgYDk4ODlgIHwNCg0KLSAqKuS9juW7tui/nyBIVFRQUyoq77ya5YWI5Zyo5o6l5pS26K6+5aSH5omT5byAIEhUVFAg5o6l5pS26aG177yM54K544CM6YWN572uIEhUVFBT44CN77yM5qC45a+5IGlQaG9uZSDml6Xlv5fkuK3nmoTor4HkuabmjIfnurnlkI7mjInpobXpnaLlvJXlr7zlronoo4Xlubbkv6Hku7vmnKzlnLDmoLnor4HkuabjgILkvb/nlKggYHNzbGlwLmlvYCAvIGBEdWNrRE5TYCDml7bor6bop4EgW0hUVFBTIOWcsOWdgOS4juivgeS5pumFjee9rl0oSFRUUFMtU0VUVVAubWQp44CCDQotICoq5aOw6Z+z6L6T5Ye6KirvvJrpu5jorqTjgIznlLEgaVBob25lIOi+k+WHuuOAje+8m+WIh+aNouOAjOmaj+eUu+mdouS8oOi+k++8iFdpLUZp77yJ44CN5bm26YeN5ZCvIENhclBsYXkg5ZCO55Sx5rWP6KeI5Zmo5pKt5pS+5Ly06Z+z77yI6YCa6K+d5LiOIFNpcmkg5LuN5ZyoIGlQaG9uZe+8ieOAgg0KLSAqKueUu+mdouiwg+aVtCoq77ya6buY6K6k44CM6Lef6ZqP6L2m5py644CN5oyJ6aaW5Liq5rWP6KeI5Zmo56qX5Y+j5Yy56YWN5YiG6L6o546H77yb6Iul5ouJ5Ly444CB6buR5bGP5oiW5Y2h6aG/77yM5Y+v5pS55Zu65a6a5YiG6L6o546H44CBMzAgRlBT44CBSC4yNjTvvIzlubbmjInovpPlh7rljZXni6zosIPmlbTjgIxDYXJQbGF5IOaYvuekuuWMuuWfn+OAjeOAgg0KDQojIyDkuZ3lj7cgNSDlr7jku6rooagNCg0KLSAqKui/nuaOpeaWueW8jyoq77ya5Luq6KGoIFdpLUZp77yIVURQIDUwMTIgLyA1MDEz77yJ77yM6buY6K6kIElQIGAxOTIuMTY4LjEuMWDvvJvlhYjlkK/liqggQ2FyV2l0aGlu77yM5YaN5oyJ6ZyA5byA5ZCv5Lmd5Y+35Ye66KGMIEFwcOOAgg0KLSAqKuiTneeJmei9pui+hioq77ya5Zyo44CM5Lmd5Y+36L2m6L6G6YWN5a+544CN5a6M5oiQ6YWN5a+55ZCO77yM5Y+v6Ieq5Yqo5ZSk6YaS5Luq6KGo44CB5a+86Iiq5byA5aeL5ZCO56Gu6K6k44CB5aSx6IGU5ZCO5oGi5aSN5oqV5bGP44CCDQotICoq55S15rGg5Y2h54mHKirvvJrlnKjjgIzorr7nva4g4oaSIOeUteaxoOS4jiBCTVPjgI3lvIDlkK/lubbpgInlrprkv53miqTmnb8gLyDnlLXph4/orqHvvIjkuKXmoLzlj6ror7vvvInvvIzljaHniYfkvJrlkIjmiJDov5vku6rooajnlLvpnaLvvIzkuZ/lj6/mmL7npLrlnKjlrp7ml7bmtLvliqjjgILor6bop4EgW0FOVCBCTVMg5pi+56S66K+05piOXShkb2NzL2FudC1ibXMtZGlzcGxheS5tZCkg5LiOIFtCTVMg5Y2P6K6u6K+05piOXShkb2NzL2Jtcy1wcm90b2NvbHMubWQp44CCDQotICoq56uv5Y+j5Y2g55SoKirvvJroi6Xmj5DnpLogYOe7keWumiDigKY6NTAxMiDlpLHotKXvvJpBZGRyZXNzIGFscmVhZHkgaW4gdXNlYO+8jOivt+W9u+W6lemAgOWHuuS5neWPt+WHuuihjOaKleWxj+WPiuWFtuS7luaKleWxjyBBcHAg5ZCO6YeN6K+V44CCDQoNCiMjIOW4uOingemXrumimA0KDQotICoq5LiA55u05YGc5Zyo44CM5q2j5Zyo6L+e5o6lIENhclBsYXnjgI0qKu+8muetieW+hee6piA1IOenkueci+aPkOekuu+8m+ehruiupCBXaS1GaSDlkI3np7Dlr4bnoIHkuIDoh7TvvIzlvIDlhbPkuIDmrKEgaVBob25lIFdpLUZpIOmHjeivle+8m+iLpeaPkOekuuacrOWcsOe9kee7nOadg+mZkO+8jOWIsOezu+e7n+OAjOiuvue9riDihpIg6ZqQ56eB5LiO5a6J5YWo5oCnIOKGkiDmnKzlnLDnvZHnu5zjgI3lvIDlkK8gQ2FyV2l0aGlu44CCDQotICoq572R6aG15omT5LiN5byAIC8g6buR5bGPKirvvJrnoa7orqQgQ2FyUGxheSDlt7LlkK/liqjkuJTjgIzlsYDln5/nvZHmjqXmlLbpobXjgI3lt7LlvIDlkK/vvIzkuKTlj7Dorr7lpIflkIznvZHvvJvlhYjor5UgSFRUUO+8jOm7keWxj+aIluWNoemhv+aUueeUqCBILjI2NOOAgei+g+S9juWbuuWumuWIhui+qOeOh+S4jiAzMCBGUFPjgIINCi0gKirku6rooajkuI3lh7rnlLvpnaIqKu+8muehruiupCBpUGhvbmUg5bey6L+e5Luq6KGo54Ot54K544CB5Luq6KGo5aSE5LqO5LqS6IGU6aG15LiU5pyq6KKr5Y6f5Y6CIEFwcCDmiqLljaDnq6/lj6PvvJvoh6rliqjmn6Xmib7lpLHotKXml7bloavlhpnku6rooajnnJ/lrp4gSVDjgIINCi0gKirmo4Dmn6Xmm7TmlrDkuI7lj43ppogqKu+8muOAjOiuvue9riDihpIg5YWz5LqOIOKGkiDmo4Dmn6Xmm7TmlrDjgI3lj6/kuIvovb3moKHpqowgSVBB77yb6Zeu6aKY5Y+v6YCa6L+H44CM6K6+572uIOKGkiDlj43ppojkuI7lu7rorq7jgI3miJYgW0dpdEh1YiBJc3N1ZXNdKGh0dHBzOi8vZ2l0aHViLmNvbS94bXoyOC9DYXJXaXRoaW4vaXNzdWVzKSDlj43ppojvvIzor7fpmYTorr7lpIfjgIHns7vnu5/niYjmnKzjgIHovpPlh7rmlrnlvI/kuI7jgIzor4rmlq3kuI7lrp7pqowg4oaSIOaXpeW/l+OAjeeJh+aute+8iOaPkOS6pOWJjemBruaMoeS4quS6uuS/oeaBr++8ieOAgg0KDQojIyDmupDnoIHkuI7mnoTlu7oNCg0K5rqQ56CB57uT5p6E77yaYEFwcC9g77yI5Li7IEFwcO+8ieOAgWBTb3VyY2VzL1REU0NhcktpdENvcmUvYO+8iOaguOW/g+W6k++8ieOAgWBQcm9qZWN0aW9uV2lkZ2V0L2DvvIjlrp7ml7bmtLvliqjnu4Tku7bvvInjgIFgVERTQ2FyS2l0Lnhjb2RlcHJvamDjgILmnoTlu7rkuI7osIPor5Xor6bop4EgW1NPVVJDRS1CVUlMRC5tZF0oU09VUkNFLUJVSUxELm1kKeOAgmBUb29scy9nZW5lcmF0ZV9wcm9qZWN0LnB5YCDlj6/ph43mlrDnlJ/miJDlt6XnqIvmlofku7bjgIINCg0KQ2FyV2l0aGluIOWfuuS6jiBgdGRzLWNhci1raXRg77yM5a6M5pW057uE5ZCI56iL5bqP5oyJICoqQUdQTC0zLjAtb25seSoqIOWIhuWPke+8m+esrOS4ieaWuee7hOS7tuS/neeVmeWQhOiHquiuuOWPr++8jOivpuingSBbTElDRU5TRV0oTElDRU5TRSkg5LiOIFtUSElSRF9QQVJUWV9OT1RJQ0VTLnR4dF0oVEhJUkRfUEFSVFlfTk9USUNFUy50eHQp44CCQ2FyV2l0aGluIOS4jiBBcHBsZSDml6DlrpjmlrnlhbPogZTjgIINCg0KQ29weXJpZ2h0IMKpIDIwMjYgeG16MjgNCg==
+# CarWithin（精简版：浏览器 + 九号 5 寸）
+
+[English](README.en.md) · **简体中文**
+
+[![Platform: iOS 16.0+](https://img.shields.io/badge/iOS-16.0%2B-blue)](#下载与安装) [![Outputs](https://img.shields.io/badge/输出-浏览器%20%2B%20九号5寸-brightgreen)](#当前输出)
+
+> 这是从 [xmz28/CarWithin](https://github.com/xmz28/CarWithin) 精简而来的分支：**当前输出只保留「浏览器」和「九号 5 寸」**，其余车型、品牌与协议输出（春风、极核、台铃、凯越、本田、无极、升仕、钱江、首驱、赛科龙、豪爵、张雪、贝纳利、摩托莫里尼，以及 CarLife / CarLink / AirPlay）均已从源码、工程文件与文档中删除。
+
+保留的能力：九号 5 寸 H.264 投屏（848×480 / 30 FPS / UDP 5012·5013）、九号蓝牙配对与自动唤醒、BMS 电池卡片合成、实时活动（Live Activity）、浏览器局域网投屏（HTTP / HTTPS）、Wi-Fi 预设、诊断日志与更新检查。
+
+## 当前输出
+
+| 输出 | 用途 | 关键说明 |
+| --- | --- | --- |
+| **浏览器** | 在同一局域网的平板 / 电脑 / 车机浏览器接收画面 | HTTP 9888（MSE）、HTTPS 9889（WebCodecs），支持触控回传与 Wi-Fi 伴音 |
+| **九号 5 寸** | 投屏到九号 5 寸仪表 | 848×480、H.264 Baseline、30 FPS，UDP 5012 / 5013；可合成 BMS 电池卡片 |
+
+「设置 → 当前输出」中只有这两个选项，分别对应持久值 `0`（浏览器）与 `5`（九号 5 寸）——保留旧值以免升级后选择错乱。
+
+![CarWithin 连接示意图](docs/images/carwithin-connections-zh.png)
+
+## 下载与安装
+
+从本仓库的 [GitHub Releases](https://github.com/xmz28/CarWithin/releases) 获取 IPA。当前代码为精简分支，若需要官方多车型版本请使用上游发布包。
+
+- 下载 `CarWithin-1.1.2-unsigned.ipa`，用你的侧载工具签名安装。**覆盖更新时沿用原来的 Bundle ID 与签名配置**，以保留 Wi-Fi 预设与车辆记录。
+- 最低 iOS / iPadOS 16.0（arm64）。App 使用 iOS 私有接口，系统升级后可能需要重新验证兼容性。
+
+## 三步开始
+
+1. **加入 Wi-Fi**：任何模式都要求运行 CarWithin 的 iPhone 先加入一个 Wi-Fi（无需互联网；投屏到九号仪表时直接连仪表自身的热点即可）。在「Wi-Fi 与网络」保存网络名称与密码。
+2. **选择输出并启动**：
+   - **浏览器**：选「浏览器」，打开「局域网接收页」，启动 CarPlay 后用接收设备访问 App 显示的 HTTP 地址。
+   - **九号 5 寸**：选「九号 5 寸」，加入仪表 Wi-Fi 后在「输出设置」填写仪表 IP（默认 `192.168.1.1`），首次使用可在「九号车辆配对」完成蓝牙配对以启用自动唤醒，然后启动 CarPlay。
+3. **停止共享**：局域网接收页没有登录校验，可信网络使用，用完及时停止 CarPlay。
+
+## 浏览器：HTTP、HTTPS 与声音
+
+| 方式 | 适用场景 | 默认端口 |
+| --- | --- | --- |
+| HTTP | 首次连接、排查网络，MSE 兼容播放 | `9888` |
+| HTTPS | 浏览器支持 WebCodecs，更低延迟 | `9889` |
+
+- **低延迟 HTTPS**：先在接收设备打开 HTTP 接收页，点「配置 HTTPS」，核对 iPhone 日志中的证书指纹后按页面引导安装并信任本地根证书。使用 `sslip.io` / `DuckDNS` 时详见 [HTTPS 地址与证书配置](HTTPS-SETUP.md)。
+- **声音输出**：默认「由 iPhone 输出」；切换「随画面传输（Wi-Fi）」并重启 CarPlay 后由浏览器播放伴音（通话与 Siri 仍在 iPhone）。
+- **画面调整**：默认「跟随车机」按首个浏览器窗口匹配分辨率；若拉伸、黑屏或卡顿，可改固定分辨率、30 FPS、H.264，并按输出单独调整「CarPlay 显示区域」。
+
+## 九号 5 寸仪表
+
+- **连接方式**：仪表 Wi-Fi（UDP 5012 / 5013），默认 IP `192.168.1.1`；先启动 CarWithin，再按需开启九号出行 App。
+- **蓝牙车辆**：在「九号车辆配对」完成配对后，可自动唤醒仪表、导航开始后确认、失联后恢复投屏。
+- **电池卡片**：在「设置 → 电池与 BMS」开启并选定保护板 / 电量计（严格只读），卡片会合成进仪表画面，也可显示在实时活动。详见 [ANT BMS 显示说明](docs/ant-bms-display.md) 与 [BMS 协议说明](docs/bms-protocols.md)。
+- **端口占用**：若提示 `绑定 …:5012 失败：Address already in use`，请彻底退出九号出行投屏及其他投屏 App 后重试。
+
+## 常见问题
+
+- **一直停在「正在连接 CarPlay」**：等待约 5 秒看提示；确认 Wi-Fi 名称密码一致，开关一次 iPhone Wi-Fi 重试；若提示本地网络权限，到系统「设置 → 隐私与安全性 → 本地网络」开启 CarWithin。
+- **网页打不开 / 黑屏**：确认 CarPlay 已启动且「局域网接收页」已开启，两台设备同网；先试 HTTP，黑屏或卡顿改用 H.264、较低固定分辨率与 30 FPS。
+- **仪表不出画面**：确认 iPhone 已连仪表热点、仪表处于互联页且未被原厂 App 抢占端口；自动查找失败时填写仪表真实 IP。
+- **检查更新与反馈**：「设置 → 关于 → 检查更新」可下载校验 IPA；问题可通过「设置 → 反馈与建议」或 [GitHub Issues](https://github.com/xmz28/CarWithin/issues) 反馈，请附设备、系统版本、输出方式与「诊断与实验 → 日志」片段（提交前遮挡个人信息）。
+
+## 源码与构建
+
+源码结构：`App/`（主 App）、`Sources/TDSCarKitCore/`（核心库）、`ProjectionWidget/`（实时活动组件）、`TDSCarKit.xcodeproj`。构建与调试详见 [SOURCE-BUILD.md](SOURCE-BUILD.md)。`Tools/generate_project.py` 可重新生成工程文件。
+
+CarWithin 基于 `tds-car-kit`，完整组合程序按 **AGPL-3.0-only** 分发；第三方组件保留各自许可，详见 [LICENSE](LICENSE) 与 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)。CarWithin 与 Apple 无官方关联。
+
+Copyright © 2026 xmz28

@@ -1,1 +1,12 @@
-IyEvYmluL2Jhc2gNCnNldCAtZXVvIHBpcGVmYWlsDQpwcm9qZWN0X3Jvb3Q9IiQoY2QgIiQoZGlybmFtZSAiJDAiKS8uLiIgJiYgcHdkKSINCmJ1aWxkX3Jvb3Q9IiR7VERTX0NBUl9LSVRfQlVJTERfRElSOi0vcHJpdmF0ZS90bXAvdGRzLWNhcmtpdC1uYXRpdmUtYnVpbGR9Ig0KcHl0aG9uMyAiJHByb2plY3Rfcm9vdC9Ub29scy9nZW5lcmF0ZV9wcm9qZWN0LnB5Ig0KeGNvZGVidWlsZCAtcHJvamVjdCAiJHByb2plY3Rfcm9vdC9URFNDYXJLaXQueGNvZGVwcm9qIiAtc2NoZW1lIFREU0NhcktpdCBcDQogIC1jb25maWd1cmF0aW9uIERlYnVnIC1kZXN0aW5hdGlvbiAncGxhdGZvcm09bWFjT1MsdmFyaWFudD1NYWMgQ2F0YWx5c3QnIFwNCiAgLWRlcml2ZWREYXRhUGF0aCAiJGJ1aWxkX3Jvb3QiIENPREVfU0lHTl9JREVOVElUWT0tIENPREVfU0lHTklOR19BTExPV0VEPVlFUyBidWlsZA0KYXBwX3BhdGg9IiRidWlsZF9yb290L0J1aWxkL1Byb2R1Y3RzL0RlYnVnLW1hY2NhdGFseXN0L1REU0NhcktpdC5hcHAiDQpjb2Rlc2lnbiAtLXZlcmlmeSAtLWRlZXAgLS1zdHJpY3QgIiRhcHBfcGF0aCINCmlmIFtbICIkezE6LX0iID09ICItLW9wZW4iIF1dOyB0aGVuIG9wZW4gIiRhcHBfcGF0aCI7IGZpDQpwcmludGYgJ1xuQnVpbHQgYXBwOiAlc1xuJyAiJGFwcF9wYXRoIg0K
+#!/bin/bash
+set -euo pipefail
+project_root="$(cd "$(dirname "$0")/.." && pwd)"
+build_root="${TDS_CAR_KIT_BUILD_DIR:-/private/tmp/tds-carkit-native-build}"
+python3 "$project_root/Tools/generate_project.py"
+xcodebuild -project "$project_root/TDSCarKit.xcodeproj" -scheme TDSCarKit \
+  -configuration Debug -destination 'platform=macOS,variant=Mac Catalyst' \
+  -derivedDataPath "$build_root" CODE_SIGN_IDENTITY=- CODE_SIGNING_ALLOWED=YES build
+app_path="$build_root/Build/Products/Debug-maccatalyst/TDSCarKit.app"
+codesign --verify --deep --strict "$app_path"
+if [[ "${1:-}" == "--open" ]]; then open "$app_path"; fi
+printf '\nBuilt app: %s\n' "$app_path"

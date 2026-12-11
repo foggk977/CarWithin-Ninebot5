@@ -1,1 +1,65 @@
-aW1wb3J0IFVJS2l0DQoNCi8vLyBOb25pbnRlcmFjdGl2ZSBzdXJmYWNlIGZvbGxvd3MgdmlkZW8gYm91bmRzLCBpbmNsdWRpbmcgcm90YXRpb24gYW5kIGZ1bGxzY3JlZW4gY2hhbmdlcy4NCnByaXZhdGUgZmluYWwgY2xhc3MgQk1TT3ZlcmxheVN1cmZhY2U6IFVJVmlldyB7DQogICAgbGV0IGltYWdlVmlldyA9IFVJSW1hZ2VWaWV3KCkNCiAgICB2YXIgY29uZmlndXJhdGlvbiA9IEFOVEJNU0NhcmRDb25maWd1cmF0aW9uKCkgeyBkaWRTZXQgeyBzZXROZWVkc0xheW91dCgpIH0gfQ0KICAgIG92ZXJyaWRlIGluaXQoZnJhbWU6IENHUmVjdCkgew0KICAgICAgICBzdXBlci5pbml0KGZyYW1lOiBmcmFtZSkNCiAgICAgICAgaXNVc2VySW50ZXJhY3Rpb25FbmFibGVkID0gZmFsc2UNCiAgICAgICAgaW1hZ2VWaWV3LmlzQWNjZXNzaWJpbGl0eUVsZW1lbnQgPSB0cnVlDQogICAgICAgIGltYWdlVmlldy5hY2Nlc3NpYmlsaXR5TGFiZWwgPSAi55S15rGg5a6e5pe25L+h5oGvIg0KICAgICAgICBpbWFnZVZpZXcuY29udGVudE1vZGUgPSAuc2NhbGVBc3BlY3RGaXQNCiAgICAgICAgYWRkU3VidmlldyhpbWFnZVZpZXcpDQogICAgfQ0KICAgIHJlcXVpcmVkIGluaXQ/KGNvZGVyOiBOU0NvZGVyKSB7IGZhdGFsRXJyb3IoImluaXQoY29kZXI6KSBpcyBub3Qgc3VwcG9ydGVkIikgfQ0KICAgIG92ZXJyaWRlIGZ1bmMgbGF5b3V0U3Vidmlld3MoKSB7DQogICAgICAgIHN1cGVyLmxheW91dFN1YnZpZXdzKCkNCiAgICAgICAgZ3VhcmQgbGV0IGltYWdlID0gaW1hZ2VWaWV3LmltYWdlPy5jZ0ltYWdlIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBpbWFnZVZpZXcuZnJhbWUgPSBjb25maWd1cmF0aW9uLm92ZXJsYXlGcmFtZShpbjogYm91bmRzLCBpbWFnZVNpemU6IENHU2l6ZSh3aWR0aDogaW1hZ2Uud2lkdGgsIGhlaWdodDogaW1hZ2UuaGVpZ2h0KSkNCiAgICB9DQp9DQoNCi8vLyBUaGUgc2FtZSBiaXRtYXAgYW5kIG5vcm1hbGl6ZWQgcGxhY2VtZW50IGZlZWQgbG9jYWwgdmlkZW8sIE5pbmVib3QgYW5kIFpFRUhPLg0KZmluYWwgY2xhc3MgQk1TT3ZlcmxheVByZXNlbnRlciB7DQogICAgcHJpdmF0ZSBsZXQgc3VyZmFjZSA9IEJNU092ZXJsYXlTdXJmYWNlKCkNCiAgICBwcml2YXRlIHZhciBjYWNoZWRUZXh0OiBTdHJpbmc/DQogICAgcHJpdmF0ZSB2YXIgY2FjaGVkSW1hZ2U6IENHSW1hZ2U/DQogICAgcHJpdmF0ZSB2YXIgY2FjaGVkQ29uZmlndXJhdGlvbjogQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24/DQogICAgdmFyIG9uSW1hZ2U6ICgoQ0dJbWFnZT8sIEFOVEJNU0NhcmRDb25maWd1cmF0aW9uKSAtPiBWb2lkKT8NCg0KICAgIGZ1bmMgYXR0YWNoKHRvIHZpZXc6IFVJVmlldykgew0KICAgICAgICBzdXJmYWNlLnJlbW92ZUZyb21TdXBlcnZpZXcoKQ0KICAgICAgICBzdXJmYWNlLnRyYW5zbGF0ZXNBdXRvcmVzaXppbmdNYXNrSW50b0NvbnN0cmFpbnRzID0gZmFsc2UNCiAgICAgICAgc3VyZmFjZS5pc0hpZGRlbiA9IHRydWUNCiAgICAgICAgdmlldy5hZGRTdWJ2aWV3KHN1cmZhY2UpDQogICAgICAgIE5TTGF5b3V0Q29uc3RyYWludC5hY3RpdmF0ZShbc3VyZmFjZS5sZWFkaW5nQW5jaG9yLmNvbnN0cmFpbnQoZXF1YWxUbzogdmlldy5sZWFkaW5nQW5jaG9yKSwNCiAgICAgICAgICAgIHN1cmZhY2UudHJhaWxpbmdBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiB2aWV3LnRyYWlsaW5nQW5jaG9yKSwgc3VyZmFjZS50b3BBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiB2aWV3LnRvcEFuY2hvciksDQogICAgICAgICAgICBzdXJmYWNlLmJvdHRvbUFuY2hvci5jb25zdHJhaW50KGVxdWFsVG86IHZpZXcuYm90dG9tQW5jaG9yKV0pDQogICAgICAgIGNhY2hlZENvbmZpZ3VyYXRpb24gPSBuaWwNCiAgICB9DQogICAgZnVuYyB1cGRhdGUoZW5hYmxlZDogQm9vbCwgcmVhZGluZzogQU5UQk1TUmVhZGluZz8sIHN0YXR1czogU3RyaW5nLCBjb25maWd1cmF0aW9uOiBBTlRCTVNDYXJkQ29uZmlndXJhdGlvbikgew0KICAgICAgICBpZiAhZW5hYmxlZCB8fCByZWFkaW5nID09IG5pbCAmJiBjb25maWd1cmF0aW9uLmxvc3NEaXNwbGF5ID09IC5oaWRkZW4gew0KICAgICAgICAgICAgbGV0IHdhc1Zpc2libGUgPSAhc3VyZmFjZS5pc0hpZGRlbg0KICAgICAgICAgICAgc3VyZmFjZS5pc0hpZGRlbiA9IHRydWU7IGNhY2hlZFRleHQgPSBuaWw7IGNhY2hlZEltYWdlID0gbmlsOyBjYWNoZWRDb25maWd1cmF0aW9uID0gbmlsDQogICAgICAgICAgICBzdXJmYWNlLmltYWdlVmlldy5pbWFnZSA9IG5pbA0KICAgICAgICAgICAgaWYgd2FzVmlzaWJsZSB7IG9uSW1hZ2U/KG5pbCwgY29uZmlndXJhdGlvbikgfQ0KICAgICAgICAgICAgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgbGV0IHRleHQgPSByZWFkaW5nLm1hcCB7IGNvbmZpZ3VyYXRpb24ubGluZXMoZm9yOiAkMCkuam9pbmVkKHNlcGFyYXRvcjogIlxuIikgKyAifFwoJDAuc3RhdGVDb2RlKXxcKCQwLmF2YWlsYWJsZS5jb250YWlucygic3RhdGUiKSkiIH0NCiAgICAgICAgICAgID8/IChjb25maWd1cmF0aW9uLmxvc3NEaXNwbGF5ID09IC5sZWdhY3kgPyBCTVNDYXJkUmVuZGVyZXIubG9zc0xpbmVzKHN0YXR1czogc3RhdHVzKS5qb2luZWQoc2VwYXJhdG9yOiAiXG4iKSA6ICLnlLXmsaAgwrcg5peg5a6e5pe25pWw5o2uIikNCiAgICAgICAgbGV0IGNoYW5nZWQgPSB0ZXh0ICE9IGNhY2hlZFRleHQgfHwgY2FjaGVkQ29uZmlndXJhdGlvbiAhPSBjb25maWd1cmF0aW9uIHx8IHN1cmZhY2UuaXNIaWRkZW4NCiAgICAgICAgaWYgdGV4dCAhPSBjYWNoZWRUZXh0IHx8IGNhY2hlZENvbmZpZ3VyYXRpb24/LmZpZWxkcyAhPSBjb25maWd1cmF0aW9uLmZpZWxkcyB8fCBjYWNoZWRDb25maWd1cmF0aW9uPy5zdHlsZSAhPSBjb25maWd1cmF0aW9uLnN0eWxlIHx8IGNhY2hlZENvbmZpZ3VyYXRpb24/LmJhY2tncm91bmQgIT0gY29uZmlndXJhdGlvbi5iYWNrZ3JvdW5kIHx8IGNhY2hlZENvbmZpZ3VyYXRpb24/Lmxvc3NEaXNwbGF5ICE9IGNvbmZpZ3VyYXRpb24ubG9zc0Rpc3BsYXkgew0KICAgICAgICAgICAgY2FjaGVkSW1hZ2UgPSBCTVNDYXJkUmVuZGVyZXIucmVuZGVyKHJlYWRpbmcsIGNvbmZpZ3VyYXRpb246IGNvbmZpZ3VyYXRpb24sIHN0YXR1czogc3RhdHVzKQ0KICAgICAgICAgICAgc3VyZmFjZS5pbWFnZVZpZXcuaW1hZ2UgPSBjYWNoZWRJbWFnZS5tYXAgeyBVSUltYWdlKGNnSW1hZ2U6ICQwKSB9DQogICAgICAgICAgICBzdXJmYWNlLmltYWdlVmlldy5hY2Nlc3NpYmlsaXR5VmFsdWUgPSByZWFkaW5nLm1hcCB7IGNvbmZpZ3VyYXRpb24ubGluZXMoZm9yOiAkMCkuam9pbmVkKHNlcGFyYXRvcjogIu+8jCIpIH0gPz8gIuaXoOWunuaXtuaVsOaNriINCiAgICAgICAgfQ0KICAgICAgICBjYWNoZWRUZXh0ID0gdGV4dDsgY2FjaGVkQ29uZmlndXJhdGlvbiA9IGNvbmZpZ3VyYXRpb24NCiAgICAgICAgc3VyZmFjZS5jb25maWd1cmF0aW9uID0gY29uZmlndXJhdGlvbjsgc3VyZmFjZS5pc0hpZGRlbiA9IGZhbHNlDQogICAgICAgIHN1cmZhY2Uuc2V0TmVlZHNMYXlvdXQoKQ0KICAgICAgICBpZiBjaGFuZ2VkIHsgb25JbWFnZT8oY2FjaGVkSW1hZ2UsIGNvbmZpZ3VyYXRpb24pIH0NCiAgICB9DQogICAgc3RhdGljIGZ1bmMgcHJldmlldyhfIHJlYWRpbmc6IEFOVEJNU1JlYWRpbmcsIGNvbmZpZ3VyYXRpb246IEFOVEJNU0NhcmRDb25maWd1cmF0aW9uKSAtPiBDR0ltYWdlPyB7DQogICAgICAgIEJNU0NhcmRSZW5kZXJlci5yZW5kZXIocmVhZGluZywgY29uZmlndXJhdGlvbjogY29uZmlndXJhdGlvbikNCiAgICB9DQp9DQo=
+import UIKit
+
+/// Noninteractive surface follows video bounds, including rotation and fullscreen changes.
+private final class BMSOverlaySurface: UIView {
+    let imageView = UIImageView()
+    var configuration = ANTBMSCardConfiguration() { didSet { setNeedsLayout() } }
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        isUserInteractionEnabled = false
+        imageView.isAccessibilityElement = true
+        imageView.accessibilityLabel = "电池实时信息"
+        imageView.contentMode = .scaleAspectFit
+        addSubview(imageView)
+    }
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not supported") }
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        guard let image = imageView.image?.cgImage else { return }
+        imageView.frame = configuration.overlayFrame(in: bounds, imageSize: CGSize(width: image.width, height: image.height))
+    }
+}
+
+/// The same bitmap and normalized placement feed local video, Ninebot and ZEEHO.
+final class BMSOverlayPresenter {
+    private let surface = BMSOverlaySurface()
+    private var cachedText: String?
+    private var cachedImage: CGImage?
+    private var cachedConfiguration: ANTBMSCardConfiguration?
+    var onImage: ((CGImage?, ANTBMSCardConfiguration) -> Void)?
+
+    func attach(to view: UIView) {
+        surface.removeFromSuperview()
+        surface.translatesAutoresizingMaskIntoConstraints = false
+        surface.isHidden = true
+        view.addSubview(surface)
+        NSLayoutConstraint.activate([surface.leadingAnchor.constraint(equalTo: view.leadingAnchor),
+            surface.trailingAnchor.constraint(equalTo: view.trailingAnchor), surface.topAnchor.constraint(equalTo: view.topAnchor),
+            surface.bottomAnchor.constraint(equalTo: view.bottomAnchor)])
+        cachedConfiguration = nil
+    }
+    func update(enabled: Bool, reading: ANTBMSReading?, status: String, configuration: ANTBMSCardConfiguration) {
+        if !enabled || reading == nil && configuration.lossDisplay == .hidden {
+            let wasVisible = !surface.isHidden
+            surface.isHidden = true; cachedText = nil; cachedImage = nil; cachedConfiguration = nil
+            surface.imageView.image = nil
+            if wasVisible { onImage?(nil, configuration) }
+            return
+        }
+        let text = reading.map { configuration.lines(for: $0).joined(separator: "\n") + "|\($0.stateCode)|\($0.available.contains("state"))" }
+            ?? (configuration.lossDisplay == .legacy ? BMSCardRenderer.lossLines(status: status).joined(separator: "\n") : "电池 · 无实时数据")
+        let changed = text != cachedText || cachedConfiguration != configuration || surface.isHidden
+        if text != cachedText || cachedConfiguration?.fields != configuration.fields || cachedConfiguration?.style != configuration.style || cachedConfiguration?.background != configuration.background || cachedConfiguration?.lossDisplay != configuration.lossDisplay {
+            cachedImage = BMSCardRenderer.render(reading, configuration: configuration, status: status)
+            surface.imageView.image = cachedImage.map { UIImage(cgImage: $0) }
+            surface.imageView.accessibilityValue = reading.map { configuration.lines(for: $0).joined(separator: "，") } ?? "无实时数据"
+        }
+        cachedText = text; cachedConfiguration = configuration
+        surface.configuration = configuration; surface.isHidden = false
+        surface.setNeedsLayout()
+        if changed { onImage?(cachedImage, configuration) }
+    }
+    static func preview(_ reading: ANTBMSReading, configuration: ANTBMSCardConfiguration) -> CGImage? {
+        BMSCardRenderer.render(reading, configuration: configuration)
+    }
+}

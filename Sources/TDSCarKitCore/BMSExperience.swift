@@ -1,1 +1,130 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIENvbm5lY3Rpb24gc3RhZ2VzIGNvbWUgZnJvbSBCTEUgZXZlbnRzLCBuZXZlciBpbmZlcnJlZCBmcm9tIHRyYW5zbGF0ZWQgbG9nIHRleHQuDQpwdWJsaWMgZW51bSBCTVNDb25uZWN0aW9uUGhhc2U6IEVxdWF0YWJsZSB7DQogICAgY2FzZSBpZGxlLCBzY2FubmluZywgY29ubmVjdGluZywgZGlzY292ZXJpbmcsIHN1YnNjcmliaW5nLCB3YWl0aW5nRm9yRGF0YQ0KICAgIGNhc2UgcmVjZWl2aW5nLCByZWNvbm5lY3RpbmcsIG5lZWRzQWNjZXNzLCBuZWVkc0ZhbWlseSwgYmx1ZXRvb3RoVW5hdmFpbGFibGUNCn0NCg0KcHVibGljIHN0cnVjdCBCTVNDb25uZWN0aW9uUHJlc2VudGF0aW9uOiBFcXVhdGFibGUgew0KICAgIHB1YmxpYyBlbnVtIFRvbmU6IEVxdWF0YWJsZSB7IGNhc2UgbmV1dHJhbCwgd29ya2luZywgZ29vZCwgYXR0ZW50aW9uIH0NCiAgICBwdWJsaWMgZW51bSBBY3Rpb246IEVxdWF0YWJsZSB7IGNhc2UgZW5hYmxlLCBzY2FuLCByZXRyeSwgYWNjZXNzLCBmYW1pbHksIHNldHRpbmdzLCBub25lIH0NCiAgICBwdWJsaWMgbGV0IHRpdGxlOiBTdHJpbmcNCiAgICBwdWJsaWMgbGV0IGRldGFpbDogU3RyaW5nDQogICAgcHVibGljIGxldCB0b25lOiBUb25lDQogICAgcHVibGljIGxldCBhY3Rpb246IEFjdGlvbg0KICAgIHB1YmxpYyB2YXIgYWN0aW9uVGl0bGU6IFN0cmluZz8gew0KICAgICAgICBzd2l0Y2ggYWN0aW9uIHsNCiAgICAgICAgY2FzZSAuZW5hYmxlOiAi5byA5ZCv55S15rGg6K+75Y+WIg0KICAgICAgICBjYXNlIC5zY2FuOiAi5p+l5om+55S15rGgIg0KICAgICAgICBjYXNlIC5yZXRyeTogIueri+WNs+mHjeivlSINCiAgICAgICAgY2FzZSAuYWNjZXNzOiAi5qOA5p+l55m75b2V5L+h5oGvIg0KICAgICAgICBjYXNlIC5mYW1pbHk6ICLmoLjlr7nmnb/lnosiDQogICAgICAgIGNhc2UgLnNldHRpbmdzOiAi5omT5byA57O757uf6K6+572uIg0KICAgICAgICBjYXNlIC5ub25lOiBuaWwNCiAgICAgICAgfQ0KICAgIH0NCiAgICBwdWJsaWMgaW5pdChlbmFibGVkOiBCb29sLCBoYXNTZWxlY3Rpb246IEJvb2wsIGZhbWlseTogQk1TRmFtaWx5LCBwaGFzZTogQk1TQ29ubmVjdGlvblBoYXNlLA0KICAgICAgICAgICAgICAgIGhhc0ZyZXNoRGF0YTogQm9vbCwgbGFzdFJlYWRpbmdBZ2U6IFRpbWVJbnRlcnZhbD8sIHJlYXNvbjogU3RyaW5nKSB7DQogICAgICAgIGlmICFlbmFibGVkIHsNCiAgICAgICAgICAgIHRpdGxlID0gIuivu+WPluW3suWFs+mXrSI7IGRldGFpbCA9ICLlvIDlkK/lkI7or7vlj5bnlLXmsaDmlbDmja7lubbmmL7npLrljaHniYfjgIIiDQogICAgICAgICAgICB0b25lID0gLm5ldXRyYWw7IGFjdGlvbiA9IC5lbmFibGU7IHJldHVybg0KICAgICAgICB9DQogICAgICAgIGlmIGhhc0ZyZXNoRGF0YSB7DQogICAgICAgICAgICB0aXRsZSA9IGZhbWlseSA9PSAueGlhb2hhID8gIuW5v+aSreeUtemHj+ato+W4uCIgOiAi55S15rGg5pWw5o2u5q2j5bi4Ig0KICAgICAgICAgICAgbGV0IGFnZSA9IEludChtYXgoMCwgbWluKGxhc3RSZWFkaW5nQWdlID8/IDAsIDg2NDAwKSkpDQogICAgICAgICAgICBkZXRhaWwgPSAoYWdlID09IDAgPyAi5Yia5Yia5pu05pawIiA6ICJcKGFnZSkg56eS5YmN5pu05pawIikgKyAoZmFtaWx5ID09IC54aWFvaGEgPyAiIMK3IOS7heaPkOS+m+eUtemHjyIgOiAiIMK3IOW3suaUtuWIsOacieaViOWunuaXtuaVsOaNriIpDQogICAgICAgICAgICB0b25lID0gLmdvb2Q7IGFjdGlvbiA9IC5ub25lOyByZXR1cm4NCiAgICAgICAgfQ0KICAgICAgICBpZiBwaGFzZSA9PSAuYmx1ZXRvb3RoVW5hdmFpbGFibGUgew0KICAgICAgICAgICAgdGl0bGUgPSAi6JOd54mZ5pqC5LiN5Y+v55SoIjsgZGV0YWlsID0gcmVhc29uOyB0b25lID0gLmF0dGVudGlvbjsgYWN0aW9uID0gLnNldHRpbmdzOyByZXR1cm4NCiAgICAgICAgfQ0KICAgICAgICBpZiBwaGFzZSA9PSAubmVlZHNBY2Nlc3Mgew0KICAgICAgICAgICAgdGl0bGUgPSAi6K+35qOA5p+l5qih5Z2X55m75b2V5L+h5oGvIjsgZGV0YWlsID0gcmVhc29uOyB0b25lID0gLmF0dGVudGlvbjsgYWN0aW9uID0gLmFjY2VzczsgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgaWYgcGhhc2UgPT0gLm5lZWRzRmFtaWx5IHsNCiAgICAgICAgICAgIHRpdGxlID0gIuivt+aguOWvueiuvuWkh+adv+WeiyI7IGRldGFpbCA9IHJlYXNvbjsgdG9uZSA9IC5hdHRlbnRpb247IGFjdGlvbiA9IGhhc1NlbGVjdGlvbiA/IC5mYW1pbHkgOiAuc2NhbjsgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgaWYgIWhhc1NlbGVjdGlvbiB7DQogICAgICAgICAgICB0aXRsZSA9IHBoYXNlID09IC5zY2FubmluZyA/ICLmraPlnKjmn6Xmib7nlLXmsaAiIDogIua3u+WKoOS9oOeahOeUteaxoCINCiAgICAgICAgICAgIGRldGFpbCA9IHBoYXNlID09IC5zY2FubmluZyA/ICLpgInmi6norr7lpIflkI7noa7orqTmnb/lnovvvIzlho3moLjlr7npppbmibnor7vmlbDjgIIiIDogcmVhc29uDQogICAgICAgICAgICB0b25lID0gcGhhc2UgPT0gLnNjYW5uaW5nID8gLndvcmtpbmcgOiAubmV1dHJhbDsgYWN0aW9uID0gLnNjYW47IHJldHVybg0KICAgICAgICB9DQogICAgICAgIGxldCBwcmVmaXg6IFN0cmluZw0KICAgICAgICBpZiBsZXQgYWdlID0gbGFzdFJlYWRpbmdBZ2Ugew0KICAgICAgICAgICAgbGV0IHNlY29uZHMgPSBJbnQobWF4KDAsIG1pbihhZ2UsIDg2NDAwKSkpDQogICAgICAgICAgICBwcmVmaXggPSAi5LiK5qyh5pyJ5pWI5pWw5o2u77yaXChzZWNvbmRzKSDnp5LliY3jgIIiDQogICAgICAgIH0gZWxzZSB7IHByZWZpeCA9ICIiIH0NCiAgICAgICAgc3dpdGNoIHBoYXNlIHsNCiAgICAgICAgY2FzZSAuY29ubmVjdGluZzogdGl0bGUgPSAi5q2j5Zyo6L+e5o6l55S15rGgIjsgdG9uZSA9IC53b3JraW5nOyBhY3Rpb24gPSAubm9uZQ0KICAgICAgICBjYXNlIC5kaXNjb3ZlcmluZywgLnN1YnNjcmliaW5nOiB0aXRsZSA9ICLmraPlnKjlh4blpIfor7vlj5bpgJrpgZMiOyB0b25lID0gLndvcmtpbmc7IGFjdGlvbiA9IC5ub25lDQogICAgICAgIGNhc2UgLndhaXRpbmdGb3JEYXRhOiB0aXRsZSA9ICLmraPlnKjor7vlj5bpppbmibnmlbDmja4iOyB0b25lID0gLndvcmtpbmc7IGFjdGlvbiA9IC5ub25lDQogICAgICAgIGNhc2UgLnNjYW5uaW5nOiB0aXRsZSA9ICLmraPlnKjlr7vmib7lt7LpgInnlLXmsaAiOyB0b25lID0gLndvcmtpbmc7IGFjdGlvbiA9IC5ub25lDQogICAgICAgIGNhc2UgLnJlY2VpdmluZzogdGl0bGUgPSAi5pWw5o2u5bey6L+H5pyfIjsgdG9uZSA9IC5hdHRlbnRpb247IGFjdGlvbiA9IC5yZXRyeQ0KICAgICAgICBjYXNlIC5yZWNvbm5lY3Rpbmc6IHRpdGxlID0gbGFzdFJlYWRpbmdBZ2UgPT0gbmlsID8gIuetieW+hemHjeaWsOi/nuaOpSIgOiAi5pWw5o2u5bey6L+H5pyfIMK3IOato+WcqOmHjei/niI7IHRvbmUgPSAuYXR0ZW50aW9uOyBhY3Rpb24gPSAucmV0cnkNCiAgICAgICAgZGVmYXVsdDogdGl0bGUgPSAi562J5b6F55S15rGg5pWw5o2uIjsgdG9uZSA9IC5uZXV0cmFsOyBhY3Rpb24gPSAucmV0cnkNCiAgICAgICAgfQ0KICAgICAgICBkZXRhaWwgPSBwcmVmaXggKyByZWFzb24NCiAgICB9DQp9DQoNCi8vLyBBIGNvbmZpcm1lZCBtYW51YWwgZmFtaWx5IHRha2VzIHByZWNlZGVuY2Ugb3ZlciBhZHZlcnRpc2VtZW50IGhpbnRzLg0KcHVibGljIGVudW0gQk1TU2VsZWN0aW9uUG9saWN5IHsNCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgZmFtaWx5KHNhdmVkOiBTdHJpbmc/LCBpbmZlcnJlZDogQk1TRmFtaWx5PykgLT4gQk1TRmFtaWx5PyB7DQogICAgICAgIGd1YXJkIGxldCBzYXZlZCBlbHNlIHsgcmV0dXJuIGluZmVycmVkIH0NCiAgICAgICAgcmV0dXJuIEJNU0ZhbWlseShyYXdWYWx1ZTogc2F2ZWQpIC8vIFJlbW92ZWQgZmFtaWxpZXMgbmV2ZXIgc2lsZW50bHkgc3dpdGNoIHByb3RvY29scy4NCiAgICB9DQp9DQoNCi8vLyBBIHBlcmlwaGVyYWwga2VlcHMgdGhlIHJvdyB3aGVyZSBpdCB3YXMgZmlyc3Qgc2VlbiB1bnRpbCB0aGUgbmV4dCBzY2FuLg0Kc3RydWN0IEJNU1NjYW5SZXN1bHRzIHsNCiAgICBzdHJ1Y3QgRGV2aWNlOiBFcXVhdGFibGUgew0KICAgICAgICBsZXQgaWQ6IFVVSUQNCiAgICAgICAgbGV0IG5hbWU6IFN0cmluZz8NCiAgICAgICAgbGV0IGZhbWlseTogQk1TRmFtaWx5Pw0KICAgIH0NCg0KICAgIHByaXZhdGUoc2V0KSB2YXIgZGV2aWNlczogW0RldmljZV0gPSBbXQ0KICAgIHByaXZhdGUgdmFyIGluZGljZXM6IFtVVUlEOiBJbnRdID0gWzpdDQogICAgcHJpdmF0ZShzZXQpIHZhciBzaWduYWxTdHJlbmd0aDogW1VVSUQ6IEludF0gPSBbOl0NCiAgICB2YXIgY291bnQ6IEludCB7IGRldmljZXMuY291bnQgfQ0KDQogICAgc3Vic2NyaXB0KGlkOiBVVUlEKSAtPiBEZXZpY2U/IHsNCiAgICAgICAgaW5kaWNlc1tpZF0ubWFwIHsgZGV2aWNlc1skMF0gfQ0KICAgIH0NCg0KICAgIG11dGF0aW5nIGZ1bmMgcmVjb3JkKGlkOiBVVUlELCBuYW1lOiBTdHJpbmc/LCBmYW1pbHk6IEJNU0ZhbWlseT8sIHJzc2k6IEludCkgew0KICAgICAgICBsZXQgbmFtZSA9IG5hbWUuZmxhdE1hcCB7ICQwLmlzRW1wdHkgPyBuaWwgOiAkMCB9DQogICAgICAgIGlmIHJzc2kgIT0gMTI3IHsgc2lnbmFsU3RyZW5ndGhbaWRdID0gcnNzaSB9IC8vIDEyNyBtZWFucyB1bmF2YWlsYWJsZS4NCiAgICAgICAgaWYgbGV0IGluZGV4ID0gaW5kaWNlc1tpZF0gew0KICAgICAgICAgICAgbGV0IHByZXZpb3VzID0gZGV2aWNlc1tpbmRleF0NCiAgICAgICAgICAgIGxldCB1cGRhdGVkID0gRGV2aWNlKGlkOiBpZCwgbmFtZTogbmFtZSA/PyBwcmV2aW91cy5uYW1lLCBmYW1pbHk6IGZhbWlseSA/PyBwcmV2aW91cy5mYW1pbHkpDQogICAgICAgICAgICBpZiB1cGRhdGVkICE9IHByZXZpb3VzIHsgZGV2aWNlc1tpbmRleF0gPSB1cGRhdGVkIH0NCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIGluZGljZXNbaWRdID0gZGV2aWNlcy5jb3VudA0KICAgICAgICAgICAgZGV2aWNlcy5hcHBlbmQoRGV2aWNlKGlkOiBpZCwgbmFtZTogbmFtZSwgZmFtaWx5OiBmYW1pbHkpKQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovLy8gT25seSB2YWxpZCBwZXItY2VsbCB2b2x0YWdlcyBjb250cmlidXRlIHRvIGV4dHJlbWE7IHByZXNlcnZlIG1pc3Npbmcgc2xvdCBwb3NpdGlvbnMuDQpwdWJsaWMgc3RydWN0IEJNU0NlbGxTdW1tYXJ5OiBFcXVhdGFibGUgew0KICAgIHB1YmxpYyBsZXQgY2VsbHM6IFtEb3VibGU/XQ0KICAgIHB1YmxpYyBsZXQgbWluaW11bTogRG91YmxlPw0KICAgIHB1YmxpYyBsZXQgbWF4aW11bTogRG91YmxlPw0KICAgIHB1YmxpYyBsZXQgdmFsaWRDb3VudDogSW50DQogICAgcHVibGljIHZhciBkZWx0YTogRG91YmxlPyB7DQogICAgICAgIGd1YXJkIHZhbGlkQ291bnQgPj0gMiwgbGV0IG1pbmltdW0sIGxldCBtYXhpbXVtIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgcmV0dXJuIG1heGltdW0gLSBtaW5pbXVtDQogICAgfQ0KICAgIHB1YmxpYyB2YXIgbG93ZXN0U2xvdHM6IFtJbnRdIHsgY2VsbHMuaW5kaWNlcy5maWx0ZXIgeyBjZWxsc1skMF0gIT0gbmlsICYmIGNlbGxzWyQwXSA9PSBtaW5pbXVtIH0ubWFwIHsgJDAgKyAxIH0gfQ0KICAgIHB1YmxpYyB2YXIgaGlnaGVzdFNsb3RzOiBbSW50XSB7IGNlbGxzLmluZGljZXMuZmlsdGVyIHsgY2VsbHNbJDBdICE9IG5pbCAmJiBjZWxsc1skMF0gPT0gbWF4aW11bSB9Lm1hcCB7ICQwICsgMSB9IH0NCiAgICBwdWJsaWMgaW5pdChjZWxsczogW0RvdWJsZT9dKSB7DQogICAgICAgIHNlbGYuY2VsbHMgPSBjZWxscy5wcmVmaXgoNjQpLm1hcCB7IHZhbHVlIGluDQogICAgICAgICAgICBndWFyZCBsZXQgdmFsdWUsIHZhbHVlLmlzRmluaXRlLCAoMC41Li4uNikuY29udGFpbnModmFsdWUpIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgICAgIHJldHVybiB2YWx1ZQ0KICAgICAgICB9DQogICAgICAgIGxldCB2YWxpZCA9IHNlbGYuY2VsbHMuY29tcGFjdE1hcCB7ICQwIH0NCiAgICAgICAgdmFsaWRDb3VudCA9IHZhbGlkLmNvdW50OyBtaW5pbXVtID0gdmFsaWQubWluKCk7IG1heGltdW0gPSB2YWxpZC5tYXgoKQ0KICAgIH0NCn0NCg==
+import Foundation
+
+/// Connection stages come from BLE events, never inferred from translated log text.
+public enum BMSConnectionPhase: Equatable {
+    case idle, scanning, connecting, discovering, subscribing, waitingForData
+    case receiving, reconnecting, needsAccess, needsFamily, bluetoothUnavailable
+}
+
+public struct BMSConnectionPresentation: Equatable {
+    public enum Tone: Equatable { case neutral, working, good, attention }
+    public enum Action: Equatable { case enable, scan, retry, access, family, settings, none }
+    public let title: String
+    public let detail: String
+    public let tone: Tone
+    public let action: Action
+    public var actionTitle: String? {
+        switch action {
+        case .enable: "开启电池读取"
+        case .scan: "查找电池"
+        case .retry: "立即重试"
+        case .access: "检查登录信息"
+        case .family: "核对板型"
+        case .settings: "打开系统设置"
+        case .none: nil
+        }
+    }
+    public init(enabled: Bool, hasSelection: Bool, family: BMSFamily, phase: BMSConnectionPhase,
+                hasFreshData: Bool, lastReadingAge: TimeInterval?, reason: String) {
+        if !enabled {
+            title = "读取已关闭"; detail = "开启后读取电池数据并显示卡片。"
+            tone = .neutral; action = .enable; return
+        }
+        if hasFreshData {
+            title = family == .xiaoha ? "广播电量正常" : "电池数据正常"
+            let age = Int(max(0, min(lastReadingAge ?? 0, 86400)))
+            detail = (age == 0 ? "刚刚更新" : "\(age) 秒前更新") + (family == .xiaoha ? " · 仅提供电量" : " · 已收到有效实时数据")
+            tone = .good; action = .none; return
+        }
+        if phase == .bluetoothUnavailable {
+            title = "蓝牙暂不可用"; detail = reason; tone = .attention; action = .settings; return
+        }
+        if phase == .needsAccess {
+            title = "请检查模块登录信息"; detail = reason; tone = .attention; action = .access; return
+        }
+        if phase == .needsFamily {
+            title = "请核对设备板型"; detail = reason; tone = .attention; action = hasSelection ? .family : .scan; return
+        }
+        if !hasSelection {
+            title = phase == .scanning ? "正在查找电池" : "添加你的电池"
+            detail = phase == .scanning ? "选择设备后确认板型，再核对首批读数。" : reason
+            tone = phase == .scanning ? .working : .neutral; action = .scan; return
+        }
+        let prefix: String
+        if let age = lastReadingAge {
+            let seconds = Int(max(0, min(age, 86400)))
+            prefix = "上次有效数据：\(seconds) 秒前。"
+        } else { prefix = "" }
+        switch phase {
+        case .connecting: title = "正在连接电池"; tone = .working; action = .none
+        case .discovering, .subscribing: title = "正在准备读取通道"; tone = .working; action = .none
+        case .waitingForData: title = "正在读取首批数据"; tone = .working; action = .none
+        case .scanning: title = "正在寻找已选电池"; tone = .working; action = .none
+        case .receiving: title = "数据已过期"; tone = .attention; action = .retry
+        case .reconnecting: title = lastReadingAge == nil ? "等待重新连接" : "数据已过期 · 正在重连"; tone = .attention; action = .retry
+        default: title = "等待电池数据"; tone = .neutral; action = .retry
+        }
+        detail = prefix + reason
+    }
+}
+
+/// A confirmed manual family takes precedence over advertisement hints.
+public enum BMSSelectionPolicy {
+    public static func family(saved: String?, inferred: BMSFamily?) -> BMSFamily? {
+        guard let saved else { return inferred }
+        return BMSFamily(rawValue: saved) // Removed families never silently switch protocols.
+    }
+}
+
+/// A peripheral keeps the row where it was first seen until the next scan.
+struct BMSScanResults {
+    struct Device: Equatable {
+        let id: UUID
+        let name: String?
+        let family: BMSFamily?
+    }
+
+    private(set) var devices: [Device] = []
+    private var indices: [UUID: Int] = [:]
+    private(set) var signalStrength: [UUID: Int] = [:]
+    var count: Int { devices.count }
+
+    subscript(id: UUID) -> Device? {
+        indices[id].map { devices[$0] }
+    }
+
+    mutating func record(id: UUID, name: String?, family: BMSFamily?, rssi: Int) {
+        let name = name.flatMap { $0.isEmpty ? nil : $0 }
+        if rssi != 127 { signalStrength[id] = rssi } // 127 means unavailable.
+        if let index = indices[id] {
+            let previous = devices[index]
+            let updated = Device(id: id, name: name ?? previous.name, family: family ?? previous.family)
+            if updated != previous { devices[index] = updated }
+        } else {
+            indices[id] = devices.count
+            devices.append(Device(id: id, name: name, family: family))
+        }
+    }
+}
+
+/// Only valid per-cell voltages contribute to extrema; preserve missing slot positions.
+public struct BMSCellSummary: Equatable {
+    public let cells: [Double?]
+    public let minimum: Double?
+    public let maximum: Double?
+    public let validCount: Int
+    public var delta: Double? {
+        guard validCount >= 2, let minimum, let maximum else { return nil }
+        return maximum - minimum
+    }
+    public var lowestSlots: [Int] { cells.indices.filter { cells[$0] != nil && cells[$0] == minimum }.map { $0 + 1 } }
+    public var highestSlots: [Int] { cells.indices.filter { cells[$0] != nil && cells[$0] == maximum }.map { $0 + 1 } }
+    public init(cells: [Double?]) {
+        self.cells = cells.prefix(64).map { value in
+            guard let value, value.isFinite, (0.5...6).contains(value) else { return nil }
+            return value
+        }
+        let valid = self.cells.compactMap { $0 }
+        validCount = valid.count; minimum = valid.min(); maximum = valid.max()
+    }
+}

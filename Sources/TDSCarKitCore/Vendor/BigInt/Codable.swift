@@ -1,1 +1,155 @@
-Ly8NCi8vICBDb2RhYmxlLnN3aWZ0DQovLyAgQmlnSW50DQovLw0KLy8gIENyZWF0ZWQgYnkgS8Ohcm9seSBMxZFyZW50ZXkgb24gMjAxNy04LTExLg0KLy8gIENvcHlyaWdodCDCqSAyMDE2LTIwMTcgS8Ohcm9seSBMxZFyZW50ZXkuDQovLw0KDQoNCi8vIExpdHRsZS1lbmRpYW4gdG8gYmlnLWVuZGlhbg0Kc3RydWN0IFVuaXRzPFVuaXQ6IEZpeGVkV2lkdGhJbnRlZ2VyLCBXb3JkczogUmFuZG9tQWNjZXNzQ29sbGVjdGlvbj46IFJhbmRvbUFjY2Vzc0NvbGxlY3Rpb24NCndoZXJlIFdvcmRzLkVsZW1lbnQ6IEZpeGVkV2lkdGhJbnRlZ2VyLCBXb3Jkcy5JbmRleCA9PSBJbnQgew0KICAgIHR5cGVhbGlhcyBXb3JkID0gV29yZHMuRWxlbWVudA0KICAgIGxldCB3b3JkczogV29yZHMNCiAgICBpbml0KG9mIHR5cGU6IFVuaXQuVHlwZSwgXyB3b3JkczogV29yZHMpIHsNCiAgICAgICAgcHJlY29uZGl0aW9uKFdvcmQuYml0V2lkdGggJSBVbml0LmJpdFdpZHRoID09IDAgfHwgVW5pdC5iaXRXaWR0aCAlIFdvcmQuYml0V2lkdGggPT0gMCkNCiAgICAgICAgc2VsZi53b3JkcyA9IHdvcmRzDQogICAgfQ0KICAgIHZhciBjb3VudDogSW50IHsgcmV0dXJuICh3b3Jkcy5jb3VudCAqIFdvcmQuYml0V2lkdGggKyBVbml0LmJpdFdpZHRoIC0gMSkgLyBVbml0LmJpdFdpZHRoIH0NCiAgICB2YXIgc3RhcnRJbmRleDogSW50IHsgcmV0dXJuIDAgfQ0KICAgIHZhciBlbmRJbmRleDogSW50IHsgcmV0dXJuIGNvdW50IH0NCiAgICBzdWJzY3JpcHQoXyBpbmRleDogSW50KSAtPiBVbml0IHsNCiAgICAgICAgbGV0IGluZGV4ID0gY291bnQgLSAxIC0gaW5kZXgNCiAgICAgICAgaWYgVW5pdC5iaXRXaWR0aCA9PSBXb3JkLmJpdFdpZHRoIHsNCiAgICAgICAgICAgIHJldHVybiBVbml0KHdvcmRzW2luZGV4XSkNCiAgICAgICAgfQ0KICAgICAgICBlbHNlIGlmIFVuaXQuYml0V2lkdGggPiBXb3JkLmJpdFdpZHRoIHsNCiAgICAgICAgICAgIGxldCBjID0gVW5pdC5iaXRXaWR0aCAvIFdvcmQuYml0V2lkdGgNCiAgICAgICAgICAgIHZhciB1bml0OiBVbml0ID0gMA0KICAgICAgICAgICAgdmFyIGogPSAwDQogICAgICAgICAgICBmb3IgaSBpbiAoYyAqIGluZGV4KSAuLjwgU3dpZnQubWluKGMgKiAoaW5kZXggKyAxKSwgd29yZHMuZW5kSW5kZXgpIHsNCiAgICAgICAgICAgICAgICB1bml0IHw9IFVuaXQod29yZHNbaV0pIDw8IGoNCiAgICAgICAgICAgICAgICBqICs9IFdvcmQuYml0V2lkdGgNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHJldHVybiB1bml0DQogICAgICAgIH0NCiAgICAgICAgLy8gVW5pdC5iaXRXaWR0aCA8IFdvcmQuYml0V2lkdGgNCiAgICAgICAgbGV0IGMgPSBXb3JkLmJpdFdpZHRoIC8gVW5pdC5iaXRXaWR0aA0KICAgICAgICBsZXQgaSA9IGluZGV4IC8gYw0KICAgICAgICBsZXQgaiA9IGluZGV4ICUgYw0KICAgICAgICByZXR1cm4gVW5pdCh0cnVuY2F0aW5nSWZOZWVkZWQ6IHdvcmRzW2ldID4+IChqICogVW5pdC5iaXRXaWR0aCkpDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQXJyYXkgd2hlcmUgRWxlbWVudDogRml4ZWRXaWR0aEludGVnZXIgew0KICAgIC8vIEJpZy1lbmRpYW4gdG8gbGl0dGxlLWVuZGlhbg0KICAgIGluaXQ8VW5pdDogRml4ZWRXaWR0aEludGVnZXI+KGNvdW50OiBJbnQ/LCBnZW5lcmF0b3I6ICgpIHRocm93cyAtPiBVbml0PykgcmV0aHJvd3Mgew0KICAgICAgICB0eXBlYWxpYXMgV29yZCA9IEVsZW1lbnQNCiAgICAgICAgcHJlY29uZGl0aW9uKFdvcmQuYml0V2lkdGggJSBVbml0LmJpdFdpZHRoID09IDAgfHwgVW5pdC5iaXRXaWR0aCAlIFdvcmQuYml0V2lkdGggPT0gMCkNCiAgICAgICAgc2VsZiA9IFtdDQogICAgICAgIGlmIFVuaXQuYml0V2lkdGggPT0gV29yZC5iaXRXaWR0aCB7DQogICAgICAgICAgICBpZiBsZXQgY291bnQgPSBjb3VudCB7DQogICAgICAgICAgICAgICAgc2VsZi5yZXNlcnZlQ2FwYWNpdHkoY291bnQpDQogICAgICAgICAgICB9DQogICAgICAgICAgICB3aGlsZSBsZXQgdW5pdCA9IHRyeSBnZW5lcmF0b3IoKSB7DQogICAgICAgICAgICAgICAgc2VsZi5hcHBlbmQoV29yZCh1bml0KSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBlbHNlIGlmIFVuaXQuYml0V2lkdGggPiBXb3JkLmJpdFdpZHRoIHsNCiAgICAgICAgICAgIGxldCB3b3Jkc1BlclVuaXQgPSBVbml0LmJpdFdpZHRoIC8gV29yZC5iaXRXaWR0aA0KICAgICAgICAgICAgaWYgbGV0IGNvdW50ID0gY291bnQgew0KICAgICAgICAgICAgICAgIHNlbGYucmVzZXJ2ZUNhcGFjaXR5KGNvdW50ICogd29yZHNQZXJVbml0KQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgd2hpbGUgbGV0IHVuaXQgPSB0cnkgZ2VuZXJhdG9yKCkgew0KICAgICAgICAgICAgICAgIHZhciBzaGlmdCA9IFVuaXQuYml0V2lkdGggLSBXb3JkLmJpdFdpZHRoDQogICAgICAgICAgICAgICAgd2hpbGUgc2hpZnQgPj0gMCB7DQogICAgICAgICAgICAgICAgICAgIHNlbGYuYXBwZW5kKFdvcmQodHJ1bmNhdGluZ0lmTmVlZGVkOiB1bml0ID4+IHNoaWZ0KSkNCiAgICAgICAgICAgICAgICAgICAgc2hpZnQgLT0gV29yZC5iaXRXaWR0aA0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgIGxldCB1bml0c1BlcldvcmQgPSBXb3JkLmJpdFdpZHRoIC8gVW5pdC5iaXRXaWR0aA0KICAgICAgICAgICAgaWYgbGV0IGNvdW50ID0gY291bnQgew0KICAgICAgICAgICAgICAgIHNlbGYucmVzZXJ2ZUNhcGFjaXR5KChjb3VudCArIHVuaXRzUGVyV29yZCAtIDEpIC8gdW5pdHNQZXJXb3JkKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdmFyIHdvcmQ6IFdvcmQgPSAwDQogICAgICAgICAgICB2YXIgYyA9IDANCiAgICAgICAgICAgIHdoaWxlIGxldCB1bml0ID0gdHJ5IGdlbmVyYXRvcigpIHsNCiAgICAgICAgICAgICAgICB3b3JkIDw8PSBVbml0LmJpdFdpZHRoDQogICAgICAgICAgICAgICAgd29yZCB8PSBXb3JkKHVuaXQpDQogICAgICAgICAgICAgICAgYyArPSBVbml0LmJpdFdpZHRoDQogICAgICAgICAgICAgICAgaWYgYyA9PSBXb3JkLmJpdFdpZHRoIHsNCiAgICAgICAgICAgICAgICAgICAgc2VsZi5hcHBlbmQod29yZCkNCiAgICAgICAgICAgICAgICAgICAgd29yZCA9IDANCiAgICAgICAgICAgICAgICAgICAgYyA9IDANCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiBjID4gMCB7DQogICAgICAgICAgICAgICAgc2VsZi5hcHBlbmQod29yZCA8PCBjKQ0KICAgICAgICAgICAgICAgIHZhciBzaGlmdGVkOiBXb3JkID0gMA0KICAgICAgICAgICAgICAgIGZvciBpIGluIHNlbGYuaW5kaWNlcyB7DQogICAgICAgICAgICAgICAgICAgIGxldCB3b3JkID0gc2VsZltpXQ0KICAgICAgICAgICAgICAgICAgICBzZWxmW2ldID0gc2hpZnRlZCB8ICh3b3JkID4+IGMpDQogICAgICAgICAgICAgICAgICAgIHNoaWZ0ZWQgPSB3b3JkIDw8IChXb3JkLmJpdFdpZHRoIC0gYykNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgc2VsZi5yZXZlcnNlKCkNCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBCaWdJbnQ6IENvZGFibGUgew0KICAgIHB1YmxpYyBpbml0KGZyb20gZGVjb2RlcjogRGVjb2RlcikgdGhyb3dzIHsNCiAgICAgICAgdmFyIGNvbnRhaW5lciA9IHRyeSBkZWNvZGVyLnVua2V5ZWRDb250YWluZXIoKQ0KDQogICAgICAgIC8vIERlY29kZSBzaWduDQogICAgICAgIGxldCBzaWduOiBCaWdJbnQuU2lnbg0KICAgICAgICBzd2l0Y2ggdHJ5IGNvbnRhaW5lci5kZWNvZGUoU3RyaW5nLnNlbGYpIHsNCiAgICAgICAgY2FzZSAiKyI6DQogICAgICAgICAgICBzaWduID0gLnBsdXMNCiAgICAgICAgY2FzZSAiLSI6DQogICAgICAgICAgICBzaWduID0gLm1pbnVzDQogICAgICAgIGRlZmF1bHQ6DQogICAgICAgICAgICB0aHJvdyBEZWNvZGluZ0Vycm9yLmRhdGFDb3JydXB0ZWQoLmluaXQoY29kaW5nUGF0aDogY29udGFpbmVyLmNvZGluZ1BhdGgsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZGVidWdEZXNjcmlwdGlvbjogIkludmFsaWQgYmlnIGludGVnZXIgc2lnbiIpKQ0KICAgICAgICB9DQoNCiAgICAgICAgLy8gRGVjb2RlIG1hZ25pdHVkZQ0KICAgICAgICBsZXQgd29yZHMgPSB0cnkgW1VJbnRdKGNvdW50OiBjb250YWluZXIuY291bnQ/LmFkdmFuY2VkKGJ5OiAtMSkpIHsgKCkgLT4gVUludDY0PyBpbg0KICAgICAgICAgICAgZ3VhcmQgIWNvbnRhaW5lci5pc0F0RW5kIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgICAgIHJldHVybiB0cnkgY29udGFpbmVyLmRlY29kZShVSW50NjQuc2VsZikNCiAgICAgICAgfQ0KICAgICAgICBsZXQgbWFnbml0dWRlID0gQmlnVUludCh3b3Jkczogd29yZHMpDQoNCiAgICAgICAgc2VsZi5pbml0KHNpZ246IHNpZ24sIG1hZ25pdHVkZTogbWFnbml0dWRlKQ0KICAgIH0NCg0KICAgIHB1YmxpYyBmdW5jIGVuY29kZSh0byBlbmNvZGVyOiBFbmNvZGVyKSB0aHJvd3Mgew0KICAgICAgICB2YXIgY29udGFpbmVyID0gZW5jb2Rlci51bmtleWVkQ29udGFpbmVyKCkNCiAgICAgICAgdHJ5IGNvbnRhaW5lci5lbmNvZGUoc2lnbiA9PSAucGx1cyA/ICIrIiA6ICItIikNCiAgICAgICAgbGV0IHVuaXRzID0gVW5pdHMob2Y6IFVJbnQ2NC5zZWxmLCBzZWxmLm1hZ25pdHVkZS53b3JkcykNCiAgICAgICAgaWYgdW5pdHMuaXNFbXB0eSB7DQogICAgICAgICAgICB0cnkgY29udGFpbmVyLmVuY29kZSgwIGFzIFVJbnQ2NCkNCiAgICAgICAgfQ0KICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgIHRyeSBjb250YWluZXIuZW5jb2RlKGNvbnRlbnRzT2Y6IHVuaXRzKQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnVUludDogQ29kYWJsZSB7DQogICAgcHVibGljIGluaXQoZnJvbSBkZWNvZGVyOiBEZWNvZGVyKSB0aHJvd3Mgew0KICAgICAgICBsZXQgdmFsdWUgPSB0cnkgQmlnSW50KGZyb206IGRlY29kZXIpDQogICAgICAgIGd1YXJkIHZhbHVlLnNpZ24gPT0gLnBsdXMgZWxzZSB7DQogICAgICAgICAgICB0aHJvdyBEZWNvZGluZ0Vycm9yLmRhdGFDb3JydXB0ZWQoLmluaXQoY29kaW5nUGF0aDogZGVjb2Rlci5jb2RpbmdQYXRoLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlYnVnRGVzY3JpcHRpb246ICJCaWdVSW50IGNhbm5vdCBob2xkIGEgbmVnYXRpdmUgdmFsdWUiKSkNCiAgICAgICAgfQ0KICAgICAgICBzZWxmID0gdmFsdWUubWFnbml0dWRlDQogICAgfQ0KDQogICAgcHVibGljIGZ1bmMgZW5jb2RlKHRvIGVuY29kZXI6IEVuY29kZXIpIHRocm93cyB7DQogICAgICAgIHRyeSBCaWdJbnQoc2lnbjogLnBsdXMsIG1hZ25pdHVkZTogc2VsZikuZW5jb2RlKHRvOiBlbmNvZGVyKQ0KICAgIH0NCn0NCg==
+//
+//  Codable.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2017-8-11.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+
+// Little-endian to big-endian
+struct Units<Unit: FixedWidthInteger, Words: RandomAccessCollection>: RandomAccessCollection
+where Words.Element: FixedWidthInteger, Words.Index == Int {
+    typealias Word = Words.Element
+    let words: Words
+    init(of type: Unit.Type, _ words: Words) {
+        precondition(Word.bitWidth % Unit.bitWidth == 0 || Unit.bitWidth % Word.bitWidth == 0)
+        self.words = words
+    }
+    var count: Int { return (words.count * Word.bitWidth + Unit.bitWidth - 1) / Unit.bitWidth }
+    var startIndex: Int { return 0 }
+    var endIndex: Int { return count }
+    subscript(_ index: Int) -> Unit {
+        let index = count - 1 - index
+        if Unit.bitWidth == Word.bitWidth {
+            return Unit(words[index])
+        }
+        else if Unit.bitWidth > Word.bitWidth {
+            let c = Unit.bitWidth / Word.bitWidth
+            var unit: Unit = 0
+            var j = 0
+            for i in (c * index) ..< Swift.min(c * (index + 1), words.endIndex) {
+                unit |= Unit(words[i]) << j
+                j += Word.bitWidth
+            }
+            return unit
+        }
+        // Unit.bitWidth < Word.bitWidth
+        let c = Word.bitWidth / Unit.bitWidth
+        let i = index / c
+        let j = index % c
+        return Unit(truncatingIfNeeded: words[i] >> (j * Unit.bitWidth))
+    }
+}
+
+extension Array where Element: FixedWidthInteger {
+    // Big-endian to little-endian
+    init<Unit: FixedWidthInteger>(count: Int?, generator: () throws -> Unit?) rethrows {
+        typealias Word = Element
+        precondition(Word.bitWidth % Unit.bitWidth == 0 || Unit.bitWidth % Word.bitWidth == 0)
+        self = []
+        if Unit.bitWidth == Word.bitWidth {
+            if let count = count {
+                self.reserveCapacity(count)
+            }
+            while let unit = try generator() {
+                self.append(Word(unit))
+            }
+        }
+        else if Unit.bitWidth > Word.bitWidth {
+            let wordsPerUnit = Unit.bitWidth / Word.bitWidth
+            if let count = count {
+                self.reserveCapacity(count * wordsPerUnit)
+            }
+            while let unit = try generator() {
+                var shift = Unit.bitWidth - Word.bitWidth
+                while shift >= 0 {
+                    self.append(Word(truncatingIfNeeded: unit >> shift))
+                    shift -= Word.bitWidth
+                }
+            }
+        }
+        else {
+            let unitsPerWord = Word.bitWidth / Unit.bitWidth
+            if let count = count {
+                self.reserveCapacity((count + unitsPerWord - 1) / unitsPerWord)
+            }
+            var word: Word = 0
+            var c = 0
+            while let unit = try generator() {
+                word <<= Unit.bitWidth
+                word |= Word(unit)
+                c += Unit.bitWidth
+                if c == Word.bitWidth {
+                    self.append(word)
+                    word = 0
+                    c = 0
+                }
+            }
+            if c > 0 {
+                self.append(word << c)
+                var shifted: Word = 0
+                for i in self.indices {
+                    let word = self[i]
+                    self[i] = shifted | (word >> c)
+                    shifted = word << (Word.bitWidth - c)
+                }
+            }
+        }
+        self.reverse()
+    }
+}
+
+extension BigInt: Codable {
+    public init(from decoder: Decoder) throws {
+        var container = try decoder.unkeyedContainer()
+
+        // Decode sign
+        let sign: BigInt.Sign
+        switch try container.decode(String.self) {
+        case "+":
+            sign = .plus
+        case "-":
+            sign = .minus
+        default:
+            throw DecodingError.dataCorrupted(.init(codingPath: container.codingPath,
+                                                    debugDescription: "Invalid big integer sign"))
+        }
+
+        // Decode magnitude
+        let words = try [UInt](count: container.count?.advanced(by: -1)) { () -> UInt64? in
+            guard !container.isAtEnd else { return nil }
+            return try container.decode(UInt64.self)
+        }
+        let magnitude = BigUInt(words: words)
+
+        self.init(sign: sign, magnitude: magnitude)
+    }
+
+    public func encode(to encoder: Encoder) throws {
+        var container = encoder.unkeyedContainer()
+        try container.encode(sign == .plus ? "+" : "-")
+        let units = Units(of: UInt64.self, self.magnitude.words)
+        if units.isEmpty {
+            try container.encode(0 as UInt64)
+        }
+        else {
+            try container.encode(contentsOf: units)
+        }
+    }
+}
+
+extension BigUInt: Codable {
+    public init(from decoder: Decoder) throws {
+        let value = try BigInt(from: decoder)
+        guard value.sign == .plus else {
+            throw DecodingError.dataCorrupted(.init(codingPath: decoder.codingPath,
+                                                    debugDescription: "BigUInt cannot hold a negative value"))
+        }
+        self = value.magnitude
+    }
+
+    public func encode(to encoder: Encoder) throws {
+        try BigInt(sign: .plus, magnitude: self).encode(to: encoder)
+    }
+}

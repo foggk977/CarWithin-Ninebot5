@@ -1,1 +1,220 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIFRoZSB0d28gY29kZWNzIENhclBsYXkgY2FuIHNlbmQgb24gdGhlIG1haW4gc2NyZWVuIHN0cmVhbS4NCnB1YmxpYyBlbnVtIFZpZGVvQ29kZWM6IFN0cmluZywgQ2FzZUl0ZXJhYmxlLCBTZW5kYWJsZSB7DQogICAgY2FzZSBoMjY0DQogICAgY2FzZSBoMjY1DQoNCiAgICBwdWJsaWMgdmFyIGRpc3BsYXlOYW1lOiBTdHJpbmcgeyBzZWxmID09IC5oMjY0ID8gIkguMjY0IiA6ICJILjI2NSIgfQ0KDQogICAgLy8vIE5BTCB1bml0IHR5cGUgb2YgYSByYXcgTkFMIHVuaXQgKHdpdGhvdXQgc3RhcnQgY29kZSkuDQogICAgcHVibGljIGZ1bmMgbmFsVHlwZShfIHVuaXQ6IERhdGEpIC0+IFVJbnQ4PyB7DQogICAgICAgIGd1YXJkIGxldCBmaXJzdCA9IHVuaXQuZmlyc3QgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICByZXR1cm4gc2VsZiA9PSAuaDI2NCA/IGZpcnN0ICYgMHgxZiA6IChmaXJzdCA+PiAxKSAmIDB4M2YNCiAgICB9DQoNCiAgICAvLy8gVHJ1ZSBmb3IgSURSIChILjI2NCkgb3IgSVJBUCAoSC4yNjUpIHBpY3R1cmVzLCBmcm9tIHdoaWNoIGEgZGVjb2RlciBjYW4gc3RhcnQuDQogICAgcHVibGljIGZ1bmMgaXNSYW5kb21BY2Nlc3MoXyB1bml0OiBEYXRhKSAtPiBCb29sIHsNCiAgICAgICAgZ3VhcmQgbGV0IHR5cGUgPSBuYWxUeXBlKHVuaXQpIGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICByZXR1cm4gc2VsZiA9PSAuaDI2NCA/IHR5cGUgPT0gNSA6ICgxNi4uLjIxKS5jb250YWlucyh0eXBlKQ0KICAgIH0NCg0KICAgIC8vLyBQYXJhbWV0ZXItc2V0IHJvbGUgb2YgYSBOQUwgdW5pdCwgaWYgYW55Lg0KICAgIHB1YmxpYyBmdW5jIHBhcmFtZXRlclNldChfIHVuaXQ6IERhdGEpIC0+IFBhcmFtZXRlclNldD8gew0KICAgICAgICBndWFyZCBsZXQgdHlwZSA9IG5hbFR5cGUodW5pdCkgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBzd2l0Y2ggKHNlbGYsIHR5cGUpIHsNCiAgICAgICAgY2FzZSAoLmgyNjQsIDcpLCAoLmgyNjUsIDMzKTogcmV0dXJuIC5zcHMNCiAgICAgICAgY2FzZSAoLmgyNjQsIDgpLCAoLmgyNjUsIDM0KTogcmV0dXJuIC5wcHMNCiAgICAgICAgY2FzZSAoLmgyNjUsIDMyKTogcmV0dXJuIC52cHMNCiAgICAgICAgZGVmYXVsdDogcmV0dXJuIG5pbA0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHVibGljIGVudW0gUGFyYW1ldGVyU2V0IHsgY2FzZSB2cHMsIHNwcywgcHBzIH0NCn0NCg0KLy8vIFBhcmFtZXRlciBzZXRzIG9mIG9uZSBjb2RlZCB2aWRlbyBzZXF1ZW5jZSwgZW5vdWdoIHRvIGJ1aWxkIGEgZGVjb2RlciBjb25maWd1cmF0aW9uLg0KcHVibGljIHN0cnVjdCBWaWRlb1BhcmFtZXRlclNldHM6IEVxdWF0YWJsZSwgU2VuZGFibGUgew0KICAgIHB1YmxpYyB2YXIgY29kZWM6IFZpZGVvQ29kZWMNCiAgICBwdWJsaWMgdmFyIHZwczogRGF0YT8NCiAgICBwdWJsaWMgdmFyIHNwczogRGF0YT8NCiAgICBwdWJsaWMgdmFyIHBwczogRGF0YT8NCg0KICAgIHB1YmxpYyBpbml0KGNvZGVjOiBWaWRlb0NvZGVjLCB2cHM6IERhdGE/ID0gbmlsLCBzcHM6IERhdGE/ID0gbmlsLCBwcHM6IERhdGE/ID0gbmlsKSB7DQogICAgICAgIHNlbGYuY29kZWMgPSBjb2RlYzsgc2VsZi52cHMgPSB2cHM7IHNlbGYuc3BzID0gc3BzOyBzZWxmLnBwcyA9IHBwcw0KICAgIH0NCg0KICAgIHB1YmxpYyB2YXIgaXNDb21wbGV0ZTogQm9vbCB7DQogICAgICAgIHNwcyAhPSBuaWwgJiYgcHBzICE9IG5pbCAmJiAoY29kZWMgPT0gLmgyNjQgfHwgdnBzICE9IG5pbCkNCiAgICB9DQoNCiAgICAvLy8gT3JkZXJlZCBwYXJhbWV0ZXIgc2V0cyBhcyB1c2VkIGJ5IENvcmVNZWRpYSBhbmQgTVA0IHNhbXBsZSBlbnRyaWVzLg0KICAgIHB1YmxpYyB2YXIgb3JkZXJlZDogW0RhdGFdIHsNCiAgICAgICAgKGNvZGVjID09IC5oMjY1ID8gW3Zwcywgc3BzLCBwcHNdIDogW3NwcywgcHBzXSkuY29tcGFjdE1hcCB7ICQwIH0NCiAgICB9DQoNCiAgICAvLy8gUmVjb3JkcyBhIHBhcmFtZXRlci1zZXQgTkFMLiBSZXR1cm5zIHRydWUgd2hlbiB0aGUgc3RvcmVkIHZhbHVlIGNoYW5nZWQuDQogICAgQGRpc2NhcmRhYmxlUmVzdWx0DQogICAgcHVibGljIG11dGF0aW5nIGZ1bmMgYWJzb3JiKF8gdW5pdDogRGF0YSkgLT4gQm9vbCB7DQogICAgICAgIHN3aXRjaCBjb2RlYy5wYXJhbWV0ZXJTZXQodW5pdCkgew0KICAgICAgICBjYXNlIC52cHM/OiBpZiB2cHMgIT0gdW5pdCB7IHZwcyA9IHVuaXQ7IHJldHVybiB0cnVlIH0NCiAgICAgICAgY2FzZSAuc3BzPzogaWYgc3BzICE9IHVuaXQgeyBzcHMgPSB1bml0OyByZXR1cm4gdHJ1ZSB9DQogICAgICAgIGNhc2UgLnBwcz86IGlmIHBwcyAhPSB1bml0IHsgcHBzID0gdW5pdDsgcmV0dXJuIHRydWUgfQ0KICAgICAgICBjYXNlIG5pbDogYnJlYWsNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gZmFsc2UNCiAgICB9DQoNCiAgICAvLy8gUkZDIDYzODEgY29kZWMgc3RyaW5nIGZvciBNU0UgLyBXZWJDb2RlY3MuDQogICAgcHVibGljIGZ1bmMgY29kZWNTdHJpbmcoKSB0aHJvd3MgLT4gU3RyaW5nIHsNCiAgICAgICAgZ3VhcmQgbGV0IHNwcyBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoQ1dMKCLnvLrlsJEgU1BTIikpIH0NCiAgICAgICAgc3dpdGNoIGNvZGVjIHsNCiAgICAgICAgY2FzZSAuaDI2NDoNCiAgICAgICAgICAgIGd1YXJkIHNwcy5jb3VudCA+PSA0IGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIkguMjY0IFNQUyDov4fnn60iKSkgfQ0KICAgICAgICAgICAgcmV0dXJuIFN0cmluZyhmb3JtYXQ6ICJhdmMxLiUwMlglMDJYJTAyWCIsIHNwcy5ieXRlKDEpLCBzcHMuYnl0ZSgyKSwgc3BzLmJ5dGUoMykpDQogICAgICAgIGNhc2UgLmgyNjU6DQogICAgICAgICAgICBsZXQgcCA9IHRyeSBIRVZDUHJvZmlsZShzcHM6IHNwcykNCiAgICAgICAgICAgIGxldCBzcGFjZSA9IFsiIiwgIkEiLCAiQiIsICJDIl1bSW50KHAucHJvZmlsZVNwYWNlKV0NCiAgICAgICAgICAgIHZhciByZXZlcnNlZDogVUludDMyID0gMA0KICAgICAgICAgICAgZm9yIGJpdCBpbiAwLi48MzIgd2hlcmUgcC5jb21wYXRpYmlsaXR5ICYgKDEgPDwgVUludDMyKGJpdCkpICE9IDAgeyByZXZlcnNlZCB8PSAxIDw8IFVJbnQzMigzMSAtIGJpdCkgfQ0KICAgICAgICAgICAgdmFyIGNvbnN0cmFpbnRzID0gQXJyYXkocC5jb25zdHJhaW50cykNCiAgICAgICAgICAgIHdoaWxlIGxldCBsYXN0ID0gY29uc3RyYWludHMubGFzdCwgbGFzdCA9PSAwIHsgY29uc3RyYWludHMucmVtb3ZlTGFzdCgpIH0NCiAgICAgICAgICAgIHZhciB2YWx1ZSA9ICJodmMxLlwoc3BhY2UpXChwLnByb2ZpbGVJREMpLlwoU3RyaW5nKHJldmVyc2VkLCByYWRpeDogMTYsIHVwcGVyY2FzZTogdHJ1ZSkpLlwocC50aWVyID8gIkgiIDogIkwiKVwocC5sZXZlbCkiDQogICAgICAgICAgICBmb3IgYnl0ZSBpbiBjb25zdHJhaW50cyB7IHZhbHVlICs9IFN0cmluZyhmb3JtYXQ6ICIuJTAyWCIsIGJ5dGUpIH0NCiAgICAgICAgICAgIHJldHVybiB2YWx1ZQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8vIFNob3J0IGh1bWFuLXJlYWRhYmxlIGRlc2NyaXB0aW9uIGZvciBsb2dzIChILjI2NTogcGljdHVyZSBzaXplLCBjaHJvbWEgZm9ybWF0LCBiaXQgZGVwdGgpLg0KICAgIHB1YmxpYyB2YXIgc3VtbWFyeTogU3RyaW5nIHsNCiAgICAgICAgZ3VhcmQgY29kZWMgPT0gLmgyNjUsIGxldCBzcHMsIGxldCBwID0gdHJ5PyBIRVZDUHJvZmlsZShzcHM6IHNwcykgZWxzZSB7IHJldHVybiBjb2RlYy5kaXNwbGF5TmFtZSB9DQogICAgICAgIGxldCBjaHJvbWEgPSBbIjQ6MDowIiwgIjQ6MjowIiwgIjQ6MjoyIiwgIjQ6NDo0Il1bSW50KHAuY2hyb21hRm9ybWF0ICYgMyldDQogICAgICAgIGxldCBzaXplID0gcC53aWR0aC5mbGF0TWFwIHsgdyBpbiBwLmhlaWdodC5tYXAgeyAiXCh3KcOXXCgkMCkgIiB9IH0gPz8gIiINCiAgICAgICAgcmV0dXJuICJILjI2NSBcKHNpemUpcHJvZmlsZSBcKHAucHJvZmlsZUlEQykgXChjaHJvbWEpIFwocC5iaXREZXB0aEx1bWEpLWJpdCINCiAgICB9DQoNCiAgICAvLy8gYXZjQyAoSC4yNjQpIG9yIGh2Y0MgKEguMjY1KSBkZWNvZGVyIGNvbmZpZ3VyYXRpb24gcmVjb3JkIHdpdGggNC1ieXRlIE5BTCBsZW5ndGhzLg0KICAgIHB1YmxpYyBmdW5jIGRlY29kZXJDb25maWd1cmF0aW9uUmVjb3JkKCkgdGhyb3dzIC0+IERhdGEgew0KICAgICAgICBndWFyZCBpc0NvbXBsZXRlLCBsZXQgc3BzLCBsZXQgcHBzIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIuWPguaVsOmbhuS4jeWujOaVtCIpKSB9DQogICAgICAgIGZvciB1bml0IGluIG9yZGVyZWQgd2hlcmUgdW5pdC5jb3VudCA+IDB4ZmZmZiB7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKENXTCgi5Y+C5pWw6ZuG6L+H5aSnIikpIH0NCiAgICAgICAgdmFyIHJlY29yZCA9IERhdGEoKQ0KICAgICAgICBzd2l0Y2ggY29kZWMgew0KICAgICAgICBjYXNlIC5oMjY0Og0KICAgICAgICAgICAgZ3VhcmQgc3BzLmNvdW50ID49IDQgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKENXTCgiSC4yNjQgU1BTIOi/h+efrSIpKSB9DQogICAgICAgICAgICByZWNvcmQuYXBwZW5kKGNvbnRlbnRzT2Y6IFsxLCBzcHMuYnl0ZSgxKSwgc3BzLmJ5dGUoMiksIHNwcy5ieXRlKDMpLCAweGZmLCAweGUxXSkNCiAgICAgICAgICAgIHJlY29yZC5wdXRCRTE2KFVJbnQxNihzcHMuY291bnQpKTsgcmVjb3JkLmFwcGVuZChzcHMpDQogICAgICAgICAgICByZWNvcmQuYXBwZW5kKDEpOyByZWNvcmQucHV0QkUxNihVSW50MTYocHBzLmNvdW50KSk7IHJlY29yZC5hcHBlbmQocHBzKQ0KICAgICAgICBjYXNlIC5oMjY1Og0KICAgICAgICAgICAgZ3VhcmQgbGV0IHZwcyBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoQ1dMKCLnvLrlsJEgVlBTIikpIH0NCiAgICAgICAgICAgIGxldCBwID0gdHJ5IEhFVkNQcm9maWxlKHNwczogc3BzKQ0KICAgICAgICAgICAgcmVjb3JkLmFwcGVuZCgxKQ0KICAgICAgICAgICAgcmVjb3JkLmFwcGVuZChwLnByb2ZpbGVTcGFjZSA8PCA2IHwgKHAudGllciA/IDB4MjAgOiAwKSB8IChwLnByb2ZpbGVJREMgJiAweDFmKSkNCiAgICAgICAgICAgIHJlY29yZC5wdXRCRTMyKHAuY29tcGF0aWJpbGl0eSkNCiAgICAgICAgICAgIHJlY29yZC5hcHBlbmQocC5jb25zdHJhaW50cykNCiAgICAgICAgICAgIHJlY29yZC5hcHBlbmQocC5sZXZlbCkNCiAgICAgICAgICAgIC8vIG1pbl9zcGF0aWFsX3NlZ21lbnRhdGlvbj0wLCBwYXJhbGxlbGlzbVR5cGU9MCwgdGhlbiBjaHJvbWEgZm9ybWF0IGFuZCBiaXQgZGVwdGhzIGZyb20gdGhlIFNQUy4NCiAgICAgICAgICAgIHJlY29yZC5hcHBlbmQoY29udGVudHNPZjogWzB4ZjAsIDB4MDAsIDB4ZmMsIDB4ZmMgfCAocC5jaHJvbWFGb3JtYXQgJiAzKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4ZjggfCAoKHAuYml0RGVwdGhMdW1hICYtIDgpICYgNyksIDB4ZjggfCAoKHAuYml0RGVwdGhDaHJvbWEgJi0gOCkgJiA3KSwgMHgwMCwgMHgwMF0pDQogICAgICAgICAgICAvLyBjb25zdGFudEZyYW1lUmF0ZT0wLCBudW1UZW1wb3JhbExheWVycywgdGVtcG9yYWxJZE5lc3RlZCwgbGVuZ3RoU2l6ZU1pbnVzT25lPTMuDQogICAgICAgICAgICByZWNvcmQuYXBwZW5kKChwLnRlbXBvcmFsTGF5ZXJzICYgNykgPDwgMyB8IChwLnRlbXBvcmFsSUROZXN0ZWQgPyAweDA0IDogMCkgfCAweDAzKQ0KICAgICAgICAgICAgcmVjb3JkLmFwcGVuZCgzKQ0KICAgICAgICAgICAgZm9yICh0eXBlLCB1bml0KSBpbiBbKFVJbnQ4KDMyKSwgdnBzKSwgKDMzLCBzcHMpLCAoMzQsIHBwcyldIHsNCiAgICAgICAgICAgICAgICByZWNvcmQuYXBwZW5kKDB4ODAgfCB0eXBlKQ0KICAgICAgICAgICAgICAgIHJlY29yZC5wdXRCRTE2KDEpDQogICAgICAgICAgICAgICAgcmVjb3JkLnB1dEJFMTYoVUludDE2KHVuaXQuY291bnQpKTsgcmVjb3JkLmFwcGVuZCh1bml0KQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiByZWNvcmQNCiAgICB9DQp9DQoNCi8vLyBnZW5lcmFsX3Byb2ZpbGVfdGllcl9sZXZlbCBmaWVsZHMgZnJvbSBhbiBILjI2NSBTUFMuDQpzdHJ1Y3QgSEVWQ1Byb2ZpbGUgew0KICAgIGxldCBwcm9maWxlU3BhY2U6IFVJbnQ4DQogICAgbGV0IHRpZXI6IEJvb2wNCiAgICBsZXQgcHJvZmlsZUlEQzogVUludDgNCiAgICBsZXQgY29tcGF0aWJpbGl0eTogVUludDMyDQogICAgbGV0IGNvbnN0cmFpbnRzOiBEYXRhDQogICAgbGV0IGxldmVsOiBVSW50OA0KICAgIGxldCB0ZW1wb3JhbExheWVyczogVUludDgNCiAgICBsZXQgdGVtcG9yYWxJRE5lc3RlZDogQm9vbA0KICAgIC8vLyBGcm9tIHRoZSBTUFMgYm9keS4gRGVmYXVsdHMgKDQ6MjowLCA4LWJpdCkgYXJlIGtlcHQgb25seSBpZiB0aGUgU1BTIGlzIHRydW5jYXRlZC4NCiAgICBwcml2YXRlKHNldCkgdmFyIGNocm9tYUZvcm1hdDogVUludDggPSAxDQogICAgcHJpdmF0ZShzZXQpIHZhciBiaXREZXB0aEx1bWE6IFVJbnQ4ID0gOA0KICAgIHByaXZhdGUoc2V0KSB2YXIgYml0RGVwdGhDaHJvbWE6IFVJbnQ4ID0gOA0KICAgIHByaXZhdGUoc2V0KSB2YXIgd2lkdGg6IEludD8NCiAgICBwcml2YXRlKHNldCkgdmFyIGhlaWdodDogSW50Pw0KDQogICAgaW5pdChzcHM6IERhdGEpIHRocm93cyB7DQogICAgICAgIC8vIFN0cmlwIGVtdWxhdGlvbi1wcmV2ZW50aW9uIGJ5dGVzICgwMCAwMCAwMykgYmVmb3JlIHJlYWRpbmcgYml0IGZpZWxkcy4NCiAgICAgICAgdmFyIHJic3AgPSBbVUludDhdKCk7IHJic3AucmVzZXJ2ZUNhcGFjaXR5KHNwcy5jb3VudCkNCiAgICAgICAgdmFyIHplcm9zID0gMA0KICAgICAgICBmb3IgYnl0ZSBpbiBzcHMgew0KICAgICAgICAgICAgaWYgemVyb3MgPj0gMiwgYnl0ZSA9PSAzIHsgemVyb3MgPSAwOyBjb250aW51ZSB9DQogICAgICAgICAgICByYnNwLmFwcGVuZChieXRlKTsgemVyb3MgPSBieXRlID09IDAgPyB6ZXJvcyArIDEgOiAwDQogICAgICAgIH0NCiAgICAgICAgLy8gMi1ieXRlIE5BTCBoZWFkZXIsIDEgYnl0ZSB2cHNfaWQvbWF4X3N1Yl9sYXllcnMvdGVtcG9yYWxfaWRfbmVzdGluZywgdGhlbiAxMi1ieXRlIFBUTC4NCiAgICAgICAgZ3VhcmQgcmJzcC5jb3VudCA+PSAxNSBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoQ1dMKCJILjI2NSBTUFMg6L+H55+tIikpIH0NCiAgICAgICAgbGV0IG1heFN1YkxheWVyc01pbnVzMSA9IEludCgocmJzcFsyXSA+PiAxKSAmIDcpDQogICAgICAgIHRlbXBvcmFsTGF5ZXJzID0gVUludDgobWF4U3ViTGF5ZXJzTWludXMxICsgMSkNCiAgICAgICAgdGVtcG9yYWxJRE5lc3RlZCA9IHJic3BbMl0gJiAxICE9IDANCiAgICAgICAgcHJvZmlsZVNwYWNlID0gcmJzcFszXSA+PiA2DQogICAgICAgIHRpZXIgPSByYnNwWzNdICYgMHgyMCAhPSAwDQogICAgICAgIHByb2ZpbGVJREMgPSByYnNwWzNdICYgMHgxZg0KICAgICAgICBjb21wYXRpYmlsaXR5ID0gKDQuLi43KS5yZWR1Y2UoVUludDMyKDApKSB7ICgkMCA8PCA4KSB8IFVJbnQzMihyYnNwWyQxXSkgfQ0KICAgICAgICBjb25zdHJhaW50cyA9IERhdGEocmJzcFs4Li4uMTNdKQ0KICAgICAgICBsZXZlbCA9IHJic3BbMTRdDQogICAgICAgIHZhciBiaXRzID0gQml0UmVhZGVyKHJic3AsIGJ5dGVPZmZzZXQ6IDE1KQ0KICAgICAgICBndWFyZCBiaXRzLnNraXBTdWJMYXllcnMobWF4U3ViTGF5ZXJzTWludXMxKSwNCiAgICAgICAgICAgICAgYml0cy51ZSgpICE9IG5pbCwgbGV0IGNocm9tYSA9IGJpdHMudWUoKSwgY2hyb21hIDw9IDMgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGlmIGNocm9tYSA9PSAzLCBiaXRzLmJpdCgpID09IG5pbCB7IHJldHVybiB9DQogICAgICAgIGd1YXJkIGxldCB3ID0gYml0cy51ZSgpLCBsZXQgaCA9IGJpdHMudWUoKSwgbGV0IHdpbmRvdyA9IGJpdHMuYml0KCkgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGlmIHdpbmRvdyA9PSAxIHsgZm9yIF8gaW4gMC4uPDQgd2hlcmUgYml0cy51ZSgpID09IG5pbCB7IHJldHVybiB9IH0NCiAgICAgICAgZ3VhcmQgbGV0IGx1bWEgPSBiaXRzLnVlKCksIGxldCBjaHJvbWFEZXB0aCA9IGJpdHMudWUoKSwgbHVtYSA8PSA4LCBjaHJvbWFEZXB0aCA8PSA4IGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBjaHJvbWFGb3JtYXQgPSBVSW50OChjaHJvbWEpOyB3aWR0aCA9IHc7IGhlaWdodCA9IGgNCiAgICAgICAgYml0RGVwdGhMdW1hID0gVUludDgobHVtYSArIDgpOyBiaXREZXB0aENocm9tYSA9IFVJbnQ4KGNocm9tYURlcHRoICsgOCkNCiAgICB9DQp9DQoNCi8vLyBNU0ItZmlyc3QgYml0IHJlYWRlciB3aXRoIEV4cC1Hb2xvbWIgc3VwcG9ydCwgZm9yIFNQUyBmaWVsZHMgYWZ0ZXIgdGhlIGZpeGVkIGhlYWRlci4NCnN0cnVjdCBCaXRSZWFkZXIgew0KICAgIHByaXZhdGUgbGV0IGJ5dGVzOiBbVUludDhdDQogICAgcHJpdmF0ZSB2YXIgcG9zaXRpb246IEludA0KICAgIGluaXQoXyBieXRlczogW1VJbnQ4XSwgYnl0ZU9mZnNldDogSW50KSB7IHNlbGYuYnl0ZXMgPSBieXRlczsgcG9zaXRpb24gPSBieXRlT2Zmc2V0ICogOCB9DQogICAgbXV0YXRpbmcgZnVuYyBiaXQoKSAtPiBJbnQ/IHsNCiAgICAgICAgZ3VhcmQgcG9zaXRpb24gPCBieXRlcy5jb3VudCAqIDggZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBkZWZlciB7IHBvc2l0aW9uICs9IDEgfQ0KICAgICAgICByZXR1cm4gSW50KGJ5dGVzW3Bvc2l0aW9uID4+IDNdID4+ICg3IC0gVUludDgocG9zaXRpb24gJiA3KSkgJiAxKQ0KICAgIH0NCiAgICBtdXRhdGluZyBmdW5jIGJpdHMoXyBjb3VudDogSW50KSAtPiBJbnQ/IHsNCiAgICAgICAgdmFyIHZhbHVlID0gMA0KICAgICAgICBmb3IgXyBpbiAwLi48Y291bnQgeyBndWFyZCBsZXQgYiA9IGJpdCgpIGVsc2UgeyByZXR1cm4gbmlsIH07IHZhbHVlID0gdmFsdWUgPDwgMSB8IGIgfQ0KICAgICAgICByZXR1cm4gdmFsdWUNCiAgICB9DQogICAgbXV0YXRpbmcgZnVuYyB1ZSgpIC0+IEludD8gew0KICAgICAgICB2YXIgbGVhZGluZ1plcm9zID0gMA0KICAgICAgICB3aGlsZSB0cnVlIHsNCiAgICAgICAgICAgIGd1YXJkIGxldCBiID0gYml0KCkgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICAgICAgaWYgYiA9PSAxIHsgYnJlYWsgfQ0KICAgICAgICAgICAgbGVhZGluZ1plcm9zICs9IDENCiAgICAgICAgICAgIGd1YXJkIGxlYWRpbmdaZXJvcyA8IDMxIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgfQ0KICAgICAgICBndWFyZCBsZXQgcmVzdCA9IGJpdHMobGVhZGluZ1plcm9zKSBlbHNlIHsgcmV0dXJuIG5pbCB9DQogICAgICAgIHJldHVybiAoMSA8PCBsZWFkaW5nWmVyb3MpIC0gMSArIHJlc3QNCiAgICB9DQogICAgLy8vIFNraXBzIHRoZSBzdWItbGF5ZXIgcGFydCBvZiBwcm9maWxlX3RpZXJfbGV2ZWwgKEguMjY1IDcuMy4zKS4NCiAgICBtdXRhdGluZyBmdW5jIHNraXBTdWJMYXllcnMoXyBtYXhTdWJMYXllcnNNaW51czE6IEludCkgLT4gQm9vbCB7DQogICAgICAgIGd1YXJkIG1heFN1YkxheWVyc01pbnVzMSA+IDAgZWxzZSB7IHJldHVybiB0cnVlIH0NCiAgICAgICAgdmFyIHByZXNlbnQ6IFsocHJvZmlsZTogQm9vbCwgbGV2ZWw6IEJvb2wpXSA9IFtdDQogICAgICAgIGZvciBfIGluIDAuLjxtYXhTdWJMYXllcnNNaW51czEgew0KICAgICAgICAgICAgZ3VhcmQgbGV0IHAgPSBiaXQoKSwgbGV0IGwgPSBiaXQoKSBlbHNlIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgICAgIHByZXNlbnQuYXBwZW5kKChwID09IDEsIGwgPT0gMSkpDQogICAgICAgIH0NCiAgICAgICAgZm9yIF8gaW4gbWF4U3ViTGF5ZXJzTWludXMxLi48OCB7IGd1YXJkIGJpdHMoMikgIT0gbmlsIGVsc2UgeyByZXR1cm4gZmFsc2UgfSB9DQogICAgICAgIGZvciBsYXllciBpbiBwcmVzZW50IHsNCiAgICAgICAgICAgIGlmIGxheWVyLnByb2ZpbGUgeyBndWFyZCBiaXRzKDg4KSAhPSBuaWwgZWxzZSB7IHJldHVybiBmYWxzZSB9IH0NCiAgICAgICAgICAgIGlmIGxheWVyLmxldmVsIHsgZ3VhcmQgYml0cyg4KSAhPSBuaWwgZWxzZSB7IHJldHVybiBmYWxzZSB9IH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gdHJ1ZQ0KICAgIH0NCn0NCg==
+import Foundation
+
+/// The two codecs CarPlay can send on the main screen stream.
+public enum VideoCodec: String, CaseIterable, Sendable {
+    case h264
+    case h265
+
+    public var displayName: String { self == .h264 ? "H.264" : "H.265" }
+
+    /// NAL unit type of a raw NAL unit (without start code).
+    public func nalType(_ unit: Data) -> UInt8? {
+        guard let first = unit.first else { return nil }
+        return self == .h264 ? first & 0x1f : (first >> 1) & 0x3f
+    }
+
+    /// True for IDR (H.264) or IRAP (H.265) pictures, from which a decoder can start.
+    public func isRandomAccess(_ unit: Data) -> Bool {
+        guard let type = nalType(unit) else { return false }
+        return self == .h264 ? type == 5 : (16...21).contains(type)
+    }
+
+    /// Parameter-set role of a NAL unit, if any.
+    public func parameterSet(_ unit: Data) -> ParameterSet? {
+        guard let type = nalType(unit) else { return nil }
+        switch (self, type) {
+        case (.h264, 7), (.h265, 33): return .sps
+        case (.h264, 8), (.h265, 34): return .pps
+        case (.h265, 32): return .vps
+        default: return nil
+        }
+    }
+
+    public enum ParameterSet { case vps, sps, pps }
+}
+
+/// Parameter sets of one coded video sequence, enough to build a decoder configuration.
+public struct VideoParameterSets: Equatable, Sendable {
+    public var codec: VideoCodec
+    public var vps: Data?
+    public var sps: Data?
+    public var pps: Data?
+
+    public init(codec: VideoCodec, vps: Data? = nil, sps: Data? = nil, pps: Data? = nil) {
+        self.codec = codec; self.vps = vps; self.sps = sps; self.pps = pps
+    }
+
+    public var isComplete: Bool {
+        sps != nil && pps != nil && (codec == .h264 || vps != nil)
+    }
+
+    /// Ordered parameter sets as used by CoreMedia and MP4 sample entries.
+    public var ordered: [Data] {
+        (codec == .h265 ? [vps, sps, pps] : [sps, pps]).compactMap { $0 }
+    }
+
+    /// Records a parameter-set NAL. Returns true when the stored value changed.
+    @discardableResult
+    public mutating func absorb(_ unit: Data) -> Bool {
+        switch codec.parameterSet(unit) {
+        case .vps?: if vps != unit { vps = unit; return true }
+        case .sps?: if sps != unit { sps = unit; return true }
+        case .pps?: if pps != unit { pps = unit; return true }
+        case nil: break
+        }
+        return false
+    }
+
+    /// RFC 6381 codec string for MSE / WebCodecs.
+    public func codecString() throws -> String {
+        guard let sps else { throw ProtocolError.malformed(CWL("缺少 SPS")) }
+        switch codec {
+        case .h264:
+            guard sps.count >= 4 else { throw ProtocolError.malformed(CWL("H.264 SPS 过短")) }
+            return String(format: "avc1.%02X%02X%02X", sps.byte(1), sps.byte(2), sps.byte(3))
+        case .h265:
+            let p = try HEVCProfile(sps: sps)
+            let space = ["", "A", "B", "C"][Int(p.profileSpace)]
+            var reversed: UInt32 = 0
+            for bit in 0..<32 where p.compatibility & (1 << UInt32(bit)) != 0 { reversed |= 1 << UInt32(31 - bit) }
+            var constraints = Array(p.constraints)
+            while let last = constraints.last, last == 0 { constraints.removeLast() }
+            var value = "hvc1.\(space)\(p.profileIDC).\(String(reversed, radix: 16, uppercase: true)).\(p.tier ? "H" : "L")\(p.level)"
+            for byte in constraints { value += String(format: ".%02X", byte) }
+            return value
+        }
+    }
+
+    /// Short human-readable description for logs (H.265: picture size, chroma format, bit depth).
+    public var summary: String {
+        guard codec == .h265, let sps, let p = try? HEVCProfile(sps: sps) else { return codec.displayName }
+        let chroma = ["4:0:0", "4:2:0", "4:2:2", "4:4:4"][Int(p.chromaFormat & 3)]
+        let size = p.width.flatMap { w in p.height.map { "\(w)×\($0) " } } ?? ""
+        return "H.265 \(size)profile \(p.profileIDC) \(chroma) \(p.bitDepthLuma)-bit"
+    }
+
+    /// avcC (H.264) or hvcC (H.265) decoder configuration record with 4-byte NAL lengths.
+    public func decoderConfigurationRecord() throws -> Data {
+        guard isComplete, let sps, let pps else { throw ProtocolError.malformed(CWL("参数集不完整")) }
+        for unit in ordered where unit.count > 0xffff { throw ProtocolError.malformed(CWL("参数集过大")) }
+        var record = Data()
+        switch codec {
+        case .h264:
+            guard sps.count >= 4 else { throw ProtocolError.malformed(CWL("H.264 SPS 过短")) }
+            record.append(contentsOf: [1, sps.byte(1), sps.byte(2), sps.byte(3), 0xff, 0xe1])
+            record.putBE16(UInt16(sps.count)); record.append(sps)
+            record.append(1); record.putBE16(UInt16(pps.count)); record.append(pps)
+        case .h265:
+            guard let vps else { throw ProtocolError.malformed(CWL("缺少 VPS")) }
+            let p = try HEVCProfile(sps: sps)
+            record.append(1)
+            record.append(p.profileSpace << 6 | (p.tier ? 0x20 : 0) | (p.profileIDC & 0x1f))
+            record.putBE32(p.compatibility)
+            record.append(p.constraints)
+            record.append(p.level)
+            // min_spatial_segmentation=0, parallelismType=0, then chroma format and bit depths from the SPS.
+            record.append(contentsOf: [0xf0, 0x00, 0xfc, 0xfc | (p.chromaFormat & 3),
+                                       0xf8 | ((p.bitDepthLuma &- 8) & 7), 0xf8 | ((p.bitDepthChroma &- 8) & 7), 0x00, 0x00])
+            // constantFrameRate=0, numTemporalLayers, temporalIdNested, lengthSizeMinusOne=3.
+            record.append((p.temporalLayers & 7) << 3 | (p.temporalIDNested ? 0x04 : 0) | 0x03)
+            record.append(3)
+            for (type, unit) in [(UInt8(32), vps), (33, sps), (34, pps)] {
+                record.append(0x80 | type)
+                record.putBE16(1)
+                record.putBE16(UInt16(unit.count)); record.append(unit)
+            }
+        }
+        return record
+    }
+}
+
+/// general_profile_tier_level fields from an H.265 SPS.
+struct HEVCProfile {
+    let profileSpace: UInt8
+    let tier: Bool
+    let profileIDC: UInt8
+    let compatibility: UInt32
+    let constraints: Data
+    let level: UInt8
+    let temporalLayers: UInt8
+    let temporalIDNested: Bool
+    /// From the SPS body. Defaults (4:2:0, 8-bit) are kept only if the SPS is truncated.
+    private(set) var chromaFormat: UInt8 = 1
+    private(set) var bitDepthLuma: UInt8 = 8
+    private(set) var bitDepthChroma: UInt8 = 8
+    private(set) var width: Int?
+    private(set) var height: Int?
+
+    init(sps: Data) throws {
+        // Strip emulation-prevention bytes (00 00 03) before reading bit fields.
+        var rbsp = [UInt8](); rbsp.reserveCapacity(sps.count)
+        var zeros = 0
+        for byte in sps {
+            if zeros >= 2, byte == 3 { zeros = 0; continue }
+            rbsp.append(byte); zeros = byte == 0 ? zeros + 1 : 0
+        }
+        // 2-byte NAL header, 1 byte vps_id/max_sub_layers/temporal_id_nesting, then 12-byte PTL.
+        guard rbsp.count >= 15 else { throw ProtocolError.malformed(CWL("H.265 SPS 过短")) }
+        let maxSubLayersMinus1 = Int((rbsp[2] >> 1) & 7)
+        temporalLayers = UInt8(maxSubLayersMinus1 + 1)
+        temporalIDNested = rbsp[2] & 1 != 0
+        profileSpace = rbsp[3] >> 6
+        tier = rbsp[3] & 0x20 != 0
+        profileIDC = rbsp[3] & 0x1f
+        compatibility = (4...7).reduce(UInt32(0)) { ($0 << 8) | UInt32(rbsp[$1]) }
+        constraints = Data(rbsp[8...13])
+        level = rbsp[14]
+        var bits = BitReader(rbsp, byteOffset: 15)
+        guard bits.skipSubLayers(maxSubLayersMinus1),
+              bits.ue() != nil, let chroma = bits.ue(), chroma <= 3 else { return }
+        if chroma == 3, bits.bit() == nil { return }
+        guard let w = bits.ue(), let h = bits.ue(), let window = bits.bit() else { return }
+        if window == 1 { for _ in 0..<4 where bits.ue() == nil { return } }
+        guard let luma = bits.ue(), let chromaDepth = bits.ue(), luma <= 8, chromaDepth <= 8 else { return }
+        chromaFormat = UInt8(chroma); width = w; height = h
+        bitDepthLuma = UInt8(luma + 8); bitDepthChroma = UInt8(chromaDepth + 8)
+    }
+}
+
+/// MSB-first bit reader with Exp-Golomb support, for SPS fields after the fixed header.
+struct BitReader {
+    private let bytes: [UInt8]
+    private var position: Int
+    init(_ bytes: [UInt8], byteOffset: Int) { self.bytes = bytes; position = byteOffset * 8 }
+    mutating func bit() -> Int? {
+        guard position < bytes.count * 8 else { return nil }
+        defer { position += 1 }
+        return Int(bytes[position >> 3] >> (7 - UInt8(position & 7)) & 1)
+    }
+    mutating func bits(_ count: Int) -> Int? {
+        var value = 0
+        for _ in 0..<count { guard let b = bit() else { return nil }; value = value << 1 | b }
+        return value
+    }
+    mutating func ue() -> Int? {
+        var leadingZeros = 0
+        while true {
+            guard let b = bit() else { return nil }
+            if b == 1 { break }
+            leadingZeros += 1
+            guard leadingZeros < 31 else { return nil }
+        }
+        guard let rest = bits(leadingZeros) else { return nil }
+        return (1 << leadingZeros) - 1 + rest
+    }
+    /// Skips the sub-layer part of profile_tier_level (H.265 7.3.3).
+    mutating func skipSubLayers(_ maxSubLayersMinus1: Int) -> Bool {
+        guard maxSubLayersMinus1 > 0 else { return true }
+        var present: [(profile: Bool, level: Bool)] = []
+        for _ in 0..<maxSubLayersMinus1 {
+            guard let p = bit(), let l = bit() else { return false }
+            present.append((p == 1, l == 1))
+        }
+        for _ in maxSubLayersMinus1..<8 { guard bits(2) != nil else { return false } }
+        for layer in present {
+            if layer.profile { guard bits(88) != nil else { return false } }
+            if layer.level { guard bits(8) != nil else { return false } }
+        }
+        return true
+    }
+}

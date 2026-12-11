@@ -1,1 +1,89 @@
-Ly8NCi8vICBJbnRlZ2VyIENvbnZlcnNpb24uc3dpZnQNCi8vICBCaWdJbnQNCi8vDQovLyAgQ3JlYXRlZCBieSBLw6Fyb2x5IEzFkXJlbnRleSBvbiAyMDE3LTA4LTExLg0KLy8gIENvcHlyaWdodCDCqSAyMDE2LTIwMTcgS8Ohcm9seSBMxZFyZW50ZXkuDQovLw0KDQpleHRlbnNpb24gQmlnVUludCB7DQogICAgcHVibGljIGluaXQ/PFQ6IEJpbmFyeUludGVnZXI+KGV4YWN0bHkgc291cmNlOiBUKSB7DQogICAgICAgIGd1YXJkIHNvdXJjZSA+PSAoMCBhcyBUKSBlbHNlIHsgcmV0dXJuIG5pbCB9DQogICAgICAgIGlmIHNvdXJjZS5iaXRXaWR0aCA8PSAyICogV29yZC5iaXRXaWR0aCB7DQogICAgICAgICAgICB2YXIgaXQgPSBzb3VyY2Uud29yZHMubWFrZUl0ZXJhdG9yKCkNCiAgICAgICAgICAgIHNlbGYuaW5pdChsb3c6IGl0Lm5leHQoKSA/PyAwLCBoaWdoOiBpdC5uZXh0KCkgPz8gMCkNCiAgICAgICAgICAgIHByZWNvbmRpdGlvbihpdC5uZXh0KCkgPT0gbmlsLCAiTGVuZ3RoIG9mIEJpbmFyeUludGVnZXIud29yZHMgaXMgZ3JlYXRlciB0aGFuIGl0cyBiaXRXaWR0aCIpDQogICAgICAgIH0NCiAgICAgICAgZWxzZSB7DQogICAgICAgICAgICBzZWxmLmluaXQod29yZHM6IHNvdXJjZS53b3JkcykNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHB1YmxpYyBpbml0PFQ6IEJpbmFyeUludGVnZXI+KF8gc291cmNlOiBUKSB7DQogICAgICAgIHByZWNvbmRpdGlvbihzb3VyY2UgPj0gKDAgYXMgVCksICJCaWdVSW50IGNhbm5vdCByZXByZXNlbnQgbmVnYXRpdmUgdmFsdWVzIikNCiAgICAgICAgc2VsZi5pbml0KGV4YWN0bHk6IHNvdXJjZSkhDQogICAgfQ0KDQogICAgcHVibGljIGluaXQ8VDogQmluYXJ5SW50ZWdlcj4odHJ1bmNhdGluZ0lmTmVlZGVkIHNvdXJjZTogVCkgew0KICAgICAgICBzZWxmLmluaXQod29yZHM6IHNvdXJjZS53b3JkcykNCiAgICB9DQoNCiAgICBwdWJsaWMgaW5pdDxUOiBCaW5hcnlJbnRlZ2VyPihjbGFtcGluZyBzb3VyY2U6IFQpIHsNCiAgICAgICAgaWYgc291cmNlIDw9ICgwIGFzIFQpIHsNCiAgICAgICAgICAgIHNlbGYuaW5pdCgpDQogICAgICAgIH0NCiAgICAgICAgZWxzZSB7DQogICAgICAgICAgICBzZWxmLmluaXQod29yZHM6IHNvdXJjZS53b3JkcykNCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIEJpZ0ludCB7DQogICAgcHVibGljIGluaXQoKSB7DQogICAgICAgIHNlbGYuaW5pdChzaWduOiAucGx1cywgbWFnbml0dWRlOiAwKQ0KICAgIH0NCg0KICAgIC8vLyBJbml0aWFsaXplcyBhIG5ldyBzaWduZWQgYmlnIGludGVnZXIgd2l0aCB0aGUgc2FtZSB2YWx1ZSBhcyB0aGUgc3BlY2lmaWVkIHVuc2lnbmVkIGJpZyBpbnRlZ2VyLg0KICAgIHB1YmxpYyBpbml0KF8gaW50ZWdlcjogQmlnVUludCkgew0KICAgICAgICBzZWxmLm1hZ25pdHVkZSA9IGludGVnZXINCiAgICAgICAgc2VsZi5zaWduID0gLnBsdXMNCiAgICB9DQoNCiAgICBwdWJsaWMgaW5pdDxUPihfIHNvdXJjZTogVCkgd2hlcmUgVCA6IEJpbmFyeUludGVnZXIgew0KICAgICAgICBpZiBzb3VyY2UgPj0gKDAgYXMgVCkgew0KICAgICAgICAgICAgc2VsZi5pbml0KHNpZ246IC5wbHVzLCBtYWduaXR1ZGU6IEJpZ1VJbnQoc291cmNlKSkNCiAgICAgICAgfQ0KICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgIHZhciB3b3JkcyA9IEFycmF5KHNvdXJjZS53b3JkcykNCiAgICAgICAgICAgIHdvcmRzLnR3b3NDb21wbGVtZW50KCkNCiAgICAgICAgICAgIHNlbGYuaW5pdChzaWduOiAubWludXMsIG1hZ25pdHVkZTogQmlnVUludCh3b3Jkczogd29yZHMpKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHVibGljIGluaXQ/PFQ+KGV4YWN0bHkgc291cmNlOiBUKSB3aGVyZSBUIDogQmluYXJ5SW50ZWdlciB7DQogICAgICAgIHNlbGYuaW5pdChzb3VyY2UpDQogICAgfQ0KDQogICAgcHVibGljIGluaXQ8VD4oY2xhbXBpbmcgc291cmNlOiBUKSB3aGVyZSBUIDogQmluYXJ5SW50ZWdlciB7DQogICAgICAgIHNlbGYuaW5pdChzb3VyY2UpDQogICAgfQ0KDQogICAgcHVibGljIGluaXQ8VD4odHJ1bmNhdGluZ0lmTmVlZGVkIHNvdXJjZTogVCkgd2hlcmUgVCA6IEJpbmFyeUludGVnZXIgew0KICAgICAgICBzZWxmLmluaXQoc291cmNlKQ0KICAgIH0NCn0NCg0KZXh0ZW5zaW9uIEJpZ1VJbnQ6IEV4cHJlc3NpYmxlQnlJbnRlZ2VyTGl0ZXJhbCB7DQogICAgLy8vIEluaXRpYWxpemUgYSBuZXcgYmlnIGludGVnZXIgZnJvbSBhbiBpbnRlZ2VyIGxpdGVyYWwuDQogICAgcHVibGljIGluaXQoaW50ZWdlckxpdGVyYWwgdmFsdWU6IFVJbnQ2NCkgew0KICAgICAgICBzZWxmLmluaXQodmFsdWUpDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnSW50OiBFeHByZXNzaWJsZUJ5SW50ZWdlckxpdGVyYWwgew0KICAgIC8vLyBJbml0aWFsaXplIGEgbmV3IGJpZyBpbnRlZ2VyIGZyb20gYW4gaW50ZWdlciBsaXRlcmFsLg0KICAgIHB1YmxpYyBpbml0KGludGVnZXJMaXRlcmFsIHZhbHVlOiBJbnQ2NCkgew0KICAgICAgICBzZWxmLmluaXQodmFsdWUpDQogICAgfQ0KfQ0KDQo=
+//
+//  Integer Conversion.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2017-08-11.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+extension BigUInt {
+    public init?<T: BinaryInteger>(exactly source: T) {
+        guard source >= (0 as T) else { return nil }
+        if source.bitWidth <= 2 * Word.bitWidth {
+            var it = source.words.makeIterator()
+            self.init(low: it.next() ?? 0, high: it.next() ?? 0)
+            precondition(it.next() == nil, "Length of BinaryInteger.words is greater than its bitWidth")
+        }
+        else {
+            self.init(words: source.words)
+        }
+    }
+
+    public init<T: BinaryInteger>(_ source: T) {
+        precondition(source >= (0 as T), "BigUInt cannot represent negative values")
+        self.init(exactly: source)!
+    }
+
+    public init<T: BinaryInteger>(truncatingIfNeeded source: T) {
+        self.init(words: source.words)
+    }
+
+    public init<T: BinaryInteger>(clamping source: T) {
+        if source <= (0 as T) {
+            self.init()
+        }
+        else {
+            self.init(words: source.words)
+        }
+    }
+}
+
+extension BigInt {
+    public init() {
+        self.init(sign: .plus, magnitude: 0)
+    }
+
+    /// Initializes a new signed big integer with the same value as the specified unsigned big integer.
+    public init(_ integer: BigUInt) {
+        self.magnitude = integer
+        self.sign = .plus
+    }
+
+    public init<T>(_ source: T) where T : BinaryInteger {
+        if source >= (0 as T) {
+            self.init(sign: .plus, magnitude: BigUInt(source))
+        }
+        else {
+            var words = Array(source.words)
+            words.twosComplement()
+            self.init(sign: .minus, magnitude: BigUInt(words: words))
+        }
+    }
+
+    public init?<T>(exactly source: T) where T : BinaryInteger {
+        self.init(source)
+    }
+
+    public init<T>(clamping source: T) where T : BinaryInteger {
+        self.init(source)
+    }
+
+    public init<T>(truncatingIfNeeded source: T) where T : BinaryInteger {
+        self.init(source)
+    }
+}
+
+extension BigUInt: ExpressibleByIntegerLiteral {
+    /// Initialize a new big integer from an integer literal.
+    public init(integerLiteral value: UInt64) {
+        self.init(value)
+    }
+}
+
+extension BigInt: ExpressibleByIntegerLiteral {
+    /// Initialize a new big integer from an integer literal.
+    public init(integerLiteral value: Int64) {
+        self.init(value)
+    }
+}
+

@@ -1,1 +1,247 @@
-aW1wb3J0IENvcmVHcmFwaGljcw0KaW1wb3J0IENvcmVJbWFnZQ0KaW1wb3J0IENvcmVWaWRlbw0KaW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBJbWFnZUlPDQoNCi8vLyBTaGFyZWQgY2FudmFzIGZvciBOaW5lYm90IEpQRUcgYW5kIE5pbmVib3QvWkVFSE8gSC4yNjQgb3V0cHV0cy4gVXNlZCBvbmx5IG9uIHRoZSBvdXRwdXQgcXVldWUuDQpmaW5hbCBjbGFzcyBJbnN0cnVtZW50VmlkZW9DYW52YXMgew0KICAgIHByaXZhdGUgdmFyIGJtc0ltYWdlOiBDR0ltYWdlPw0KICAgIHByaXZhdGUgdmFyIGJtc092ZXJsYXk6IENJSW1hZ2U/DQogICAgcHJpdmF0ZSB2YXIgYm1zQ29uZmlndXJhdGlvbiA9IEFOVEJNU0NhcmRDb25maWd1cmF0aW9uKCkNCiAgICBwcml2YXRlIHZhciBjb21wb3NpdG9yOiBDSUNvbnRleHQ/DQogICAgcHJpdmF0ZSBsZXQgY29sb3JTcGFjZSA9IENHQ29sb3JTcGFjZUNyZWF0ZURldmljZVJHQigpDQogICAgcHJpdmF0ZSB2YXIgYnVmZmVyUG9vbDogQ1ZQaXhlbEJ1ZmZlclBvb2w/DQogICAgcHJpdmF0ZSB2YXIgYnVmZmVyUG9vbFNpemUgPSAoMCwgMCkNCiAgICBwcml2YXRlIHZhciBzY2FsZWRPdmVybGF5OiBDR0ltYWdlPw0KICAgIHByaXZhdGUgdmFyIHNjYWxlZE92ZXJsYXlTb3VyY2VJRDogT2JqZWN0SWRlbnRpZmllcj8NCiAgICBwcml2YXRlIHZhciBzY2FsZWRPdmVybGF5U2l6ZSA9ICgwLCAwKQ0KICAgIHByaXZhdGUgdmFyIGNhY2hlZEpQRUc6IERhdGE/DQogICAgcHJpdmF0ZSB2YXIgY2FjaGVkQm91bmRzOiBDR1JlY3Q/DQoNCiAgICBmdW5jIHNldEJNU092ZXJsYXkoXyBpbWFnZTogQ0dJbWFnZT8sIGNvbmZpZ3VyYXRpb246IEFOVEJNU0NhcmRDb25maWd1cmF0aW9uKSB7DQogICAgICAgIGxldCBuZXh0SUQgPSBpbWFnZS5tYXAgeyBPYmplY3RJZGVudGlmaWVyKCQwIGFzIEFueU9iamVjdCkgfQ0KICAgICAgICBpZiBuZXh0SUQgIT0gc2NhbGVkT3ZlcmxheVNvdXJjZUlEIHsNCiAgICAgICAgICAgIHNjYWxlZE92ZXJsYXkgPSBuaWwNCiAgICAgICAgICAgIHNjYWxlZE92ZXJsYXlTb3VyY2VJRCA9IG5pbA0KICAgICAgICAgICAgc2NhbGVkT3ZlcmxheVNpemUgPSAoMCwgMCkNCiAgICAgICAgfQ0KICAgICAgICBibXNJbWFnZSA9IGltYWdlDQogICAgICAgIGJtc092ZXJsYXkgPSBpbWFnZS5tYXAgeyBDSUltYWdlKGNnSW1hZ2U6ICQwKSB9DQogICAgICAgIGJtc0NvbmZpZ3VyYXRpb24gPSBjb25maWd1cmF0aW9uDQogICAgICAgIGNhY2hlZEpQRUcgPSBuaWwNCiAgICB9DQoNCiAgICBmdW5jIHJlc2V0KCkgew0KICAgICAgICBibXNJbWFnZSA9IG5pbA0KICAgICAgICBibXNPdmVybGF5ID0gbmlsDQogICAgICAgIHNjYWxlZE92ZXJsYXkgPSBuaWwNCiAgICAgICAgc2NhbGVkT3ZlcmxheVNvdXJjZUlEID0gbmlsDQogICAgICAgIHNjYWxlZE92ZXJsYXlTaXplID0gKDAsIDApDQogICAgICAgIGJ1ZmZlclBvb2wgPSBuaWwNCiAgICAgICAgYnVmZmVyUG9vbFNpemUgPSAoMCwgMCkNCiAgICAgICAgY2FjaGVkSlBFRyA9IG5pbA0KICAgICAgICBjYWNoZWRCb3VuZHMgPSBuaWwNCiAgICAgICAgY29tcG9zaXRvcj8uY2xlYXJDYWNoZXMoKQ0KICAgICAgICBjb21wb3NpdG9yID0gbmlsDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIGVuc3VyZUNvbXBvc2l0b3IoKSAtPiBDSUNvbnRleHQgew0KICAgICAgICBpZiBsZXQgY29tcG9zaXRvciB7IHJldHVybiBjb21wb3NpdG9yIH0NCiAgICAgICAgbGV0IGNyZWF0ZWQgPSBDSUNvbnRleHQob3B0aW9uczogWy51c2VTb2Z0d2FyZVJlbmRlcmVyOiB0cnVlLCAuY2FjaGVJbnRlcm1lZGlhdGVzOiBmYWxzZV0pDQogICAgICAgIGNvbXBvc2l0b3IgPSBjcmVhdGVkDQogICAgICAgIHJldHVybiBjcmVhdGVkDQogICAgfQ0KDQogICAgZnVuYyBqcGVnKF8gaW1hZ2U6IENWUGl4ZWxCdWZmZXIsIGluIGJvdW5kczogQ0dSZWN0LCByZWZyZXNoOiBCb29sKSAtPiBEYXRhPyB7DQogICAgICAgIGlmIHJlZnJlc2ggfHwgY2FjaGVkSlBFRyA9PSBuaWwgfHwgY2FjaGVkQm91bmRzICE9IGJvdW5kcyB7DQogICAgICAgICAgICBsZXQgY29udGV4dCA9IGVuc3VyZUNvbXBvc2l0b3IoKQ0KICAgICAgICAgICAgY2FjaGVkSlBFRyA9IGF1dG9yZWxlYXNlcG9vbCB7DQogICAgICAgICAgICAgICAgY29udGV4dC5qcGVnUmVwcmVzZW50YXRpb24ob2Y6IGZpdHRlZENhbnZhcyhpbWFnZSwgaW46IGJvdW5kcyksDQogICAgICAgICAgICAgICAgICAgIGNvbG9yU3BhY2U6IGNvbG9yU3BhY2UsDQogICAgICAgICAgICAgICAgICAgIG9wdGlvbnM6IFtrQ0dJbWFnZURlc3RpbmF0aW9uTG9zc3lDb21wcmVzc2lvblF1YWxpdHkgYXMgQ0lJbWFnZVJlcHJlc2VudGF0aW9uT3B0aW9uOiAwLjhdKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgY2FjaGVkQm91bmRzID0gYm91bmRzDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIGNhY2hlZEpQRUcNCiAgICB9DQoNCiAgICBmdW5jIGJvdW5kZWRKUEVHKF8gaW1hZ2U6IENWUGl4ZWxCdWZmZXIsIGluIGJvdW5kczogQ0dSZWN0LCByZWZyZXNoOiBCb29sLA0KICAgICAgICAgICAgICAgICAgICAgYnl0ZUxpbWl0OiBJbnQsIHF1YWxpdGllczogW0NHRmxvYXRdKSAtPiBEYXRhPyB7DQogICAgICAgIGlmICFyZWZyZXNoLCBsZXQgY2FjaGVkSlBFRywgY2FjaGVkQm91bmRzID09IGJvdW5kcywgY2FjaGVkSlBFRy5jb3VudCA8PSBieXRlTGltaXQgew0KICAgICAgICAgICAgcmV0dXJuIGNhY2hlZEpQRUcNCiAgICAgICAgfQ0KICAgICAgICBjYWNoZWRKUEVHID0gbmlsDQogICAgICAgIGNhY2hlZEJvdW5kcyA9IGJvdW5kcw0KICAgICAgICBsZXQgY29udGV4dCA9IGVuc3VyZUNvbXBvc2l0b3IoKQ0KICAgICAgICByZXR1cm4gYXV0b3JlbGVhc2Vwb29sIHsNCiAgICAgICAgICAgIGxldCBjYW52YXMgPSBmaXR0ZWRDYW52YXMoaW1hZ2UsIGluOiBib3VuZHMpDQogICAgICAgICAgICBmb3IgcXVhbGl0eSBpbiBxdWFsaXRpZXMgew0KICAgICAgICAgICAgICAgIGlmIGxldCBkYXRhID0gY29udGV4dC5qcGVnUmVwcmVzZW50YXRpb24ob2Y6IGNhbnZhcywgY29sb3JTcGFjZTogY29sb3JTcGFjZSwNCiAgICAgICAgICAgICAgICAgICAgb3B0aW9uczogW2tDR0ltYWdlRGVzdGluYXRpb25Mb3NzeUNvbXByZXNzaW9uUXVhbGl0eSBhcyBDSUltYWdlUmVwcmVzZW50YXRpb25PcHRpb246IHF1YWxpdHldKSwNCiAgICAgICAgICAgICAgICAgICAhZGF0YS5pc0VtcHR5LCBkYXRhLmNvdW50IDw9IGJ5dGVMaW1pdCB7DQogICAgICAgICAgICAgICAgICAgIGNhY2hlZEpQRUcgPSBkYXRhDQogICAgICAgICAgICAgICAgICAgIHJldHVybiBkYXRhDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgcmV0dXJuIG5pbA0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBlbnVtIENhbnZhc0Vycm9yOiBMb2NhbGl6ZWRFcnJvciB7DQogICAgICAgIGNhc2UgYWxsb2NhdGlvbihDVlJldHVybikNCiAgICAgICAgdmFyIGVycm9yRGVzY3JpcHRpb246IFN0cmluZz8gew0KICAgICAgICAgICAgc3dpdGNoIHNlbGYgeyBjYXNlIC5hbGxvY2F0aW9uKGxldCBzdGF0dXMpOiAi5peg5rOV5YiG6YWN5Luq6KGo57yp5pS+55S76Z2i77yIXChzdGF0dXMp77yJIiB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgbWFrZUJ1ZmZlcih3aWR0aDogSW50LCBoZWlnaHQ6IEludCkgdGhyb3dzIC0+IENWUGl4ZWxCdWZmZXIgew0KICAgICAgICBpZiBidWZmZXJQb29sID09IG5pbCB8fCBidWZmZXJQb29sU2l6ZSAhPSAod2lkdGgsIGhlaWdodCkgew0KICAgICAgICAgICAgdmFyIHBvb2w6IENWUGl4ZWxCdWZmZXJQb29sPw0KICAgICAgICAgICAgbGV0IGF0dHJpYnV0ZXM6IFtDRlN0cmluZzogQW55XSA9IFsNCiAgICAgICAgICAgICAgICBrQ1ZQaXhlbEJ1ZmZlclBpeGVsRm9ybWF0VHlwZUtleToga0NWUGl4ZWxGb3JtYXRUeXBlXzMyQkdSQSwNCiAgICAgICAgICAgICAgICBrQ1ZQaXhlbEJ1ZmZlcldpZHRoS2V5OiB3aWR0aCwNCiAgICAgICAgICAgICAgICBrQ1ZQaXhlbEJ1ZmZlckhlaWdodEtleTogaGVpZ2h0LA0KICAgICAgICAgICAgICAgIGtDVlBpeGVsQnVmZmVySU9TdXJmYWNlUHJvcGVydGllc0tleTogWzpdIGFzIENGRGljdGlvbmFyeSwNCiAgICAgICAgICAgICAgICBrQ1ZQaXhlbEJ1ZmZlck1ldGFsQ29tcGF0aWJpbGl0eUtleTogdHJ1ZQ0KICAgICAgICAgICAgXQ0KICAgICAgICAgICAgbGV0IHN0YXR1cyA9IENWUGl4ZWxCdWZmZXJQb29sQ3JlYXRlKGtDRkFsbG9jYXRvckRlZmF1bHQsIG5pbCwgYXR0cmlidXRlcyBhcyBDRkRpY3Rpb25hcnksICZwb29sKQ0KICAgICAgICAgICAgZ3VhcmQgc3RhdHVzID09IGtDVlJldHVyblN1Y2Nlc3MsIGxldCBwb29sIGVsc2UgeyB0aHJvdyBDYW52YXNFcnJvci5hbGxvY2F0aW9uKHN0YXR1cykgfQ0KICAgICAgICAgICAgYnVmZmVyUG9vbCA9IHBvb2wNCiAgICAgICAgICAgIGJ1ZmZlclBvb2xTaXplID0gKHdpZHRoLCBoZWlnaHQpDQogICAgICAgIH0NCiAgICAgICAgdmFyIGJ1ZmZlcjogQ1ZQaXhlbEJ1ZmZlcj8NCiAgICAgICAgbGV0IHN0YXR1cyA9IENWUGl4ZWxCdWZmZXJQb29sQ3JlYXRlUGl4ZWxCdWZmZXIoa0NGQWxsb2NhdG9yRGVmYXVsdCwgYnVmZmVyUG9vbCEsICZidWZmZXIpDQogICAgICAgIGd1YXJkIHN0YXR1cyA9PSBrQ1ZSZXR1cm5TdWNjZXNzLCBsZXQgYnVmZmVyIGVsc2UgeyB0aHJvdyBDYW52YXNFcnJvci5hbGxvY2F0aW9uKHN0YXR1cykgfQ0KICAgICAgICByZXR1cm4gYnVmZmVyDQogICAgfQ0KDQogICAgZnVuYyBmaXR0ZWRJbWFnZShfIGltYWdlOiBDVlBpeGVsQnVmZmVyLCB3aWR0aDogSW50LCBoZWlnaHQ6IEludCkgdGhyb3dzIC0+IENWUGl4ZWxCdWZmZXIgew0KICAgICAgICBsZXQgc291cmNlV2lkdGggPSBDVlBpeGVsQnVmZmVyR2V0V2lkdGgoaW1hZ2UpDQogICAgICAgIGxldCBzb3VyY2VIZWlnaHQgPSBDVlBpeGVsQnVmZmVyR2V0SGVpZ2h0KGltYWdlKQ0KICAgICAgICBpZiBibXNPdmVybGF5ID09IG5pbCwgc291cmNlV2lkdGggPT0gd2lkdGgsIHNvdXJjZUhlaWdodCA9PSBoZWlnaHQgeyByZXR1cm4gaW1hZ2UgfQ0KICAgICAgICBsZXQgYnVmZmVyID0gdHJ5IG1ha2VCdWZmZXIod2lkdGg6IHdpZHRoLCBoZWlnaHQ6IGhlaWdodCkNCiAgICAgICAgbGV0IGJvdW5kcyA9IENHUmVjdCh4OiAwLCB5OiAwLCB3aWR0aDogd2lkdGgsIGhlaWdodDogaGVpZ2h0KQ0KICAgICAgICAvLyBGYXN0IHBhdGggZm9yIDE6MSAzMkJHUkEgZnJhbWVzOiBjb3B5IHBpeGVscyBkaXJlY3RseSBhbmQgYWxwaGEtYmxlbmQgb25seSB0aGUNCiAgICAgICAgLy8gcHJlLXNjYWxlZCBCTVMgY2FyZCByZWdpb24sIGF2b2lkaW5nIGZ1bGwtZnJhbWUgQ0lDb250ZXh0IENQVSByYXN0ZXJpemF0aW9uIGluIGJhY2tncm91bmQuDQogICAgICAgIGlmIHNvdXJjZVdpZHRoID09IHdpZHRoLCBzb3VyY2VIZWlnaHQgPT0gaGVpZ2h0LA0KICAgICAgICAgICBsZXQgYm1zSW1hZ2UsDQogICAgICAgICAgIENWUGl4ZWxCdWZmZXJHZXRQaXhlbEZvcm1hdFR5cGUoaW1hZ2UpID09IGtDVlBpeGVsRm9ybWF0VHlwZV8zMkJHUkEsDQogICAgICAgICAgICFDVlBpeGVsQnVmZmVySXNQbGFuYXIoaW1hZ2UpLA0KICAgICAgICAgICBjb21wb3NpdGVEaXJlY3Qoc291cmNlOiBpbWFnZSwgZGVzdGluYXRpb246IGJ1ZmZlciwgb3ZlcmxheTogYm1zSW1hZ2UsIGluOiBib3VuZHMpIHsNCiAgICAgICAgICAgIHJldHVybiBidWZmZXINCiAgICAgICAgfQ0KICAgICAgICBsZXQgY29udGV4dCA9IGVuc3VyZUNvbXBvc2l0b3IoKQ0KICAgICAgICBhdXRvcmVsZWFzZXBvb2wgew0KICAgICAgICAgICAgY29udGV4dC5yZW5kZXIoZml0dGVkQ2FudmFzKGltYWdlLCBpbjogYm91bmRzKSwgdG86IGJ1ZmZlciwgYm91bmRzOiBib3VuZHMsIGNvbG9yU3BhY2U6IGNvbG9yU3BhY2UpDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIGJ1ZmZlcg0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuYyBwcmVwYXJlZE92ZXJsYXkoXyBvdmVybGF5OiBDR0ltYWdlLCB3aWR0aDogSW50LCBoZWlnaHQ6IEludCkgLT4gQ0dJbWFnZT8gew0KICAgICAgICBsZXQgc291cmNlSUQgPSBPYmplY3RJZGVudGlmaWVyKG92ZXJsYXkgYXMgQW55T2JqZWN0KQ0KICAgICAgICBpZiBsZXQgc2NhbGVkT3ZlcmxheSwgc2NhbGVkT3ZlcmxheVNvdXJjZUlEID09IHNvdXJjZUlELCBzY2FsZWRPdmVybGF5U2l6ZSA9PSAod2lkdGgsIGhlaWdodCkgew0KICAgICAgICAgICAgcmV0dXJuIHNjYWxlZE92ZXJsYXkNCiAgICAgICAgfQ0KICAgICAgICBsZXQgYml0bWFwSW5mbyA9IENHQml0bWFwSW5mby5ieXRlT3JkZXIzMkxpdHRsZS5yYXdWYWx1ZSB8IENHSW1hZ2VBbHBoYUluZm8ucHJlbXVsdGlwbGllZEZpcnN0LnJhd1ZhbHVlDQogICAgICAgIGd1YXJkIGxldCBjb250ZXh0ID0gQ0dDb250ZXh0KA0KICAgICAgICAgICAgZGF0YTogbmlsLA0KICAgICAgICAgICAgd2lkdGg6IHdpZHRoLA0KICAgICAgICAgICAgaGVpZ2h0OiBoZWlnaHQsDQogICAgICAgICAgICBiaXRzUGVyQ29tcG9uZW50OiA4LA0KICAgICAgICAgICAgYnl0ZXNQZXJSb3c6IHdpZHRoICogNCwNCiAgICAgICAgICAgIHNwYWNlOiBjb2xvclNwYWNlLA0KICAgICAgICAgICAgYml0bWFwSW5mbzogYml0bWFwSW5mbw0KICAgICAgICApIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgY29udGV4dC5pbnRlcnBvbGF0aW9uUXVhbGl0eSA9IC5oaWdoDQogICAgICAgIGNvbnRleHQuZHJhdyhvdmVybGF5LCBpbjogQ0dSZWN0KHg6IDAsIHk6IDAsIHdpZHRoOiB3aWR0aCwgaGVpZ2h0OiBoZWlnaHQpKQ0KICAgICAgICBndWFyZCBsZXQgY3JlYXRlZCA9IGNvbnRleHQubWFrZUltYWdlKCkgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBzY2FsZWRPdmVybGF5ID0gY3JlYXRlZA0KICAgICAgICBzY2FsZWRPdmVybGF5U291cmNlSUQgPSBzb3VyY2VJRA0KICAgICAgICBzY2FsZWRPdmVybGF5U2l6ZSA9ICh3aWR0aCwgaGVpZ2h0KQ0KICAgICAgICByZXR1cm4gY3JlYXRlZA0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuYyBjb21wb3NpdGVEaXJlY3Qoc291cmNlOiBDVlBpeGVsQnVmZmVyLCBkZXN0aW5hdGlvbjogQ1ZQaXhlbEJ1ZmZlciwgb3ZlcmxheTogQ0dJbWFnZSwgaW4gYm91bmRzOiBDR1JlY3QpIC0+IEJvb2wgew0KICAgICAgICBhdXRvcmVsZWFzZXBvb2wgew0KICAgICAgICAgICAgZ3VhcmQgQ1ZQaXhlbEJ1ZmZlckxvY2tCYXNlQWRkcmVzcyhzb3VyY2UsIC5yZWFkT25seSkgPT0ga0NWUmV0dXJuU3VjY2VzcyBlbHNlIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgICAgIGRlZmVyIHsgQ1ZQaXhlbEJ1ZmZlclVubG9ja0Jhc2VBZGRyZXNzKHNvdXJjZSwgLnJlYWRPbmx5KSB9DQogICAgICAgICAgICBndWFyZCBDVlBpeGVsQnVmZmVyTG9ja0Jhc2VBZGRyZXNzKGRlc3RpbmF0aW9uLCBbXSkgPT0ga0NWUmV0dXJuU3VjY2VzcyBlbHNlIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgICAgIGRlZmVyIHsgQ1ZQaXhlbEJ1ZmZlclVubG9ja0Jhc2VBZGRyZXNzKGRlc3RpbmF0aW9uLCBbXSkgfQ0KICAgICAgICAgICAgZ3VhcmQgbGV0IHNyY0Jhc2UgPSBDVlBpeGVsQnVmZmVyR2V0QmFzZUFkZHJlc3Moc291cmNlKSwNCiAgICAgICAgICAgICAgICAgIGxldCBkc3RCYXNlID0gQ1ZQaXhlbEJ1ZmZlckdldEJhc2VBZGRyZXNzKGRlc3RpbmF0aW9uKSBlbHNlIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgICAgIGxldCB3aWR0aCA9IEludChib3VuZHMud2lkdGgpDQogICAgICAgICAgICBsZXQgaGVpZ2h0ID0gSW50KGJvdW5kcy5oZWlnaHQpDQogICAgICAgICAgICBsZXQgc3JjUm93Qnl0ZXMgPSBDVlBpeGVsQnVmZmVyR2V0Qnl0ZXNQZXJSb3coc291cmNlKQ0KICAgICAgICAgICAgbGV0IGRzdFJvd0J5dGVzID0gQ1ZQaXhlbEJ1ZmZlckdldEJ5dGVzUGVyUm93KGRlc3RpbmF0aW9uKQ0KICAgICAgICAgICAgbGV0IGNvcHlCeXRlcyA9IHdpZHRoICogNA0KICAgICAgICAgICAgZ3VhcmQgd2lkdGggPiAwLCBoZWlnaHQgPiAwLCBzcmNSb3dCeXRlcyA+PSBjb3B5Qnl0ZXMsIGRzdFJvd0J5dGVzID49IGNvcHlCeXRlcyBlbHNlIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgICAgIGlmIHNyY1Jvd0J5dGVzID09IGRzdFJvd0J5dGVzIHsNCiAgICAgICAgICAgICAgICBtZW1jcHkoZHN0QmFzZSwgc3JjQmFzZSwgZHN0Um93Qnl0ZXMgKiBoZWlnaHQpDQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIGZvciByb3cgaW4gMC4uPGhlaWdodCB7DQogICAgICAgICAgICAgICAgICAgIG1lbWNweShkc3RCYXNlLmFkdmFuY2VkKGJ5OiByb3cgKiBkc3RSb3dCeXRlcyksDQogICAgICAgICAgICAgICAgICAgICAgICAgICBzcmNCYXNlLmFkdmFuY2VkKGJ5OiByb3cgKiBzcmNSb3dCeXRlcyksDQogICAgICAgICAgICAgICAgICAgICAgICAgICBjb3B5Qnl0ZXMpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgbGV0IHJhd0ZyYW1lID0gYm1zQ29uZmlndXJhdGlvbi5vdmVybGF5RnJhbWUoaW46IGJvdW5kcywgaW1hZ2VTaXplOiBDR1NpemUod2lkdGg6IG92ZXJsYXkud2lkdGgsIGhlaWdodDogb3ZlcmxheS5oZWlnaHQpKQ0KICAgICAgICAgICAgZ3VhcmQgcmF3RnJhbWUud2lkdGggPj0gMSwgcmF3RnJhbWUuaGVpZ2h0ID49IDEgZWxzZSB7IHJldHVybiB0cnVlIH0NCiAgICAgICAgICAgIGxldCBvdmVybGF5V2lkdGggPSBtYXgoMSwgSW50KHJhd0ZyYW1lLndpZHRoLnJvdW5kZWQoKSkpDQogICAgICAgICAgICBsZXQgb3ZlcmxheUhlaWdodCA9IG1heCgxLCBJbnQocmF3RnJhbWUuaGVpZ2h0LnJvdW5kZWQoKSkpDQogICAgICAgICAgICBndWFyZCBvdmVybGF5V2lkdGggPD0gd2lkdGgsIG92ZXJsYXlIZWlnaHQgPD0gaGVpZ2h0LA0KICAgICAgICAgICAgICAgICAgbGV0IHByZXBhcmVkID0gcHJlcGFyZWRPdmVybGF5KG92ZXJsYXksIHdpZHRoOiBvdmVybGF5V2lkdGgsIGhlaWdodDogb3ZlcmxheUhlaWdodCkgZWxzZSB7IHJldHVybiBmYWxzZSB9DQogICAgICAgICAgICBsZXQgZHJhd1ggPSBtaW4obWF4KDAsIEludChyYXdGcmFtZS5taW5YLnJvdW5kZWQoKSkpLCB3aWR0aCAtIG92ZXJsYXlXaWR0aCkNCiAgICAgICAgICAgIGxldCBkcmF3WSA9IG1pbihtYXgoMCwgSW50KHJhd0ZyYW1lLm1pblkucm91bmRlZCgpKSksIGhlaWdodCAtIG92ZXJsYXlIZWlnaHQpDQogICAgICAgICAgICBsZXQgYml0bWFwSW5mbyA9IENHQml0bWFwSW5mby5ieXRlT3JkZXIzMkxpdHRsZS5yYXdWYWx1ZSB8IENHSW1hZ2VBbHBoYUluZm8ucHJlbXVsdGlwbGllZEZpcnN0LnJhd1ZhbHVlDQogICAgICAgICAgICBndWFyZCBsZXQgY29udGV4dCA9IENHQ29udGV4dCgNCiAgICAgICAgICAgICAgICBkYXRhOiBkc3RCYXNlLA0KICAgICAgICAgICAgICAgIHdpZHRoOiB3aWR0aCwNCiAgICAgICAgICAgICAgICBoZWlnaHQ6IGhlaWdodCwNCiAgICAgICAgICAgICAgICBiaXRzUGVyQ29tcG9uZW50OiA4LA0KICAgICAgICAgICAgICAgIGJ5dGVzUGVyUm93OiBkc3RSb3dCeXRlcywNCiAgICAgICAgICAgICAgICBzcGFjZTogY29sb3JTcGFjZSwNCiAgICAgICAgICAgICAgICBiaXRtYXBJbmZvOiBiaXRtYXBJbmZvDQogICAgICAgICAgICApIGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICAgICAgY29udGV4dC5pbnRlcnBvbGF0aW9uUXVhbGl0eSA9IC5ub25lDQogICAgICAgICAgICAvLyBUaGUgQ0dDb250ZXh0IG93bnMgdGhlIGNvbXBsZXRlIGRlc3RpbmF0aW9uIHNwYW47IGEgcmlnaHQtZWRnZSBzdWJwb2ludGVyDQogICAgICAgICAgICAvLyB3aXRoIHRoZSBvcmlnaW5hbCBzdHJpZGUgbWF5IGV4dGVuZCBwYXN0IHRoZSBsYXN0IHJvdyBvZiB0aGUgcGl4ZWwgYnVmZmVyLg0KICAgICAgICAgICAgY29udGV4dC5kcmF3KHByZXBhcmVkLCBpbjogQ0dSZWN0KHg6IGRyYXdYLCB5OiBoZWlnaHQgLSBkcmF3WSAtIG92ZXJsYXlIZWlnaHQsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgd2lkdGg6IG92ZXJsYXlXaWR0aCwgaGVpZ2h0OiBvdmVybGF5SGVpZ2h0KSkNCiAgICAgICAgICAgIHJldHVybiB0cnVlDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW5jIGZpdHRlZENhbnZhcyhfIGltYWdlOiBDVlBpeGVsQnVmZmVyLCBpbiBib3VuZHM6IENHUmVjdCkgLT4gQ0lJbWFnZSB7DQogICAgICAgIGxldCBzb3VyY2UgPSBDSUltYWdlKGN2UGl4ZWxCdWZmZXI6IGltYWdlKQ0KICAgICAgICBsZXQgY2FudmFzOiBDSUltYWdlDQogICAgICAgIGlmIHNvdXJjZS5leHRlbnQgPT0gYm91bmRzIHsNCiAgICAgICAgICAgIGNhbnZhcyA9IHNvdXJjZQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgbGV0IHNjYWxlID0gbWluKGJvdW5kcy53aWR0aCAvIHNvdXJjZS5leHRlbnQud2lkdGgsIGJvdW5kcy5oZWlnaHQgLyBzb3VyY2UuZXh0ZW50LmhlaWdodCkNCiAgICAgICAgICAgIGxldCBzY2FsZWQgPSBzb3VyY2UudHJhbnNmb3JtZWQoYnk6IENHQWZmaW5lVHJhbnNmb3JtKHNjYWxlWDogc2NhbGUsIHk6IHNjYWxlKSkNCiAgICAgICAgICAgIGxldCBwb3NpdGlvbmVkID0gc2NhbGVkLnRyYW5zZm9ybWVkKGJ5OiBDR0FmZmluZVRyYW5zZm9ybSgNCiAgICAgICAgICAgICAgICB0cmFuc2xhdGlvblg6IChib3VuZHMud2lkdGggLSBzY2FsZWQuZXh0ZW50LndpZHRoKSAvIDIsDQogICAgICAgICAgICAgICAgeTogKGJvdW5kcy5oZWlnaHQgLSBzY2FsZWQuZXh0ZW50LmhlaWdodCkgLyAyKSkNCiAgICAgICAgICAgIGNhbnZhcyA9IHBvc2l0aW9uZWQuY29tcG9zaXRlZChvdmVyOiBDSUltYWdlKGNvbG9yOiAuYmxhY2spKS5jcm9wcGVkKHRvOiBib3VuZHMpDQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgbGV0IGJtc092ZXJsYXkgZWxzZSB7IHJldHVybiBjYW52YXMgfQ0KICAgICAgICByZXR1cm4gQk1TVmlkZW9Db21wb3NpdG9yLmNvbXBvc2l0ZShibXNPdmVybGF5LCBjb25maWd1cmF0aW9uOiBibXNDb25maWd1cmF0aW9uLCBvdmVyOiBjYW52YXMsIGluOiBib3VuZHMpDQogICAgfQ0KfQ0KDQovLy8gQ29yZSBJbWFnZSB1c2VzIGJvdHRvbS1sZWZ0IGNvb3JkaW5hdGVzOyB0aGUgc2hhcmVkIGNvbmZpZ3VyYXRpb24gcmV0dXJucyBhIHRvcC1sZWZ0IGZyYW1lLg0KZW51bSBCTVNWaWRlb0NvbXBvc2l0b3Igew0KICAgIHN0YXRpYyBmdW5jIGNvbXBvc2l0ZShfIG92ZXJsYXk6IENJSW1hZ2U/LCBjb25maWd1cmF0aW9uOiBBTlRCTVNDYXJkQ29uZmlndXJhdGlvbiwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlciBjYW52YXM6IENJSW1hZ2UsIGluIGJvdW5kczogQ0dSZWN0KSAtPiBDSUltYWdlIHsNCiAgICAgICAgZ3VhcmQgbGV0IG92ZXJsYXkgZWxzZSB7IHJldHVybiBjYW52YXMgfQ0KICAgICAgICBsZXQgZnJhbWUgPSBjb25maWd1cmF0aW9uLm92ZXJsYXlGcmFtZShpbjogYm91bmRzLCBpbWFnZVNpemU6IG92ZXJsYXkuZXh0ZW50LnNpemUpDQogICAgICAgIGd1YXJkIGZyYW1lLndpZHRoID4gMCwgZnJhbWUuaGVpZ2h0ID4gMCBlbHNlIHsgcmV0dXJuIGNhbnZhcyB9DQogICAgICAgIGxldCBub3JtYWxpemVkID0gb3ZlcmxheS50cmFuc2Zvcm1lZChieTogQ0dBZmZpbmVUcmFuc2Zvcm0odHJhbnNsYXRpb25YOiAtb3ZlcmxheS5leHRlbnQubWluWCwgeTogLW92ZXJsYXkuZXh0ZW50Lm1pblkpKQ0KICAgICAgICBsZXQgc2NhbGVkID0gbm9ybWFsaXplZC50cmFuc2Zvcm1lZChieTogQ0dBZmZpbmVUcmFuc2Zvcm0oc2NhbGVYOiBmcmFtZS53aWR0aCAvIG92ZXJsYXkuZXh0ZW50LndpZHRoLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgeTogZnJhbWUuaGVpZ2h0IC8gb3ZlcmxheS5leHRlbnQuaGVpZ2h0KSkNCiAgICAgICAgbGV0IHBvc2l0aW9uZWQgPSBzY2FsZWQudHJhbnNmb3JtZWQoYnk6IENHQWZmaW5lVHJhbnNmb3JtKHRyYW5zbGF0aW9uWDogZnJhbWUubWluWCwNCiAgICAgICAgICAgIHk6IGJvdW5kcy5tYXhZIC0gKGZyYW1lLm1heFkgLSBib3VuZHMubWluWSkpKQ0KICAgICAgICByZXR1cm4gcG9zaXRpb25lZC5jb21wb3NpdGVkKG92ZXI6IGNhbnZhcykuY3JvcHBlZCh0bzogYm91bmRzKQ0KICAgIH0NCn0NCg==
+import CoreGraphics
+import CoreImage
+import CoreVideo
+import Foundation
+import ImageIO
+
+/// Shared canvas for Ninebot JPEG and Ninebot/ZEEHO H.264 outputs. Used only on the output queue.
+final class InstrumentVideoCanvas {
+    private var bmsImage: CGImage?
+    private var bmsOverlay: CIImage?
+    private var bmsConfiguration = ANTBMSCardConfiguration()
+    private var compositor: CIContext?
+    private let colorSpace = CGColorSpaceCreateDeviceRGB()
+    private var bufferPool: CVPixelBufferPool?
+    private var bufferPoolSize = (0, 0)
+    private var scaledOverlay: CGImage?
+    private var scaledOverlaySourceID: ObjectIdentifier?
+    private var scaledOverlaySize = (0, 0)
+    private var cachedJPEG: Data?
+    private var cachedBounds: CGRect?
+
+    func setBMSOverlay(_ image: CGImage?, configuration: ANTBMSCardConfiguration) {
+        let nextID = image.map { ObjectIdentifier($0 as AnyObject) }
+        if nextID != scaledOverlaySourceID {
+            scaledOverlay = nil
+            scaledOverlaySourceID = nil
+            scaledOverlaySize = (0, 0)
+        }
+        bmsImage = image
+        bmsOverlay = image.map { CIImage(cgImage: $0) }
+        bmsConfiguration = configuration
+        cachedJPEG = nil
+    }
+
+    func reset() {
+        bmsImage = nil
+        bmsOverlay = nil
+        scaledOverlay = nil
+        scaledOverlaySourceID = nil
+        scaledOverlaySize = (0, 0)
+        bufferPool = nil
+        bufferPoolSize = (0, 0)
+        cachedJPEG = nil
+        cachedBounds = nil
+        compositor?.clearCaches()
+        compositor = nil
+    }
+
+    private func ensureCompositor() -> CIContext {
+        if let compositor { return compositor }
+        let created = CIContext(options: [.useSoftwareRenderer: true, .cacheIntermediates: false])
+        compositor = created
+        return created
+    }
+
+    func jpeg(_ image: CVPixelBuffer, in bounds: CGRect, refresh: Bool) -> Data? {
+        if refresh || cachedJPEG == nil || cachedBounds != bounds {
+            let context = ensureCompositor()
+            cachedJPEG = autoreleasepool {
+                context.jpegRepresentation(of: fittedCanvas(image, in: bounds),
+                    colorSpace: colorSpace,
+                    options: [kCGImageDestinationLossyCompressionQuality as CIImageRepresentationOption: 0.8])
+            }
+            cachedBounds = bounds
+        }
+        return cachedJPEG
+    }
+
+    func boundedJPEG(_ image: CVPixelBuffer, in bounds: CGRect, refresh: Bool,
+                     byteLimit: Int, qualities: [CGFloat]) -> Data? {
+        if !refresh, let cachedJPEG, cachedBounds == bounds, cachedJPEG.count <= byteLimit {
+            return cachedJPEG
+        }
+        cachedJPEG = nil
+        cachedBounds = bounds
+        let context = ensureCompositor()
+        return autoreleasepool {
+            let canvas = fittedCanvas(image, in: bounds)
+            for quality in qualities {
+                if let data = context.jpegRepresentation(of: canvas, colorSpace: colorSpace,
+                    options: [kCGImageDestinationLossyCompressionQuality as CIImageRepresentationOption: quality]),
+                   !data.isEmpty, data.count <= byteLimit {
+                    cachedJPEG = data
+                    return data
+                }
+            }
+            return nil
+        }
+    }
+
+    private enum CanvasError: LocalizedError {
+        case allocation(CVReturn)
+        var errorDescription: String? {
+            switch self { case .allocation(let status): "无法分配仪表缩放画面（\(status)）" }
+        }
+    }
+
+    private func makeBuffer(width: Int, height: Int) throws -> CVPixelBuffer {
+        if bufferPool == nil || bufferPoolSize != (width, height) {
+            var pool: CVPixelBufferPool?
+            let attributes: [CFString: Any] = [
+                kCVPixelBufferPixelFormatTypeKey: kCVPixelFormatType_32BGRA,
+                kCVPixelBufferWidthKey: width,
+                kCVPixelBufferHeightKey: height,
+                kCVPixelBufferIOSurfacePropertiesKey: [:] as CFDictionary,
+                kCVPixelBufferMetalCompatibilityKey: true
+            ]
+            let status = CVPixelBufferPoolCreate(kCFAllocatorDefault, nil, attributes as CFDictionary, &pool)
+            guard status == kCVReturnSuccess, let pool else { throw CanvasError.allocation(status) }
+            bufferPool = pool
+            bufferPoolSize = (width, height)
+        }
+        var buffer: CVPixelBuffer?
+        let status = CVPixelBufferPoolCreatePixelBuffer(kCFAllocatorDefault, bufferPool!, &buffer)
+        guard status == kCVReturnSuccess, let buffer else { throw CanvasError.allocation(status) }
+        return buffer
+    }
+
+    func fittedImage(_ image: CVPixelBuffer, width: Int, height: Int) throws -> CVPixelBuffer {
+        let sourceWidth = CVPixelBufferGetWidth(image)
+        let sourceHeight = CVPixelBufferGetHeight(image)
+        if bmsOverlay == nil, sourceWidth == width, sourceHeight == height { return image }
+        let buffer = try makeBuffer(width: width, height: height)
+        let bounds = CGRect(x: 0, y: 0, width: width, height: height)
+        // Fast path for 1:1 32BGRA frames: copy pixels directly and alpha-blend only the
+        // pre-scaled BMS card region, avoiding full-frame CIContext CPU rasterization in background.
+        if sourceWidth == width, sourceHeight == height,
+           let bmsImage,
+           CVPixelBufferGetPixelFormatType(image) == kCVPixelFormatType_32BGRA,
+           !CVPixelBufferIsPlanar(image),
+           compositeDirect(source: image, destination: buffer, overlay: bmsImage, in: bounds) {
+            return buffer
+        }
+        let context = ensureCompositor()
+        autoreleasepool {
+            context.render(fittedCanvas(image, in: bounds), to: buffer, bounds: bounds, colorSpace: colorSpace)
+        }
+        return buffer
+    }
+
+    private func preparedOverlay(_ overlay: CGImage, width: Int, height: Int) -> CGImage? {
+        let sourceID = ObjectIdentifier(overlay as AnyObject)
+        if let scaledOverlay, scaledOverlaySourceID == sourceID, scaledOverlaySize == (width, height) {
+            return scaledOverlay
+        }
+        let bitmapInfo = CGBitmapInfo.byteOrder32Little.rawValue | CGImageAlphaInfo.premultipliedFirst.rawValue
+        guard let context = CGContext(
+            data: nil,
+            width: width,
+            height: height,
+            bitsPerComponent: 8,
+            bytesPerRow: width * 4,
+            space: colorSpace,
+            bitmapInfo: bitmapInfo
+        ) else { return nil }
+        context.interpolationQuality = .high
+        context.draw(overlay, in: CGRect(x: 0, y: 0, width: width, height: height))
+        guard let created = context.makeImage() else { return nil }
+        scaledOverlay = created
+        scaledOverlaySourceID = sourceID
+        scaledOverlaySize = (width, height)
+        return created
+    }
+
+    private func compositeDirect(source: CVPixelBuffer, destination: CVPixelBuffer, overlay: CGImage, in bounds: CGRect) -> Bool {
+        autoreleasepool {
+            guard CVPixelBufferLockBaseAddress(source, .readOnly) == kCVReturnSuccess else { return false }
+            defer { CVPixelBufferUnlockBaseAddress(source, .readOnly) }
+            guard CVPixelBufferLockBaseAddress(destination, []) == kCVReturnSuccess else { return false }
+            defer { CVPixelBufferUnlockBaseAddress(destination, []) }
+            guard let srcBase = CVPixelBufferGetBaseAddress(source),
+                  let dstBase = CVPixelBufferGetBaseAddress(destination) else { return false }
+            let width = Int(bounds.width)
+            let height = Int(bounds.height)
+            let srcRowBytes = CVPixelBufferGetBytesPerRow(source)
+            let dstRowBytes = CVPixelBufferGetBytesPerRow(destination)
+            let copyBytes = width * 4
+            guard width > 0, height > 0, srcRowBytes >= copyBytes, dstRowBytes >= copyBytes else { return false }
+            if srcRowBytes == dstRowBytes {
+                memcpy(dstBase, srcBase, dstRowBytes * height)
+            } else {
+                for row in 0..<height {
+                    memcpy(dstBase.advanced(by: row * dstRowBytes),
+                           srcBase.advanced(by: row * srcRowBytes),
+                           copyBytes)
+                }
+            }
+            let rawFrame = bmsConfiguration.overlayFrame(in: bounds, imageSize: CGSize(width: overlay.width, height: overlay.height))
+            guard rawFrame.width >= 1, rawFrame.height >= 1 else { return true }
+            let overlayWidth = max(1, Int(rawFrame.width.rounded()))
+            let overlayHeight = max(1, Int(rawFrame.height.rounded()))
+            guard overlayWidth <= width, overlayHeight <= height,
+                  let prepared = preparedOverlay(overlay, width: overlayWidth, height: overlayHeight) else { return false }
+            let drawX = min(max(0, Int(rawFrame.minX.rounded())), width - overlayWidth)
+            let drawY = min(max(0, Int(rawFrame.minY.rounded())), height - overlayHeight)
+            let bitmapInfo = CGBitmapInfo.byteOrder32Little.rawValue | CGImageAlphaInfo.premultipliedFirst.rawValue
+            guard let context = CGContext(
+                data: dstBase,
+                width: width,
+                height: height,
+                bitsPerComponent: 8,
+                bytesPerRow: dstRowBytes,
+                space: colorSpace,
+                bitmapInfo: bitmapInfo
+            ) else { return false }
+            context.interpolationQuality = .none
+            // The CGContext owns the complete destination span; a right-edge subpointer
+            // with the original stride may extend past the last row of the pixel buffer.
+            context.draw(prepared, in: CGRect(x: drawX, y: height - drawY - overlayHeight,
+                                              width: overlayWidth, height: overlayHeight))
+            return true
+        }
+    }
+
+    func fittedCanvas(_ image: CVPixelBuffer, in bounds: CGRect) -> CIImage {
+        let source = CIImage(cvPixelBuffer: image)
+        let canvas: CIImage
+        if source.extent == bounds {
+            canvas = source
+        } else {
+            let scale = min(bounds.width / source.extent.width, bounds.height / source.extent.height)
+            let scaled = source.transformed(by: CGAffineTransform(scaleX: scale, y: scale))
+            let positioned = scaled.transformed(by: CGAffineTransform(
+                translationX: (bounds.width - scaled.extent.width) / 2,
+                y: (bounds.height - scaled.extent.height) / 2))
+            canvas = positioned.composited(over: CIImage(color: .black)).cropped(to: bounds)
+        }
+        guard let bmsOverlay else { return canvas }
+        return BMSVideoCompositor.composite(bmsOverlay, configuration: bmsConfiguration, over: canvas, in: bounds)
+    }
+}
+
+/// Core Image uses bottom-left coordinates; the shared configuration returns a top-left frame.
+enum BMSVideoCompositor {
+    static func composite(_ overlay: CIImage?, configuration: ANTBMSCardConfiguration,
+                          over canvas: CIImage, in bounds: CGRect) -> CIImage {
+        guard let overlay else { return canvas }
+        let frame = configuration.overlayFrame(in: bounds, imageSize: overlay.extent.size)
+        guard frame.width > 0, frame.height > 0 else { return canvas }
+        let normalized = overlay.transformed(by: CGAffineTransform(translationX: -overlay.extent.minX, y: -overlay.extent.minY))
+        let scaled = normalized.transformed(by: CGAffineTransform(scaleX: frame.width / overlay.extent.width,
+                                                                  y: frame.height / overlay.extent.height))
+        let positioned = scaled.transformed(by: CGAffineTransform(translationX: frame.minX,
+            y: bounds.maxY - (frame.maxY - bounds.minY)))
+        return positioned.composited(over: canvas).cropped(to: bounds)
+    }
+}

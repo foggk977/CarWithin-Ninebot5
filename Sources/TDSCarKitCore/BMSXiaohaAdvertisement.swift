@@ -1,1 +1,14 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIEhCQiBuYW1lIGJyb2FkY2FzdHMgZXhwb3NlIFNPQyBvbmx5LiBUaGV5IGFyZSBub3QgYSBHQVRUIGNvbm5lY3Rpb24gb3IgYSBmdWxsIEJNUyBmcmFtZS4NCnB1YmxpYyBlbnVtIEJNU1hpYW9oYUFkdmVydGlzZW1lbnQgew0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyBzYW1wbGUobmFtZTogU3RyaW5nLCBkZXZpY2VJRDogVVVJRCwgc2VsZWN0ZWRJRDogVVVJRD8sIGZhbWlseTogQk1TRmFtaWx5LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYWNjZXB0aW5nVXBkYXRlczogQm9vbCwgdXB0aW1lOiBUaW1lSW50ZXJ2YWwpIC0+IEFOVEJNU1NhbXBsZT8gew0KICAgICAgICBndWFyZCBhY2NlcHRpbmdVcGRhdGVzLCBmYW1pbHkgPT0gLnhpYW9oYSwgZGV2aWNlSUQgPT0gc2VsZWN0ZWRJRCwNCiAgICAgICAgICAgICAgdXB0aW1lLmlzRmluaXRlLCB1cHRpbWUgPj0gMCwgbGV0IHNvYyA9IEJNU0ZhbWlseS5hZHZlcnRpc2VkU09DKG5hbWUpIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgdmFyIHZhbHVlcyA9IEJNU1ZhbHVlcygpDQogICAgICAgIHZhbHVlcy5zb2MgPSBzb2MNCiAgICAgICAgdmFsdWVzLmRldGFpbHNbIuaVsOaNruadpea6kCJdID0gIkhCQiDlkI3np7Dlub/mkq3vvIzlj6rmnInnlLXph48iDQogICAgICAgIHJldHVybiBBTlRCTVNTYW1wbGUocmVhZGluZzogdmFsdWVzLnJlYWRpbmcoLnhpYW9oYSksIHVwdGltZTogdXB0aW1lKQ0KICAgIH0NCn0NCg==
+import Foundation
+
+/// HBB name broadcasts expose SOC only. They are not a GATT connection or a full BMS frame.
+public enum BMSXiaohaAdvertisement {
+    public static func sample(name: String, deviceID: UUID, selectedID: UUID?, family: BMSFamily,
+                              acceptingUpdates: Bool, uptime: TimeInterval) -> ANTBMSSample? {
+        guard acceptingUpdates, family == .xiaoha, deviceID == selectedID,
+              uptime.isFinite, uptime >= 0, let soc = BMSFamily.advertisedSOC(name) else { return nil }
+        var values = BMSValues()
+        values.soc = soc
+        values.details["数据来源"] = "HBB 名称广播，只有电量"
+        return ANTBMSSample(reading: values.reading(.xiaoha), uptime: uptime)
+    }
+}

@@ -1,1 +1,36 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KQG1haW4gc3RydWN0IFN1cHBvcnRlckRpcmVjdG9yeVNtb2tlIHsNCiAgICBzdGF0aWMgZnVuYyBtYWluKCkgdGhyb3dzIHsNCiAgICAgICAgbGV0IHJvb3QgPSBVUkwoZmlsZVVSTFdpdGhQYXRoOiBGaWxlTWFuYWdlci5kZWZhdWx0LmN1cnJlbnREaXJlY3RvcnlQYXRoKQ0KICAgICAgICBsZXQgZGF0YSA9IHRyeSBEYXRhKGNvbnRlbnRzT2Y6IHJvb3QuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgiQXBwL1N1cHBvcnQvc3VwcG9ydGVycy5qc29uIikpDQogICAgICAgIGxldCBkaXJlY3RvcnkgPSB0cnkgU3VwcG9ydGVyRGlyZWN0b3J5LmRlY29kZShkYXRhKQ0KICAgICAgICBwcmVjb25kaXRpb24oZGlyZWN0b3J5LmFwcENvbnRyaWJ1dG9ycy5tYXAoXC5uYW1lKS5wcmVmaXgoNCkgPT0gWyJ5aXF1Y2hhbmdnZTEiLCAi5q2m5rGJIiwgIkJvb3M0NzIxIiwgIuaJq+avkuWNleS9jSJdKQ0KICAgICAgICBwcmVjb25kaXRpb24oZGlyZWN0b3J5LmFwcENvbnRyaWJ1dG9ycy5maXJzdCB7ICQwLm5hbWUgPT0gIuatpuaxiSIgfT8uZ2l0aHViID09ICJ5dWxpYW5nLXNodWppIikNCiAgICAgICAgZm9yIGxvZ2luIGluIFsiWmFOZ1ZWQiIsICJNYXJnZWxlIl0gew0KICAgICAgICAgICAgcHJlY29uZGl0aW9uKGRpcmVjdG9yeS5hcHBDb250cmlidXRvcnMuZmlsdGVyIHsgJDAuZ2l0aHViID09IGxvZ2luIH0uY291bnQgPT0gMSkNCiAgICAgICAgfQ0KICAgICAgICBwcmVjb25kaXRpb24oZGlyZWN0b3J5LnN1cHBvcnRlcnMuY291bnQgPT0gODMpDQogICAgICAgIHByZWNvbmRpdGlvbihkaXJlY3Rvcnkuc3VwcG9ydGVycy5maXJzdCB7ICQwLm5hbWUgPT0gIuato+e+juaXheihjPCfpL/mtbflspvmvZzmsLQgUnlhbiIgfT8uY29sb3IgPT0gLmdyZWVuKQ0KICAgICAgICBwcmVjb25kaXRpb24oZGlyZWN0b3J5LnN1cHBvcnRlcnMuZmlsdGVyIHsgJDAubmFtZSA9PSAiKirmoIsiIH0uY291bnQgPT0gMikNCiAgICAgICAgcHJlY29uZGl0aW9uKFNldChkaXJlY3Rvcnkuc3VwcG9ydGVycy5tYXAoXC5jb2xvcikpID09IFNldChTdXBwb3J0ZXJEaXJlY3RvcnkuU3VwcG9ydGVyLkNvbG9yLmFsbENhc2VzRm9yVGVzdCkpDQogICAgICAgIHZhciBvYmplY3QgPSB0cnkgSlNPTlNlcmlhbGl6YXRpb24uanNvbk9iamVjdCh3aXRoOiBkYXRhKSBhcyEgW1N0cmluZzogQW55XQ0KICAgICAgICBsZXQgcGVvcGxlID0gb2JqZWN0WyJzdXBwb3J0ZXJzIl0gYXMhIFtbU3RyaW5nOiBBbnldXQ0KICAgICAgICBwcmVjb25kaXRpb24ocGVvcGxlLmFsbFNhdGlzZnkgeyBTZXQoJDAua2V5cykgPT0gWyJpZCIsICJuYW1lIiwgImNvbG9yIl0gfSwgIlB1YmxpYyByZWNvcmRzIG11c3Qgbm90IGNvbnRhaW4gcGF5bWVudCBldmlkZW5jZSBvciBhbW91bnRzIikNCiAgICAgICAgcHJlY29uZGl0aW9uKCFTdHJpbmcoZGVjb2Rpbmc6IGRhdGEsIGFzOiBVVEY4LnNlbGYpLmNvbnRhaW5zKCJhbW91bnQiKSkNCiAgICAgICAgb2JqZWN0WyJmdXR1cmVfb3B0aW9uYWxfZmllbGQiXSA9ICJpZ25vcmVkIg0KICAgICAgICBfID0gdHJ5IFN1cHBvcnRlckRpcmVjdG9yeS5kZWNvZGUoSlNPTlNlcmlhbGl6YXRpb24uZGF0YSh3aXRoSlNPTk9iamVjdDogb2JqZWN0KSkNCiAgICAgICAgb2JqZWN0WyJzdXBwb3J0ZXJzIl0gPSBwZW9wbGUgKyBbcGVvcGxlWzBdXQ0KICAgICAgICBkbyB7IF8gPSB0cnkgU3VwcG9ydGVyRGlyZWN0b3J5LmRlY29kZShKU09OU2VyaWFsaXphdGlvbi5kYXRhKHdpdGhKU09OT2JqZWN0OiBvYmplY3QpKTsgZmF0YWxFcnJvcigiQWNjZXB0ZWQgZHVwbGljYXRlIGlkZW50aWZpZXJzIikgfQ0KICAgICAgICBjYXRjaCBTdXBwb3J0ZXJEaXJlY3RvcnkuRGlyZWN0b3J5RXJyb3IuaW52YWxpZCB7IH0NCiAgICAgICAgb2JqZWN0WyJzdXBwb3J0ZXJzIl0gPSBwZW9wbGUNCiAgICAgICAgb2JqZWN0WyJzY2hlbWFfdmVyc2lvbiJdID0gMQ0KICAgICAgICBkbyB7IF8gPSB0cnkgU3VwcG9ydGVyRGlyZWN0b3J5LmRlY29kZShKU09OU2VyaWFsaXphdGlvbi5kYXRhKHdpdGhKU09OT2JqZWN0OiBvYmplY3QpKTsgZmF0YWxFcnJvcigiQWNjZXB0ZWQgbGVnYWN5IG1vbmV0YXJ5IHNjaGVtYSIpIH0NCiAgICAgICAgY2F0Y2ggU3VwcG9ydGVyRGlyZWN0b3J5LkRpcmVjdG9yeUVycm9yLmludmFsaWQgeyB9DQogICAgICAgIHByaW50KCJTdXBwb3J0ZXIgZGlyZWN0b3J5OiBwdWJsaWMgZmllbGRzLCBjb2xvcnMsIGR1cGxpY2F0ZSBoYW5kbGluZyBhbmQgc2NoZW1hIGNvbXBhdGliaWxpdHkgcGFzc2VkLiIpDQogICAgfQ0KfQ0KDQpwcml2YXRlIGV4dGVuc2lvbiBTdXBwb3J0ZXJEaXJlY3RvcnkuU3VwcG9ydGVyLkNvbG9yIHsNCiAgICBzdGF0aWMgbGV0IGFsbENhc2VzRm9yVGVzdDogW1NlbGZdID0gWy5zdGFuZGFyZCwgLmdyZWVuLCAuYmx1ZSwgLnB1cnBsZSwgLmdvbGRdDQp9DQo=
+import Foundation
+
+@main struct SupporterDirectorySmoke {
+    static func main() throws {
+        let root = URL(fileURLWithPath: FileManager.default.currentDirectoryPath)
+        let data = try Data(contentsOf: root.appendingPathComponent("App/Support/supporters.json"))
+        let directory = try SupporterDirectory.decode(data)
+        precondition(directory.appContributors.map(\.name).prefix(4) == ["yiquchangge1", "武汉", "Boos4721", "扫毒单位"])
+        precondition(directory.appContributors.first { $0.name == "武汉" }?.github == "yuliang-shuji")
+        for login in ["ZaNgVVB", "Margele"] {
+            precondition(directory.appContributors.filter { $0.github == login }.count == 1)
+        }
+        precondition(directory.supporters.count == 83)
+        precondition(directory.supporters.first { $0.name == "正美旅行🤿海岛潜水 Ryan" }?.color == .green)
+        precondition(directory.supporters.filter { $0.name == "**栋" }.count == 2)
+        precondition(Set(directory.supporters.map(\.color)) == Set(SupporterDirectory.Supporter.Color.allCasesForTest))
+        var object = try JSONSerialization.jsonObject(with: data) as! [String: Any]
+        let people = object["supporters"] as! [[String: Any]]
+        precondition(people.allSatisfy { Set($0.keys) == ["id", "name", "color"] }, "Public records must not contain payment evidence or amounts")
+        precondition(!String(decoding: data, as: UTF8.self).contains("amount"))
+        object["future_optional_field"] = "ignored"
+        _ = try SupporterDirectory.decode(JSONSerialization.data(withJSONObject: object))
+        object["supporters"] = people + [people[0]]
+        do { _ = try SupporterDirectory.decode(JSONSerialization.data(withJSONObject: object)); fatalError("Accepted duplicate identifiers") }
+        catch SupporterDirectory.DirectoryError.invalid { }
+        object["supporters"] = people
+        object["schema_version"] = 1
+        do { _ = try SupporterDirectory.decode(JSONSerialization.data(withJSONObject: object)); fatalError("Accepted legacy monetary schema") }
+        catch SupporterDirectory.DirectoryError.invalid { }
+        print("Supporter directory: public fields, colors, duplicate handling and schema compatibility passed.")
+    }
+}
+
+private extension SupporterDirectory.Supporter.Color {
+    static let allCasesForTest: [Self] = [.standard, .green, .blue, .purple, .gold]
+}

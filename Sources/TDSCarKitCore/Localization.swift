@@ -1,1 +1,25 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIENoaW5lc2UgaXMgdGhlIGZhbGxiYWNrIGZvciB1bnN1cHBvcnRlZCBsYW5ndWFnZXMgYW5kIG5vbi1hcHAgdGVzdCBob3N0cy4NCnB1YmxpYyBlbnVtIENhcldpdGhpbkxhbmd1YWdlIHsNCiAgICBzdGF0aWMgbGV0IGFyZ3VtZW50UGF0dGVybiA9IHRyeSEgTlNSZWd1bGFyRXhwcmVzc2lvbihwYXR0ZXJuOiAjIlx7KFswLTldKylcfSIjKQ0KDQogICAgcHVibGljIHN0YXRpYyB2YXIgaXNFbmdsaXNoOiBCb29sIHsNCiAgICAgICAgQnVuZGxlLm1haW4ucHJlZmVycmVkTG9jYWxpemF0aW9ucy5maXJzdD8uaGFzUHJlZml4KCJlbiIpID09IHRydWUNCiAgICB9DQp9DQoNCi8vLyBFeHBhbmQgbnVtYmVyZWQgYXJndW1lbnRzIGluIG9uZSBwYXNzIHNvIHVzZXIgY29udGVudCBjb250YWluaW5nIHsxfSBzdGF5cyBpbnRhY3QuDQpwdWJsaWMgZnVuYyBDV0woXyBrZXk6IFN0cmluZywgXyBhcmd1bWVudHM6IFtTdHJpbmddID0gW10pIC0+IFN0cmluZyB7DQogICAgbGV0IGZvcm1hdCA9IEJ1bmRsZS5tYWluLmxvY2FsaXplZFN0cmluZyhmb3JLZXk6IGtleSwgdmFsdWU6IGtleSwgdGFibGU6IG5pbCkNCiAgICBndWFyZCAhYXJndW1lbnRzLmlzRW1wdHkgZWxzZSB7IHJldHVybiBmb3JtYXQgfQ0KICAgIGxldCBleHByZXNzaW9uID0gQ2FyV2l0aGluTGFuZ3VhZ2UuYXJndW1lbnRQYXR0ZXJuDQogICAgdmFyIHJlc3VsdCA9IGZvcm1hdA0KICAgIGZvciBtYXRjaCBpbiBleHByZXNzaW9uLm1hdGNoZXMoaW46IGZvcm1hdCwgcmFuZ2U6IE5TUmFuZ2UoZm9ybWF0LnN0YXJ0SW5kZXguLi4sIGluOiBmb3JtYXQpKS5yZXZlcnNlZCgpIHsNCiAgICAgICAgZ3VhcmQgbGV0IHJhbmdlID0gUmFuZ2UobWF0Y2gucmFuZ2UoYXQ6IDEpLCBpbjogZm9ybWF0KSwNCiAgICAgICAgICAgICAgbGV0IGluZGV4ID0gSW50KGZvcm1hdFtyYW5nZV0pLCBhcmd1bWVudHMuaW5kaWNlcy5jb250YWlucyhpbmRleCAtIDEpLA0KICAgICAgICAgICAgICBsZXQgd2hvbGUgPSBSYW5nZShtYXRjaC5yYW5nZSwgaW46IHJlc3VsdCkgZWxzZSB7IGNvbnRpbnVlIH0NCiAgICAgICAgcmVzdWx0LnJlcGxhY2VTdWJyYW5nZSh3aG9sZSwgd2l0aDogYXJndW1lbnRzW2luZGV4IC0gMV0pDQogICAgfQ0KICAgIHJldHVybiByZXN1bHQNCn0NCg==
+import Foundation
+
+/// Chinese is the fallback for unsupported languages and non-app test hosts.
+public enum CarWithinLanguage {
+    static let argumentPattern = try! NSRegularExpression(pattern: #"\{([0-9]+)\}"#)
+
+    public static var isEnglish: Bool {
+        Bundle.main.preferredLocalizations.first?.hasPrefix("en") == true
+    }
+}
+
+/// Expand numbered arguments in one pass so user content containing {1} stays intact.
+public func CWL(_ key: String, _ arguments: [String] = []) -> String {
+    let format = Bundle.main.localizedString(forKey: key, value: key, table: nil)
+    guard !arguments.isEmpty else { return format }
+    let expression = CarWithinLanguage.argumentPattern
+    var result = format
+    for match in expression.matches(in: format, range: NSRange(format.startIndex..., in: format)).reversed() {
+        guard let range = Range(match.range(at: 1), in: format),
+              let index = Int(format[range]), arguments.indices.contains(index - 1),
+              let whole = Range(match.range, in: result) else { continue }
+        result.replaceSubrange(whole, with: arguments[index - 1])
+    }
+    return result
+}

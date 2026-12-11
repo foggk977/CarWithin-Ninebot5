@@ -1,1 +1,113 @@
-Ly8gUmVhZC1vbmx5IFlZQk1TIGxheW91dCBhZGFwdGF0aW9uIGZyb20gbWFpYm1zLCBNSVQuIE9ubHkgRkMwMyBpcyBlbWl0dGVkLg0KaW1wb3J0IEZvdW5kYXRpb24NCg0KZXh0ZW5zaW9uIEJNU1JlYWRPbmx5UHJvdG9jb2wgew0KICAgIGZ1bmMgZHJhaW5ZWShfIG5vdzogRG91YmxlKSAtPiBbQU5UQk1TUmVhZGluZ10gew0KICAgICAgICBndWFyZCAhYnVmZmVyLmlzRW1wdHkgZWxzZSB7IHJldHVybiBbXSB9DQogICAgICAgIGd1YXJkIGJ1ZmZlclswXSA+IDAsIGJ1ZmZlclswXSA8PSAyNDcgZWxzZSB7IGJ1ZmZlci5yZW1vdmVGaXJzdCgpO3JldHVybiBbXSB9DQogICAgICAgIGd1YXJkIGJ1ZmZlci5jb3VudCA+PSAzIGVsc2UgeyByZXR1cm4gW10gfQ0KICAgICAgICBndWFyZCBidWZmZXJbMV09PTMgfHwgYnVmZmVyWzFdPT0weDgzIGVsc2UgeyBidWZmZXIucmVtb3ZlRmlyc3QoKTtyZXR1cm4gW10gfQ0KICAgICAgICBsZXQgbGVuZ3RoID0gYnVmZmVyWzFdPT0zID8gSW50KGJ1ZmZlclsyXSkrNTo1DQogICAgICAgIGd1YXJkIGxlbmd0aDw9MTY3LCBidWZmZXJbMV0gIT0gMyB8fCBidWZmZXJbMl0lMj09MCBlbHNlIHsgYnVmZmVyLnJlbW92ZUZpcnN0KCk7cmV0dXJuIFtdIH0NCiAgICAgICAgZ3VhcmQgYnVmZmVyLmNvdW50Pj1sZW5ndGggZWxzZSB7IHJldHVybiBbXSB9DQogICAgICAgIGxldCBmcmFtZT1BcnJheShidWZmZXIucHJlZml4KGxlbmd0aCkpDQogICAgICAgIGd1YXJkIFNlbGYud2l0aENSQyhBcnJheShmcmFtZS5kcm9wTGFzdCgyKSkpPT1mcmFtZSBlbHNlIHsgYnVmZmVyLnJlbW92ZUZpcnN0KCk7ZXJyb3I9IuW9pumYsyBDUkMg5qCh6aqM5aSx6LSlIjtyZXR1cm4gW10gfQ0KICAgICAgICBidWZmZXIucmVtb3ZlRmlyc3QobGVuZ3RoKQ0KICAgICAgICBndWFyZCBsZXQgY29tbWFuZD1wZW5kaW5nLCBjb21tYW5kPT0wIHx8IEludChmcmFtZVswXSk9PXl5QWRkcmVzcyBlbHNlIHsgcmV0dXJuIFtdIH0NCiAgICAgICAgaWYgZnJhbWVbMV09PTB4ODMgeyBzZW50QXQ9bm93LTEwO3RpbWVkT3V0KG5vdyk7cmV0dXJuIFtdIH0NCiAgICAgICAgbGV0IGV4cGVjdGVkID0gY29tbWFuZD09NjMgPyA4OmNvbW1hbmQ9PTAgPyAyOmNvbW1hbmQ9PTgwID8gMTYwOmNvbW1hbmQ9PTQ4ID8gODQ6Y29tbWFuZD09OTAgPyA0NDp5eUxheW91dD09MiA/IDk0OjE1OA0KICAgICAgICBndWFyZCBJbnQoZnJhbWVbMl0pPT1leHBlY3RlZCBlbHNlIHsgcmV0dXJuIFtdIH0NCiAgICAgICAgbGV0IGQ9Qk1TQnl0ZXMoQXJyYXkoZnJhbWVbMy4uPChsZW5ndGgtMildKSkNCiAgICAgICAgY29tcGxldGUobm93Om5vdykNCiAgICAgICAgaWYgY29tbWFuZD09MCB7DQogICAgICAgICAgICBsZXQgYWRkcmVzcz1kLmxlMTYoMCkNCiAgICAgICAgICAgIGd1YXJkICgxLi4uMjQ3KS5jb250YWlucyhhZGRyZXNzKSBlbHNlIHsgeXlMYXlvdXQ9MjtzdGVwPTA7cmV0dXJuIFtdIH0NCiAgICAgICAgICAgIHl5QWRkcmVzcz1hZGRyZXNzO3l5UHJvYmU9MDtzdGVwPTA7cmV0dXJuIFtdDQogICAgICAgIH0NCiAgICAgICAgaWYgY29tbWFuZD09NjMgeyB5eUxheW91dD1kLmxlMzIoMCk9PTB4NGQ0NDQyNTMgPyAxOjI7IHl5UHJvYmU9MjtzdGVwPTA7cmV0dXJuIFtdIH0NCiAgICAgICAgaWYgeXlMYXlvdXQ9PTIgew0KICAgICAgICAgICAgaWYgY29tbWFuZD09MSB7DQogICAgICAgICAgICAgICAgbGV0IGNvdW50PWQudTgoMTIpLHNlbnNvcnM9ZC51OCgxMykNCiAgICAgICAgICAgICAgICBsZXQgdm9sdGFnZT1Eb3VibGUoVUludDMyKGQuYmUxNigyMikpIHwgVUludDMyKGQuYmUxNigyNCkpPDwxNikvMTAwMA0KICAgICAgICAgICAgICAgIGd1YXJkICgxLi4uMjUpLmNvbnRhaW5zKGNvdW50KSxzZW5zb3JzPD00LCgxLi4uMjAwKS5jb250YWlucyh2b2x0YWdlKSBlbHNlIHsgZXJyb3I9IuW9pumYs+aXpyBBIOW4g+WxgOS4jeWFvOWuuSI7cmV0dXJuIFtdIH0NCiAgICAgICAgICAgICAgICBsZXQgY2VsbHM9KDAuLjxtaW4oY291bnQsMTgpKS5tYXAgeyBkLmJlMTYoNDQrJDAqMikgfQ0KICAgICAgICAgICAgICAgIGxldCBzdW09RG91YmxlKGNlbGxzLnJlZHVjZSgwLCspKS8xMDAwLCB0b2xlcmFuY2U9bWF4KDEsdm9sdGFnZSowLjEpLGV4dHJhPWNvdW50LWNlbGxzLmNvdW50DQogICAgICAgICAgICAgICAgZ3VhcmQgY2VsbHMuYWxsU2F0aXNmeSh7KDUwMC4uLjYwMDApLmNvbnRhaW5zKCQwKX0pLA0KICAgICAgICAgICAgICAgICAgICAgIHZvbHRhZ2U+PXN1bStEb3VibGUoZXh0cmEpKjAuNS10b2xlcmFuY2Usdm9sdGFnZTw9c3VtK0RvdWJsZShleHRyYSkqNit0b2xlcmFuY2UgZWxzZSB7IHJldHVybiBbXSB9DQogICAgICAgICAgICAgICAgbGV0IHByZXZpb3VzQ2VsbHM9bm93LWF1eGlsaWFyeUF0PD01ID8gdmFsdWVzLmNlbGxzOltdDQogICAgICAgICAgICAgICAgdmFsdWVzPUJNU1ZhbHVlcygpO3ZhbHVlcy52b2x0YWdlPXZvbHRhZ2U7eXlDZWxscz1jb3VudA0KICAgICAgICAgICAgICAgIHZhbHVlcy5jZWxscz0oMC4uPGNvdW50KS5tYXAgeyAkMDxjZWxscy5jb3VudCA/IERvdWJsZShjZWxsc1skMF0pLzEwMDA6JDA8cHJldmlvdXNDZWxscy5jb3VudCA/IHByZXZpb3VzQ2VsbHNbJDBdOm5pbCB9DQogICAgICAgICAgICAgICAgbGV0IHNlcmlhbD0oMC4uPDYpLm1hcCB7IFN0cmluZyhmb3JtYXQ6IiUwNFgiLGQuYmUxNigkMCoyKSkgfS5qb2luZWQoKQ0KICAgICAgICAgICAgICAgIHl5VGhlcm1hbCA9ICFbIjAwMDEiLCI1OTQ4IiwiMDAwOCIsIjAwMDkiLCIwMDBBIiwiMDEwQSJdLmNvbnRhaW5zKFN0cmluZyhzZXJpYWwucHJlZml4KDQpKSkNCiAgICAgICAgICAgICAgICBpZiB5eVRoZXJtYWwgew0KICAgICAgICAgICAgICAgICAgICB2YWx1ZXMudGVtcGVyYXR1cmVzPVs4MSw4MCw4Myw4Ml0ucHJlZml4KHNlbnNvcnMpLm1hcCB7IHBvcyBpbg0KICAgICAgICAgICAgICAgICAgICAgICAgbGV0IHJhdz1kLnU4KHBvcyk7cmV0dXJuICgxLi4uMTI3KS5jb250YWlucyhyYXcpID8gRG91YmxlKHJhdy00MCk6bmlsDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgdmFsdWVzLmRldGFpbHM9WyLljY/orq4iOiJZWUJNUyDml6cgQe+8iOW+heWunueJqemqjOivge+8iSIsIuWOn+Wni+eUtea1ge+8iOaWueWQkeacquehruiupO+8iSI6U3RyaW5nKGZvcm1hdDoiJS4yZiBBIixEb3VibGUoZC5iaTE2KDI2KSkvMTAwKSwNCiAgICAgICAgICAgICAgICAgICAgIuWOn+WniyBTT0MiOlN0cmluZyhkLmJlMTYoMzgpKSwi5Y6f5aeL5a656YePMSI6U3RyaW5nKGQuYmUxNig0MCkpLCLljp/lp4vlrrnph48yIjpTdHJpbmcoZC5iZTE2KDQyKSldDQogICAgICAgICAgICAgICAgbWFpbkF0PW5vdztzdGVwPTENCiAgICAgICAgICAgICAgICByZXR1cm4gW3ZhbHVlcy5yZWFkaW5nKC55YW55YW5nKV0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIGNvbW1hbmQ9PTQ4LHl5Q2VsbHM+MTggew0KICAgICAgICAgICAgICAgIGZvciBpIGluIDE4Li48eXlDZWxscyB7DQogICAgICAgICAgICAgICAgICAgIGxldCByYXc9ZC5iZTE2KDQwKyhpLTE4KSoyKQ0KICAgICAgICAgICAgICAgICAgICBpZiBpPHZhbHVlcy5jZWxscy5jb3VudCB7IHZhbHVlcy5jZWxsc1tpXT0oNTAwLi4uNjAwMCkuY29udGFpbnMocmF3KSA/IERvdWJsZShyYXcpLzEwMDA6bmlsIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgYXV4aWxpYXJ5QXQ9bm93O3N0ZXA9Mg0KICAgICAgICAgICAgICAgIGlmIG5vdy1tYWluQXQ8PTUgeyByZXR1cm4gW3ZhbHVlcy5yZWFkaW5nKC55YW55YW5nKV0gfQ0KICAgICAgICAgICAgfSBlbHNlIHsgc3RlcD0wIH0NCiAgICAgICAgICAgIHJldHVybiBbXQ0KICAgICAgICB9DQogICAgICAgIGlmIGNvbW1hbmQ9PTEgew0KICAgICAgICAgICAgZ3VhcmQgZC5sZTMyKDEyNCk9PTB4NGQ0NDQyNTMgZWxzZSB7IGhhbHRlZD10cnVlO2Vycm9yPSLlvabpmLPln7rnoYDlnZfprZTmlbDkuI3nrKbvvIzlgZzmraLop6PmnpAiO3JldHVybiBbXSB9DQogICAgICAgICAgICBsZXQgY291bnQ9ZC51OCgxNDgpLGJhdHQ9ZC51OCgxMDMpLG1vcz1kLnU4KDEwNCksYmFsYW5jZT1kLnU4KDEwNSkNCiAgICAgICAgICAgIGd1YXJkICgxLi4uMjUpLmNvbnRhaW5zKGNvdW50KSxiYXR0PD04LG1vczw9MSxiYWxhbmNlPD0xIGVsc2UgeyByZXR1cm4gW10gfQ0KICAgICAgICAgICAgbGV0IHZvbHRhZ2U9RG91YmxlKGQubGkzMigxNTApKS8xMDAwDQogICAgICAgICAgICBndWFyZCB2b2x0YWdlPjAsdm9sdGFnZTw9MjAwIGVsc2UgeyByZXR1cm4gW10gfQ0KICAgICAgICAgICAgeXlMYXlvdXQ9MTt5eUNlbGxzPWNvdW50O3l5U2Vuc29ycz0oYmF0dCxtb3MsYmFsYW5jZSkNCiAgICAgICAgICAgIGxldCBwcmV2aW91cz12YWx1ZXMNCiAgICAgICAgICAgIHZhbHVlcz1CTVNWYWx1ZXMoKTt2YWx1ZXMudm9sdGFnZT12b2x0YWdlO3ZhbHVlcy5jdXJyZW50PURvdWJsZShkLmxpMzIoMTU0KSkvMTAwDQogICAgICAgICAgICB2YWx1ZXMucG93ZXI9SW50KCh2b2x0YWdlKnZhbHVlcy5jdXJyZW50ISkucm91bmRlZCgpKQ0KICAgICAgICAgICAgaWYgbm93LWF1eGlsaWFyeUF0PD01IHsNCiAgICAgICAgICAgICAgICB2YWx1ZXMuY2VsbHM9cHJldmlvdXMuY2VsbHM7dmFsdWVzLnNvYz1wcmV2aW91cy5zb2M7dmFsdWVzLnNvaD1wcmV2aW91cy5zb2gNCiAgICAgICAgICAgICAgICB2YWx1ZXMuY2FwYWNpdHk9cHJldmlvdXMuY2FwYWNpdHk7dmFsdWVzLnJlbWFpbmluZz1wcmV2aW91cy5yZW1haW5pbmcNCiAgICAgICAgICAgICAgICB2YWx1ZXMudGVtcGVyYXR1cmVzPXByZXZpb3VzLnRlbXBlcmF0dXJlczt2YWx1ZXMubW9zPXByZXZpb3VzLm1vcw0KICAgICAgICAgICAgICAgIHZhbHVlcy5wcm90ZWN0aW9uPXByZXZpb3VzLnByb3RlY3Rpb247dmFsdWVzLndhcm5pbmdzPXByZXZpb3VzLndhcm5pbmdzO3ZhbHVlcy5zdGF0ZT1wcmV2aW91cy5zdGF0ZQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgbGV0IHNlcmlhbD1kLmJbMi4uPDEwXS5tYXAgeyBTdHJpbmcoZm9ybWF0OiIlMDJYIiwkMCkgfS5qb2luZWQoKQ0KICAgICAgICAgICAgeXlUaGVybWFsID0gIVsiMDAwMSIsIjU5NDgiLCIwMDA4IiwiMDAwOSIsIjAwMEEiLCIwMTBBIl0uY29udGFpbnMoU3RyaW5nKHNlcmlhbC5wcmVmaXgoNCkpKQ0KICAgICAgICAgICAgdmFsdWVzLmRldGFpbHM9WyLljY/orq4iOiJZWUJNUyBCIiwi5Z6L5Y+3IjpkLnRleHQoMTIsMjYpLCLkuqflk4EiOmQudGV4dCgzOCwzNiksIuS4suaVsCI6U3RyaW5nKGNvdW50KSwi5Zyw5Z2AIjpTdHJpbmcoeXlBZGRyZXNzKV0NCiAgICAgICAgICAgIG1haW5BdD1ub3c7c3RlcD0xDQogICAgICAgICAgICByZXR1cm4gW3ZhbHVlcy5yZWFkaW5nKC55YW55YW5nKV0NCiAgICAgICAgfQ0KICAgICAgICBndWFyZCBjb21tYW5kPT04MCx5eUNlbGxzPjAsbm93LW1haW5BdDw9NSBlbHNlIHsgc3RlcD0wO3JldHVybiBbXSB9DQogICAgICAgIGxldCBzdGF0ZT1JbnQoKGQubGUzMigxNDQpPj4yNikmMykNCiAgICAgICAgaWYgbGV0IHJhdz12YWx1ZXMuY3VycmVudCB7DQogICAgICAgICAgICB2YWx1ZXMuY3VycmVudD1zdGF0ZT09MSA/IC1hYnMocmF3KTpzdGF0ZT09MiA/IGFicyhyYXcpOnJhdw0KICAgICAgICAgICAgdmFsdWVzLnBvd2VyPUludCgodmFsdWVzLnZvbHRhZ2UhICogdmFsdWVzLmN1cnJlbnQhKS5yb3VuZGVkKCkpDQogICAgICAgIH0NCiAgICAgICAgdmFsdWVzLnNvYz1kLnU4KDgwKTw9MTAwID8gZC51OCg4MCk6bmlsO3ZhbHVlcy5zb2g9ZC51OCg4MSk8PTEwMCA/IGQudTgoODEpOm5pbA0KICAgICAgICB2YWx1ZXMuY2FwYWNpdHk9RG91YmxlKGQubGUxNig3NikpLzEwO3ZhbHVlcy5yZW1haW5pbmc9RG91YmxlKGQubGUxNig3OCkpLzEwDQogICAgICAgIHZhbHVlcy5jZWxscz0oMC4uPHl5Q2VsbHMpLm1hcCB7IGkgaW4NCiAgICAgICAgICAgIGxldCByYXc9ZC5sZTE2KDIraSoyKQ0KICAgICAgICAgICAgcmV0dXJuICFbMCwyMCwzNSwzNl0uY29udGFpbnMocmF3KSAmJiByYXc8PTUwMDAgPyBEb3VibGUocmF3KS8xMDAwOm5pbA0KICAgICAgICB9DQogICAgICAgIHZhbHVlcy50ZW1wZXJhdHVyZXM9W107dmFsdWVzLm1vcz1uaWwNCiAgICAgICAgZnVuYyB0aGVybWFsKF8gcG9zOkludCktPkRvdWJsZT8gew0KICAgICAgICAgICAgbGV0IHJhdz1kLnU4KHBvcyk7cmV0dXJuIHJhdyAhPSAwICYmIHJhdyAhPSAxNjYgPyBEb3VibGUocmF3LTQwKTpuaWwNCiAgICAgICAgfQ0KICAgICAgICBpZiB5eVRoZXJtYWwgew0KICAgICAgICAgICAgaWYgeXlTZW5zb3JzLjE+MCB7IHZhbHVlcy5tb3M9dGhlcm1hbCg2NCkgfQ0KICAgICAgICAgICAgaWYgeXlTZW5zb3JzLjI+MCB7IHZhbHVlcy50ZW1wZXJhdHVyZXMuYXBwZW5kKHRoZXJtYWwoNjUpKSB9DQogICAgICAgICAgICB2YWx1ZXMudGVtcGVyYXR1cmVzICs9ICgwLi48eXlTZW5zb3JzLjApLm1hcCB7IHRoZXJtYWwoNjYrJDApIH0NCiAgICAgICAgfQ0KICAgICAgICBsZXQgZmF1bHRzPVVJbnQ2NChkLmxlMzIoMTUyKSkscHJvdGVjdGlvbk1hc2s6VUludDY0PSgweDNmZmYgfCAoMzw8MTcpIHwgKDB4N2Y8PDI1KSkNCiAgICAgICAgdmFsdWVzLnByb3RlY3Rpb249ZmF1bHRzICYgcHJvdGVjdGlvbk1hc2s7dmFsdWVzLndhcm5pbmdzPWZhdWx0cyAmICgoMTw8MTQpfCgweDNmPDwxOSkpDQogICAgICAgIHZhbHVlcy5zdGF0ZT1zdGF0ZT09MSA/IDI6c3RhdGU9PTIgPyA0OjENCiAgICAgICAgdmFsdWVzLmRldGFpbHNbIuW+queOr+asoeaVsCJdPVN0cmluZyhkLnU4KDk1KSkNCiAgICAgICAgdmFsdWVzLmRldGFpbHNbIuWdh+ihoeS9jSJdPVN0cmluZyhmb3JtYXQ6IiUwOFgiLGQubGUzMigxMTgpKQ0KICAgICAgICBhdXhpbGlhcnlBdD1ub3c7c3RlcD0wDQogICAgICAgIHJldHVybiBbdmFsdWVzLnJlYWRpbmcoLnlhbnlhbmcpXQ0KICAgIH0NCn0NCg==
+// Read-only YYBMS layout adaptation from maibms, MIT. Only FC03 is emitted.
+import Foundation
+
+extension BMSReadOnlyProtocol {
+    func drainYY(_ now: Double) -> [ANTBMSReading] {
+        guard !buffer.isEmpty else { return [] }
+        guard buffer[0] > 0, buffer[0] <= 247 else { buffer.removeFirst();return [] }
+        guard buffer.count >= 3 else { return [] }
+        guard buffer[1]==3 || buffer[1]==0x83 else { buffer.removeFirst();return [] }
+        let length = buffer[1]==3 ? Int(buffer[2])+5:5
+        guard length<=167, buffer[1] != 3 || buffer[2]%2==0 else { buffer.removeFirst();return [] }
+        guard buffer.count>=length else { return [] }
+        let frame=Array(buffer.prefix(length))
+        guard Self.withCRC(Array(frame.dropLast(2)))==frame else { buffer.removeFirst();error="彦阳 CRC 校验失败";return [] }
+        buffer.removeFirst(length)
+        guard let command=pending, command==0 || Int(frame[0])==yyAddress else { return [] }
+        if frame[1]==0x83 { sentAt=now-10;timedOut(now);return [] }
+        let expected = command==63 ? 8:command==0 ? 2:command==80 ? 160:command==48 ? 84:command==90 ? 44:yyLayout==2 ? 94:158
+        guard Int(frame[2])==expected else { return [] }
+        let d=BMSBytes(Array(frame[3..<(length-2)]))
+        complete(now:now)
+        if command==0 {
+            let address=d.le16(0)
+            guard (1...247).contains(address) else { yyLayout=2;step=0;return [] }
+            yyAddress=address;yyProbe=0;step=0;return []
+        }
+        if command==63 { yyLayout=d.le32(0)==0x4d444253 ? 1:2; yyProbe=2;step=0;return [] }
+        if yyLayout==2 {
+            if command==1 {
+                let count=d.u8(12),sensors=d.u8(13)
+                let voltage=Double(UInt32(d.be16(22)) | UInt32(d.be16(24))<<16)/1000
+                guard (1...25).contains(count),sensors<=4,(1...200).contains(voltage) else { error="彦阳旧 A 布局不兼容";return [] }
+                let cells=(0..<min(count,18)).map { d.be16(44+$0*2) }
+                let sum=Double(cells.reduce(0,+))/1000, tolerance=max(1,voltage*0.1),extra=count-cells.count
+                guard cells.allSatisfy({(500...6000).contains($0)}),
+                      voltage>=sum+Double(extra)*0.5-tolerance,voltage<=sum+Double(extra)*6+tolerance else { return [] }
+                let previousCells=now-auxiliaryAt<=5 ? values.cells:[]
+                values=BMSValues();values.voltage=voltage;yyCells=count
+                values.cells=(0..<count).map { $0<cells.count ? Double(cells[$0])/1000:$0<previousCells.count ? previousCells[$0]:nil }
+                let serial=(0..<6).map { String(format:"%04X",d.be16($0*2)) }.joined()
+                yyThermal = !["0001","5948","0008","0009","000A","010A"].contains(String(serial.prefix(4)))
+                if yyThermal {
+                    values.temperatures=[81,80,83,82].prefix(sensors).map { pos in
+                        let raw=d.u8(pos);return (1...127).contains(raw) ? Double(raw-40):nil
+                    }
+                }
+                values.details=["协议":"YYBMS 旧 A（待实物验证）","原始电流（方向未确认）":String(format:"%.2f A",Double(d.bi16(26))/100),
+                    "原始 SOC":String(d.be16(38)),"原始容量1":String(d.be16(40)),"原始容量2":String(d.be16(42))]
+                mainAt=now;step=1
+                return [values.reading(.yanyang)]
+            }
+            if command==48,yyCells>18 {
+                for i in 18..<yyCells {
+                    let raw=d.be16(40+(i-18)*2)
+                    if i<values.cells.count { values.cells[i]=(500...6000).contains(raw) ? Double(raw)/1000:nil }
+                }
+                auxiliaryAt=now;step=2
+                if now-mainAt<=5 { return [values.reading(.yanyang)] }
+            } else { step=0 }
+            return []
+        }
+        if command==1 {
+            guard d.le32(124)==0x4d444253 else { halted=true;error="彦阳基础块魔数不符，停止解析";return [] }
+            let count=d.u8(148),batt=d.u8(103),mos=d.u8(104),balance=d.u8(105)
+            guard (1...25).contains(count),batt<=8,mos<=1,balance<=1 else { return [] }
+            let voltage=Double(d.li32(150))/1000
+            guard voltage>0,voltage<=200 else { return [] }
+            yyLayout=1;yyCells=count;yySensors=(batt,mos,balance)
+            let previous=values
+            values=BMSValues();values.voltage=voltage;values.current=Double(d.li32(154))/100
+            values.power=Int((voltage*values.current!).rounded())
+            if now-auxiliaryAt<=5 {
+                values.cells=previous.cells;values.soc=previous.soc;values.soh=previous.soh
+                values.capacity=previous.capacity;values.remaining=previous.remaining
+                values.temperatures=previous.temperatures;values.mos=previous.mos
+                values.protection=previous.protection;values.warnings=previous.warnings;values.state=previous.state
+            }
+            let serial=d.b[2..<10].map { String(format:"%02X",$0) }.joined()
+            yyThermal = !["0001","5948","0008","0009","000A","010A"].contains(String(serial.prefix(4)))
+            values.details=["协议":"YYBMS B","型号":d.text(12,26),"产品":d.text(38,36),"串数":String(count),"地址":String(yyAddress)]
+            mainAt=now;step=1
+            return [values.reading(.yanyang)]
+        }
+        guard command==80,yyCells>0,now-mainAt<=5 else { step=0;return [] }
+        let state=Int((d.le32(144)>>26)&3)
+        if let raw=values.current {
+            values.current=state==1 ? -abs(raw):state==2 ? abs(raw):raw
+            values.power=Int((values.voltage! * values.current!).rounded())
+        }
+        values.soc=d.u8(80)<=100 ? d.u8(80):nil;values.soh=d.u8(81)<=100 ? d.u8(81):nil
+        values.capacity=Double(d.le16(76))/10;values.remaining=Double(d.le16(78))/10
+        values.cells=(0..<yyCells).map { i in
+            let raw=d.le16(2+i*2)
+            return ![0,20,35,36].contains(raw) && raw<=5000 ? Double(raw)/1000:nil
+        }
+        values.temperatures=[];values.mos=nil
+        func thermal(_ pos:Int)->Double? {
+            let raw=d.u8(pos);return raw != 0 && raw != 166 ? Double(raw-40):nil
+        }
+        if yyThermal {
+            if yySensors.1>0 { values.mos=thermal(64) }
+            if yySensors.2>0 { values.temperatures.append(thermal(65)) }
+            values.temperatures += (0..<yySensors.0).map { thermal(66+$0) }
+        }
+        let faults=UInt64(d.le32(152)),protectionMask:UInt64=(0x3fff | (3<<17) | (0x7f<<25))
+        values.protection=faults & protectionMask;values.warnings=faults & ((1<<14)|(0x3f<<19))
+        values.state=state==1 ? 2:state==2 ? 4:1
+        values.details["循环次数"]=String(d.u8(95))
+        values.details["均衡位"]=String(format:"%08X",d.le32(118))
+        auxiliaryAt=now;step=0
+        return [values.reading(.yanyang)]
+    }
+}

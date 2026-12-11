@@ -1,1 +1,309 @@
-aW1wb3J0IFVJS2l0DQppbXBvcnQgQVZGb3VuZGF0aW9uDQoNCi8vLyBSZWNlaXZlcyBjb21wbGV0ZSBBbm5leC1CIGFjY2VzcyB1bml0czsgdHJhbnNwb3J0IGRlY3J5cHRpb24vZGVtdXggcHJlY2VkZXMgdGhpcyBsYXllci4NCmZpbmFsIGNsYXNzIEgyNjRTdXJmYWNlOiBVSVZpZXcgew0KICAgIHByaXZhdGUgdmFyIGRpc3BsYXkgPSBBVlNhbXBsZUJ1ZmZlckRpc3BsYXlMYXllcigpDQogICAgdmFyIHBpY3R1cmVJblBpY3R1cmVMYXllcjogQVZTYW1wbGVCdWZmZXJEaXNwbGF5TGF5ZXIgeyBkaXNwbGF5IH0NCiAgICB2YXIgaXNSZWFkeUZvclBpY3R1cmVJblBpY3R1cmU6IEJvb2wgew0KICAgICAgICBndWFyZCBmb3JtYXQgIT0gbmlsLCAhYXdhaXRpbmdLZXlmcmFtZSwgIXJlbmRlcmVyTmVlZHNSZWNvdmVyeSwgd2luZG93ICE9IG5pbCwgIWlzSGlkZGVuLCAhYm91bmRzLmlzRW1wdHkgZWxzZSB7IHJldHVybiBmYWxzZSB9DQogICAgICAgIGlmICNhdmFpbGFibGUoaU9TIDE3LjQsICopIHsgcmV0dXJuIGRpc3BsYXkuaXNSZWFkeUZvckRpc3BsYXkgfQ0KICAgICAgICByZXR1cm4gaGFzRW5xdWV1ZWRGcmFtZQ0KICAgIH0NCiAgICBsYXp5IHZhciB0b3VjaE93bmVyc2hpcEdlc3R1cmVSZWNvZ25pemVyOiBVSUxvbmdQcmVzc0dlc3R1cmVSZWNvZ25pemVyID0gew0KICAgICAgICBsZXQgZ2VzdHVyZSA9IFVJTG9uZ1ByZXNzR2VzdHVyZVJlY29nbml6ZXIodGFyZ2V0OiBzZWxmLCBhY3Rpb246ICNzZWxlY3Rvcihob2xkVG91Y2hPd25lcnNoaXAoXzopKSkNCiAgICAgICAgZ2VzdHVyZS5taW5pbXVtUHJlc3NEdXJhdGlvbiA9IDANCiAgICAgICAgZ2VzdHVyZS5hbGxvd2FibGVNb3ZlbWVudCA9IDEwXzAwMA0KICAgICAgICBnZXN0dXJlLmNhbmNlbHNUb3VjaGVzSW5WaWV3ID0gZmFsc2UNCiAgICAgICAgcmV0dXJuIGdlc3R1cmUNCiAgICB9KCkNCg0KICAgIHByaXZhdGUgdmFyIGZvcm1hdDogQ01WaWRlb0Zvcm1hdERlc2NyaXB0aW9uPw0KICAgIHByaXZhdGUgdmFyIHBhcmFtZXRlcnM6IFZpZGVvUGFyYW1ldGVyU2V0cz8NCiAgICBwcml2YXRlIHZhciBwZW5kaW5nOiBbKENNU2FtcGxlQnVmZmVyLCBJbnQpXSA9IFtdDQogICAgcHJpdmF0ZSB2YXIgcGVuZGluZ0J5dGVzID0gMA0KICAgIHByaXZhdGUgdmFyIHJlcXVlc3RpbmcgPSBmYWxzZQ0KICAgIHByaXZhdGUgdmFyIGhhc0VucXVldWVkRnJhbWUgPSBmYWxzZQ0KICAgIHByaXZhdGUgdmFyIGF3YWl0aW5nS2V5ZnJhbWUgPSBmYWxzZQ0KICAgIHByaXZhdGUgdmFyIHN1c3BlbmRlZCA9IGZhbHNlDQogICAgcHJpdmF0ZSB2YXIgbGFzdFJlY292ZXJ5ID0gLURvdWJsZS5pbmZpbml0eQ0KICAgIHByaXZhdGUgdmFyIGNoZWNraW5nRGlzcGxheVNpbmNlOiBUaW1lSW50ZXJ2YWw/DQogICAgcHJpdmF0ZSB2YXIgcmVuZGVyZXJOZWVkc1JlY292ZXJ5OiBCb29sIHsgZGlzcGxheS5yZXF1aXJlc0ZsdXNoVG9SZXN1bWVEZWNvZGluZyB8fCBkaXNwbGF5LnN0YXR1cyA9PSAuZmFpbGVkIH0NCiAgICB2YXIgb25Mb2c6ICgoU3RyaW5nKSAtPiBWb2lkKT8NCiAgICAvLy8gRXZlcnkgZmluZ2VyIGN1cnJlbnRseSBvbiB0aGUgc3VyZmFjZSwgbm9ybWFsaXplZCB0byB0aGUgdmlkZW8gcGljdHVyZSAoMOKApjEpLg0KICAgIHZhciBvblRvdWNoZXM6ICgoW1RvdWNoUG9pbnRdKSAtPiBWb2lkKT8NCiAgICAvLy8gQ2FsbGVkIHdoZW5ldmVyIHRoZSByZW5kZXJlciBkaXNjYXJkZWQgZnJhbWVzIGFuZCBjYW4gb25seSByZXN1bWUgYXQgYSBuZXcga2V5ZnJhbWUuDQogICAgdmFyIG9uS2V5ZnJhbWVOZWVkZWQ6ICgoU3RyaW5nKSAtPiBWb2lkKT8NCg0KICAgIG92ZXJyaWRlIGluaXQoZnJhbWU6IENHUmVjdCkgew0KICAgICAgICBzdXBlci5pbml0KGZyYW1lOiBmcmFtZSkNCiAgICAgICAgYmFja2dyb3VuZENvbG9yID0gLmJsYWNrDQogICAgICAgIGluc3RhbGxEaXNwbGF5KCkNCiAgICAgICAgaXNVc2VySW50ZXJhY3Rpb25FbmFibGVkID0gdHJ1ZQ0KICAgICAgICBpc011bHRpcGxlVG91Y2hFbmFibGVkID0gdHJ1ZQ0KICAgICAgICBhZGRHZXN0dXJlUmVjb2duaXplcih0b3VjaE93bmVyc2hpcEdlc3R1cmVSZWNvZ25pemVyKQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1bmMgbGF5b3V0U3Vidmlld3MoKSB7DQogICAgICAgIHN1cGVyLmxheW91dFN1YnZpZXdzKCkNCiAgICAgICAgQ0FUcmFuc2FjdGlvbi5iZWdpbigpDQogICAgICAgIENBVHJhbnNhY3Rpb24uc2V0RGlzYWJsZUFjdGlvbnModHJ1ZSkNCiAgICAgICAgZGlzcGxheS5mcmFtZSA9IGJvdW5kcw0KICAgICAgICBDQVRyYW5zYWN0aW9uLmNvbW1pdCgpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIGluc3RhbGxEaXNwbGF5KCkgew0KICAgICAgICBkaXNwbGF5LnZpZGVvR3Jhdml0eSA9IC5yZXNpemVBc3BlY3QNCiAgICAgICAgZGlzcGxheS5mcmFtZSA9IGJvdW5kcw0KICAgICAgICBsYXllci5pbnNlcnRTdWJsYXllcihkaXNwbGF5LCBhdDogMCkNCiAgICAgICAgTm90aWZpY2F0aW9uQ2VudGVyLmRlZmF1bHQuYWRkT2JzZXJ2ZXIoc2VsZiwgc2VsZWN0b3I6ICNzZWxlY3RvcihkZWNvZGVGYWlsZWQoXzopKSwNCiAgICAgICAgICAgIG5hbWU6IC5BVlNhbXBsZUJ1ZmZlckRpc3BsYXlMYXllckZhaWxlZFRvRGVjb2RlLCBvYmplY3Q6IGRpc3BsYXkpDQogICAgICAgIE5vdGlmaWNhdGlvbkNlbnRlci5kZWZhdWx0LmFkZE9ic2VydmVyKHNlbGYsIHNlbGVjdG9yOiAjc2VsZWN0b3IocmVuZGVyZXJGbHVzaENoYW5nZWQoXzopKSwNCiAgICAgICAgICAgIG5hbWU6IC5BVlNhbXBsZUJ1ZmZlckRpc3BsYXlMYXllclJlcXVpcmVzRmx1c2hUb1Jlc3VtZURlY29kaW5nRGlkQ2hhbmdlLCBvYmplY3Q6IGRpc3BsYXkpDQogICAgfQ0KDQogICAgLy8vIEFWS2l0IGNhbiBsZWF2ZSBpdHMgaW5saW5lIFBpUCBpbmRpY2F0b3IgYXR0YWNoZWQgdG8gdGhlIG9sZCBzb3VyY2UuDQogICAgLy8vIFJlcGxhY2UgdGhhdCBzb3VyY2UgYWZ0ZXIgdGhlIGNvbnRyb2xsZXIgaGFzIGRldGFjaGVkLCB0aGVuIGRlY29kZSBhIGZyZXNoIGtleWZyYW1lLg0KICAgIGZ1bmMgcmVwbGFjZVBpY3R1cmVJblBpY3R1cmVMYXllcigpIHsNCiAgICAgICAgZGlzcGF0Y2hQcmVjb25kaXRpb24oY29uZGl0aW9uOiAub25RdWV1ZSgubWFpbikpDQogICAgICAgIGxldCBwcmV2aW91cyA9IGRpc3BsYXkNCiAgICAgICAgTm90aWZpY2F0aW9uQ2VudGVyLmRlZmF1bHQucmVtb3ZlT2JzZXJ2ZXIoc2VsZiwgbmFtZTogLkFWU2FtcGxlQnVmZmVyRGlzcGxheUxheWVyRmFpbGVkVG9EZWNvZGUsIG9iamVjdDogcHJldmlvdXMpDQogICAgICAgIE5vdGlmaWNhdGlvbkNlbnRlci5kZWZhdWx0LnJlbW92ZU9ic2VydmVyKHNlbGYsIG5hbWU6IC5BVlNhbXBsZUJ1ZmZlckRpc3BsYXlMYXllclJlcXVpcmVzRmx1c2hUb1Jlc3VtZURlY29kaW5nRGlkQ2hhbmdlLCBvYmplY3Q6IHByZXZpb3VzKQ0KICAgICAgICBwcmV2aW91cy5zdG9wUmVxdWVzdGluZ01lZGlhRGF0YSgpDQogICAgICAgIHByZXZpb3VzLnJlbW92ZUZyb21TdXBlcmxheWVyKCkNCiAgICAgICAgcmVxdWVzdGluZyA9IGZhbHNlDQogICAgICAgIHBlbmRpbmcucmVtb3ZlQWxsKCkNCiAgICAgICAgcGVuZGluZ0J5dGVzID0gMA0KICAgICAgICBoYXNFbnF1ZXVlZEZyYW1lID0gZmFsc2UNCiAgICAgICAgYXdhaXRpbmdLZXlmcmFtZSA9IGZvcm1hdCAhPSBuaWwNCiAgICAgICAgY2hlY2tpbmdEaXNwbGF5U2luY2UgPSBuaWwNCiAgICAgICAgbGFzdFJlY292ZXJ5ID0gLS5pbmZpbml0eQ0KICAgICAgICBkaXNwbGF5ID0gQVZTYW1wbGVCdWZmZXJEaXNwbGF5TGF5ZXIoKQ0KICAgICAgICBpbnN0YWxsRGlzcGxheSgpDQogICAgfQ0KDQogICAgQG9iamMgcHJpdmF0ZSBmdW5jIGRlY29kZUZhaWxlZChfIG5vdGU6IE5vdGlmaWNhdGlvbikgew0KICAgICAgICBEaXNwYXRjaFF1ZXVlLm1haW4uYXN5bmMgeyBbd2VhayBzZWxmXSBpbg0KICAgICAgICAgICAgZ3VhcmQgbGV0IHNlbGYsIG5vdGUub2JqZWN0IGFzPyBBVlNhbXBsZUJ1ZmZlckRpc3BsYXlMYXllciA9PT0gc2VsZi5kaXNwbGF5LA0KICAgICAgICAgICAgICAgICAgIXNlbGYuc3VzcGVuZGVkLCBzZWxmLmZvcm1hdCAhPSBuaWwsIHNlbGYucmVuZGVyZXJOZWVkc1JlY292ZXJ5LA0KICAgICAgICAgICAgICAgICAgUHJvY2Vzc0luZm8ucHJvY2Vzc0luZm8uc3lzdGVtVXB0aW1lIC0gc2VsZi5sYXN0UmVjb3ZlcnkgPj0gMC41IGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgbGV0IGVycm9yID0gbm90ZS51c2VySW5mbz9bQVZTYW1wbGVCdWZmZXJEaXNwbGF5TGF5ZXJGYWlsZWRUb0RlY29kZU5vdGlmaWNhdGlvbkVycm9yS2V5XSBhcz8gTlNFcnJvcg0KICAgICAgICAgICAgc2VsZi5yZWNvdmVyKHJlYXNvbjogQ1dMKCLmnKzmnLrop6PnoIHlpLHotKV7MX0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGVycm9yLm1hcCB7ICLvvIhcKCQwLmNvZGUp77yJIiB9ID8/ICIiKV0pKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgQG9iamMgcHJpdmF0ZSBmdW5jIHJlbmRlcmVyRmx1c2hDaGFuZ2VkKF8gbm90ZTogTm90aWZpY2F0aW9uKSB7DQogICAgICAgIERpc3BhdGNoUXVldWUubWFpbi5hc3luYyB7IFt3ZWFrIHNlbGZdIGluDQogICAgICAgICAgICBndWFyZCBsZXQgc2VsZiwgbm90ZS5vYmplY3QgYXM/IEFWU2FtcGxlQnVmZmVyRGlzcGxheUxheWVyID09PSBzZWxmLmRpc3BsYXksDQogICAgICAgICAgICAgICAgICAhc2VsZi5zdXNwZW5kZWQsIHNlbGYuZm9ybWF0ICE9IG5pbCwgc2VsZi5kaXNwbGF5LnJlcXVpcmVzRmx1c2hUb1Jlc3VtZURlY29kaW5nLA0KICAgICAgICAgICAgICAgICAgUHJvY2Vzc0luZm8ucHJvY2Vzc0luZm8uc3lzdGVtVXB0aW1lIC0gc2VsZi5sYXN0UmVjb3ZlcnkgPj0gMC41IGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgc2VsZi5yZWNvdmVyKHJlYXNvbjogQ1dMKCLns7vnu5/opoHmsYLmgaLlpI3op4bpopHop6PnoIEiKSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuYyByZWNvdmVyKHJlYXNvbjogU3RyaW5nKSB7DQogICAgICAgIGd1YXJkICFzdXNwZW5kZWQgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGRpc3BsYXkuc3RvcFJlcXVlc3RpbmdNZWRpYURhdGEoKTsgcmVxdWVzdGluZyA9IGZhbHNlDQogICAgICAgIHBlbmRpbmcucmVtb3ZlQWxsKCk7IHBlbmRpbmdCeXRlcyA9IDANCiAgICAgICAgZGlzcGxheS5mbHVzaCgpDQogICAgICAgIGhhc0VucXVldWVkRnJhbWUgPSBmYWxzZQ0KICAgICAgICBjaGVja2luZ0Rpc3BsYXlTaW5jZSA9IG5pbA0KICAgICAgICBsYXN0UmVjb3ZlcnkgPSBQcm9jZXNzSW5mby5wcm9jZXNzSW5mby5zeXN0ZW1VcHRpbWUNCiAgICAgICAgaWYgIWF3YWl0aW5nS2V5ZnJhbWUgeyBvbkxvZz8oQ1dMKCLop4bpopHmuLLmn5PlmajlsIblnKjkuIvkuIDkuKrlhbPplK7luKfmgaLlpI3vvJp7MX0iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IHJlYXNvbildKSkgfQ0KICAgICAgICBhd2FpdGluZ0tleWZyYW1lID0gdHJ1ZQ0KICAgICAgICBvbktleWZyYW1lTmVlZGVkPyhyZWFzb24pDQogICAgfQ0KDQogICAgcmVxdWlyZWQgaW5pdD8oY29kZXI6IE5TQ29kZXIpIHsgZmF0YWxFcnJvcihDV0woIuS4jeaUr+aMgeS7jiBTdG9yeWJvYXJkIOWIm+W7uiBIMjY0U3VyZmFjZSIpKSB9DQoNCiAgICBAb2JqYyBwcml2YXRlIGZ1bmMgaG9sZFRvdWNoT3duZXJzaGlwKF8gZ2VzdHVyZTogVUlMb25nUHJlc3NHZXN0dXJlUmVjb2duaXplcikgew0KICAgICAgICAvLyBUaGUgcmVjb2duaXplciBpbnRlbnRpb25hbGx5IGRvZXMgbm8gd29yay4gSXQgcHJldmVudHMgdGhlIHBhcmVudCBzY3JvbGwgdmlldw0KICAgICAgICAvLyBmcm9tIGNhbmNlbGxpbmcgYSBDYXJQbGF5IGRyYWcgd2hpbGUgcmF3IHRvdWNoIGNhbGxiYWNrcyBrZWVwIHRoZWlyIEhJRCBzZW1hbnRpY3MuDQogICAgfQ0KDQogICAgLy8vIEZyYW1lcyB3ZXJlIHNraXBwZWQgd2hpbGUgdGhlIGFwcCB3YXMgaW4gdGhlIGJhY2tncm91bmQ6IHN0YXJ0IGFnYWluIGF0IGEgZnJlc2gga2V5ZnJhbWUuDQogICAgZnVuYyByZXN1bWVBZnRlckJhY2tncm91bmQoc2tpcHBlZEZyYW1lczogQm9vbCkgew0KICAgICAgICBzdXNwZW5kZWQgPSBmYWxzZQ0KICAgICAgICBndWFyZCBmb3JtYXQgIT0gbmlsIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBpZiBza2lwcGVkRnJhbWVzIHx8IHJlbmRlcmVyTmVlZHNSZWNvdmVyeSB7DQogICAgICAgICAgICByZWNvdmVyKHJlYXNvbjogQ1dMKCLlm57liLDliY3lj7AiKSkNCiAgICAgICAgfSBlbHNlIGlmIGF3YWl0aW5nS2V5ZnJhbWUgew0KICAgICAgICAgICAgb25LZXlmcmFtZU5lZWRlZD8oQ1dMKCLlm57liLDliY3lj7DnrYnlvoXlhbPplK7luKciKSkNCiAgICAgICAgfQ0KICAgICAgICBpZiAjYXZhaWxhYmxlKGlPUyAxNy40LCAqKSwgIWRpc3BsYXkuaXNSZWFkeUZvckRpc3BsYXkgew0KICAgICAgICAgICAgY2hlY2tpbmdEaXNwbGF5U2luY2UgPSBQcm9jZXNzSW5mby5wcm9jZXNzSW5mby5zeXN0ZW1VcHRpbWUNCiAgICAgICAgICAgIG9uS2V5ZnJhbWVOZWVkZWQ/KENXTCgi5Zue5Yiw5YmN5Y+w562J5b6F5pi+56S6IikpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW5jIHJlc2V0KCkgew0KICAgICAgICBzdXNwZW5kZWQgPSBmYWxzZQ0KICAgICAgICBjaGVja2luZ0Rpc3BsYXlTaW5jZSA9IG5pbDsgbGFzdFJlY292ZXJ5ID0gLS5pbmZpbml0eQ0KICAgICAgICByZWxlYXNlQWxsVG91Y2hlcygpDQogICAgICAgIGRpc3BsYXkuc3RvcFJlcXVlc3RpbmdNZWRpYURhdGEoKTsgcmVxdWVzdGluZyA9IGZhbHNlDQogICAgICAgIHBlbmRpbmcucmVtb3ZlQWxsKCk7IHBlbmRpbmdCeXRlcyA9IDA7IGF3YWl0aW5nS2V5ZnJhbWUgPSBmYWxzZQ0KICAgICAgICBkaXNwbGF5LmZsdXNoQW5kUmVtb3ZlSW1hZ2UoKTsgZm9ybWF0ID0gbmlsOyBwYXJhbWV0ZXJzID0gbmlsOyBoYXNFbnF1ZXVlZEZyYW1lID0gZmFsc2UNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgbWFrZUZvcm1hdChfIHNldHM6IFZpZGVvUGFyYW1ldGVyU2V0cykgdGhyb3dzIC0+IENNVmlkZW9Gb3JtYXREZXNjcmlwdGlvbiB7DQogICAgICAgIGxldCB1bml0cyA9IHNldHMub3JkZXJlZC5tYXAgeyAkMCBhcyBOU0RhdGEgfQ0KICAgICAgICBsZXQgcG9pbnRlcnMgPSB1bml0cy5tYXAgeyAkMC5ieXRlcy5hc3N1bWluZ01lbW9yeUJvdW5kKHRvOiBVSW50OC5zZWxmKSB9DQogICAgICAgIGxldCBzaXplcyA9IHVuaXRzLm1hcChcLmxlbmd0aCkNCiAgICAgICAgdmFyIGRlc2NyaXB0aW9uOiBDTVZpZGVvRm9ybWF0RGVzY3JpcHRpb24/DQogICAgICAgIGxldCBzdGF0dXM6IE9TU3RhdHVzDQogICAgICAgIHN3aXRjaCBzZXRzLmNvZGVjIHsNCiAgICAgICAgY2FzZSAuaDI2NDoNCiAgICAgICAgICAgIHN0YXR1cyA9IENNVmlkZW9Gb3JtYXREZXNjcmlwdGlvbkNyZWF0ZUZyb21IMjY0UGFyYW1ldGVyU2V0cyhhbGxvY2F0b3I6IGtDRkFsbG9jYXRvckRlZmF1bHQsDQogICAgICAgICAgICAgICAgcGFyYW1ldGVyU2V0Q291bnQ6IHBvaW50ZXJzLmNvdW50LCBwYXJhbWV0ZXJTZXRQb2ludGVyczogcG9pbnRlcnMsIHBhcmFtZXRlclNldFNpemVzOiBzaXplcywNCiAgICAgICAgICAgICAgICBuYWxVbml0SGVhZGVyTGVuZ3RoOiA0LCBmb3JtYXREZXNjcmlwdGlvbk91dDogJmRlc2NyaXB0aW9uKQ0KICAgICAgICBjYXNlIC5oMjY1Og0KICAgICAgICAgICAgc3RhdHVzID0gQ01WaWRlb0Zvcm1hdERlc2NyaXB0aW9uQ3JlYXRlRnJvbUhFVkNQYXJhbWV0ZXJTZXRzKGFsbG9jYXRvcjoga0NGQWxsb2NhdG9yRGVmYXVsdCwNCiAgICAgICAgICAgICAgICBwYXJhbWV0ZXJTZXRDb3VudDogcG9pbnRlcnMuY291bnQsIHBhcmFtZXRlclNldFBvaW50ZXJzOiBwb2ludGVycywgcGFyYW1ldGVyU2V0U2l6ZXM6IHNpemVzLA0KICAgICAgICAgICAgICAgIG5hbFVuaXRIZWFkZXJMZW5ndGg6IDQsIGV4dGVuc2lvbnM6IG5pbCwgZm9ybWF0RGVzY3JpcHRpb25PdXQ6ICZkZXNjcmlwdGlvbikNCiAgICAgICAgfQ0KICAgICAgICBndWFyZCBzdGF0dXMgPT0gbm9FcnIsIGxldCBkZXNjcmlwdGlvbiBlbHNlIHsNCiAgICAgICAgICAgIHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKENXTCgiezF9IOWPguaVsOaXoOaViO+8iHsyfe+8iSIsIFtTdHJpbmcoZGVzY3JpYmluZzogc2V0cy5jb2RlYy5kaXNwbGF5TmFtZSksIFN0cmluZyhkZXNjcmliaW5nOiBzdGF0dXMpXSkpDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIGRlc2NyaXB0aW9uDQogICAgfQ0KDQogICAgZnVuYyBlbnF1ZXVlKGFjY2Vzc1VuaXQ6IERhdGEsIGNvZGVjOiBWaWRlb0NvZGVjKSB0aHJvd3Mgew0KICAgICAgICBkaXNwYXRjaFByZWNvbmRpdGlvbihjb25kaXRpb246IC5vblF1ZXVlKC5tYWluKSkNCiAgICAgICAgZ3VhcmQgIXN1c3BlbmRlZCBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgbGV0IHVuaXRzID0gdHJ5IEFubmV4Qi51bml0cyhpbjogYWNjZXNzVW5pdCkNCiAgICAgICAgaWYgcGFyYW1ldGVycz8uY29kZWMgIT0gY29kZWMgeyBwYXJhbWV0ZXJzID0gVmlkZW9QYXJhbWV0ZXJTZXRzKGNvZGVjOiBjb2RlYyk7IGZvcm1hdCA9IG5pbCB9DQogICAgICAgIHZhciBwaWN0dXJlOiBbRGF0YV0gPSBbXQ0KICAgICAgICB2YXIgY2hhbmdlZCA9IGZhbHNlDQogICAgICAgIGZvciB1bml0IGluIHVuaXRzIHsNCiAgICAgICAgICAgIGlmIGNvZGVjLnBhcmFtZXRlclNldCh1bml0KSAhPSBuaWwgeyBpZiBwYXJhbWV0ZXJzIS5hYnNvcmIodW5pdCkgeyBjaGFuZ2VkID0gdHJ1ZSB9IH0NCiAgICAgICAgICAgIGVsc2UgeyBwaWN0dXJlLmFwcGVuZCh1bml0KSB9DQogICAgICAgIH0NCiAgICAgICAgaWYgY2hhbmdlZCB8fCBmb3JtYXQgPT0gbmlsLCBsZXQgc2V0cyA9IHBhcmFtZXRlcnMsIHNldHMuaXNDb21wbGV0ZSB7DQogICAgICAgICAgICBsZXQgbmV3Rm9ybWF0ID0gdHJ5IG1ha2VGb3JtYXQoc2V0cykNCiAgICAgICAgICAgIGRpc3BsYXkuc3RvcFJlcXVlc3RpbmdNZWRpYURhdGEoKTsgcmVxdWVzdGluZyA9IGZhbHNlDQogICAgICAgICAgICBwZW5kaW5nLnJlbW92ZUFsbCgpOyBwZW5kaW5nQnl0ZXMgPSAwDQogICAgICAgICAgICBkaXNwbGF5LmZsdXNoKCk7IGZvcm1hdCA9IG5ld0Zvcm1hdA0KICAgICAgICAgICAgb25Mb2c/KENXTCgi5pys5py65pi+56S65bGC5L2/55SoIHsxfSIsIFtTdHJpbmcoZGVzY3JpYmluZzogY29kZWMuZGlzcGxheU5hbWUpXSkpDQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgIXBpY3R1cmUuaXNFbXB0eSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgZ3VhcmQgbGV0IGZvcm1hdCBlbHNlIHsNCiAgICAgICAgICAgIC8vIFBhcmFtZXRlciBzZXRzIHdlcmUgbG9zdCAoZS5nLiBhZnRlciBhIHJlc2V0KTsgb25seSBhIG5ldyBJRFIgY2FycmllcyB0aGVtIGFnYWluLg0KICAgICAgICAgICAgaWYgIWF3YWl0aW5nS2V5ZnJhbWUgeyBhd2FpdGluZ0tleWZyYW1lID0gdHJ1ZTsgb25LZXlmcmFtZU5lZWRlZD8oQ1dMKCLnvLrlsJHlj4LmlbDpm4YiKSkgfQ0KICAgICAgICAgICAgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgbGV0IGtleWZyYW1lID0gcGljdHVyZS5jb250YWlucyB7IGNvZGVjLmlzUmFuZG9tQWNjZXNzKCQwKSB9DQogICAgICAgIGxldCBub3cgPSBQcm9jZXNzSW5mby5wcm9jZXNzSW5mby5zeXN0ZW1VcHRpbWUNCiAgICAgICAgaWYgcmVuZGVyZXJOZWVkc1JlY292ZXJ5IHsNCiAgICAgICAgICAgIC8vIER1cmluZyBsb2NrIHRyYW5zaXRpb25zIHRoZSBkZWNvZGVyIG1heSBzdGF5IHVuYXZhaWxhYmxlIGZvciBhIHNob3J0IHRpbWUuDQogICAgICAgICAgICBndWFyZCBub3cgLSBsYXN0UmVjb3ZlcnkgPj0gMC41IGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgcmVjb3ZlcihyZWFzb246IENXTCgi5pi+56S65bGC6ZyA6KaB5oGi5aSN77yaezF9IiwgW1N0cmluZyhkZXNjcmliaW5nOiBkaXNwbGF5LmVycm9yPy5sb2NhbGl6ZWREZXNjcmlwdGlvbiA/PyBDV0woIuezu+e7n+eKtuaAgeWPmOWMliIpKV0pKQ0KICAgICAgICAgICAgZ3VhcmQgIXJlbmRlcmVyTmVlZHNSZWNvdmVyeSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgfSBlbHNlIGlmIHBlbmRpbmcuY291bnQgPj0gMzAgfHwgcGVuZGluZ0J5dGVzID4gMTYgKiAxMDI0ICogMTAyNCB7DQogICAgICAgICAgICByZWNvdmVyKHJlYXNvbjogQ1dMKCLmmL7npLrnp6/ljosgezF9IOW4pyIsIFtTdHJpbmcoZGVzY3JpYmluZzogcGVuZGluZy5jb3VudCldKSkNCiAgICAgICAgfSBlbHNlIGlmICNhdmFpbGFibGUoaU9TIDE3LjQsICopIHsNCiAgICAgICAgICAgIGlmIGRpc3BsYXkuaXNSZWFkeUZvckRpc3BsYXkgew0KICAgICAgICAgICAgICAgIGNoZWNraW5nRGlzcGxheVNpbmNlID0gbmlsDQogICAgICAgICAgICB9IGVsc2UgaWYgaGFzRW5xdWV1ZWRGcmFtZSB7DQogICAgICAgICAgICAgICAgbGV0IHN0YXJ0ZWQgPSBjaGVja2luZ0Rpc3BsYXlTaW5jZSA/PyBub3cNCiAgICAgICAgICAgICAgICBjaGVja2luZ0Rpc3BsYXlTaW5jZSA9IHN0YXJ0ZWQNCiAgICAgICAgICAgICAgICBpZiBub3cgLSBzdGFydGVkID49IDEuNSwgbm93IC0gbGFzdFJlY292ZXJ5ID49IDEuNSB7DQogICAgICAgICAgICAgICAgICAgIHJlY292ZXIocmVhc29uOiBDV0woIuaUtuWIsOinhumikeW4p+WQjuaYvuekuuWxguS7jeacquWwsee7qiIpKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBpZiBhd2FpdGluZ0tleWZyYW1lIHsNCiAgICAgICAgICAgIGd1YXJkIGtleWZyYW1lIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgYXdhaXRpbmdLZXlmcmFtZSA9IGZhbHNlDQogICAgICAgIH0NCiAgICAgICAgbGV0IGJ5dGVzID0gdHJ5IEFubmV4Qi5sZW5ndGhQcmVmaXhlZChwaWN0dXJlKQ0KICAgICAgICB2YXIgYmxvY2s6IENNQmxvY2tCdWZmZXI/DQogICAgICAgIHZhciBzdGF0dXMgPSBDTUJsb2NrQnVmZmVyQ3JlYXRlV2l0aE1lbW9yeUJsb2NrKGFsbG9jYXRvcjoga0NGQWxsb2NhdG9yRGVmYXVsdCwgbWVtb3J5QmxvY2s6IG5pbCwNCiAgICAgICAgICAgIGJsb2NrTGVuZ3RoOiBieXRlcy5jb3VudCwgYmxvY2tBbGxvY2F0b3I6IGtDRkFsbG9jYXRvckRlZmF1bHQsIGN1c3RvbUJsb2NrU291cmNlOiBuaWwsDQogICAgICAgICAgICBvZmZzZXRUb0RhdGE6IDAsIGRhdGFMZW5ndGg6IGJ5dGVzLmNvdW50LCBmbGFnczogMCwgYmxvY2tCdWZmZXJPdXQ6ICZibG9jaykNCiAgICAgICAgZ3VhcmQgc3RhdHVzID09IG5vRXJyLCBsZXQgYmxvY2sgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKENXTCgi5peg5rOV5YiG6YWN6KeG6aKR57yT5Yay5Yy6IikpIH0NCiAgICAgICAgc3RhdHVzID0gYnl0ZXMud2l0aFVuc2FmZUJ5dGVzIHsgQ01CbG9ja0J1ZmZlclJlcGxhY2VEYXRhQnl0ZXMod2l0aDogJDAuYmFzZUFkZHJlc3MhLCBibG9ja0J1ZmZlcjogYmxvY2ssIG9mZnNldEludG9EZXN0aW5hdGlvbjogMCwgZGF0YUxlbmd0aDogYnl0ZXMuY291bnQpIH0NCiAgICAgICAgZ3VhcmQgc3RhdHVzID09IG5vRXJyIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIuaXoOazleWGmeWFpeinhumikee8k+WGsuWMuiIpKSB9DQogICAgICAgIHZhciBzYW1wbGU6IENNU2FtcGxlQnVmZmVyPw0KICAgICAgICB2YXIgc2l6ZSA9IGJ5dGVzLmNvdW50DQogICAgICAgIHZhciB0aW1pbmcgPSBDTVNhbXBsZVRpbWluZ0luZm8oZHVyYXRpb246IC5pbnZhbGlkLA0KICAgICAgICAgICAgcHJlc2VudGF0aW9uVGltZVN0YW1wOiBDTUNsb2NrR2V0VGltZShDTUNsb2NrR2V0SG9zdFRpbWVDbG9jaygpKSwgZGVjb2RlVGltZVN0YW1wOiAuaW52YWxpZCkNCiAgICAgICAgc3RhdHVzID0gQ01TYW1wbGVCdWZmZXJDcmVhdGVSZWFkeShhbGxvY2F0b3I6IGtDRkFsbG9jYXRvckRlZmF1bHQsIGRhdGFCdWZmZXI6IGJsb2NrLCBmb3JtYXREZXNjcmlwdGlvbjogZm9ybWF0LA0KICAgICAgICAgICAgc2FtcGxlQ291bnQ6IDEsIHNhbXBsZVRpbWluZ0VudHJ5Q291bnQ6IDEsIHNhbXBsZVRpbWluZ0FycmF5OiAmdGltaW5nLA0KICAgICAgICAgICAgc2FtcGxlU2l6ZUVudHJ5Q291bnQ6IDEsIHNhbXBsZVNpemVBcnJheTogJnNpemUsIHNhbXBsZUJ1ZmZlck91dDogJnNhbXBsZSkNCiAgICAgICAgZ3VhcmQgc3RhdHVzID09IG5vRXJyLCBsZXQgc2FtcGxlIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZChDV0woIuaXoOazleWIm+W7uuinhumikeW4pyIpKSB9DQogICAgICAgIGlmIGxldCBhdHRhY2htZW50cyA9IENNU2FtcGxlQnVmZmVyR2V0U2FtcGxlQXR0YWNobWVudHNBcnJheShzYW1wbGUsIGNyZWF0ZUlmTmVjZXNzYXJ5OiB0cnVlKSBhcz8gW05TTXV0YWJsZURpY3Rpb25hcnldIHsNCiAgICAgICAgICAgIGF0dGFjaG1lbnRzLmZpcnN0P1trQ01TYW1wbGVBdHRhY2htZW50S2V5X0Rpc3BsYXlJbW1lZGlhdGVseV0gPSB0cnVlDQogICAgICAgIH0NCiAgICAgICAgcGVuZGluZy5hcHBlbmQoKHNhbXBsZSwgYnl0ZXMuY291bnQpKTsgcGVuZGluZ0J5dGVzICs9IGJ5dGVzLmNvdW50DQogICAgICAgIC8vIFJldGFpbiBkZXBlbmRlbnQgY29tcHJlc3NlZCBmcmFtZXMgdW50aWwgdGhlIGRlY29kZXIgaXMgcmVhZHkuIERyb3BwaW5nDQogICAgICAgIC8vIGFuIGFyYml0cmFyeSBQLWZyYW1lIGNvcnJ1cHRzIGV2ZXJ5IGRlcGVuZGVudCBmcmFtZSB1cCB0byB0aGUgbmV4dCBJRFIuDQogICAgICAgIGlmICFyZXF1ZXN0aW5nIHsNCiAgICAgICAgICAgIHJlcXVlc3RpbmcgPSB0cnVlDQogICAgICAgICAgICBsZXQgcmVuZGVyZXIgPSBkaXNwbGF5DQogICAgICAgICAgICByZW5kZXJlci5yZXF1ZXN0TWVkaWFEYXRhV2hlblJlYWR5KG9uOiAubWFpbikgeyBbd2VhayBzZWxmLCB3ZWFrIHJlbmRlcmVyXSBpbg0KICAgICAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmLCBsZXQgcmVuZGVyZXIsIHNlbGYuZGlzcGxheSA9PT0gcmVuZGVyZXIgZWxzZSB7IHJldHVybiB9DQogICAgICAgICAgICAgICAgc2VsZi5kcmFpbigpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW5jIHN1c3BlbmRGb3JFeHRlcm5hbE91dHB1dCgpIHsNCiAgICAgICAgc3VzcGVuZGVkID0gdHJ1ZQ0KICAgICAgICBkaXNwbGF5LnN0b3BSZXF1ZXN0aW5nTWVkaWFEYXRhKCk7IHJlcXVlc3RpbmcgPSBmYWxzZQ0KICAgICAgICBwZW5kaW5nLnJlbW92ZUFsbCgpOyBwZW5kaW5nQnl0ZXMgPSAwDQogICAgICAgIGRpc3BsYXkuZmx1c2goKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuYyBkcmFpbigpIHsNCiAgICAgICAgZ3VhcmQgIXN1c3BlbmRlZCBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgd2hpbGUgZGlzcGxheS5pc1JlYWR5Rm9yTW9yZU1lZGlhRGF0YSwgIXBlbmRpbmcuaXNFbXB0eSB7DQogICAgICAgICAgICBsZXQgKHNhbXBsZSwgYnl0ZXMpID0gcGVuZGluZy5yZW1vdmVGaXJzdCgpOyBwZW5kaW5nQnl0ZXMgLT0gYnl0ZXMNCiAgICAgICAgICAgIGRpc3BsYXkuZW5xdWV1ZShzYW1wbGUpDQogICAgICAgICAgICBoYXNFbnF1ZXVlZEZyYW1lID0gdHJ1ZQ0KICAgICAgICB9DQogICAgICAgIGlmIHBlbmRpbmcuaXNFbXB0eSB7DQogICAgICAgICAgICBkaXNwbGF5LnN0b3BSZXF1ZXN0aW5nTWVkaWFEYXRhKCk7IHJlcXVlc3RpbmcgPSBmYWxzZQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8gRWFjaCBVSVRvdWNoIGtlZXBzIGEgc21hbGwgaWQgZnJvbSB0b3VjaGVzQmVnYW4gdG8gdG91Y2hlc0VuZGVkLCBzbyBhIGZpbmdlciBrZWVwcyBpdHMgSElEIHNsb3QuDQogICAgcHJpdmF0ZSB2YXIgZmluZ2VyczogW09iamVjdElkZW50aWZpZXI6IChpZDogSW50LCB0b3VjaDogVUlUb3VjaCldID0gWzpdDQogICAgcHJpdmF0ZSB2YXIgbmV4dEZpbmdlcklEID0gMA0KDQogICAgcHJpdmF0ZSBmdW5jIG5vcm1hbGl6ZWQoXyB0b3VjaDogVUlUb3VjaCkgLT4gQ0dQb2ludD8gew0KICAgICAgICBndWFyZCBsZXQgZm9ybWF0IGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgbGV0IGRpbWVuc2lvbnMgPSBDTVZpZGVvRm9ybWF0RGVzY3JpcHRpb25HZXREaW1lbnNpb25zKGZvcm1hdCkNCiAgICAgICAgbGV0IHJlY3QgPSBBVk1ha2VSZWN0KGFzcGVjdFJhdGlvOiBDR1NpemUod2lkdGg6IEludChkaW1lbnNpb25zLndpZHRoKSwgaGVpZ2h0OiBJbnQoZGltZW5zaW9ucy5oZWlnaHQpKSwgaW5zaWRlUmVjdDogYm91bmRzKQ0KICAgICAgICBndWFyZCByZWN0LndpZHRoID4gMCwgcmVjdC5oZWlnaHQgPiAwIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgbGV0IHBvaW50ID0gdG91Y2gubG9jYXRpb24oaW46IHNlbGYpDQogICAgICAgIHJldHVybiBDR1BvaW50KHg6IG1pbihtYXgoKHBvaW50LnggLSByZWN0Lm1pblgpIC8gcmVjdC53aWR0aCwgMCksIDEpLA0KICAgICAgICAgICAgICAgICAgICAgICB5OiBtaW4obWF4KChwb2ludC55IC0gcmVjdC5taW5ZKSAvIHJlY3QuaGVpZ2h0LCAwKSwgMSkpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIHB1Ymxpc2goKSB7DQogICAgICAgIGxldCBwb2ludHMgPSBmaW5nZXJzLnZhbHVlcy5zb3J0ZWQgeyAkMC5pZCA8ICQxLmlkIH0uY29tcGFjdE1hcCB7IGZpbmdlciBpbg0KICAgICAgICAgICAgbm9ybWFsaXplZChmaW5nZXIudG91Y2gpLm1hcCB7IFRvdWNoUG9pbnQoaWQ6IGZpbmdlci5pZCwgeDogJDAueCwgeTogJDAueSkgfQ0KICAgICAgICB9DQogICAgICAgIG9uVG91Y2hlcz8ocG9pbnRzKQ0KICAgIH0NCg0KICAgIC8vLyBSZWxlYXNlcyBldmVyeSBmaW5nZXIsIGUuZy4gd2hlbiB0aGUgdmlldyBsZWF2ZXMgdGhlIHNjcmVlbiBtaWQtZ2VzdHVyZS4NCiAgICBmdW5jIHJlbGVhc2VBbGxUb3VjaGVzKCkgew0KICAgICAgICBndWFyZCAhZmluZ2Vycy5pc0VtcHR5IGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBmaW5nZXJzLnJlbW92ZUFsbCgpOyBvblRvdWNoZXM/KFtdKQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1bmMgdG91Y2hlc0JlZ2FuKF8gdG91Y2hlczogU2V0PFVJVG91Y2g+LCB3aXRoIGV2ZW50OiBVSUV2ZW50Pykgew0KICAgICAgICBmb3IgdG91Y2ggaW4gdG91Y2hlcyB7DQogICAgICAgICAgICBmaW5nZXJzW09iamVjdElkZW50aWZpZXIodG91Y2gpXSA9IChuZXh0RmluZ2VySUQsIHRvdWNoKTsgbmV4dEZpbmdlcklEID0gKG5leHRGaW5nZXJJRCArIDEpICYgMHhmZg0KICAgICAgICB9DQogICAgICAgIHB1Ymxpc2goKQ0KICAgIH0NCiAgICBvdmVycmlkZSBmdW5jIHRvdWNoZXNNb3ZlZChfIHRvdWNoZXM6IFNldDxVSVRvdWNoPiwgd2l0aCBldmVudDogVUlFdmVudD8pIHsgcHVibGlzaCgpIH0NCiAgICBvdmVycmlkZSBmdW5jIHRvdWNoZXNFbmRlZChfIHRvdWNoZXM6IFNldDxVSVRvdWNoPiwgd2l0aCBldmVudDogVUlFdmVudD8pIHsNCiAgICAgICAgdG91Y2hlcy5mb3JFYWNoIHsgZmluZ2Vycy5yZW1vdmVWYWx1ZShmb3JLZXk6IE9iamVjdElkZW50aWZpZXIoJDApKSB9OyBwdWJsaXNoKCkNCiAgICB9DQogICAgb3ZlcnJpZGUgZnVuYyB0b3VjaGVzQ2FuY2VsbGVkKF8gdG91Y2hlczogU2V0PFVJVG91Y2g+LCB3aXRoIGV2ZW50OiBVSUV2ZW50Pykgew0KICAgICAgICB0b3VjaGVzLmZvckVhY2ggeyBmaW5nZXJzLnJlbW92ZVZhbHVlKGZvcktleTogT2JqZWN0SWRlbnRpZmllcigkMCkpIH07IHB1Ymxpc2goKQ0KICAgIH0NCn0NCg==
+import UIKit
+import AVFoundation
+
+/// Receives complete Annex-B access units; transport decryption/demux precedes this layer.
+final class H264Surface: UIView {
+    private var display = AVSampleBufferDisplayLayer()
+    var pictureInPictureLayer: AVSampleBufferDisplayLayer { display }
+    var isReadyForPictureInPicture: Bool {
+        guard format != nil, !awaitingKeyframe, !rendererNeedsRecovery, window != nil, !isHidden, !bounds.isEmpty else { return false }
+        if #available(iOS 17.4, *) { return display.isReadyForDisplay }
+        return hasEnqueuedFrame
+    }
+    lazy var touchOwnershipGestureRecognizer: UILongPressGestureRecognizer = {
+        let gesture = UILongPressGestureRecognizer(target: self, action: #selector(holdTouchOwnership(_:)))
+        gesture.minimumPressDuration = 0
+        gesture.allowableMovement = 10_000
+        gesture.cancelsTouchesInView = false
+        return gesture
+    }()
+
+    private var format: CMVideoFormatDescription?
+    private var parameters: VideoParameterSets?
+    private var pending: [(CMSampleBuffer, Int)] = []
+    private var pendingBytes = 0
+    private var requesting = false
+    private var hasEnqueuedFrame = false
+    private var awaitingKeyframe = false
+    private var suspended = false
+    private var lastRecovery = -Double.infinity
+    private var checkingDisplaySince: TimeInterval?
+    private var rendererNeedsRecovery: Bool { display.requiresFlushToResumeDecoding || display.status == .failed }
+    var onLog: ((String) -> Void)?
+    /// Every finger currently on the surface, normalized to the video picture (0…1).
+    var onTouches: (([TouchPoint]) -> Void)?
+    /// Called whenever the renderer discarded frames and can only resume at a new keyframe.
+    var onKeyframeNeeded: ((String) -> Void)?
+
+    override init(frame: CGRect) {
+        super.init(frame: frame)
+        backgroundColor = .black
+        installDisplay()
+        isUserInteractionEnabled = true
+        isMultipleTouchEnabled = true
+        addGestureRecognizer(touchOwnershipGestureRecognizer)
+    }
+
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        CATransaction.begin()
+        CATransaction.setDisableActions(true)
+        display.frame = bounds
+        CATransaction.commit()
+    }
+
+    private func installDisplay() {
+        display.videoGravity = .resizeAspect
+        display.frame = bounds
+        layer.insertSublayer(display, at: 0)
+        NotificationCenter.default.addObserver(self, selector: #selector(decodeFailed(_:)),
+            name: .AVSampleBufferDisplayLayerFailedToDecode, object: display)
+        NotificationCenter.default.addObserver(self, selector: #selector(rendererFlushChanged(_:)),
+            name: .AVSampleBufferDisplayLayerRequiresFlushToResumeDecodingDidChange, object: display)
+    }
+
+    /// AVKit can leave its inline PiP indicator attached to the old source.
+    /// Replace that source after the controller has detached, then decode a fresh keyframe.
+    func replacePictureInPictureLayer() {
+        dispatchPrecondition(condition: .onQueue(.main))
+        let previous = display
+        NotificationCenter.default.removeObserver(self, name: .AVSampleBufferDisplayLayerFailedToDecode, object: previous)
+        NotificationCenter.default.removeObserver(self, name: .AVSampleBufferDisplayLayerRequiresFlushToResumeDecodingDidChange, object: previous)
+        previous.stopRequestingMediaData()
+        previous.removeFromSuperlayer()
+        requesting = false
+        pending.removeAll()
+        pendingBytes = 0
+        hasEnqueuedFrame = false
+        awaitingKeyframe = format != nil
+        checkingDisplaySince = nil
+        lastRecovery = -.infinity
+        display = AVSampleBufferDisplayLayer()
+        installDisplay()
+    }
+
+    @objc private func decodeFailed(_ note: Notification) {
+        DispatchQueue.main.async { [weak self] in
+            guard let self, note.object as? AVSampleBufferDisplayLayer === self.display,
+                  !self.suspended, self.format != nil, self.rendererNeedsRecovery,
+                  ProcessInfo.processInfo.systemUptime - self.lastRecovery >= 0.5 else { return }
+            let error = note.userInfo?[AVSampleBufferDisplayLayerFailedToDecodeNotificationErrorKey] as? NSError
+            self.recover(reason: CWL("本机解码失败{1}", [String(describing: error.map { "（\($0.code)）" } ?? "")]))
+        }
+    }
+
+    @objc private func rendererFlushChanged(_ note: Notification) {
+        DispatchQueue.main.async { [weak self] in
+            guard let self, note.object as? AVSampleBufferDisplayLayer === self.display,
+                  !self.suspended, self.format != nil, self.display.requiresFlushToResumeDecoding,
+                  ProcessInfo.processInfo.systemUptime - self.lastRecovery >= 0.5 else { return }
+            self.recover(reason: CWL("系统要求恢复视频解码"))
+        }
+    }
+
+    private func recover(reason: String) {
+        guard !suspended else { return }
+        display.stopRequestingMediaData(); requesting = false
+        pending.removeAll(); pendingBytes = 0
+        display.flush()
+        hasEnqueuedFrame = false
+        checkingDisplaySince = nil
+        lastRecovery = ProcessInfo.processInfo.systemUptime
+        if !awaitingKeyframe { onLog?(CWL("视频渲染器将在下一个关键帧恢复：{1}", [String(describing: reason)])) }
+        awaitingKeyframe = true
+        onKeyframeNeeded?(reason)
+    }
+
+    required init?(coder: NSCoder) { fatalError(CWL("不支持从 Storyboard 创建 H264Surface")) }
+
+    @objc private func holdTouchOwnership(_ gesture: UILongPressGestureRecognizer) {
+        // The recognizer intentionally does no work. It prevents the parent scroll view
+        // from cancelling a CarPlay drag while raw touch callbacks keep their HID semantics.
+    }
+
+    /// Frames were skipped while the app was in the background: start again at a fresh keyframe.
+    func resumeAfterBackground(skippedFrames: Bool) {
+        suspended = false
+        guard format != nil else { return }
+        if skippedFrames || rendererNeedsRecovery {
+            recover(reason: CWL("回到前台"))
+        } else if awaitingKeyframe {
+            onKeyframeNeeded?(CWL("回到前台等待关键帧"))
+        }
+        if #available(iOS 17.4, *), !display.isReadyForDisplay {
+            checkingDisplaySince = ProcessInfo.processInfo.systemUptime
+            onKeyframeNeeded?(CWL("回到前台等待显示"))
+        }
+    }
+
+    func reset() {
+        suspended = false
+        checkingDisplaySince = nil; lastRecovery = -.infinity
+        releaseAllTouches()
+        display.stopRequestingMediaData(); requesting = false
+        pending.removeAll(); pendingBytes = 0; awaitingKeyframe = false
+        display.flushAndRemoveImage(); format = nil; parameters = nil; hasEnqueuedFrame = false
+    }
+
+    private func makeFormat(_ sets: VideoParameterSets) throws -> CMVideoFormatDescription {
+        let units = sets.ordered.map { $0 as NSData }
+        let pointers = units.map { $0.bytes.assumingMemoryBound(to: UInt8.self) }
+        let sizes = units.map(\.length)
+        var description: CMVideoFormatDescription?
+        let status: OSStatus
+        switch sets.codec {
+        case .h264:
+            status = CMVideoFormatDescriptionCreateFromH264ParameterSets(allocator: kCFAllocatorDefault,
+                parameterSetCount: pointers.count, parameterSetPointers: pointers, parameterSetSizes: sizes,
+                nalUnitHeaderLength: 4, formatDescriptionOut: &description)
+        case .h265:
+            status = CMVideoFormatDescriptionCreateFromHEVCParameterSets(allocator: kCFAllocatorDefault,
+                parameterSetCount: pointers.count, parameterSetPointers: pointers, parameterSetSizes: sizes,
+                nalUnitHeaderLength: 4, extensions: nil, formatDescriptionOut: &description)
+        }
+        guard status == noErr, let description else {
+            throw ProtocolError.malformed(CWL("{1} 参数无效（{2}）", [String(describing: sets.codec.displayName), String(describing: status)]))
+        }
+        return description
+    }
+
+    func enqueue(accessUnit: Data, codec: VideoCodec) throws {
+        dispatchPrecondition(condition: .onQueue(.main))
+        guard !suspended else { return }
+        let units = try AnnexB.units(in: accessUnit)
+        if parameters?.codec != codec { parameters = VideoParameterSets(codec: codec); format = nil }
+        var picture: [Data] = []
+        var changed = false
+        for unit in units {
+            if codec.parameterSet(unit) != nil { if parameters!.absorb(unit) { changed = true } }
+            else { picture.append(unit) }
+        }
+        if changed || format == nil, let sets = parameters, sets.isComplete {
+            let newFormat = try makeFormat(sets)
+            display.stopRequestingMediaData(); requesting = false
+            pending.removeAll(); pendingBytes = 0
+            display.flush(); format = newFormat
+            onLog?(CWL("本机显示层使用 {1}", [String(describing: codec.displayName)]))
+        }
+        guard !picture.isEmpty else { return }
+        guard let format else {
+            // Parameter sets were lost (e.g. after a reset); only a new IDR carries them again.
+            if !awaitingKeyframe { awaitingKeyframe = true; onKeyframeNeeded?(CWL("缺少参数集")) }
+            return
+        }
+        let keyframe = picture.contains { codec.isRandomAccess($0) }
+        let now = ProcessInfo.processInfo.systemUptime
+        if rendererNeedsRecovery {
+            // During lock transitions the decoder may stay unavailable for a short time.
+            guard now - lastRecovery >= 0.5 else { return }
+            recover(reason: CWL("显示层需要恢复：{1}", [String(describing: display.error?.localizedDescription ?? CWL("系统状态变化"))]))
+            guard !rendererNeedsRecovery else { return }
+        } else if pending.count >= 30 || pendingBytes > 16 * 1024 * 1024 {
+            recover(reason: CWL("显示积压 {1} 帧", [String(describing: pending.count)]))
+        } else if #available(iOS 17.4, *) {
+            if display.isReadyForDisplay {
+                checkingDisplaySince = nil
+            } else if hasEnqueuedFrame {
+                let started = checkingDisplaySince ?? now
+                checkingDisplaySince = started
+                if now - started >= 1.5, now - lastRecovery >= 1.5 {
+                    recover(reason: CWL("收到视频帧后显示层仍未就绪"))
+                }
+            }
+        }
+        if awaitingKeyframe {
+            guard keyframe else { return }
+            awaitingKeyframe = false
+        }
+        let bytes = try AnnexB.lengthPrefixed(picture)
+        var block: CMBlockBuffer?
+        var status = CMBlockBufferCreateWithMemoryBlock(allocator: kCFAllocatorDefault, memoryBlock: nil,
+            blockLength: bytes.count, blockAllocator: kCFAllocatorDefault, customBlockSource: nil,
+            offsetToData: 0, dataLength: bytes.count, flags: 0, blockBufferOut: &block)
+        guard status == noErr, let block else { throw ProtocolError.malformed(CWL("无法分配视频缓冲区")) }
+        status = bytes.withUnsafeBytes { CMBlockBufferReplaceDataBytes(with: $0.baseAddress!, blockBuffer: block, offsetIntoDestination: 0, dataLength: bytes.count) }
+        guard status == noErr else { throw ProtocolError.malformed(CWL("无法写入视频缓冲区")) }
+        var sample: CMSampleBuffer?
+        var size = bytes.count
+        var timing = CMSampleTimingInfo(duration: .invalid,
+            presentationTimeStamp: CMClockGetTime(CMClockGetHostTimeClock()), decodeTimeStamp: .invalid)
+        status = CMSampleBufferCreateReady(allocator: kCFAllocatorDefault, dataBuffer: block, formatDescription: format,
+            sampleCount: 1, sampleTimingEntryCount: 1, sampleTimingArray: &timing,
+            sampleSizeEntryCount: 1, sampleSizeArray: &size, sampleBufferOut: &sample)
+        guard status == noErr, let sample else { throw ProtocolError.malformed(CWL("无法创建视频帧")) }
+        if let attachments = CMSampleBufferGetSampleAttachmentsArray(sample, createIfNecessary: true) as? [NSMutableDictionary] {
+            attachments.first?[kCMSampleAttachmentKey_DisplayImmediately] = true
+        }
+        pending.append((sample, bytes.count)); pendingBytes += bytes.count
+        // Retain dependent compressed frames until the decoder is ready. Dropping
+        // an arbitrary P-frame corrupts every dependent frame up to the next IDR.
+        if !requesting {
+            requesting = true
+            let renderer = display
+            renderer.requestMediaDataWhenReady(on: .main) { [weak self, weak renderer] in
+                guard let self, let renderer, self.display === renderer else { return }
+                self.drain()
+            }
+        }
+    }
+
+    func suspendForExternalOutput() {
+        suspended = true
+        display.stopRequestingMediaData(); requesting = false
+        pending.removeAll(); pendingBytes = 0
+        display.flush()
+    }
+
+    private func drain() {
+        guard !suspended else { return }
+        while display.isReadyForMoreMediaData, !pending.isEmpty {
+            let (sample, bytes) = pending.removeFirst(); pendingBytes -= bytes
+            display.enqueue(sample)
+            hasEnqueuedFrame = true
+        }
+        if pending.isEmpty {
+            display.stopRequestingMediaData(); requesting = false
+        }
+    }
+
+    // Each UITouch keeps a small id from touchesBegan to touchesEnded, so a finger keeps its HID slot.
+    private var fingers: [ObjectIdentifier: (id: Int, touch: UITouch)] = [:]
+    private var nextFingerID = 0
+
+    private func normalized(_ touch: UITouch) -> CGPoint? {
+        guard let format else { return nil }
+        let dimensions = CMVideoFormatDescriptionGetDimensions(format)
+        let rect = AVMakeRect(aspectRatio: CGSize(width: Int(dimensions.width), height: Int(dimensions.height)), insideRect: bounds)
+        guard rect.width > 0, rect.height > 0 else { return nil }
+        let point = touch.location(in: self)
+        return CGPoint(x: min(max((point.x - rect.minX) / rect.width, 0), 1),
+                       y: min(max((point.y - rect.minY) / rect.height, 0), 1))
+    }
+
+    private func publish() {
+        let points = fingers.values.sorted { $0.id < $1.id }.compactMap { finger in
+            normalized(finger.touch).map { TouchPoint(id: finger.id, x: $0.x, y: $0.y) }
+        }
+        onTouches?(points)
+    }
+
+    /// Releases every finger, e.g. when the view leaves the screen mid-gesture.
+    func releaseAllTouches() {
+        guard !fingers.isEmpty else { return }
+        fingers.removeAll(); onTouches?([])
+    }
+
+    override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
+        for touch in touches {
+            fingers[ObjectIdentifier(touch)] = (nextFingerID, touch); nextFingerID = (nextFingerID + 1) & 0xff
+        }
+        publish()
+    }
+    override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent?) { publish() }
+    override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
+        touches.forEach { fingers.removeValue(forKey: ObjectIdentifier($0)) }; publish()
+    }
+    override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) {
+        touches.forEach { fingers.removeValue(forKey: ObjectIdentifier($0)) }; publish()
+    }
+}

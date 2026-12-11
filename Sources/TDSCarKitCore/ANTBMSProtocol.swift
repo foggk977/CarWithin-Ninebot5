@@ -1,1 +1,206 @@
-Ly8gQU5UIGZyYW1pbmcgYW5kIGZpZWxkIGxheW91dCBhZGFwdGVkIGZyb20gaHR0cHM6Ly9naXRodWIuY29tL2xzd2xjMzMvbWFpYm1zLg0KLyoNCk1JVCBMaWNlbnNlDQoNCkNvcHlyaWdodCAoYykgMjAyNiBsc3dsYzMzDQoNClBlcm1pc3Npb24gaXMgaGVyZWJ5IGdyYW50ZWQsIGZyZWUgb2YgY2hhcmdlLCB0byBhbnkgcGVyc29uIG9idGFpbmluZyBhIGNvcHkNCm9mIHRoaXMgc29mdHdhcmUgYW5kIGFzc29jaWF0ZWQgZG9jdW1lbnRhdGlvbiBmaWxlcyAodGhlICJTb2Z0d2FyZSIpLCB0byBkZWFsDQppbiB0aGUgU29mdHdhcmUgd2l0aG91dCByZXN0cmljdGlvbiwgaW5jbHVkaW5nIHdpdGhvdXQgbGltaXRhdGlvbiB0aGUgcmlnaHRzDQp0byB1c2UsIGNvcHksIG1vZGlmeSwgbWVyZ2UsIHB1Ymxpc2gsIGRpc3RyaWJ1dGUsIHN1YmxpY2Vuc2UsIGFuZC9vciBzZWxsDQpjb3BpZXMgb2YgdGhlIFNvZnR3YXJlLCBhbmQgdG8gcGVybWl0IHBlcnNvbnMgdG8gd2hvbSB0aGUgU29mdHdhcmUgaXMNCmZ1cm5pc2hlZCB0byBkbyBzbywgc3ViamVjdCB0byB0aGUgZm9sbG93aW5nIGNvbmRpdGlvbnM6DQoNClRoZSBhYm92ZSBjb3B5cmlnaHQgbm90aWNlIGFuZCB0aGlzIHBlcm1pc3Npb24gbm90aWNlIHNoYWxsIGJlIGluY2x1ZGVkIGluIGFsbA0KY29waWVzIG9yIHN1YnN0YW50aWFsIHBvcnRpb25zIG9mIHRoZSBTb2Z0d2FyZS4NCg0KVEhFIFNPRlRXQVJFIElTIFBST1ZJREVEICJBUyBJUyIsIFdJVEhPVVQgV0FSUkFOVFkgT0YgQU5ZIEtJTkQsIEVYUFJFU1MgT1INCklNUExJRUQsIElOQ0xVRElORyBCVVQgTk9UIExJTUlURUQgVE8gVEhFIFdBUlJBTlRJRVMgT0YgTUVSQ0hBTlRBQklMSVRZLA0KRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UgQU5EIE5PTklORlJJTkdFTUVOVC4gSU4gTk8gRVZFTlQgU0hBTEwgVEhFDQpBVVRIT1JTIE9SIENPUFlSSUdIVCBIT0xERVJTIEJFIExJQUJMRSBGT1IgQU5ZIENMQUlNLCBEQU1BR0VTIE9SIE9USEVSDQpMSUFCSUxJVFksIFdIRVRIRVIgSU4gQU4gQUNUSU9OIE9GIENPTlRSQUNULCBUT1JUIE9SIE9USEVSV0lTRSwgQVJJU0lORyBGUk9NLA0KT1VUIE9GIE9SIElOIENPTk5FQ1RJT04gV0lUSCBUSEUgU09GVFdBUkUgT1IgVEhFIFVTRSBPUiBPVEhFUiBERUFMSU5HUyBJTiBUSEUNClNPRlRXQVJFLg0KKi8NCmltcG9ydCBGb3VuZGF0aW9uDQoNCnB1YmxpYyBzdHJ1Y3QgQU5UQk1TUmVhZGluZzogRXF1YXRhYmxlIHsNCiAgICBwdWJsaWMgbGV0IHZvbHRhZ2U6IERvdWJsZQ0KICAgIC8vLyBTaWduZWQgY3VycmVudCBpbiBhbXBlcmVzLiBBTlQgLyBtZXRlciBzaWducyBzdGF5IHJhdzsgb3RoZXIgYWRhcHRlcnMgbm9ybWFsaXplIGRpc2NoYXJnZSBwb3NpdGl2ZS4NCiAgICAvLy8gVXNlIHN0YXRlQ29kZSBmb3IgY2hhcmdlL2Rpc2NoYXJnZSBsYWJlbHMuDQogICAgcHVibGljIGxldCBjdXJyZW50OiBEb3VibGUNCiAgICBwdWJsaWMgbGV0IHBvd2VyOiBJbnQNCiAgICBwdWJsaWMgbGV0IHN0YXRlT2ZDaGFyZ2U6IEludA0KICAgIHB1YmxpYyBsZXQgc3RhdGVPZkhlYWx0aDogSW50Pw0KICAgIHB1YmxpYyBsZXQgc3RhdGVDb2RlOiBJbnQNCiAgICBwdWJsaWMgbGV0IGNhcGFjaXR5QWg6IERvdWJsZQ0KICAgIHB1YmxpYyBsZXQgcmVtYWluaW5nQWg6IERvdWJsZQ0KICAgIHB1YmxpYyBsZXQgY2VsbHM6IFtEb3VibGU/XQ0KICAgIHB1YmxpYyBsZXQgdGVtcGVyYXR1cmVzOiBbRG91YmxlP10NCiAgICBwdWJsaWMgbGV0IG1vc1RlbXBlcmF0dXJlOiBEb3VibGU/DQogICAgcHVibGljIGxldCBwcm90ZWN0aW9uQml0czogVUludDY0DQogICAgcHVibGljIGxldCB3YXJuaW5nQml0czogVUludDY0DQogICAgLy8vIFRoZSBvcmlnaW5hbCBBTlQgbWVtYmVycyByZW1haW4gc291cmNlIGNvbXBhdGlibGU7IG5ldmVyIGRpc3BsYXkgYWJzZW50IGZpZWxkcyBhcyB6ZXJvLg0KICAgIHB1YmxpYyB2YXIgZmFtaWx5OiBCTVNGYW1pbHkgPSAuYW50DQogICAgcHVibGljIHZhciBhdmFpbGFibGU6IFNldDxTdHJpbmc+ID0gWyJ2b2x0YWdlIiwgImN1cnJlbnQiLCAicG93ZXIiLCAiY2hhcmdlIiwgImNhcGFjaXR5IiwgInJlbWFpbmluZyIsICJzdGF0ZSIsICJwcm90ZWN0aW9uIiwgIndhcm5pbmdzIl0NCiAgICBwdWJsaWMgdmFyIHJlcG9ydGVkQ2VsbERlbHRhOiBEb3VibGU/ID0gbmlsDQogICAgcHVibGljIHZhciBleHRyYURldGFpbHM6IFtTdHJpbmc6IFN0cmluZ10gPSBbOl0NCg0KICAgIC8vLyBtYWlibXMgc2VwYXJhdGVzIG9wZXJhdGluZyBzdGF0ZXMgKE1PUyBvbiwgc3RhbmRieSwgYmFsYW5jaW5nLCBldGMuKQ0KICAgIC8vLyBmcm9tIGFjdHVhbCB3YXJuaW5ncywgaW5jbHVkaW5nIHN0YXRlIGZpZWxkcyBhYm92ZSBiaXQgMzIuDQogICAgcHVibGljIHZhciBhbGFybUJpdHM6IFVJbnQ2NCB7DQogICAgICAgIGd1YXJkIGZhbWlseSA9PSAuYW50IGVsc2UgeyByZXR1cm4gd2FybmluZ0JpdHMgfQ0KICAgICAgICBsZXQgc3RhdGVCaXRzID0gQXJyYXkoMTcuLi4zMCkgKyBbMzUsIDM2LCAzNywgMzksIDQwLCA0MSwgNDIsIDQ1LCA0OCwgNTAsIDUxLCA1Ml0NCiAgICAgICAgbGV0IG1hc2sgPSBzdGF0ZUJpdHMucmVkdWNlKFVJbnQ2NCgwKSkgeyAkMCB8IFVJbnQ2NCgxKSA8PCAkMSB9DQogICAgICAgIHJldHVybiB3YXJuaW5nQml0cyAmIH5tYXNrDQogICAgfQ0KICAgIHB1YmxpYyB2YXIgaGFzQWxhcm06IEJvb2wgeyBwcm90ZWN0aW9uQml0cyAhPSAwIHx8IGFsYXJtQml0cyAhPSAwIH0NCiAgICBwdWJsaWMgdmFyIG1heGltdW1UZW1wZXJhdHVyZTogRG91YmxlPyB7IHRlbXBlcmF0dXJlcy5jb21wYWN0TWFwIHsgJDAgfS5tYXgoKSB9DQogICAgcHVibGljIHZhciBjZWxsRGVsdGE6IERvdWJsZT8gew0KICAgICAgICBpZiBsZXQgcmVwb3J0ZWRDZWxsRGVsdGEgeyByZXR1cm4gcmVwb3J0ZWRDZWxsRGVsdGEgfQ0KICAgICAgICBsZXQgdmFsdWVzID0gY2VsbHMuY29tcGFjdE1hcCB7ICQwIH0NCiAgICAgICAgZ3VhcmQgdmFsdWVzLmNvdW50ID49IDIsIGxldCBsb3cgPSB2YWx1ZXMubWluKCksIGxldCBoaWdoID0gdmFsdWVzLm1heCgpIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgcmV0dXJuIGhpZ2ggLSBsb3cNCiAgICB9DQoNCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgZGVjb2RlKF8gZGF0YTogRGF0YSkgLT4gQU5UQk1TUmVhZGluZz8gew0KICAgICAgICBsZXQgYnl0ZXMgPSBbVUludDhdKGRhdGEpDQogICAgICAgIGd1YXJkIGJ5dGVzLmNvdW50ID49IDI4IGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgbGV0IHRlbXBlcmF0dXJlQ291bnQgPSBJbnQoYnl0ZXNbMl0pLCBjZWxsQ291bnQgPSBJbnQoYnl0ZXNbM10pDQogICAgICAgIGd1YXJkICgxLi4uNjQpLmNvbnRhaW5zKGNlbGxDb3VudCksIHRlbXBlcmF0dXJlQ291bnQgPD0gMTYgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBsZXQgY29yZSA9IDI4ICsgMiAqIGNlbGxDb3VudCArIDIgKiB0ZW1wZXJhdHVyZUNvdW50DQogICAgICAgIC8vIFRoZXNlIGZpZWxkcyByZXF1aXJlIGF0IGxlYXN0IHRoZSBmaXJzdCA3MCBjb3JlIGJ5dGVzLCBhcyBpbiBtYWlibXMuDQogICAgICAgIGd1YXJkIGJ5dGVzLmNvdW50ID49IGNvcmUgKyA3MCBlbHNlIHsgcmV0dXJuIG5pbCB9DQogICAgICAgIGZ1bmMgdTE2KF8gb2Zmc2V0OiBJbnQpIC0+IEludCB7IEludChieXRlc1tvZmZzZXRdKSB8IEludChieXRlc1tvZmZzZXQgKyAxXSkgPDwgOCB9DQogICAgICAgIGZ1bmMgaTE2KF8gb2Zmc2V0OiBJbnQpIC0+IEludCB7IEludChJbnQxNihiaXRQYXR0ZXJuOiBVSW50MTYodTE2KG9mZnNldCkpKSkgfQ0KICAgICAgICBmdW5jIHUzMihfIG9mZnNldDogSW50KSAtPiBVSW50MzIgew0KICAgICAgICAgICAgKDAuLjw0KS5yZWR1Y2UoVUludDMyKDApKSB7ICQwIHwgVUludDMyKGJ5dGVzW29mZnNldCArICQxXSkgPDwgKCQxICogOCkgfQ0KICAgICAgICB9DQogICAgICAgIGZ1bmMgdTY0KF8gb2Zmc2V0OiBJbnQpIC0+IFVJbnQ2NCB7DQogICAgICAgICAgICAoMC4uPDgpLnJlZHVjZShVSW50NjQoMCkpIHsgJDAgfCBVSW50NjQoYnl0ZXNbb2Zmc2V0ICsgJDFdKSA8PCAoJDEgKiA4KSB9DQogICAgICAgIH0NCiAgICAgICAgZnVuYyB0ZW1wZXJhdHVyZShfIG9mZnNldDogSW50KSAtPiBEb3VibGU/IHsNCiAgICAgICAgICAgIGxldCByYXcgPSBpMTYob2Zmc2V0KQ0KICAgICAgICAgICAgZ3VhcmQgcmF3ICE9IC00MCwgKC01MC4uLjIwMCkuY29udGFpbnMocmF3KSBlbHNlIHsgcmV0dXJuIG5pbCB9DQogICAgICAgICAgICByZXR1cm4gRG91YmxlKHJhdykNCiAgICAgICAgfQ0KICAgICAgICBsZXQgdm9sdGFnZSA9IERvdWJsZSh1MTYoY29yZSArIDQpKSAvIDEwMA0KICAgICAgICBsZXQgc29jID0gdTE2KGNvcmUgKyA4KSwgc29oID0gdTE2KGNvcmUgKyAxMCkNCiAgICAgICAgZ3VhcmQgdm9sdGFnZSA+IDAsIHZvbHRhZ2UgPD0gNjUwLCBzb2MgPD0gMTAwIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgcmV0dXJuIEFOVEJNU1JlYWRpbmcodm9sdGFnZTogdm9sdGFnZSwgY3VycmVudDogRG91YmxlKGkxNihjb3JlICsgNikpIC8gMTAsDQogICAgICAgICAgICBwb3dlcjogSW50KEludDMyKGJpdFBhdHRlcm46IHUzMihjb3JlICsgMjgpKSksIHN0YXRlT2ZDaGFyZ2U6IHNvYywNCiAgICAgICAgICAgIHN0YXRlT2ZIZWFsdGg6IHNvaCA8PSAxMDAgPyBzb2ggOiBuaWwsIHN0YXRlQ29kZTogSW50KGJ5dGVzWzFdKSwNCiAgICAgICAgICAgIGNhcGFjaXR5QWg6IERvdWJsZSh1MzIoY29yZSArIDE2KSkgLyAxXzAwMF8wMDAsDQogICAgICAgICAgICByZW1haW5pbmdBaDogRG91YmxlKHUzMihjb3JlICsgMjApKSAvIDFfMDAwXzAwMCwNCiAgICAgICAgICAgIGNlbGxzOiAoMC4uPGNlbGxDb3VudCkubWFwIHsgaW5kZXggaW4NCiAgICAgICAgICAgICAgICBsZXQgcmF3ID0gdTE2KDI4ICsgaW5kZXggKiAyKQ0KICAgICAgICAgICAgICAgIGxldCB2YWx1ZSA9IERvdWJsZShyYXcgJiAweDFmZmYpIC8gMTAwMA0KICAgICAgICAgICAgICAgIHJldHVybiByYXcgIT0gMHhmZmZmICYmICgwLjUuLi42KS5jb250YWlucyh2YWx1ZSkgPyB2YWx1ZSA6IG5pbA0KICAgICAgICAgICAgfSwNCiAgICAgICAgICAgIHRlbXBlcmF0dXJlczogKDAuLjx0ZW1wZXJhdHVyZUNvdW50KS5tYXAgeyB0ZW1wZXJhdHVyZSgyOCArIGNlbGxDb3VudCAqIDIgKyAkMCAqIDIpIH0sDQogICAgICAgICAgICBtb3NUZW1wZXJhdHVyZTogdGVtcGVyYXR1cmUoY29yZSksIHByb3RlY3Rpb25CaXRzOiB1NjQoNCksIHdhcm5pbmdCaXRzOiB1NjQoMTIpKQ0KICAgIH0NCn0NCg0KcHVibGljIHN0cnVjdCBBTlRCTVNTYW1wbGU6IEVxdWF0YWJsZSB7DQogICAgcHVibGljIGxldCByZWFkaW5nOiBBTlRCTVNSZWFkaW5nDQogICAgcHVibGljIGxldCB1cHRpbWU6IFRpbWVJbnRlcnZhbA0KDQogICAgcHVibGljIGluaXQocmVhZGluZzogQU5UQk1TUmVhZGluZywgdXB0aW1lOiBUaW1lSW50ZXJ2YWwpIHsNCiAgICAgICAgc2VsZi5yZWFkaW5nID0gcmVhZGluZzsgc2VsZi51cHRpbWUgPSB1cHRpbWUNCiAgICB9DQoNCiAgICBwdWJsaWMgZnVuYyBpc0ZyZXNoKGF0IG5vdzogVGltZUludGVydmFsLCBtYXhpbXVtQWdlOiBUaW1lSW50ZXJ2YWwgPSA1KSAtPiBCb29sIHsNCiAgICAgICAgbm93ID49IHVwdGltZSAmJiBub3cgLSB1cHRpbWUgPD0gbWF4aW11bUFnZQ0KICAgIH0NCn0NCg0KLy8vIFN0cmVhbWluZyByZWFsdGltZS1vbmx5IEFOVCBkZWNvZGVyLiBObyBjb250cm9sLCBwYXJhbWV0ZXItd3JpdGUsIGF1dGgsIG9yDQovLy8gTU9TIHN3aXRjaGluZyBjb21tYW5kcyBhcmUgZXhwb3NlZC4gTW9kZXJuIGFuZCBsZWdhY3kgZnJhbWVzIHZhbGlkYXRlIHRoZWlyIG93biBjaGVja3N1bXMuDQpwdWJsaWMgc3RydWN0IEFOVEJNU1Byb3RvY29sIHsNCiAgICBwdWJsaWMgc3RhdGljIGxldCByZWFsdGltZVJlcXVlc3QgPSBEYXRhKFsweDdlLCAweGExLCAweDAxLCAwLCAwLCAweGY1LCAweDU4LCAweDYyLCAweGFhLCAweDU1XSkNCiAgICBzdGF0aWMgbGV0IGxlZ2FjeVJlYWx0aW1lUmVxdWVzdCA9IERhdGEoWzB4ZGIsIDB4ZGIsIDAsIDAsIDAsIDBdKQ0KICAgIGVudW0gRm9ybWF0IHsgY2FzZSBtb2Rlcm4sIGxlZ2FjeSB9DQogICAgcHJpdmF0ZShzZXQpIHZhciBmb3JtYXQ6IEZvcm1hdD8NCiAgICBwdWJsaWMgc3RhdGljIGxldCBtYXhpbXVtQnVmZmVyZWRCeXRlcyA9IDQwOTYNCiAgICBwcml2YXRlIHZhciBieXRlczogW1VJbnQ4XSA9IFtdDQogICAgcHVibGljIHZhciBidWZmZXJlZEJ5dGVDb3VudDogSW50IHsgYnl0ZXMuY291bnQgfQ0KDQogICAgcHVibGljIGluaXQoKSB7fQ0KDQogICAgcHVibGljIHN0YXRpYyBmdW5jIGNyYzE2PEM6IENvbGxlY3Rpb24+KF8gYnl0ZXM6IEMpIC0+IFVJbnQxNiB3aGVyZSBDLkVsZW1lbnQgPT0gVUludDggew0KICAgICAgICBieXRlcy5yZWR1Y2UoVUludDE2KDB4ZmZmZikpIHsgcmVzdWx0LCBieXRlIGluDQogICAgICAgICAgICB2YXIgY3JjID0gcmVzdWx0IF4gVUludDE2KGJ5dGUpDQogICAgICAgICAgICBmb3IgXyBpbiAwLi48OCB7IGNyYyA9IGNyYyAmIDEgPT0gMCA/IGNyYyA+PiAxIDogKGNyYyA+PiAxKSBeIDB4YTAwMSB9DQogICAgICAgICAgICByZXR1cm4gY3JjDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwdWJsaWMgbXV0YXRpbmcgZnVuYyBhcHBlbmQoXyBkYXRhOiBEYXRhKSAtPiBbQU5UQk1TUmVhZGluZ10gew0KICAgICAgICBieXRlcy5hcHBlbmQoY29udGVudHNPZjogZGF0YS5zdWZmaXgoU2VsZi5tYXhpbXVtQnVmZmVyZWRCeXRlcykpDQogICAgICAgIGlmIGJ5dGVzLmNvdW50ID4gU2VsZi5tYXhpbXVtQnVmZmVyZWRCeXRlcyB7DQogICAgICAgICAgICBieXRlcy5yZW1vdmVGaXJzdChieXRlcy5jb3VudCAtIFNlbGYubWF4aW11bUJ1ZmZlcmVkQnl0ZXMpDQogICAgICAgIH0NCiAgICAgICAgdmFyIHJlYWRpbmdzOiBbQU5UQk1TUmVhZGluZ10gPSBbXQ0KICAgICAgICB3aGlsZSBieXRlcy5jb3VudCA+PSA2IHsNCiAgICAgICAgICAgIGlmIGJ5dGVzLnN0YXJ0cyh3aXRoOiBbMHhhYSwgMHg1NSwgMHhhYSwgMHhmZl0pIHsNCiAgICAgICAgICAgICAgICBndWFyZCBieXRlcy5jb3VudCA+PSAxNDAgZWxzZSB7IGJyZWFrIH0NCiAgICAgICAgICAgICAgICBsZXQgZnJhbWUgPSBCTVNCeXRlcyhBcnJheShieXRlcy5wcmVmaXgoMTQwKSkpDQogICAgICAgICAgICAgICAgbGV0IHN1bSA9IGZyYW1lLmJbNC4uPDEzOF0ucmVkdWNlKFVJbnQxNigwKSkgeyAkMCAmKyBVSW50MTYoJDEpIH0NCiAgICAgICAgICAgICAgICBndWFyZCBJbnQoc3VtKSA9PSBmcmFtZS5iZTE2KDEzOCkgZWxzZSB7DQogICAgICAgICAgICAgICAgICAgIGJ5dGVzLnJlbW92ZUZpcnN0KCkNCiAgICAgICAgICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgaWYgbGV0IHJlYWRpbmcgPSBTZWxmLmRlY29kZUxlZ2FjeShmcmFtZSkgew0KICAgICAgICAgICAgICAgICAgICBmb3JtYXQgPSAubGVnYWN5DQogICAgICAgICAgICAgICAgICAgIHJlYWRpbmdzLmFwcGVuZChyZWFkaW5nKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBieXRlcy5yZW1vdmVGaXJzdCgxNDApDQogICAgICAgICAgICAgICAgY29udGludWUNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGd1YXJkIGJ5dGVzWzBdID09IDB4N2UsIGJ5dGVzWzFdID09IDB4YTEgfHwgYnl0ZXNbMV0gPT0gMHhjMSwNCiAgICAgICAgICAgICAgICAgIGJ5dGVzWzJdID09IDB4MTEsIGJ5dGVzWzNdID09IDAsIGJ5dGVzWzRdID09IDAgZWxzZSB7DQogICAgICAgICAgICAgICAgYnl0ZXMucmVtb3ZlRmlyc3QoKTsgY29udGludWUNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGxldCBsZW5ndGggPSBJbnQoYnl0ZXNbNV0pLCBib2R5ID0gOCArIGxlbmd0aA0KICAgICAgICAgICAgZ3VhcmQgYnl0ZXMuY291bnQgPj0gYm9keSBlbHNlIHsgYnJlYWsgfQ0KICAgICAgICAgICAgbGV0IGV4cGVjdGVkID0gU2VsZi5jcmMxNihieXRlc1sxLi48KDYgKyBsZW5ndGgpXSkNCiAgICAgICAgICAgIGd1YXJkIGJ5dGVzW2JvZHkgLSAyXSA9PSBVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IGV4cGVjdGVkKSwNCiAgICAgICAgICAgICAgICAgIGJ5dGVzW2JvZHkgLSAxXSA9PSBVSW50OChleHBlY3RlZCA+PiA4KSBlbHNlIHsNCiAgICAgICAgICAgICAgICBieXRlcy5yZW1vdmVGaXJzdCgpOyBjb250aW51ZQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYgbGV0IHJlYWRpbmcgPSBBTlRCTVNSZWFkaW5nLmRlY29kZShEYXRhKGJ5dGVzWzYuLjwoNiArIGxlbmd0aCldKSkgew0KICAgICAgICAgICAgICAgIGZvcm1hdCA9IC5tb2Rlcm4NCiAgICAgICAgICAgICAgICByZWFkaW5ncy5hcHBlbmQocmVhZGluZykNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIC8vIEEgY29tYmluZWQgcmVzcG9uc2UgY2FuIHB1dCBhbm90aGVyIHNlZ21lbnQgYmVmb3JlIEFBNTUuIEl0cyBieXRlcw0KICAgICAgICAgICAgLy8gYXJlIHNraXBwZWQ7IG9ubHkgdGhlIENSQy1jaGVja2VkIHJlYWx0aW1lIGdyb3VwIGlzIGNvbnN1bWVkIGhlcmUuDQogICAgICAgICAgICBieXRlcy5yZW1vdmVGaXJzdChib2R5KQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiByZWFkaW5ncw0KICAgIH0NCg0KICAgIC8vIDE0MC1ieXRlIHN0YXR1cyBsYXlvdXQgZG9jdW1lbnRlZCBieSBzeXNzaS9lc3Bob21lLWFudC1ibXMsIGNvbXBvbmVudHMvYW50X2Jtc19vbGRfYmxlLg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgZGVjb2RlTGVnYWN5KF8gZnJhbWU6IEJNU0J5dGVzKSAtPiBBTlRCTVNSZWFkaW5nPyB7DQogICAgICAgIGxldCBjZWxsQ291bnQgPSBmcmFtZS51OCgxMjMpDQogICAgICAgIGxldCB2b2x0YWdlID0gRG91YmxlKGZyYW1lLmJlMTYoNCkpIC8gMTANCiAgICAgICAgbGV0IHNvYyA9IGZyYW1lLnU4KDc0KQ0KICAgICAgICBndWFyZCAoMS4uLjMyKS5jb250YWlucyhjZWxsQ291bnQpLCB2b2x0YWdlID4gMCwgdm9sdGFnZSA8PSA2NTAsIHNvYyA8PSAxMDAgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICB2YXIgZmllbGRzID0gQk1TVmFsdWVzKCkNCiAgICAgICAgZmllbGRzLnZvbHRhZ2UgPSB2b2x0YWdlDQogICAgICAgIGZpZWxkcy5jdXJyZW50ID0gRG91YmxlKGZyYW1lLmJpMzIoNzApKSAvIDEwDQogICAgICAgIGZpZWxkcy5wb3dlciA9IGZyYW1lLmJpMzIoMTExKQ0KICAgICAgICBmaWVsZHMuc29jID0gc29jDQogICAgICAgIGZpZWxkcy5jYXBhY2l0eSA9IERvdWJsZShmcmFtZS5iZTMyKDc1KSkgLyAxXzAwMF8wMDANCiAgICAgICAgZmllbGRzLnJlbWFpbmluZyA9IERvdWJsZShmcmFtZS5iZTMyKDc5KSkgLyAxXzAwMF8wMDANCiAgICAgICAgZmllbGRzLmNlbGxzID0gKDAuLjxjZWxsQ291bnQpLm1hcCB7DQogICAgICAgICAgICBsZXQgbWlsbGl2b2x0cyA9IGZyYW1lLmJlMTYoNiArIDIgKiAkMCkNCiAgICAgICAgICAgIHJldHVybiAoNTAwLi4uNjAwMCkuY29udGFpbnMobWlsbGl2b2x0cykgPyBEb3VibGUobWlsbGl2b2x0cykgLyAxMDAwIDogbmlsDQogICAgICAgIH0NCiAgICAgICAgZmllbGRzLnRlbXBlcmF0dXJlcyA9ICgwLi48NikubWFwIHsNCiAgICAgICAgICAgIGxldCBkZWdyZWVzID0gZnJhbWUuYmkxNig5MSArIDIgKiAkMCkNCiAgICAgICAgICAgIHJldHVybiAoLTUwLi4uMjAwKS5jb250YWlucyhkZWdyZWVzKSA/IERvdWJsZShkZWdyZWVzKSA6IG5pbA0KICAgICAgICB9DQogICAgICAgIHJldHVybiBmaWVsZHMucmVhZGluZyguYW50KQ0KICAgIH0NCn0NCg==
+// ANT framing and field layout adapted from https://github.com/lswlc33/maibms.
+/*
+MIT License
+
+Copyright (c) 2026 lswlc33
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
+import Foundation
+
+public struct ANTBMSReading: Equatable {
+    public let voltage: Double
+    /// Signed current in amperes. ANT / meter signs stay raw; other adapters normalize discharge positive.
+    /// Use stateCode for charge/discharge labels.
+    public let current: Double
+    public let power: Int
+    public let stateOfCharge: Int
+    public let stateOfHealth: Int?
+    public let stateCode: Int
+    public let capacityAh: Double
+    public let remainingAh: Double
+    public let cells: [Double?]
+    public let temperatures: [Double?]
+    public let mosTemperature: Double?
+    public let protectionBits: UInt64
+    public let warningBits: UInt64
+    /// The original ANT members remain source compatible; never display absent fields as zero.
+    public var family: BMSFamily = .ant
+    public var available: Set<String> = ["voltage", "current", "power", "charge", "capacity", "remaining", "state", "protection", "warnings"]
+    public var reportedCellDelta: Double? = nil
+    public var extraDetails: [String: String] = [:]
+
+    /// maibms separates operating states (MOS on, standby, balancing, etc.)
+    /// from actual warnings, including state fields above bit 32.
+    public var alarmBits: UInt64 {
+        guard family == .ant else { return warningBits }
+        let stateBits = Array(17...30) + [35, 36, 37, 39, 40, 41, 42, 45, 48, 50, 51, 52]
+        let mask = stateBits.reduce(UInt64(0)) { $0 | UInt64(1) << $1 }
+        return warningBits & ~mask
+    }
+    public var hasAlarm: Bool { protectionBits != 0 || alarmBits != 0 }
+    public var maximumTemperature: Double? { temperatures.compactMap { $0 }.max() }
+    public var cellDelta: Double? {
+        if let reportedCellDelta { return reportedCellDelta }
+        let values = cells.compactMap { $0 }
+        guard values.count >= 2, let low = values.min(), let high = values.max() else { return nil }
+        return high - low
+    }
+
+    public static func decode(_ data: Data) -> ANTBMSReading? {
+        let bytes = [UInt8](data)
+        guard bytes.count >= 28 else { return nil }
+        let temperatureCount = Int(bytes[2]), cellCount = Int(bytes[3])
+        guard (1...64).contains(cellCount), temperatureCount <= 16 else { return nil }
+        let core = 28 + 2 * cellCount + 2 * temperatureCount
+        // These fields require at least the first 70 core bytes, as in maibms.
+        guard bytes.count >= core + 70 else { return nil }
+        func u16(_ offset: Int) -> Int { Int(bytes[offset]) | Int(bytes[offset + 1]) << 8 }
+        func i16(_ offset: Int) -> Int { Int(Int16(bitPattern: UInt16(u16(offset)))) }
+        func u32(_ offset: Int) -> UInt32 {
+            (0..<4).reduce(UInt32(0)) { $0 | UInt32(bytes[offset + $1]) << ($1 * 8) }
+        }
+        func u64(_ offset: Int) -> UInt64 {
+            (0..<8).reduce(UInt64(0)) { $0 | UInt64(bytes[offset + $1]) << ($1 * 8) }
+        }
+        func temperature(_ offset: Int) -> Double? {
+            let raw = i16(offset)
+            guard raw != -40, (-50...200).contains(raw) else { return nil }
+            return Double(raw)
+        }
+        let voltage = Double(u16(core + 4)) / 100
+        let soc = u16(core + 8), soh = u16(core + 10)
+        guard voltage > 0, voltage <= 650, soc <= 100 else { return nil }
+        return ANTBMSReading(voltage: voltage, current: Double(i16(core + 6)) / 10,
+            power: Int(Int32(bitPattern: u32(core + 28))), stateOfCharge: soc,
+            stateOfHealth: soh <= 100 ? soh : nil, stateCode: Int(bytes[1]),
+            capacityAh: Double(u32(core + 16)) / 1_000_000,
+            remainingAh: Double(u32(core + 20)) / 1_000_000,
+            cells: (0..<cellCount).map { index in
+                let raw = u16(28 + index * 2)
+                let value = Double(raw & 0x1fff) / 1000
+                return raw != 0xffff && (0.5...6).contains(value) ? value : nil
+            },
+            temperatures: (0..<temperatureCount).map { temperature(28 + cellCount * 2 + $0 * 2) },
+            mosTemperature: temperature(core), protectionBits: u64(4), warningBits: u64(12))
+    }
+}
+
+public struct ANTBMSSample: Equatable {
+    public let reading: ANTBMSReading
+    public let uptime: TimeInterval
+
+    public init(reading: ANTBMSReading, uptime: TimeInterval) {
+        self.reading = reading; self.uptime = uptime
+    }
+
+    public func isFresh(at now: TimeInterval, maximumAge: TimeInterval = 5) -> Bool {
+        now >= uptime && now - uptime <= maximumAge
+    }
+}
+
+/// Streaming realtime-only ANT decoder. No control, parameter-write, auth, or
+/// MOS switching commands are exposed. Modern and legacy frames validate their own checksums.
+public struct ANTBMSProtocol {
+    public static let realtimeRequest = Data([0x7e, 0xa1, 0x01, 0, 0, 0xf5, 0x58, 0x62, 0xaa, 0x55])
+    static let legacyRealtimeRequest = Data([0xdb, 0xdb, 0, 0, 0, 0])
+    enum Format { case modern, legacy }
+    private(set) var format: Format?
+    public static let maximumBufferedBytes = 4096
+    private var bytes: [UInt8] = []
+    public var bufferedByteCount: Int { bytes.count }
+
+    public init() {}
+
+    public static func crc16<C: Collection>(_ bytes: C) -> UInt16 where C.Element == UInt8 {
+        bytes.reduce(UInt16(0xffff)) { result, byte in
+            var crc = result ^ UInt16(byte)
+            for _ in 0..<8 { crc = crc & 1 == 0 ? crc >> 1 : (crc >> 1) ^ 0xa001 }
+            return crc
+        }
+    }
+
+    public mutating func append(_ data: Data) -> [ANTBMSReading] {
+        bytes.append(contentsOf: data.suffix(Self.maximumBufferedBytes))
+        if bytes.count > Self.maximumBufferedBytes {
+            bytes.removeFirst(bytes.count - Self.maximumBufferedBytes)
+        }
+        var readings: [ANTBMSReading] = []
+        while bytes.count >= 6 {
+            if bytes.starts(with: [0xaa, 0x55, 0xaa, 0xff]) {
+                guard bytes.count >= 140 else { break }
+                let frame = BMSBytes(Array(bytes.prefix(140)))
+                let sum = frame.b[4..<138].reduce(UInt16(0)) { $0 &+ UInt16($1) }
+                guard Int(sum) == frame.be16(138) else {
+                    bytes.removeFirst()
+                    continue
+                }
+                if let reading = Self.decodeLegacy(frame) {
+                    format = .legacy
+                    readings.append(reading)
+                }
+                bytes.removeFirst(140)
+                continue
+            }
+            guard bytes[0] == 0x7e, bytes[1] == 0xa1 || bytes[1] == 0xc1,
+                  bytes[2] == 0x11, bytes[3] == 0, bytes[4] == 0 else {
+                bytes.removeFirst(); continue
+            }
+            let length = Int(bytes[5]), body = 8 + length
+            guard bytes.count >= body else { break }
+            let expected = Self.crc16(bytes[1..<(6 + length)])
+            guard bytes[body - 2] == UInt8(truncatingIfNeeded: expected),
+                  bytes[body - 1] == UInt8(expected >> 8) else {
+                bytes.removeFirst(); continue
+            }
+            if let reading = ANTBMSReading.decode(Data(bytes[6..<(6 + length)])) {
+                format = .modern
+                readings.append(reading)
+            }
+            // A combined response can put another segment before AA55. Its bytes
+            // are skipped; only the CRC-checked realtime group is consumed here.
+            bytes.removeFirst(body)
+        }
+        return readings
+    }
+
+    // 140-byte status layout documented by syssi/esphome-ant-bms, components/ant_bms_old_ble.
+    private static func decodeLegacy(_ frame: BMSBytes) -> ANTBMSReading? {
+        let cellCount = frame.u8(123)
+        let voltage = Double(frame.be16(4)) / 10
+        let soc = frame.u8(74)
+        guard (1...32).contains(cellCount), voltage > 0, voltage <= 650, soc <= 100 else { return nil }
+        var fields = BMSValues()
+        fields.voltage = voltage
+        fields.current = Double(frame.bi32(70)) / 10
+        fields.power = frame.bi32(111)
+        fields.soc = soc
+        fields.capacity = Double(frame.be32(75)) / 1_000_000
+        fields.remaining = Double(frame.be32(79)) / 1_000_000
+        fields.cells = (0..<cellCount).map {
+            let millivolts = frame.be16(6 + 2 * $0)
+            return (500...6000).contains(millivolts) ? Double(millivolts) / 1000 : nil
+        }
+        fields.temperatures = (0..<6).map {
+            let degrees = frame.bi16(91 + 2 * $0)
+            return (-50...200).contains(degrees) ? Double(degrees) : nil
+        }
+        return fields.reading(.ant)
+    }
+}

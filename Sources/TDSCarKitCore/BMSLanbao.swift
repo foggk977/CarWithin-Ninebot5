@@ -1,1 +1,45 @@
-Ly8gUmVhZC1vbmx5IFN3aWZ0IGFkYXB0YXRpb24gb2YgbWFpYm1zIExhbkJhb1Byb3RvY29sIChNSVQpLg0KaW1wb3J0IEZvdW5kYXRpb24NCg0KZXh0ZW5zaW9uIEJNU1JlYWRPbmx5UHJvdG9jb2wgew0KICAgIGZ1bmMgZHJhaW5MYW5iYW8oXyBub3c6RG91YmxlKS0+W0FOVEJNU1JlYWRpbmddIHsNCiAgICAgICAgZ3VhcmQgIWJ1ZmZlci5pc0VtcHR5IGVsc2UgeyByZXR1cm4gW10gfQ0KICAgICAgICBndWFyZCBidWZmZXJbMF09PTB4ZmEgZWxzZSB7IGJ1ZmZlci5yZW1vdmVGaXJzdCgpO3JldHVybiBbXSB9DQogICAgICAgIGd1YXJkIGJ1ZmZlci5jb3VudD49NSBlbHNlIHsgcmV0dXJuIFtdIH0NCiAgICAgICAgZ3VhcmQgYnVmZmVyWzFdPT0weDUwLGJ1ZmZlcls0XT09MHgxNSBlbHNlIHsgYnVmZmVyLnJlbW92ZUZpcnN0KCk7cmV0dXJuIFtdIH0NCiAgICAgICAgZ3VhcmQgYnVmZmVyLmNvdW50Pj0xMzAgZWxzZSB7IHJldHVybiBbXSB9DQogICAgICAgIGxldCBjYW5kaWRhdGVzPVsxMzAsMTUzXS5maWx0ZXIgeyBzaXplIGluDQogICAgICAgICAgICBndWFyZCBidWZmZXIuY291bnQ+PXNpemUgZWxzZSB7IHJldHVybiBmYWxzZSB9DQogICAgICAgICAgICBsZXQgZnJhbWU9QXJyYXkoYnVmZmVyLnByZWZpeChzaXplKSkNCiAgICAgICAgICAgIHJldHVybiBmcmFtZS5sYXN0PT0weGU1ICYmIFNlbGYud2l0aENSQyhBcnJheShmcmFtZS5kcm9wTGFzdCgzKSkscG9seW5vbWlhbDoweGMzMjgsYmlnRW5kaWFuOnRydWUpK1sweGU1XT09ZnJhbWUNCiAgICAgICAgfQ0KICAgICAgICBndWFyZCBsZXQgc2l6ZT1jYW5kaWRhdGVzLmZpcnN0IGVsc2Ugew0KICAgICAgICAgICAgaWYgYnVmZmVyLmNvdW50Pj0xNTMge2J1ZmZlci5yZW1vdmVGaXJzdCgpO2Vycm9yPSLok53lrp0gQ1JDIOagoemqjOWksei0pSJ9O3JldHVybiBbXQ0KICAgICAgICB9DQogICAgICAgIGxldCBmcmFtZT1BcnJheShidWZmZXIucHJlZml4KHNpemUpKTtidWZmZXIucmVtb3ZlRmlyc3Qoc2l6ZSkNCiAgICAgICAgZ3VhcmQgcGVuZGluZyAhPSBuaWwgZWxzZSB7IHJldHVybiBbXSB9DQogICAgICAgIGxldCBkPUJNU0J5dGVzKEFycmF5KGZyYW1lWzE2Li48KHNpemUtMyldKSkNCiAgICAgICAgY29tcGxldGUobm93Om5vdyk7c3RlcCs9MQ0KICAgICAgICBpZiBzaXplPT0xNTMgew0KICAgICAgICAgICAgbGV0IGNhcD1Eb3VibGUoZC5iZTMyKDQ4KSkvMTAwMA0KICAgICAgICAgICAgdmFsdWVzLmNhcGFjaXR5PWNhcD4wID8gY2FwOm5pbDthdXhpbGlhcnlBdD1ub3cNCiAgICAgICAgICAgIHZhbHVlcy5kZXRhaWxzWyLluo/liJflj7ciXT1kLnRleHQoMCwxNik7dmFsdWVzLmRldGFpbHNbIuehrOS7tueJiOacrCJdPWQudGV4dCgxNiw4KTt2YWx1ZXMuZGV0YWlsc1si6L2v5Lu254mI5pysIl09ZC50ZXh0KDI0LDgpDQogICAgICAgICAgICB2YWx1ZXMuZGV0YWlsc1si5Liy5pWwIl09U3RyaW5nKGQudTgoNDcpKTt2YWx1ZXMuZGV0YWlsc1si5b6q546v5qyh5pWwIl09U3RyaW5nKGQuYmUxNig1NykpDQogICAgICAgICAgICByZXR1cm4gW10NCiAgICAgICAgfQ0KICAgICAgICBsZXQgdm9sdGFnZT1Eb3VibGUoZC5iZTE2KDApKS8xMDAsc29jPWQuYmUxNig2KS8xMA0KICAgICAgICBndWFyZCB2b2x0YWdlPjAsdm9sdGFnZTw9NjUwLHNvYzw9MTAwIGVsc2UgeyByZXR1cm4gW10gfQ0KICAgICAgICB2YWx1ZXMudm9sdGFnZT12b2x0YWdlO3ZhbHVlcy5jdXJyZW50PURvdWJsZShkLmJpMzIoMikpLzEwMDt2YWx1ZXMuc29jPXNvYw0KICAgICAgICB2YWx1ZXMucG93ZXI9ZC5iaTMyKDE5KTt2YWx1ZXMucmVtYWluaW5nPURvdWJsZShkLmJlMzIoMTUpKS8xMDAwMDANCiAgICAgICAgdmFsdWVzLnRlbXBlcmF0dXJlcz1bRG91YmxlKEludChJbnQ4KGJpdFBhdHRlcm46ZC5iWzE0XSkpKV07dmFsdWVzLmNlbGxzPVtdDQogICAgICAgIHZhbHVlcy5kZWx0YT1Eb3VibGUoZC5iZTE2KDg2KSkvMTAwMA0KICAgICAgICB2YWx1ZXMuc3RhdGU9YWJzKHZhbHVlcy5jdXJyZW50ISk8MC4zID8gMTp2YWx1ZXMuY3VycmVudCE+MCA/IDI6NCAvLyBtZXRlciByZXRhaW5zIGZhY3Rvcnkgc2lnbnMNCiAgICAgICAgdmFsdWVzLmRldGFpbHNbIuS4ree7p+WTgeeJjCJdPVsxOiJBTlQiLDI6IuW9pumYsyIsMzoi5p6B56m6Iiw0OiJKQkQiXVtkLnU4KDUwKV0gPz8gIuacquefpSINCiAgICAgICAgdmFsdWVzLmRldGFpbHNbIuS4ree7p+WQjeensCJdPWQudGV4dCg1NywyNSkNCiAgICAgICAgdmFsdWVzLmRldGFpbHNbIuacgOmrmOWNleS9kyJdPVN0cmluZyhmb3JtYXQ6IiUuM2YgViIsRG91YmxlKGQuYmUxNig4MikpLzEwMDApDQogICAgICAgIHZhbHVlcy5kZXRhaWxzWyLmnIDkvY7ljZXkvZMiXT1TdHJpbmcoZm9ybWF0OiIlLjNmIFYiLERvdWJsZShkLmJlMTYoODQpKS8xMDAwKQ0KICAgICAgICB2YWx1ZXMuZGV0YWlsc1si5Y2P6K6uIl09IuiTneWunSBGQTUwIOWPjOihqCINCiAgICAgICAgaWYgbm93LWF1eGlsaWFyeUF0PjE1IHt2YWx1ZXMuY2FwYWNpdHk9bmlsfQ0KICAgICAgICByZXR1cm4gW3ZhbHVlcy5yZWFkaW5nKC5sYW5iYW8pXQ0KICAgIH0NCn0NCg==
+// Read-only Swift adaptation of maibms LanBaoProtocol (MIT).
+import Foundation
+
+extension BMSReadOnlyProtocol {
+    func drainLanbao(_ now:Double)->[ANTBMSReading] {
+        guard !buffer.isEmpty else { return [] }
+        guard buffer[0]==0xfa else { buffer.removeFirst();return [] }
+        guard buffer.count>=5 else { return [] }
+        guard buffer[1]==0x50,buffer[4]==0x15 else { buffer.removeFirst();return [] }
+        guard buffer.count>=130 else { return [] }
+        let candidates=[130,153].filter { size in
+            guard buffer.count>=size else { return false }
+            let frame=Array(buffer.prefix(size))
+            return frame.last==0xe5 && Self.withCRC(Array(frame.dropLast(3)),polynomial:0xc328,bigEndian:true)+[0xe5]==frame
+        }
+        guard let size=candidates.first else {
+            if buffer.count>=153 {buffer.removeFirst();error="蓝宝 CRC 校验失败"};return []
+        }
+        let frame=Array(buffer.prefix(size));buffer.removeFirst(size)
+        guard pending != nil else { return [] }
+        let d=BMSBytes(Array(frame[16..<(size-3)]))
+        complete(now:now);step+=1
+        if size==153 {
+            let cap=Double(d.be32(48))/1000
+            values.capacity=cap>0 ? cap:nil;auxiliaryAt=now
+            values.details["序列号"]=d.text(0,16);values.details["硬件版本"]=d.text(16,8);values.details["软件版本"]=d.text(24,8)
+            values.details["串数"]=String(d.u8(47));values.details["循环次数"]=String(d.be16(57))
+            return []
+        }
+        let voltage=Double(d.be16(0))/100,soc=d.be16(6)/10
+        guard voltage>0,voltage<=650,soc<=100 else { return [] }
+        values.voltage=voltage;values.current=Double(d.bi32(2))/100;values.soc=soc
+        values.power=d.bi32(19);values.remaining=Double(d.be32(15))/100000
+        values.temperatures=[Double(Int(Int8(bitPattern:d.b[14])))];values.cells=[]
+        values.delta=Double(d.be16(86))/1000
+        values.state=abs(values.current!)<0.3 ? 1:values.current!>0 ? 2:4 // meter retains factory signs
+        values.details["中继品牌"]=[1:"ANT",2:"彦阳",3:"极空",4:"JBD"][d.u8(50)] ?? "未知"
+        values.details["中继名称"]=d.text(57,25)
+        values.details["最高单体"]=String(format:"%.3f V",Double(d.be16(82))/1000)
+        values.details["最低单体"]=String(format:"%.3f V",Double(d.be16(84))/1000)
+        values.details["协议"]="蓝宝 FA50 双表"
+        if now-auxiliaryAt>15 {values.capacity=nil}
+        return [values.reading(.lanbao)]
+    }
+}

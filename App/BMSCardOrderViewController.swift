@@ -1,1 +1,50 @@
-aW1wb3J0IFVJS2l0DQoNCi8vLyBSZW9yZGVycyB2aXNpYmxlIGZpZWxkcyB3aXRob3V0IGNoYW5naW5nIHRoZSBzZWxlY3RlZCBtZXRyaWNzIG9yIEJMRSBzZXNzaW9uLg0KZmluYWwgY2xhc3MgQk1TQ2FyZE9yZGVyVmlld0NvbnRyb2xsZXI6IFVJVGFibGVWaWV3Q29udHJvbGxlciB7DQogICAgcHJpdmF0ZSB2YXIgZmllbGRzOiBbQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uRmllbGRdDQogICAgcHJpdmF0ZSBsZXQgb25Nb3ZlOiAoQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uRmllbGQsIEludCkgLT4gVm9pZA0KDQogICAgaW5pdChmaWVsZHM6IFtBTlRCTVNDYXJkQ29uZmlndXJhdGlvbi5GaWVsZF0sIG9uTW92ZTogQGVzY2FwaW5nIChBTlRCTVNDYXJkQ29uZmlndXJhdGlvbi5GaWVsZCwgSW50KSAtPiBWb2lkKSB7DQogICAgICAgIHNlbGYuZmllbGRzID0gZmllbGRzOyBzZWxmLm9uTW92ZSA9IG9uTW92ZQ0KICAgICAgICBzdXBlci5pbml0KHN0eWxlOiAuaW5zZXRHcm91cGVkKQ0KICAgICAgICB0aXRsZSA9ICLlrZfmrrXpobrluo8iDQogICAgfQ0KICAgIHJlcXVpcmVkIGluaXQ/KGNvZGVyOiBOU0NvZGVyKSB7IGZhdGFsRXJyb3IoImluaXQoY29kZXI6KSBpcyBub3Qgc3VwcG9ydGVkIikgfQ0KICAgIG92ZXJyaWRlIGZ1bmMgdmlld0RpZExvYWQoKSB7DQogICAgICAgIHN1cGVyLnZpZXdEaWRMb2FkKCkNCiAgICAgICAgdGFibGVWaWV3LnNldEVkaXRpbmcodHJ1ZSwgYW5pbWF0ZWQ6IGZhbHNlKQ0KICAgIH0NCiAgICBvdmVycmlkZSBmdW5jIHRhYmxlVmlldyhfIHRhYmxlVmlldzogVUlUYWJsZVZpZXcsIG51bWJlck9mUm93c0luU2VjdGlvbiBzZWN0aW9uOiBJbnQpIC0+IEludCB7IGZpZWxkcy5jb3VudCB9DQogICAgb3ZlcnJpZGUgZnVuYyB0YWJsZVZpZXcoXyB0YWJsZVZpZXc6IFVJVGFibGVWaWV3LCB0aXRsZUZvckhlYWRlckluU2VjdGlvbiBzZWN0aW9uOiBJbnQpIC0+IFN0cmluZz8geyAi5bey5pi+56S655qE5a2X5q61IiB9DQogICAgb3ZlcnJpZGUgZnVuYyB0YWJsZVZpZXcoXyB0YWJsZVZpZXc6IFVJVGFibGVWaWV3LCB0aXRsZUZvckZvb3RlckluU2VjdGlvbiBzZWN0aW9uOiBJbnQpIC0+IFN0cmluZz8gew0KICAgICAgICAi5ouW5Yqo5Y+z5L6n5omL5p+E6LCD5pW06aG65bqP44CC5aSn5a2X5Y2h54mH56qB5Ye656ys5LiA6aG577yM5YW25L2Z5oyJ6aG65bqP5o6S5biD77yb57uP5YW45biD5bGA6LaF6L+H5LiJ6aG55YiG5Li65Lik6KGM44CC5L+u5pS55ZCO56uL5Y2z55Sf5pWI5bm25L+d5a2Y44CCIg0KICAgIH0NCiAgICBvdmVycmlkZSBmdW5jIHRhYmxlVmlldyhfIHRhYmxlVmlldzogVUlUYWJsZVZpZXcsIGNlbGxGb3JSb3dBdCBpbmRleFBhdGg6IEluZGV4UGF0aCkgLT4gVUlUYWJsZVZpZXdDZWxsIHsNCiAgICAgICAgbGV0IGNlbGwgPSBVSVRhYmxlVmlld0NlbGwoc3R5bGU6IC5kZWZhdWx0LCByZXVzZUlkZW50aWZpZXI6IG5pbCkNCiAgICAgICAgbGV0IGZpZWxkID0gZmllbGRzW2luZGV4UGF0aC5yb3ddDQogICAgICAgIHZhciBjb250ZW50ID0gY2VsbC5kZWZhdWx0Q29udGVudENvbmZpZ3VyYXRpb24oKTsgY29udGVudC50ZXh0ID0gZmllbGQudGl0bGUNCiAgICAgICAgY2VsbC5jb250ZW50Q29uZmlndXJhdGlvbiA9IGNvbnRlbnQNCiAgICAgICAgY2VsbC5zaG93c1Jlb3JkZXJDb250cm9sID0gdHJ1ZTsgY2VsbC5zZWxlY3Rpb25TdHlsZSA9IC5ub25lDQogICAgICAgIGNlbGwuYWNjZXNzaWJpbGl0eVZhbHVlID0gIuesrCBcKGluZGV4UGF0aC5yb3cgKyAxKSDpobnvvIzlhbEgXChmaWVsZHMuY291bnQpIOmhuSINCiAgICAgICAgY2VsbC5hY2Nlc3NpYmlsaXR5Q3VzdG9tQWN0aW9ucyA9IFsNCiAgICAgICAgICAgIFVJQWNjZXNzaWJpbGl0eUN1c3RvbUFjdGlvbihuYW1lOiAi5LiK56e7IikgeyBbd2VhayBzZWxmXSBfIGluIHNlbGY/Lm1vdmUoZmllbGQsIG9mZnNldDogLTEpID8/IGZhbHNlIH0sDQogICAgICAgICAgICBVSUFjY2Vzc2liaWxpdHlDdXN0b21BY3Rpb24obmFtZTogIuS4i+enuyIpIHsgW3dlYWsgc2VsZl0gXyBpbiBzZWxmPy5tb3ZlKGZpZWxkLCBvZmZzZXQ6IDEpID8/IGZhbHNlIH0NCiAgICAgICAgXQ0KICAgICAgICByZXR1cm4gY2VsbA0KICAgIH0NCiAgICBvdmVycmlkZSBmdW5jIHRhYmxlVmlldyhfIHRhYmxlVmlldzogVUlUYWJsZVZpZXcsIGVkaXRpbmdTdHlsZUZvclJvd0F0IGluZGV4UGF0aDogSW5kZXhQYXRoKSAtPiBVSVRhYmxlVmlld0NlbGwuRWRpdGluZ1N0eWxlIHsgLm5vbmUgfQ0KICAgIG92ZXJyaWRlIGZ1bmMgdGFibGVWaWV3KF8gdGFibGVWaWV3OiBVSVRhYmxlVmlldywgc2hvdWxkSW5kZW50V2hpbGVFZGl0aW5nUm93QXQgaW5kZXhQYXRoOiBJbmRleFBhdGgpIC0+IEJvb2wgeyBmYWxzZSB9DQogICAgb3ZlcnJpZGUgZnVuYyB0YWJsZVZpZXcoXyB0YWJsZVZpZXc6IFVJVGFibGVWaWV3LCBjYW5Nb3ZlUm93QXQgaW5kZXhQYXRoOiBJbmRleFBhdGgpIC0+IEJvb2wgeyBmaWVsZHMuY291bnQgPiAxIH0NCiAgICBvdmVycmlkZSBmdW5jIHRhYmxlVmlldyhfIHRhYmxlVmlldzogVUlUYWJsZVZpZXcsIG1vdmVSb3dBdCBzb3VyY2U6IEluZGV4UGF0aCwgdG8gZGVzdGluYXRpb246IEluZGV4UGF0aCkgew0KICAgICAgICBsZXQgZmllbGQgPSBmaWVsZHMucmVtb3ZlKGF0OiBzb3VyY2Uucm93KTsgZmllbGRzLmluc2VydChmaWVsZCwgYXQ6IGRlc3RpbmF0aW9uLnJvdykNCiAgICAgICAgb25Nb3ZlKGZpZWxkLCBkZXN0aW5hdGlvbi5yb3cpDQogICAgICAgIHRhYmxlVmlldy5yZWxvYWREYXRhKCkNCiAgICB9DQogICAgcHJpdmF0ZSBmdW5jIG1vdmUoXyBmaWVsZDogQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uRmllbGQsIG9mZnNldDogSW50KSAtPiBCb29sIHsNCiAgICAgICAgZ3VhcmQgbGV0IHNvdXJjZSA9IGZpZWxkcy5maXJzdEluZGV4KG9mOiBmaWVsZCksIGZpZWxkcy5pbmRpY2VzLmNvbnRhaW5zKHNvdXJjZSArIG9mZnNldCkgZWxzZSB7IHJldHVybiBmYWxzZSB9DQogICAgICAgIGZpZWxkcy5yZW1vdmUoYXQ6IHNvdXJjZSk7IGZpZWxkcy5pbnNlcnQoZmllbGQsIGF0OiBzb3VyY2UgKyBvZmZzZXQpDQogICAgICAgIG9uTW92ZShmaWVsZCwgc291cmNlICsgb2Zmc2V0KTsgdGFibGVWaWV3LnJlbG9hZERhdGEoKQ0KICAgICAgICByZXR1cm4gdHJ1ZQ0KICAgIH0NCn0NCg==
+import UIKit
+
+/// Reorders visible fields without changing the selected metrics or BLE session.
+final class BMSCardOrderViewController: UITableViewController {
+    private var fields: [ANTBMSCardConfiguration.Field]
+    private let onMove: (ANTBMSCardConfiguration.Field, Int) -> Void
+
+    init(fields: [ANTBMSCardConfiguration.Field], onMove: @escaping (ANTBMSCardConfiguration.Field, Int) -> Void) {
+        self.fields = fields; self.onMove = onMove
+        super.init(style: .insetGrouped)
+        title = "字段顺序"
+    }
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not supported") }
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        tableView.setEditing(true, animated: false)
+    }
+    override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { fields.count }
+    override func tableView(_ tableView: UITableView, titleForHeaderInSection section: Int) -> String? { "已显示的字段" }
+    override func tableView(_ tableView: UITableView, titleForFooterInSection section: Int) -> String? {
+        "拖动右侧手柄调整顺序。大字卡片突出第一项，其余按顺序排布；经典布局超过三项分为两行。修改后立即生效并保存。"
+    }
+    override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+        let cell = UITableViewCell(style: .default, reuseIdentifier: nil)
+        let field = fields[indexPath.row]
+        var content = cell.defaultContentConfiguration(); content.text = field.title
+        cell.contentConfiguration = content
+        cell.showsReorderControl = true; cell.selectionStyle = .none
+        cell.accessibilityValue = "第 \(indexPath.row + 1) 项，共 \(fields.count) 项"
+        cell.accessibilityCustomActions = [
+            UIAccessibilityCustomAction(name: "上移") { [weak self] _ in self?.move(field, offset: -1) ?? false },
+            UIAccessibilityCustomAction(name: "下移") { [weak self] _ in self?.move(field, offset: 1) ?? false }
+        ]
+        return cell
+    }
+    override func tableView(_ tableView: UITableView, editingStyleForRowAt indexPath: IndexPath) -> UITableViewCell.EditingStyle { .none }
+    override func tableView(_ tableView: UITableView, shouldIndentWhileEditingRowAt indexPath: IndexPath) -> Bool { false }
+    override func tableView(_ tableView: UITableView, canMoveRowAt indexPath: IndexPath) -> Bool { fields.count > 1 }
+    override func tableView(_ tableView: UITableView, moveRowAt source: IndexPath, to destination: IndexPath) {
+        let field = fields.remove(at: source.row); fields.insert(field, at: destination.row)
+        onMove(field, destination.row)
+        tableView.reloadData()
+    }
+    private func move(_ field: ANTBMSCardConfiguration.Field, offset: Int) -> Bool {
+        guard let source = fields.firstIndex(of: field), fields.indices.contains(source + offset) else { return false }
+        fields.remove(at: source); fields.insert(field, at: source + offset)
+        onMove(field, source + offset); tableView.reloadData()
+        return true
+    }
+}

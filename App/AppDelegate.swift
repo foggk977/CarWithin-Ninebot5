@@ -1,1 +1,105 @@
-aW1wb3J0IFVJS2l0DQojaWYgIXRhcmdldEVudmlyb25tZW50KG1hY0NhdGFseXN0KQ0KaW1wb3J0IEFwcEludGVudHMNCg0KQGF2YWlsYWJsZShpT1MgMTYuMCwgKikNCnN0cnVjdCBPcGVuQ2FyV2l0aGluSW50ZW50OiBBcHBJbnRlbnQgew0KICAgIHN0YXRpYyBsZXQgdGl0bGU6IExvY2FsaXplZFN0cmluZ1Jlc291cmNlID0gIuaJk+W8gCBDYXJXaXRoaW4iDQogICAgc3RhdGljIGxldCBvcGVuQXBwV2hlblJ1biA9IHRydWUNCg0KICAgIGZ1bmMgcGVyZm9ybSgpIGFzeW5jIHRocm93cyAtPiBzb21lIEludGVudFJlc3VsdCB7DQogICAgICAgIC8vIFNob3J0Y3V0cyBicmluZ3MgdGhlIGFwcCBmb3J3YXJkLiBQcm9qZWN0aW9uIGZvbGxvd3MgaXRzIG93biBzZXR0aW5ncy4NCiAgICAgICAgLnJlc3VsdCgpDQogICAgfQ0KfQ0KDQpAYXZhaWxhYmxlKGlPUyAxNi4wLCAqKQ0Kc3RydWN0IFN0YXJ0TG9jYWxDYXJQbGF5SW50ZW50OiBBcHBJbnRlbnQgew0KICAgIHN0YXRpYyBsZXQgdGl0bGU6IExvY2FsaXplZFN0cmluZ1Jlc291cmNlID0gIuWQr+WKqOacrOacuiBDYXJQbGF5Ig0KICAgIHN0YXRpYyBsZXQgb3BlbkFwcFdoZW5SdW4gPSB0cnVlDQoNCiAgICBATWFpbkFjdG9yDQogICAgZnVuYyBwZXJmb3JtKCkgYXN5bmMgdGhyb3dzIC0+IHNvbWUgSW50ZW50UmVzdWx0IHsNCiAgICAgICAgU2NlbmVEZWxlZ2F0ZS5yb3V0ZVByb2plY3Rpb24oLnN0YXJ0KQ0KICAgICAgICByZXR1cm4gLnJlc3VsdCgpDQogICAgfQ0KfQ0KDQpAYXZhaWxhYmxlKGlPUyAxNi4wLCAqKQ0Kc3RydWN0IFN0b3BDYXJQbGF5SW50ZW50OiBBcHBJbnRlbnQgew0KICAgIHN0YXRpYyBsZXQgdGl0bGU6IExvY2FsaXplZFN0cmluZ1Jlc291cmNlID0gIuWBnOatoiBDYXJQbGF5Ig0KICAgIHN0YXRpYyBsZXQgb3BlbkFwcFdoZW5SdW4gPSB0cnVlDQoNCiAgICBATWFpbkFjdG9yDQogICAgZnVuYyBwZXJmb3JtKCkgYXN5bmMgdGhyb3dzIC0+IHNvbWUgSW50ZW50UmVzdWx0IHsNCiAgICAgICAgU2NlbmVEZWxlZ2F0ZS5yb3V0ZVByb2plY3Rpb24oLnN0b3ApDQogICAgICAgIHJldHVybiAucmVzdWx0KCkNCiAgICB9DQp9DQoNCkBhdmFpbGFibGUoaU9TIDE2LjAsICopDQpzdHJ1Y3QgQ2FyV2l0aGluU2hvcnRjdXRzOiBBcHBTaG9ydGN1dHNQcm92aWRlciB7DQogICAgc3RhdGljIHZhciBhcHBTaG9ydGN1dHM6IFtBcHBTaG9ydGN1dF0gew0KICAgICAgICBBcHBTaG9ydGN1dChpbnRlbnQ6IFN0YXJ0TG9jYWxDYXJQbGF5SW50ZW50KCksIHBocmFzZXM6IFsNCiAgICAgICAgICAgICJcKC5hcHBsaWNhdGlvbk5hbWUpIOWQr+WKqOacrOacuiBDYXJQbGF5Ig0KICAgICAgICBdLCBzaG9ydFRpdGxlOiAi5ZCv5Yqo5pys5py6IENhclBsYXkiLCBzeXN0ZW1JbWFnZU5hbWU6ICJwbGF5LmZpbGwiKQ0KICAgICAgICBBcHBTaG9ydGN1dChpbnRlbnQ6IFN0b3BDYXJQbGF5SW50ZW50KCksIHBocmFzZXM6IFsNCiAgICAgICAgICAgICJcKC5hcHBsaWNhdGlvbk5hbWUpIOWBnOatoiBDYXJQbGF5Ig0KICAgICAgICBdLCBzaG9ydFRpdGxlOiAi5YGc5q2iIENhclBsYXkiLCBzeXN0ZW1JbWFnZU5hbWU6ICJzdG9wLmZpbGwiKQ0KICAgIH0NCn0NCiNlbmRpZg0KDQpAbWFpbg0KZmluYWwgY2xhc3MgQXBwRGVsZWdhdGU6IFVJUmVzcG9uZGVyLCBVSUFwcGxpY2F0aW9uRGVsZWdhdGUgew0KICAgIGZ1bmMgYXBwbGljYXRpb24oXyBhcHBsaWNhdGlvbjogVUlBcHBsaWNhdGlvbiwgY29uZmlndXJhdGlvbkZvckNvbm5lY3RpbmcgY29ubmVjdGluZ1NjZW5lU2Vzc2lvbjogVUlTY2VuZVNlc3Npb24sDQogICAgICAgICAgICAgICAgICAgICBvcHRpb25zOiBVSVNjZW5lLkNvbm5lY3Rpb25PcHRpb25zKSAtPiBVSVNjZW5lQ29uZmlndXJhdGlvbiB7DQogICAgICAgIGxldCBjb25maWd1cmF0aW9uID0gVUlTY2VuZUNvbmZpZ3VyYXRpb24obmFtZTogIlJlY2VpdmVyIiwgc2Vzc2lvblJvbGU6IGNvbm5lY3RpbmdTY2VuZVNlc3Npb24ucm9sZSkNCiAgICAgICAgY29uZmlndXJhdGlvbi5kZWxlZ2F0ZUNsYXNzID0gU2NlbmVEZWxlZ2F0ZS5zZWxmDQogICAgICAgIHJldHVybiBjb25maWd1cmF0aW9uDQogICAgfQ0KfQ0KDQpmaW5hbCBjbGFzcyBTY2VuZURlbGVnYXRlOiBVSVJlc3BvbmRlciwgVUlXaW5kb3dTY2VuZURlbGVnYXRlIHsNCiAgICB2YXIgd2luZG93OiBVSVdpbmRvdz8NCiAgICBwcml2YXRlIHdlYWsgdmFyIHJlY2VpdmVyQ29udHJvbGxlcjogUmVjZWl2ZXJWaWV3Q29udHJvbGxlcj8NCiAgICBwcml2YXRlIHN0YXRpYyB2YXIgcGVuZGluZ1Byb2plY3Rpb246IFJlY2VpdmVyVmlld0NvbnRyb2xsZXIuUHJvamVjdGlvbkNvbW1hbmQ/DQoNCiAgICBzdGF0aWMgZnVuYyByb3V0ZVByb2plY3Rpb24oXyBjb21tYW5kOiBSZWNlaXZlclZpZXdDb250cm9sbGVyLlByb2plY3Rpb25Db21tYW5kKSB7DQogICAgICAgIC8vIEFuIGludGVudCBjYW4gZXhlY3V0ZSB3aGlsZSBTaG9ydGN1dHMgaXMgYnJpbmdpbmcgdGhlIHNpbmdsZSBtYWluIHNjZW5lIGZvcndhcmQuDQogICAgICAgIGxldCByZWNlaXZlciA9IFVJQXBwbGljYXRpb24uc2hhcmVkLmNvbm5lY3RlZFNjZW5lcy5jb21wYWN0TWFwIHsNCiAgICAgICAgICAgICgkMC5kZWxlZ2F0ZSBhcz8gU2NlbmVEZWxlZ2F0ZSk/LnJlY2VpdmVyQ29udHJvbGxlcg0KICAgICAgICB9LmZpcnN0DQogICAgICAgIGlmIGxldCByZWNlaXZlciB7DQogICAgICAgICAgICByZWNlaXZlci5oYW5kbGVQcm9qZWN0aW9uQ29tbWFuZChjb21tYW5kKQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgcGVuZGluZ1Byb2plY3Rpb24gPSBjb21tYW5kDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW5jIHNjZW5lKF8gc2NlbmU6IFVJU2NlbmUsIHdpbGxDb25uZWN0VG8gc2Vzc2lvbjogVUlTY2VuZVNlc3Npb24sIG9wdGlvbnMgY29ubmVjdGlvbk9wdGlvbnM6IFVJU2NlbmUuQ29ubmVjdGlvbk9wdGlvbnMpIHsNCiAgICAgICAgZ3VhcmQgbGV0IHNjZW5lID0gc2NlbmUgYXM/IFVJV2luZG93U2NlbmUgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGxldCB3aW5kb3cgPSBVSVdpbmRvdyh3aW5kb3dTY2VuZTogc2NlbmUpDQogICAgICAgIGxldCBjb250cm9sbGVyID0gUmVjZWl2ZXJWaWV3Q29udHJvbGxlcigpDQogICAgICAgIHJlY2VpdmVyQ29udHJvbGxlciA9IGNvbnRyb2xsZXINCiAgICAgICAgbGV0IG5hdmlnYXRpb24gPSBVSU5hdmlnYXRpb25Db250cm9sbGVyKHJvb3RWaWV3Q29udHJvbGxlcjogY29udHJvbGxlcikNCiAgICAgICAgbGV0IGFwcGVhcmFuY2UgPSBVSU5hdmlnYXRpb25CYXJBcHBlYXJhbmNlKCkNCiAgICAgICAgYXBwZWFyYW5jZS5jb25maWd1cmVXaXRoRGVmYXVsdEJhY2tncm91bmQoKQ0KICAgICAgICBhcHBlYXJhbmNlLnRpdGxlVGV4dEF0dHJpYnV0ZXMgPSBbLmZvcmVncm91bmRDb2xvcjogVUlDb2xvci5sYWJlbF0NCiAgICAgICAgbmF2aWdhdGlvbi5uYXZpZ2F0aW9uQmFyLnN0YW5kYXJkQXBwZWFyYW5jZSA9IGFwcGVhcmFuY2UNCiAgICAgICAgbmF2aWdhdGlvbi5uYXZpZ2F0aW9uQmFyLnNjcm9sbEVkZ2VBcHBlYXJhbmNlID0gYXBwZWFyYW5jZQ0KICAgICAgICBuYXZpZ2F0aW9uLm5hdmlnYXRpb25CYXIudGludENvbG9yID0gLnN5c3RlbUJsdWUNCiAgICAgICAgd2luZG93LnJvb3RWaWV3Q29udHJvbGxlciA9IG5hdmlnYXRpb24NCiAgICAgICAgd2luZG93Lm1ha2VLZXlBbmRWaXNpYmxlKCkNCiAgICAgICAgc2VsZi53aW5kb3cgPSB3aW5kb3cNCiAgICAgICAgaWYgbGV0IGNvbW1hbmQgPSBTZWxmLnBlbmRpbmdQcm9qZWN0aW9uIHsNCiAgICAgICAgICAgIFNlbGYucGVuZGluZ1Byb2plY3Rpb24gPSBuaWwNCiAgICAgICAgICAgIGNvbnRyb2xsZXIuaGFuZGxlUHJvamVjdGlvbkNvbW1hbmQoY29tbWFuZCkNCiAgICAgICAgfQ0KICAgICAgICBpZiBsZXQgdXJsID0gY29ubmVjdGlvbk9wdGlvbnMudXJsQ29udGV4dHMuZmlyc3Q/LnVybCB7IGNvbnRyb2xsZXIuaGFuZGxlUHJvamVjdGlvblVSTCh1cmwpIH0NCiAgICB9DQoNCiAgICBmdW5jIHNjZW5lKF8gc2NlbmU6IFVJU2NlbmUsIG9wZW5VUkxDb250ZXh0cyBjb250ZXh0czogU2V0PFVJT3BlblVSTENvbnRleHQ+KSB7DQogICAgICAgIGlmIGxldCB1cmwgPSBjb250ZXh0cy5maXJzdD8udXJsIHsgcmVjZWl2ZXJDb250cm9sbGVyPy5oYW5kbGVQcm9qZWN0aW9uVVJMKHVybCkgfQ0KICAgIH0NCn0NCg==
+import UIKit
+#if !targetEnvironment(macCatalyst)
+import AppIntents
+
+@available(iOS 16.0, *)
+struct OpenCarWithinIntent: AppIntent {
+    static let title: LocalizedStringResource = "打开 CarWithin"
+    static let openAppWhenRun = true
+
+    func perform() async throws -> some IntentResult {
+        // Shortcuts brings the app forward. Projection follows its own settings.
+        .result()
+    }
+}
+
+@available(iOS 16.0, *)
+struct StartLocalCarPlayIntent: AppIntent {
+    static let title: LocalizedStringResource = "启动本机 CarPlay"
+    static let openAppWhenRun = true
+
+    @MainActor
+    func perform() async throws -> some IntentResult {
+        SceneDelegate.routeProjection(.start)
+        return .result()
+    }
+}
+
+@available(iOS 16.0, *)
+struct StopCarPlayIntent: AppIntent {
+    static let title: LocalizedStringResource = "停止 CarPlay"
+    static let openAppWhenRun = true
+
+    @MainActor
+    func perform() async throws -> some IntentResult {
+        SceneDelegate.routeProjection(.stop)
+        return .result()
+    }
+}
+
+@available(iOS 16.0, *)
+struct CarWithinShortcuts: AppShortcutsProvider {
+    static var appShortcuts: [AppShortcut] {
+        AppShortcut(intent: StartLocalCarPlayIntent(), phrases: [
+            "\(.applicationName) 启动本机 CarPlay"
+        ], shortTitle: "启动本机 CarPlay", systemImageName: "play.fill")
+        AppShortcut(intent: StopCarPlayIntent(), phrases: [
+            "\(.applicationName) 停止 CarPlay"
+        ], shortTitle: "停止 CarPlay", systemImageName: "stop.fill")
+    }
+}
+#endif
+
+@main
+final class AppDelegate: UIResponder, UIApplicationDelegate {
+    func application(_ application: UIApplication, configurationForConnecting connectingSceneSession: UISceneSession,
+                     options: UIScene.ConnectionOptions) -> UISceneConfiguration {
+        let configuration = UISceneConfiguration(name: "Receiver", sessionRole: connectingSceneSession.role)
+        configuration.delegateClass = SceneDelegate.self
+        return configuration
+    }
+}
+
+final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
+    var window: UIWindow?
+    private weak var receiverController: ReceiverViewController?
+    private static var pendingProjection: ReceiverViewController.ProjectionCommand?
+
+    static func routeProjection(_ command: ReceiverViewController.ProjectionCommand) {
+        // An intent can execute while Shortcuts is bringing the single main scene forward.
+        let receiver = UIApplication.shared.connectedScenes.compactMap {
+            ($0.delegate as? SceneDelegate)?.receiverController
+        }.first
+        if let receiver {
+            receiver.handleProjectionCommand(command)
+        } else {
+            pendingProjection = command
+        }
+    }
+
+    func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
+        guard let scene = scene as? UIWindowScene else { return }
+        let window = UIWindow(windowScene: scene)
+        let controller = ReceiverViewController()
+        receiverController = controller
+        let navigation = UINavigationController(rootViewController: controller)
+        let appearance = UINavigationBarAppearance()
+        appearance.configureWithDefaultBackground()
+        appearance.titleTextAttributes = [.foregroundColor: UIColor.label]
+        navigation.navigationBar.standardAppearance = appearance
+        navigation.navigationBar.scrollEdgeAppearance = appearance
+        navigation.navigationBar.tintColor = .systemBlue
+        window.rootViewController = navigation
+        window.makeKeyAndVisible()
+        self.window = window
+        if let command = Self.pendingProjection {
+            Self.pendingProjection = nil
+            controller.handleProjectionCommand(command)
+        }
+        if let url = connectionOptions.urlContexts.first?.url { controller.handleProjectionURL(url) }
+    }
+
+    func scene(_ scene: UIScene, openURLContexts contexts: Set<UIOpenURLContext>) {
+        if let url = contexts.first?.url { receiverController?.handleProjectionURL(url) }
+    }
+}

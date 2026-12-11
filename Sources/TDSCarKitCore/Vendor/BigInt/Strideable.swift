@@ -1,1 +1,38 @@
-Ly8NCi8vICBTdHJpZGVhYmxlLnN3aWZ0DQovLyAgQmlnSW50DQovLw0KLy8gIENyZWF0ZWQgYnkgS8Ohcm9seSBMxZFyZW50ZXkgb24gMjAxNy0wOC0xMS4NCi8vICBDb3B5cmlnaHQgwqkgMjAxNi0yMDE3IEvDoXJvbHkgTMWRcmVudGV5Lg0KLy8NCg0KZXh0ZW5zaW9uIEJpZ1VJbnQ6IFN0cmlkZWFibGUgew0KICAgIC8vLyBBIHR5cGUgdGhhdCBjYW4gcmVwcmVzZW50IHRoZSBkaXN0YW5jZSBiZXR3ZWVuIHR3byB2YWx1ZXMgb2ZhIGBCaWdVSW50YC4NCiAgICBwdWJsaWMgdHlwZWFsaWFzIFN0cmlkZSA9IEJpZ0ludA0KDQogICAgLy8vIEFkZHMgYG5gIHRvIGBzZWxmYCBhbmQgcmV0dXJucyB0aGUgcmVzdWx0LiBUcmFwcyBpZiB0aGUgcmVzdWx0IHdvdWxkIGJlIGxlc3MgdGhhbiB6ZXJvLg0KICAgIHB1YmxpYyBmdW5jIGFkdmFuY2VkKGJ5IG46IEJpZ0ludCkgLT4gQmlnVUludCB7DQogICAgICAgIHJldHVybiBuLnNpZ24gPT0gLm1pbnVzID8gc2VsZiAtIG4ubWFnbml0dWRlIDogc2VsZiArIG4ubWFnbml0dWRlDQogICAgfQ0KDQogICAgLy8vIFJldHVybnMgdGhlIChwb3RlbnRpYWxseSBuZWdhdGl2ZSkgZGlmZmVyZW5jZSBiZXR3ZWVuIGBzZWxmYCBhbmQgYG90aGVyYCBhcyBhIGBCaWdJbnRgLiBOZXZlciB0cmFwcy4NCiAgICBwdWJsaWMgZnVuYyBkaXN0YW5jZSh0byBvdGhlcjogQmlnVUludCkgLT4gQmlnSW50IHsNCiAgICAgICAgcmV0dXJuIEJpZ0ludChvdGhlcikgLSBCaWdJbnQoc2VsZikNCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBCaWdJbnQ6IFN0cmlkZWFibGUgew0KICAgIHB1YmxpYyB0eXBlYWxpYXMgU3RyaWRlID0gQmlnSW50DQoNCiAgICAvLy8gUmV0dXJucyBgc2VsZiArIG5gLg0KICAgIHB1YmxpYyBmdW5jIGFkdmFuY2VkKGJ5IG46IFN0cmlkZSkgLT4gQmlnSW50IHsNCiAgICAgICAgcmV0dXJuIHNlbGYgKyBuDQogICAgfQ0KDQogICAgLy8vIFJldHVybnMgYG90aGVyIC0gc2VsZmAuDQogICAgcHVibGljIGZ1bmMgZGlzdGFuY2UodG8gb3RoZXI6IEJpZ0ludCkgLT4gU3RyaWRlIHsNCiAgICAgICAgcmV0dXJuIG90aGVyIC0gc2VsZg0KICAgIH0NCn0NCg0KDQo=
+//
+//  Strideable.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2017-08-11.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+extension BigUInt: Strideable {
+    /// A type that can represent the distance between two values ofa `BigUInt`.
+    public typealias Stride = BigInt
+
+    /// Adds `n` to `self` and returns the result. Traps if the result would be less than zero.
+    public func advanced(by n: BigInt) -> BigUInt {
+        return n.sign == .minus ? self - n.magnitude : self + n.magnitude
+    }
+
+    /// Returns the (potentially negative) difference between `self` and `other` as a `BigInt`. Never traps.
+    public func distance(to other: BigUInt) -> BigInt {
+        return BigInt(other) - BigInt(self)
+    }
+}
+
+extension BigInt: Strideable {
+    public typealias Stride = BigInt
+
+    /// Returns `self + n`.
+    public func advanced(by n: Stride) -> BigInt {
+        return self + n
+    }
+
+    /// Returns `other - self`.
+    public func distance(to other: BigInt) -> Stride {
+        return other - self
+    }
+}
+
+

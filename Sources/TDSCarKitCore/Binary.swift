@@ -1,1 +1,25 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KcHVibGljIGVudW0gUHJvdG9jb2xFcnJvcjogRXJyb3IsIEVxdWF0YWJsZSwgQ3VzdG9tU3RyaW5nQ29udmVydGlibGUsIExvY2FsaXplZEVycm9yIHsNCiAgICBjYXNlIG1hbGZvcm1lZChTdHJpbmcpDQogICAgY2FzZSBsaW1pdEV4Y2VlZGVkKFN0cmluZykNCiAgICBwdWJsaWMgdmFyIGVycm9yRGVzY3JpcHRpb246IFN0cmluZz8geyBkZXNjcmlwdGlvbiB9DQogICAgcHVibGljIHZhciBkZXNjcmlwdGlvbjogU3RyaW5nIHsNCiAgICAgICAgc3dpdGNoIHNlbGYgew0KICAgICAgICBjYXNlIC5tYWxmb3JtZWQobGV0IHJlYXNvbik6IHJldHVybiBDV0woIuaVsOaNruagvOW8j+mUmeivr++8mnsxfSIsIFtTdHJpbmcoZGVzY3JpYmluZzogcmVhc29uKV0pDQogICAgICAgIGNhc2UgLmxpbWl0RXhjZWVkZWQobGV0IHJlYXNvbik6IHJldHVybiBDV0woIuaVsOaNrui2heWHuumZkOWItu+8mnsxfSIsIFtTdHJpbmcoZGVzY3JpYmluZzogcmVhc29uKV0pDQogICAgICAgIH0NCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBEYXRhIHsNCiAgICBmdW5jIGJ5dGUoXyBvZmZzZXQ6IEludCkgLT4gVUludDggeyBzZWxmW2luZGV4KHN0YXJ0SW5kZXgsIG9mZnNldEJ5OiBvZmZzZXQpXSB9DQogICAgZnVuYyBiZTE2KF8gb2Zmc2V0OiBJbnQpIC0+IFVJbnQxNiB7IFVJbnQxNihieXRlKG9mZnNldCkpIDw8IDggfCBVSW50MTYoYnl0ZShvZmZzZXQgKyAxKSkgfQ0KICAgIGZ1bmMgYmUzMihfIG9mZnNldDogSW50KSAtPiBVSW50MzIgeyAoMC4uPDQpLnJlZHVjZSgwKSB7ICgkMCA8PCA4KSB8IFVJbnQzMihieXRlKG9mZnNldCArICQxKSkgfSB9DQogICAgbXV0YXRpbmcgZnVuYyBwdXRCRTE2KF8gdmFsdWU6IFVJbnQxNikgew0KICAgICAgICBhcHBlbmQoVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiB2YWx1ZSA+PiA4KSk7IGFwcGVuZChVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IHZhbHVlKSkNCiAgICB9DQogICAgbXV0YXRpbmcgZnVuYyBwdXRCRTMyKF8gdmFsdWU6IFVJbnQzMikgew0KICAgICAgICBmb3Igc2hpZnQgaW4gc3RyaWRlKGZyb206IDI0LCB0aHJvdWdoOiAwLCBieTogLTgpIHsgYXBwZW5kKFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogdmFsdWUgPj4gc2hpZnQpKSB9DQogICAgfQ0KfQ0K
+import Foundation
+
+public enum ProtocolError: Error, Equatable, CustomStringConvertible, LocalizedError {
+    case malformed(String)
+    case limitExceeded(String)
+    public var errorDescription: String? { description }
+    public var description: String {
+        switch self {
+        case .malformed(let reason): return CWL("数据格式错误：{1}", [String(describing: reason)])
+        case .limitExceeded(let reason): return CWL("数据超出限制：{1}", [String(describing: reason)])
+        }
+    }
+}
+
+extension Data {
+    func byte(_ offset: Int) -> UInt8 { self[index(startIndex, offsetBy: offset)] }
+    func be16(_ offset: Int) -> UInt16 { UInt16(byte(offset)) << 8 | UInt16(byte(offset + 1)) }
+    func be32(_ offset: Int) -> UInt32 { (0..<4).reduce(0) { ($0 << 8) | UInt32(byte(offset + $1)) } }
+    mutating func putBE16(_ value: UInt16) {
+        append(UInt8(truncatingIfNeeded: value >> 8)); append(UInt8(truncatingIfNeeded: value))
+    }
+    mutating func putBE32(_ value: UInt32) {
+        for shift in stride(from: 24, through: 0, by: -8) { append(UInt8(truncatingIfNeeded: value >> shift)) }
+    }
+}

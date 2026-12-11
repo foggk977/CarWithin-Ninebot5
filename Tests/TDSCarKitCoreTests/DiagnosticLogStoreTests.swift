@@ -1,1 +1,170 @@
-aW1wb3J0IFhDVGVzdA0KQHRlc3RhYmxlIGltcG9ydCBURFNDYXJLaXRDb3JlDQoNCmZpbmFsIGNsYXNzIERpYWdub3N0aWNMb2dTdG9yZVRlc3RzOiBYQ1Rlc3RDYXNlIHsNCiAgICBwcml2YXRlIHZhciB0ZW1wUm9vdDogVVJMIQ0KICAgIHByaXZhdGUgdmFyIGxvZ0RpcmVjdG9yeTogVVJMIQ0KICAgIHByaXZhdGUgdmFyIHN1aXRlTmFtZTogU3RyaW5nIQ0KICAgIHByaXZhdGUgdmFyIGRlZmF1bHRzOiBVc2VyRGVmYXVsdHMhDQogICAgcHJpdmF0ZSB2YXIgc3RvcmU6IERpYWdub3N0aWNMb2dTdG9yZSENCg0KICAgIG92ZXJyaWRlIGZ1bmMgc2V0VXAoKSB7DQogICAgICAgIHN1cGVyLnNldFVwKCkNCiAgICAgICAgdGVtcFJvb3QgPSBGaWxlTWFuYWdlci5kZWZhdWx0LnRlbXBvcmFyeURpcmVjdG9yeS5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJEaWFnbm9zdGljTG9nU3RvcmVUZXN0cy1cKFVVSUQoKS51dWlkU3RyaW5nKSIsIGlzRGlyZWN0b3J5OiB0cnVlKQ0KICAgICAgICBsb2dEaXJlY3RvcnkgPSB0ZW1wUm9vdC5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJEaWFnbm9zdGljcyIsIGlzRGlyZWN0b3J5OiB0cnVlKQ0KICAgICAgICBzdWl0ZU5hbWUgPSAiRGlhZ25vc3RpY0xvZ1N0b3JlVGVzdHMuXChVVUlEKCkudXVpZFN0cmluZykiDQogICAgICAgIGRlZmF1bHRzID0gVXNlckRlZmF1bHRzKHN1aXRlTmFtZTogc3VpdGVOYW1lKSENCiAgICAgICAgdmFyIGNhbGVuZGFyID0gQ2FsZW5kYXIoaWRlbnRpZmllcjogLmdyZWdvcmlhbikNCiAgICAgICAgY2FsZW5kYXIudGltZVpvbmUgPSBUaW1lWm9uZShzZWNvbmRzRnJvbUdNVDogMCkhDQogICAgICAgIHN0b3JlID0gRGlhZ25vc3RpY0xvZ1N0b3JlKGRpcmVjdG9yeTogbG9nRGlyZWN0b3J5LCB1c2VyRGVmYXVsdHM6IGRlZmF1bHRzLCBjYWxlbmRhcjogY2FsZW5kYXIpDQogICAgfQ0KDQogICAgb3ZlcnJpZGUgZnVuYyB0ZWFyRG93bigpIHsNCiAgICAgICAgZGVmYXVsdHMucmVtb3ZlUGVyc2lzdGVudERvbWFpbihmb3JOYW1lOiBzdWl0ZU5hbWUpDQogICAgICAgIHRyeT8gRmlsZU1hbmFnZXIuZGVmYXVsdC5yZW1vdmVJdGVtKGF0OiB0ZW1wUm9vdCkNCiAgICAgICAgc3VwZXIudGVhckRvd24oKQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdERpc2FibGVkRGVidWdNb2RlRG9lc05vdFBlcnNpc3RMb2dzVG9TdG9yYWdlKCkgew0KICAgICAgICBYQ1RBc3NlcnRGYWxzZShzdG9yZS5pc0RlYnVnTW9kZUVuYWJsZWQpDQogICAgICAgIGxldCBkb25lID0gZXhwZWN0YXRpb24oZGVzY3JpcHRpb246ICJhcHBlbmQgc2tpcHBlZCIpDQogICAgICAgIHN0b3JlLmFwcGVuZCgic2hvdWxkIG5vdCBiZSBzdG9yZWQiKSB7DQogICAgICAgICAgICBkb25lLmZ1bGZpbGwoKQ0KICAgICAgICB9DQogICAgICAgIHdhaXQoZm9yOiBbZG9uZV0sIHRpbWVvdXQ6IDIpDQoNCiAgICAgICAgWENUQXNzZXJ0RmFsc2UoRmlsZU1hbmFnZXIuZGVmYXVsdC5maWxlRXhpc3RzKGF0UGF0aDogbG9nRGlyZWN0b3J5LnBhdGgpKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdG9yZS5zdG9yYWdlU3VtbWFyeSgpLCAuaW5pdCh0b3RhbEJ5dGVzOiAwLCBmaWxlQ291bnQ6IDApKQ0KICAgICAgICBYQ1RBc3NlcnRUcnVlKHN0b3JlLmxpc3RGaWxlcygpLmlzRW1wdHkpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKERpYWdub3N0aWNMb2dTdG9yZS5mb3JtYXRCeXRlQ291bnQoMCksICIwIOWtl+iKgiIpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0RW5hYmxlZERlYnVnTW9kZVJldGFpbnNDb21wbGV0ZUVudHJpZXNXaXRoaW5RdW90YSgpIHRocm93cyB7DQogICAgICAgIHN0b3JlLmlzRGVidWdNb2RlRW5hYmxlZCA9IHRydWUNCiAgICAgICAgbGV0IGRheTEgPSBEYXRlKHRpbWVJbnRlcnZhbFNpbmNlMTk3MDogMV83OTZfMjU2XzAwMCkgLy8gMjAyNi0xMi0wM1QwMDowMDowMFoNCiAgICAgICAgbGV0IGxvbmdQYXlsb2FkID0gU3RyaW5nKHJlcGVhdGluZzogIkEiLCBjb3VudDogMTJfMDAwKQ0KICAgICAgICBsZXQgbGFyZ2VCbG9jayA9IFN0cmluZyhyZXBlYXRpbmc6ICJCIiwgY291bnQ6IDYwMF8wMDApDQoNCiAgICAgICAgbGV0IHdyaXRlMSA9IGV4cGVjdGF0aW9uKGRlc2NyaXB0aW9uOiAid3JpdGUxIikNCiAgICAgICAgbGV0IHdyaXRlMiA9IGV4cGVjdGF0aW9uKGRlc2NyaXB0aW9uOiAid3JpdGUyIikNCiAgICAgICAgbGV0IHdyaXRlMyA9IGV4cGVjdGF0aW9uKGRlc2NyaXB0aW9uOiAid3JpdGUzIikNCiAgICAgICAgc3RvcmUuYXBwZW5kKCMiZmlyc3QgbGluZSBwYXNzd29yZD1zZWNyZXQxMjMgeyJwYWlyaW5nS2V5Ijoic3BhY2Ugc2VjcmV0In0iIywgZGF0ZTogZGF5MSkgeyB3cml0ZTEuZnVsZmlsbCgpIH0NCiAgICAgICAgc3RvcmUuYXBwZW5kKGxvbmdQYXlsb2FkLCBkYXRlOiBkYXkxKSB7IHdyaXRlMi5mdWxmaWxsKCkgfQ0KICAgICAgICBzdG9yZS5hcHBlbmQobGFyZ2VCbG9jaywgZGF0ZTogZGF5MSkgeyB3cml0ZTMuZnVsZmlsbCgpIH0NCiAgICAgICAgd2FpdChmb3I6IFt3cml0ZTEsIHdyaXRlMiwgd3JpdGUzXSwgdGltZW91dDogNSkNCg0KICAgICAgICBsZXQgc3VtbWFyeSA9IHN0b3JlLnN0b3JhZ2VTdW1tYXJ5KCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3VtbWFyeS5maWxlQ291bnQsIDEpDQogICAgICAgIFhDVEFzc2VydEdyZWF0ZXJUaGFuKHN1bW1hcnkudG90YWxCeXRlcywgNjAwXzAwMCkNCg0KICAgICAgICBsZXQgZmlsZXMgPSBzdG9yZS5saXN0RmlsZXMoKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChmaWxlcy5jb3VudCwgMSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoZmlsZXNbMF0ubmFtZSwgIkNhcldpdGhpbi0yMDI2LTEyLTAzLnR4dCIpDQoNCiAgICAgICAgbGV0IGNvbnRlbnQgPSB0cnkgU3RyaW5nKGNvbnRlbnRzT2Y6IGZpbGVzWzBdLnVybCwgZW5jb2Rpbmc6IC51dGY4KQ0KICAgICAgICBYQ1RBc3NlcnRUcnVlKGNvbnRlbnQuY29udGFpbnMoImZpcnN0IGxpbmUgcGFzc3dvcmQ9PHJlZGFjdGVkPiIpKQ0KICAgICAgICBYQ1RBc3NlcnRGYWxzZShjb250ZW50LmNvbnRhaW5zKCJzZWNyZXQxMjMiKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2UoY29udGVudC5jb250YWlucygic3BhY2Ugc2VjcmV0IikpDQogICAgICAgIFhDVEFzc2VydFRydWUoY29udGVudC5jb250YWlucyhsb25nUGF5bG9hZCkpDQogICAgICAgIFhDVEFzc2VydFRydWUoY29udGVudC5jb250YWlucyhsYXJnZUJsb2NrKSkNCg0KICAgICAgICBsZXQgcHJldmlld0V4cCA9IGV4cGVjdGF0aW9uKGRlc2NyaXB0aW9uOiAicmVhZFByZXZpZXciKQ0KICAgICAgICBzdG9yZS5yZWFkUHJldmlldyhvZjogZmlsZXNbMF0udXJsLCBtYXhCeXRlczogMTZfMzg0KSB7IHByZXZpZXcgaW4NCiAgICAgICAgICAgIFhDVEFzc2VydE5vdE5pbChwcmV2aWV3KQ0KICAgICAgICAgICAgWENUQXNzZXJ0VHJ1ZShwcmV2aWV3Py5pc1RydW5jYXRlZCA9PSB0cnVlKQ0KICAgICAgICAgICAgWENUQXNzZXJ0RXF1YWwocHJldmlldz8udG90YWxCeXRlcywgc3VtbWFyeS50b3RhbEJ5dGVzKQ0KICAgICAgICAgICAgWENUQXNzZXJ0RmFsc2UocHJldmlldz8udGV4dC5pc0VtcHR5ID8/IHRydWUpDQogICAgICAgICAgICBwcmV2aWV3RXhwLmZ1bGZpbGwoKQ0KICAgICAgICB9DQogICAgICAgIHdhaXQoZm9yOiBbcHJldmlld0V4cF0sIHRpbWVvdXQ6IDIpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0RGVidWdSZXRlbnRpb25LZWVwc1JlY2VudEVudHJpZXNBbmRGb3VyRGFpbHlGaWxlcygpIHRocm93cyB7DQogICAgICAgIHN0b3JlLmlzRGVidWdNb2RlRW5hYmxlZCA9IHRydWUNCiAgICAgICAgbGV0IGZpcnN0RGF5ID0gRGF0ZSh0aW1lSW50ZXJ2YWxTaW5jZTE5NzA6IDFfNzk2XzI1Nl8wMDApDQogICAgICAgIGZvciBkYXkgaW4gMC4uPDUgew0KICAgICAgICAgICAgc3RvcmUuYXBwZW5kKCJkYXkgXChkYXkpIiwgZGF0ZTogZmlyc3REYXkuYWRkaW5nVGltZUludGVydmFsKERvdWJsZShkYXkpICogODZfNDAwKSkNCiAgICAgICAgfQ0KICAgICAgICBsZXQgdG9kYXkgPSBmaXJzdERheS5hZGRpbmdUaW1lSW50ZXJ2YWwoNCAqIDg2XzQwMCkNCiAgICAgICAgbGV0IHBheWxvYWQgPSBTdHJpbmcocmVwZWF0aW5nOiAi5risIiwgY291bnQ6IDM0MF8wMDApDQogICAgICAgIGZvciBpbmRleCBpbiAwLi48NiB7DQogICAgICAgICAgICBzdG9yZS5hcHBlbmQoImVudHJ5IFwoaW5kZXgpOiAiICsgcGF5bG9hZCwgZGF0ZTogdG9kYXkpDQogICAgICAgIH0NCiAgICAgICAgbGV0IGZpbGVzID0gc3RvcmUubGlzdEZpbGVzKCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoZmlsZXMuY291bnQsIDQpDQogICAgICAgIFhDVEFzc2VydEZhbHNlKGZpbGVzLmNvbnRhaW5zIHsgJDAubmFtZSA9PSBEaWFnbm9zdGljTG9nU3RvcmUuZmlsZU5hbWUoZm9yOiBmaXJzdERheSkgfSkNCiAgICAgICAgbGV0IGxhdGVzdCA9IHRyeSBYQ1RVbndyYXAoZmlsZXMuZmlyc3QpDQogICAgICAgIFhDVEFzc2VydExlc3NUaGFuT3JFcXVhbChsYXRlc3Quc2l6ZUJ5dGVzLCA0ICogMTAyNCAqIDEwMjQpDQogICAgICAgIGxldCBjb250ZW50cyA9IHRyeSBTdHJpbmcoY29udGVudHNPZjogbGF0ZXN0LnVybCwgZW5jb2Rpbmc6IC51dGY4KQ0KICAgICAgICBYQ1RBc3NlcnRUcnVlKGNvbnRlbnRzLmhhc1ByZWZpeCgiZW50cnkgIikpDQogICAgICAgIFhDVEFzc2VydFRydWUoY29udGVudHMuY29udGFpbnMoImVudHJ5IDU6ICIgKyBwYXlsb2FkKSkNCiAgICB9DQoNCiAgICBmdW5jIHRlc3RCYXNpY1JvbGxpbmdMb2dSZW1haW5zQXZhaWxhYmxlQWZ0ZXJEZWJ1Z01vZGVJc0Rpc2FibGVkKCkgew0KICAgICAgICBsZXQgYmFzaWNTdG9yZSA9IERpYWdub3N0aWNMb2dTdG9yZShkaXJlY3Rvcnk6IGxvZ0RpcmVjdG9yeSwgdXNlckRlZmF1bHRzOiBkZWZhdWx0cywga2VlcHNCYXNpY0xvZzogdHJ1ZSkNCiAgICAgICAgYmFzaWNTdG9yZS5hcHBlbmQoInJldGFpbmVkIGJlZm9yZSBkZWJ1ZyBtb2RlIikNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoYmFzaWNTdG9yZS5saXN0RmlsZXMoKS5tYXAoXC5uYW1lKSwgWyJjdXJyZW50LmxvZyJdKQ0KICAgICAgICBiYXNpY1N0b3JlLmlzRGVidWdNb2RlRW5hYmxlZCA9IHRydWUNCiAgICAgICAgYmFzaWNTdG9yZS5hcHBlbmQoImRlYnVnIGVudHJ5IikNCiAgICAgICAgYmFzaWNTdG9yZS5pc0RlYnVnTW9kZUVuYWJsZWQgPSBmYWxzZQ0KICAgICAgICBiYXNpY1N0b3JlLmFwcGVuZCgicmV0YWluZWQgYWZ0ZXIgZGVidWcgbW9kZSIpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKGJhc2ljU3RvcmUuc3RvcmFnZVN1bW1hcnkoKS5maWxlQ291bnQsIDIpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0RGlzYWJsaW5nRGVidWdNb2RlU3RvcHNXcml0aW5nV2hpbGVQcmVzZXJ2aW5nRXhpc3RpbmdVbnRpbENsZWFyZWQoKSB7DQogICAgICAgIHN0b3JlLmlzRGVidWdNb2RlRW5hYmxlZCA9IHRydWUNCiAgICAgICAgbGV0IGRheTEgPSBEYXRlKHRpbWVJbnRlcnZhbFNpbmNlMTk3MDogMV83OTZfMjU2XzAwMCkNCg0KICAgICAgICBsZXQgd3JpdGUxID0gZXhwZWN0YXRpb24oZGVzY3JpcHRpb246ICJ3cml0ZTEiKQ0KICAgICAgICBzdG9yZS5hcHBlbmQoImNhcHR1cmVkIHdoaWxlIGVuYWJsZWQiLCBkYXRlOiBkYXkxKSB7IHdyaXRlMS5mdWxmaWxsKCkgfQ0KICAgICAgICB3YWl0KGZvcjogW3dyaXRlMV0sIHRpbWVvdXQ6IDIpDQogICAgICAgIGxldCBpbml0aWFsQnl0ZXMgPSBzdG9yZS5zdG9yYWdlU3VtbWFyeSgpLnRvdGFsQnl0ZXMNCiAgICAgICAgWENUQXNzZXJ0R3JlYXRlclRoYW4oaW5pdGlhbEJ5dGVzLCAwKQ0KDQogICAgICAgIHN0b3JlLmlzRGVidWdNb2RlRW5hYmxlZCA9IGZhbHNlDQogICAgICAgIGxldCB3cml0ZTIgPSBleHBlY3RhdGlvbihkZXNjcmlwdGlvbjogIndyaXRlMiIpDQogICAgICAgIHN0b3JlLmFwcGVuZCgibXVzdCBub3QgYmUgc2F2ZWQgYWZ0ZXIgZGlzYWJsaW5nIiwgZGF0ZTogZGF5MSkgeyB3cml0ZTIuZnVsZmlsbCgpIH0NCiAgICAgICAgd2FpdChmb3I6IFt3cml0ZTJdLCB0aW1lb3V0OiAyKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdG9yZS5zdG9yYWdlU3VtbWFyeSgpLnRvdGFsQnl0ZXMsIGluaXRpYWxCeXRlcykNCg0KICAgICAgICBsZXQgY2xlYXJFeHAgPSBleHBlY3RhdGlvbihkZXNjcmlwdGlvbjogImNsZWFyIikNCiAgICAgICAgc3RvcmUuY2xlYXIgeyBjbGVhckV4cC5mdWxmaWxsKCkgfQ0KICAgICAgICB3YWl0KGZvcjogW2NsZWFyRXhwXSwgdGltZW91dDogMikNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RvcmUuc3RvcmFnZVN1bW1hcnkoKSwgLmluaXQodG90YWxCeXRlczogMCwgZmlsZUNvdW50OiAwKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2UoRmlsZU1hbmFnZXIuZGVmYXVsdC5maWxlRXhpc3RzKGF0UGF0aDogbG9nRGlyZWN0b3J5LnBhdGgpKQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdEV4cG9ydEZvclNoYXJpbmdTaW5nbGVBbmRNdWx0aXBsZUZpbGVzKCkgdGhyb3dzIHsNCiAgICAgICAgc3RvcmUuaXNEZWJ1Z01vZGVFbmFibGVkID0gdHJ1ZQ0KICAgICAgICBsZXQgZGF5MSA9IERhdGUodGltZUludGVydmFsU2luY2UxOTcwOiAxXzc5Nl8xNjlfNjAwKSAvLyAyMDI2LTEyLTAyDQogICAgICAgIGxldCBkYXkyID0gRGF0ZSh0aW1lSW50ZXJ2YWxTaW5jZTE5NzA6IDFfNzk2XzI1Nl8wMDApIC8vIDIwMjYtMTItMDMNCg0KICAgICAgICBsZXQgdzEgPSBleHBlY3RhdGlvbihkZXNjcmlwdGlvbjogIncxIikNCiAgICAgICAgc3RvcmUuYXBwZW5kKCJkYXkgb25lIGVudHJ5IiwgZGF0ZTogZGF5MSkgeyB3MS5mdWxmaWxsKCkgfQ0KICAgICAgICB3YWl0KGZvcjogW3cxXSwgdGltZW91dDogMikNCg0KICAgICAgICBsZXQgZXhwb3J0T25lID0gZXhwZWN0YXRpb24oZGVzY3JpcHRpb246ICJleHBvcnRPbmUiKQ0KICAgICAgICBzdG9yZS5leHBvcnRGb3JTaGFyaW5nKHRlbXBvcmFyeURpcmVjdG9yeTogdGVtcFJvb3QpIHsgdXJsIGluDQogICAgICAgICAgICBYQ1RBc3NlcnRFcXVhbCh1cmw/Lmxhc3RQYXRoQ29tcG9uZW50LCAiQ2FyV2l0aGluLTIwMjYtMTItMDIudHh0IikNCiAgICAgICAgICAgIGV4cG9ydE9uZS5mdWxmaWxsKCkNCiAgICAgICAgfQ0KICAgICAgICB3YWl0KGZvcjogW2V4cG9ydE9uZV0sIHRpbWVvdXQ6IDIpDQoNCiAgICAgICAgbGV0IHcyID0gZXhwZWN0YXRpb24oZGVzY3JpcHRpb246ICJ3MiIpDQogICAgICAgIHN0b3JlLmFwcGVuZCgiZGF5IHR3byBlbnRyeSIsIGRhdGU6IGRheTIpIHsgdzIuZnVsZmlsbCgpIH0NCiAgICAgICAgd2FpdChmb3I6IFt3Ml0sIHRpbWVvdXQ6IDIpDQoNCiAgICAgICAgbGV0IGV4cG9ydEFsbCA9IGV4cGVjdGF0aW9uKGRlc2NyaXB0aW9uOiAiZXhwb3J0QWxsIikNCiAgICAgICAgdmFyIGV4cG9ydGVkVVJMOiBVUkw/DQogICAgICAgIHN0b3JlLmV4cG9ydEZvclNoYXJpbmcodGVtcG9yYXJ5RGlyZWN0b3J5OiB0ZW1wUm9vdCkgeyB1cmwgaW4NCiAgICAgICAgICAgIGV4cG9ydGVkVVJMID0gdXJsDQogICAgICAgICAgICBleHBvcnRBbGwuZnVsZmlsbCgpDQogICAgICAgIH0NCiAgICAgICAgd2FpdChmb3I6IFtleHBvcnRBbGxdLCB0aW1lb3V0OiAyKQ0KDQogICAgICAgIGxldCBjb21iaW5lZCA9IHRyeSBTdHJpbmcoY29udGVudHNPZjogWENUVW53cmFwKGV4cG9ydGVkVVJMKSwgZW5jb2Rpbmc6IC51dGY4KQ0KICAgICAgICBsZXQgZmlyc3RJZHggPSB0cnkgWENUVW53cmFwKGNvbWJpbmVkLnJhbmdlKG9mOiAiZGF5IG9uZSBlbnRyeSIpKS5sb3dlckJvdW5kDQogICAgICAgIGxldCBzZWNvbmRJZHggPSB0cnkgWENUVW53cmFwKGNvbWJpbmVkLnJhbmdlKG9mOiAiZGF5IHR3byBlbnRyeSIpKS5sb3dlckJvdW5kDQogICAgICAgIFhDVEFzc2VydExlc3NUaGFuKGZpcnN0SWR4LCBzZWNvbmRJZHgpDQogICAgfQ0KfQ0K
+import XCTest
+@testable import TDSCarKitCore
+
+final class DiagnosticLogStoreTests: XCTestCase {
+    private var tempRoot: URL!
+    private var logDirectory: URL!
+    private var suiteName: String!
+    private var defaults: UserDefaults!
+    private var store: DiagnosticLogStore!
+
+    override func setUp() {
+        super.setUp()
+        tempRoot = FileManager.default.temporaryDirectory.appendingPathComponent("DiagnosticLogStoreTests-\(UUID().uuidString)", isDirectory: true)
+        logDirectory = tempRoot.appendingPathComponent("Diagnostics", isDirectory: true)
+        suiteName = "DiagnosticLogStoreTests.\(UUID().uuidString)"
+        defaults = UserDefaults(suiteName: suiteName)!
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(secondsFromGMT: 0)!
+        store = DiagnosticLogStore(directory: logDirectory, userDefaults: defaults, calendar: calendar)
+    }
+
+    override func tearDown() {
+        defaults.removePersistentDomain(forName: suiteName)
+        try? FileManager.default.removeItem(at: tempRoot)
+        super.tearDown()
+    }
+
+    func testDisabledDebugModeDoesNotPersistLogsToStorage() {
+        XCTAssertFalse(store.isDebugModeEnabled)
+        let done = expectation(description: "append skipped")
+        store.append("should not be stored") {
+            done.fulfill()
+        }
+        wait(for: [done], timeout: 2)
+
+        XCTAssertFalse(FileManager.default.fileExists(atPath: logDirectory.path))
+        XCTAssertEqual(store.storageSummary(), .init(totalBytes: 0, fileCount: 0))
+        XCTAssertTrue(store.listFiles().isEmpty)
+        XCTAssertEqual(DiagnosticLogStore.formatByteCount(0), "0 字节")
+    }
+
+    func testEnabledDebugModeRetainsCompleteEntriesWithinQuota() throws {
+        store.isDebugModeEnabled = true
+        let day1 = Date(timeIntervalSince1970: 1_796_256_000) // 2026-12-03T00:00:00Z
+        let longPayload = String(repeating: "A", count: 12_000)
+        let largeBlock = String(repeating: "B", count: 600_000)
+
+        let write1 = expectation(description: "write1")
+        let write2 = expectation(description: "write2")
+        let write3 = expectation(description: "write3")
+        store.append(#"first line password=secret123 {"pairingKey":"space secret"}"#, date: day1) { write1.fulfill() }
+        store.append(longPayload, date: day1) { write2.fulfill() }
+        store.append(largeBlock, date: day1) { write3.fulfill() }
+        wait(for: [write1, write2, write3], timeout: 5)
+
+        let summary = store.storageSummary()
+        XCTAssertEqual(summary.fileCount, 1)
+        XCTAssertGreaterThan(summary.totalBytes, 600_000)
+
+        let files = store.listFiles()
+        XCTAssertEqual(files.count, 1)
+        XCTAssertEqual(files[0].name, "CarWithin-2026-12-03.txt")
+
+        let content = try String(contentsOf: files[0].url, encoding: .utf8)
+        XCTAssertTrue(content.contains("first line password=<redacted>"))
+        XCTAssertFalse(content.contains("secret123"))
+        XCTAssertFalse(content.contains("space secret"))
+        XCTAssertTrue(content.contains(longPayload))
+        XCTAssertTrue(content.contains(largeBlock))
+
+        let previewExp = expectation(description: "readPreview")
+        store.readPreview(of: files[0].url, maxBytes: 16_384) { preview in
+            XCTAssertNotNil(preview)
+            XCTAssertTrue(preview?.isTruncated == true)
+            XCTAssertEqual(preview?.totalBytes, summary.totalBytes)
+            XCTAssertFalse(preview?.text.isEmpty ?? true)
+            previewExp.fulfill()
+        }
+        wait(for: [previewExp], timeout: 2)
+    }
+
+    func testDebugRetentionKeepsRecentEntriesAndFourDailyFiles() throws {
+        store.isDebugModeEnabled = true
+        let firstDay = Date(timeIntervalSince1970: 1_796_256_000)
+        for day in 0..<5 {
+            store.append("day \(day)", date: firstDay.addingTimeInterval(Double(day) * 86_400))
+        }
+        let today = firstDay.addingTimeInterval(4 * 86_400)
+        let payload = String(repeating: "測", count: 340_000)
+        for index in 0..<6 {
+            store.append("entry \(index): " + payload, date: today)
+        }
+        let files = store.listFiles()
+        XCTAssertEqual(files.count, 4)
+        XCTAssertFalse(files.contains { $0.name == DiagnosticLogStore.fileName(for: firstDay) })
+        let latest = try XCTUnwrap(files.first)
+        XCTAssertLessThanOrEqual(latest.sizeBytes, 4 * 1024 * 1024)
+        let contents = try String(contentsOf: latest.url, encoding: .utf8)
+        XCTAssertTrue(contents.hasPrefix("entry "))
+        XCTAssertTrue(contents.contains("entry 5: " + payload))
+    }
+
+    func testBasicRollingLogRemainsAvailableAfterDebugModeIsDisabled() {
+        let basicStore = DiagnosticLogStore(directory: logDirectory, userDefaults: defaults, keepsBasicLog: true)
+        basicStore.append("retained before debug mode")
+        XCTAssertEqual(basicStore.listFiles().map(\.name), ["current.log"])
+        basicStore.isDebugModeEnabled = true
+        basicStore.append("debug entry")
+        basicStore.isDebugModeEnabled = false
+        basicStore.append("retained after debug mode")
+        XCTAssertEqual(basicStore.storageSummary().fileCount, 2)
+    }
+
+    func testDisablingDebugModeStopsWritingWhilePreservingExistingUntilCleared() {
+        store.isDebugModeEnabled = true
+        let day1 = Date(timeIntervalSince1970: 1_796_256_000)
+
+        let write1 = expectation(description: "write1")
+        store.append("captured while enabled", date: day1) { write1.fulfill() }
+        wait(for: [write1], timeout: 2)
+        let initialBytes = store.storageSummary().totalBytes
+        XCTAssertGreaterThan(initialBytes, 0)
+
+        store.isDebugModeEnabled = false
+        let write2 = expectation(description: "write2")
+        store.append("must not be saved after disabling", date: day1) { write2.fulfill() }
+        wait(for: [write2], timeout: 2)
+        XCTAssertEqual(store.storageSummary().totalBytes, initialBytes)
+
+        let clearExp = expectation(description: "clear")
+        store.clear { clearExp.fulfill() }
+        wait(for: [clearExp], timeout: 2)
+        XCTAssertEqual(store.storageSummary(), .init(totalBytes: 0, fileCount: 0))
+        XCTAssertFalse(FileManager.default.fileExists(atPath: logDirectory.path))
+    }
+
+    func testExportForSharingSingleAndMultipleFiles() throws {
+        store.isDebugModeEnabled = true
+        let day1 = Date(timeIntervalSince1970: 1_796_169_600) // 2026-12-02
+        let day2 = Date(timeIntervalSince1970: 1_796_256_000) // 2026-12-03
+
+        let w1 = expectation(description: "w1")
+        store.append("day one entry", date: day1) { w1.fulfill() }
+        wait(for: [w1], timeout: 2)
+
+        let exportOne = expectation(description: "exportOne")
+        store.exportForSharing(temporaryDirectory: tempRoot) { url in
+            XCTAssertEqual(url?.lastPathComponent, "CarWithin-2026-12-02.txt")
+            exportOne.fulfill()
+        }
+        wait(for: [exportOne], timeout: 2)
+
+        let w2 = expectation(description: "w2")
+        store.append("day two entry", date: day2) { w2.fulfill() }
+        wait(for: [w2], timeout: 2)
+
+        let exportAll = expectation(description: "exportAll")
+        var exportedURL: URL?
+        store.exportForSharing(temporaryDirectory: tempRoot) { url in
+            exportedURL = url
+            exportAll.fulfill()
+        }
+        wait(for: [exportAll], timeout: 2)
+
+        let combined = try String(contentsOf: XCTUnwrap(exportedURL), encoding: .utf8)
+        let firstIdx = try XCTUnwrap(combined.range(of: "day one entry")).lowerBound
+        let secondIdx = try XCTUnwrap(combined.range(of: "day two entry")).lowerBound
+        XCTAssertLessThan(firstIdx, secondIdx)
+    }
+}

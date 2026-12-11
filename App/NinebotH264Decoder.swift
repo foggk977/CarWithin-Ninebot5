@@ -1,1 +1,240 @@
-Ly8g5Lmd5Y+3IDUg5a+4IEguMjY0IOino+eggeWZqO+8iOa6kOiHqiBuaW5lYm90X3Byb++8jOS7heS/neeVmSA1IOWvuOmTvui3r+aJgOmcgOmDqOWIhu+8ieOAgg0KaW1wb3J0IEFWRm91bmRhdGlvbg0KaW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBWaWRlb1Rvb2xib3gNCg0KcHJpdmF0ZSBmaW5hbCBjbGFzcyBOaW5lYm90SDI2NERlY29kZXJDYWxsYmFja0JveCB7DQogICAgdmFyIG91dHB1dDogKChDVlBpeGVsQnVmZmVyKSAtPiBWb2lkKT8NCiAgICB2YXIgZmFpbHVyZTogKChFcnJvcikgLT4gVm9pZCk/DQp9DQoNCnByaXZhdGUgbGV0IHRhaWxpbmdEZWNvbXByZXNzaW9uQ2FsbGJhY2s6IFZURGVjb21wcmVzc2lvbk91dHB1dENhbGxiYWNrID0geyByZWZlcmVuY2UsIF8sIHN0YXR1cywgXywgaW1hZ2VCdWZmZXIsIF8sIF8gaW4NCiAgICBndWFyZCBsZXQgcmVmZXJlbmNlIGVsc2UgeyByZXR1cm4gfQ0KICAgIGxldCBib3ggPSBVbm1hbmFnZWQ8TmluZWJvdEgyNjREZWNvZGVyQ2FsbGJhY2tCb3g+LmZyb21PcGFxdWUocmVmZXJlbmNlKS50YWtlVW5yZXRhaW5lZFZhbHVlKCkNCiAgICBndWFyZCBzdGF0dXMgPT0gbm9FcnIgZWxzZSB7DQogICAgICAgIGJveC5mYWlsdXJlPyhOaW5lYm90SDI2NERlY29kZXJFcnJvci5kZWNvZGUoc3RhdHVzKSkNCiAgICAgICAgcmV0dXJuDQogICAgfQ0KICAgIGd1YXJkIGxldCBpbWFnZUJ1ZmZlciBlbHNlIHsgcmV0dXJuIH0NCiAgICBib3gub3V0cHV0PyhpbWFnZUJ1ZmZlcikNCn0NCg0KZmluYWwgY2xhc3MgTmluZWJvdEgyNjREZWNvZGVyIHsNCiAgICBwcml2YXRlIHZhciBzZXNzaW9uOiBWVERlY29tcHJlc3Npb25TZXNzaW9uPw0KICAgIHByaXZhdGUgdmFyIGZvcm1hdERlc2NyaXB0aW9uOiBDTVZpZGVvRm9ybWF0RGVzY3JpcHRpb24/DQogICAgcHJpdmF0ZSBsZXQgY2FsbGJhY2tCb3ggPSBOaW5lYm90SDI2NERlY29kZXJDYWxsYmFja0JveCgpDQogICAgcHJpdmF0ZShzZXQpIHZhciBuYWxVbml0SGVhZGVyTGVuZ3RoID0gNA0KICAgIHByaXZhdGUoc2V0KSB2YXIgYmFja2VuZERlc2NyaXB0aW9uID0gQ1dMKCLns7vnu5/op6PnoIEiKQ0KDQogICAgaW5pdCgNCiAgICAgICAgY29uZmlndXJhdGlvbjogRGF0YSwNCiAgICAgICAgb3V0cHV0OiBAZXNjYXBpbmcgKENWUGl4ZWxCdWZmZXIpIC0+IFZvaWQsDQogICAgICAgIGZhaWx1cmU6IEBlc2NhcGluZyAoRXJyb3IpIC0+IFZvaWQNCiAgICApIHRocm93cyB7DQogICAgICAgIGNhbGxiYWNrQm94Lm91dHB1dCA9IG91dHB1dA0KICAgICAgICBjYWxsYmFja0JveC5mYWlsdXJlID0gZmFpbHVyZQ0KICAgICAgICB0cnkgY29uZmlndXJlKGNvbmZpZ3VyYXRpb246IGNvbmZpZ3VyYXRpb24pDQogICAgfQ0KDQogICAgZGVpbml0IHsgaW52YWxpZGF0ZSgpIH0NCg0KICAgIGZ1bmMgZGVjb2RlKF8gZGF0YTogRGF0YSwgcHJlc2VudGF0aW9uVGltZU1pY3Jvc2Vjb25kczogSW50NjQsIGlzS2V5ZnJhbWU6IEJvb2wpIHRocm93cyB7DQogICAgICAgIGd1YXJkIGxldCBzZXNzaW9uLCBsZXQgZm9ybWF0RGVzY3JpcHRpb24gZWxzZSB7IHRocm93IE5pbmVib3RIMjY0RGVjb2RlckVycm9yLmludmFsaWRhdGVkIH0NCg0KICAgICAgICB2YXIgYmxvY2tCdWZmZXI6IENNQmxvY2tCdWZmZXI/DQogICAgICAgIGxldCBjcmVhdGVCbG9ja1N0YXR1cyA9IENNQmxvY2tCdWZmZXJDcmVhdGVXaXRoTWVtb3J5QmxvY2soDQogICAgICAgICAgICBhbGxvY2F0b3I6IGtDRkFsbG9jYXRvckRlZmF1bHQsDQogICAgICAgICAgICBtZW1vcnlCbG9jazogbmlsLA0KICAgICAgICAgICAgYmxvY2tMZW5ndGg6IGRhdGEuY291bnQsDQogICAgICAgICAgICBibG9ja0FsbG9jYXRvcjoga0NGQWxsb2NhdG9yRGVmYXVsdCwNCiAgICAgICAgICAgIGN1c3RvbUJsb2NrU291cmNlOiBuaWwsDQogICAgICAgICAgICBvZmZzZXRUb0RhdGE6IDAsDQogICAgICAgICAgICBkYXRhTGVuZ3RoOiBkYXRhLmNvdW50LA0KICAgICAgICAgICAgZmxhZ3M6IDAsDQogICAgICAgICAgICBibG9ja0J1ZmZlck91dDogJmJsb2NrQnVmZmVyDQogICAgICAgICkNCiAgICAgICAgZ3VhcmQgY3JlYXRlQmxvY2tTdGF0dXMgPT0ga0NNQmxvY2tCdWZmZXJOb0VyciwgbGV0IGJsb2NrQnVmZmVyIGVsc2Ugew0KICAgICAgICAgICAgdGhyb3cgTmluZWJvdEgyNjREZWNvZGVyRXJyb3IuYmxvY2tCdWZmZXIoY3JlYXRlQmxvY2tTdGF0dXMpDQogICAgICAgIH0NCiAgICAgICAgbGV0IGNvcHlTdGF0dXMgPSBkYXRhLndpdGhVbnNhZmVCeXRlcyB7IGJ5dGVzIC0+IE9TU3RhdHVzIGluDQogICAgICAgICAgICBndWFyZCBsZXQgc291cmNlID0gYnl0ZXMuYmFzZUFkZHJlc3MgZWxzZSB7IHJldHVybiBrQ01CbG9ja0J1ZmZlckJhZExlbmd0aFBhcmFtZXRlckVyciB9DQogICAgICAgICAgICByZXR1cm4gQ01CbG9ja0J1ZmZlclJlcGxhY2VEYXRhQnl0ZXMoDQogICAgICAgICAgICAgICAgd2l0aDogc291cmNlLA0KICAgICAgICAgICAgICAgIGJsb2NrQnVmZmVyOiBibG9ja0J1ZmZlciwNCiAgICAgICAgICAgICAgICBvZmZzZXRJbnRvRGVzdGluYXRpb246IDAsDQogICAgICAgICAgICAgICAgZGF0YUxlbmd0aDogZGF0YS5jb3VudA0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQogICAgICAgIGd1YXJkIGNvcHlTdGF0dXMgPT0ga0NNQmxvY2tCdWZmZXJOb0VyciBlbHNlIHsgdGhyb3cgTmluZWJvdEgyNjREZWNvZGVyRXJyb3IuYmxvY2tDb3B5KGNvcHlTdGF0dXMpIH0NCg0KICAgICAgICB2YXIgdGltaW5nID0gQ01TYW1wbGVUaW1pbmdJbmZvKA0KICAgICAgICAgICAgZHVyYXRpb246IC5pbnZhbGlkLA0KICAgICAgICAgICAgcHJlc2VudGF0aW9uVGltZVN0YW1wOiBDTVRpbWUodmFsdWU6IHByZXNlbnRhdGlvblRpbWVNaWNyb3NlY29uZHMsIHRpbWVzY2FsZTogMV8wMDBfMDAwKSwNCiAgICAgICAgICAgIGRlY29kZVRpbWVTdGFtcDogLmludmFsaWQNCiAgICAgICAgKQ0KICAgICAgICB2YXIgc2FtcGxlU2l6ZSA9IGRhdGEuY291bnQNCiAgICAgICAgdmFyIHNhbXBsZUJ1ZmZlcjogQ01TYW1wbGVCdWZmZXI/DQogICAgICAgIGxldCBzYW1wbGVTdGF0dXMgPSBDTVNhbXBsZUJ1ZmZlckNyZWF0ZVJlYWR5KA0KICAgICAgICAgICAgYWxsb2NhdG9yOiBrQ0ZBbGxvY2F0b3JEZWZhdWx0LA0KICAgICAgICAgICAgZGF0YUJ1ZmZlcjogYmxvY2tCdWZmZXIsDQogICAgICAgICAgICBmb3JtYXREZXNjcmlwdGlvbjogZm9ybWF0RGVzY3JpcHRpb24sDQogICAgICAgICAgICBzYW1wbGVDb3VudDogMSwNCiAgICAgICAgICAgIHNhbXBsZVRpbWluZ0VudHJ5Q291bnQ6IDEsDQogICAgICAgICAgICBzYW1wbGVUaW1pbmdBcnJheTogJnRpbWluZywNCiAgICAgICAgICAgIHNhbXBsZVNpemVFbnRyeUNvdW50OiAxLA0KICAgICAgICAgICAgc2FtcGxlU2l6ZUFycmF5OiAmc2FtcGxlU2l6ZSwNCiAgICAgICAgICAgIHNhbXBsZUJ1ZmZlck91dDogJnNhbXBsZUJ1ZmZlcg0KICAgICAgICApDQogICAgICAgIGd1YXJkIHNhbXBsZVN0YXR1cyA9PSBub0VyciwgbGV0IHNhbXBsZUJ1ZmZlciBlbHNlIHsgdGhyb3cgTmluZWJvdEgyNjREZWNvZGVyRXJyb3Iuc2FtcGxlQnVmZmVyKHNhbXBsZVN0YXR1cykgfQ0KICAgICAgICBpZiAhaXNLZXlmcmFtZSB7DQogICAgICAgICAgICBDTVNldEF0dGFjaG1lbnQoDQogICAgICAgICAgICAgICAgc2FtcGxlQnVmZmVyLA0KICAgICAgICAgICAgICAgIGtleToga0NNU2FtcGxlQXR0YWNobWVudEtleV9Ob3RTeW5jLA0KICAgICAgICAgICAgICAgIHZhbHVlOiBrQ0ZCb29sZWFuVHJ1ZSwNCiAgICAgICAgICAgICAgICBhdHRhY2htZW50TW9kZToga0NNQXR0YWNobWVudE1vZGVfU2hvdWxkTm90UHJvcGFnYXRlDQogICAgICAgICAgICApDQogICAgICAgIH0NCg0KICAgICAgICB2YXIgaW5mb0ZsYWdzID0gVlREZWNvZGVJbmZvRmxhZ3MoKQ0KICAgICAgICBsZXQgZGVjb2RlU3RhdHVzID0gVlREZWNvbXByZXNzaW9uU2Vzc2lvbkRlY29kZUZyYW1lKA0KICAgICAgICAgICAgc2Vzc2lvbiwNCiAgICAgICAgICAgIHNhbXBsZUJ1ZmZlcjogc2FtcGxlQnVmZmVyLA0KICAgICAgICAgICAgZmxhZ3M6IFsuX0VuYWJsZUFzeW5jaHJvbm91c0RlY29tcHJlc3Npb24sIC5fMXhSZWFsVGltZVBsYXliYWNrXSwNCiAgICAgICAgICAgIGZyYW1lUmVmY29uOiBuaWwsDQogICAgICAgICAgICBpbmZvRmxhZ3NPdXQ6ICZpbmZvRmxhZ3MNCiAgICAgICAgKQ0KICAgICAgICBndWFyZCBkZWNvZGVTdGF0dXMgPT0gbm9FcnIgZWxzZSB7IHRocm93IE5pbmVib3RIMjY0RGVjb2RlckVycm9yLmRlY29kZShkZWNvZGVTdGF0dXMpIH0NCiAgICB9DQoNCiAgICAvLy8gQ2FsbGVkIG9uIHRoZSBkZWRpY2F0ZWQgZGVjb2RlIHdvcmtlciBzbyBWVCBjYW5ub3QgYnVpbGQgYW4gdW5ib3VuZGVkIGZyYW1lIGJhY2tsb2cuDQogICAgZnVuYyB3YWl0Rm9yRnJhbWVzKCkgew0KICAgICAgICBpZiBsZXQgc2Vzc2lvbiB7IFZURGVjb21wcmVzc2lvblNlc3Npb25XYWl0Rm9yQXN5bmNocm9ub3VzRnJhbWVzKHNlc3Npb24pIH0NCiAgICB9DQoNCiAgICBmdW5jIGludmFsaWRhdGUoKSB7DQogICAgICAgIGd1YXJkIGxldCBzZXNzaW9uIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBWVERlY29tcHJlc3Npb25TZXNzaW9uV2FpdEZvckFzeW5jaHJvbm91c0ZyYW1lcyhzZXNzaW9uKQ0KICAgICAgICBWVERlY29tcHJlc3Npb25TZXNzaW9uSW52YWxpZGF0ZShzZXNzaW9uKQ0KICAgICAgICBzZWxmLnNlc3Npb24gPSBuaWwNCiAgICAgICAgZm9ybWF0RGVzY3JpcHRpb24gPSBuaWwNCiAgICAgICAgY2FsbGJhY2tCb3gub3V0cHV0ID0gbmlsDQogICAgICAgIGNhbGxiYWNrQm94LmZhaWx1cmUgPSBuaWwNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgY29uZmlndXJlKGNvbmZpZ3VyYXRpb246IERhdGEpIHRocm93cyB7DQogICAgICAgIGxldCBwYXJzZWQgPSB0cnkgTmluZWJvdEFWQ0NvbmZpZ3VyYXRpb25SZWNvcmQoZGF0YTogY29uZmlndXJhdGlvbikNCiAgICAgICAgbmFsVW5pdEhlYWRlckxlbmd0aCA9IHBhcnNlZC5uYWxVbml0SGVhZGVyTGVuZ3RoDQogICAgICAgIGxldCByZXRhaW5lZFNldHMgPSBwYXJzZWQucGFyYW1ldGVyU2V0cy5tYXAgeyAkMCBhcyBOU0RhdGEgfQ0KICAgICAgICB2YXIgcG9pbnRlcnMgPSByZXRhaW5lZFNldHMubWFwIHsgJDAuYnl0ZXMuYXNzdW1pbmdNZW1vcnlCb3VuZCh0bzogVUludDguc2VsZikgfQ0KICAgICAgICB2YXIgc2l6ZXMgPSByZXRhaW5lZFNldHMubWFwKFwubGVuZ3RoKQ0KICAgICAgICB2YXIgZGVzY3JpcHRpb246IENNRm9ybWF0RGVzY3JpcHRpb24/DQogICAgICAgIGxldCBmb3JtYXRTdGF0dXMgPSBDTVZpZGVvRm9ybWF0RGVzY3JpcHRpb25DcmVhdGVGcm9tSDI2NFBhcmFtZXRlclNldHMoDQogICAgICAgICAgICBhbGxvY2F0b3I6IGtDRkFsbG9jYXRvckRlZmF1bHQsDQogICAgICAgICAgICBwYXJhbWV0ZXJTZXRDb3VudDogcG9pbnRlcnMuY291bnQsDQogICAgICAgICAgICBwYXJhbWV0ZXJTZXRQb2ludGVyczogJnBvaW50ZXJzLA0KICAgICAgICAgICAgcGFyYW1ldGVyU2V0U2l6ZXM6ICZzaXplcywNCiAgICAgICAgICAgIG5hbFVuaXRIZWFkZXJMZW5ndGg6IEludDMyKHBhcnNlZC5uYWxVbml0SGVhZGVyTGVuZ3RoKSwNCiAgICAgICAgICAgIGZvcm1hdERlc2NyaXB0aW9uT3V0OiAmZGVzY3JpcHRpb24NCiAgICAgICAgKQ0KICAgICAgICBndWFyZCBmb3JtYXRTdGF0dXMgPT0gbm9FcnIsIGxldCBkZXNjcmlwdGlvbiBlbHNlIHsgdGhyb3cgTmluZWJvdEgyNjREZWNvZGVyRXJyb3IuZm9ybWF0KGZvcm1hdFN0YXR1cykgfQ0KICAgICAgICBmb3JtYXREZXNjcmlwdGlvbiA9IGRlc2NyaXB0aW9uDQoNCiAgICAgICAgbGV0IGF0dHJpYnV0ZXM6IFtDRlN0cmluZzogQW55XSA9IFsNCiAgICAgICAgICAgIGtDVlBpeGVsQnVmZmVyUGl4ZWxGb3JtYXRUeXBlS2V5OiBrQ1ZQaXhlbEZvcm1hdFR5cGVfMzJCR1JBLA0KICAgICAgICAgICAga0NWUGl4ZWxCdWZmZXJJT1N1cmZhY2VQcm9wZXJ0aWVzS2V5OiBbOl0gYXMgQ0ZEaWN0aW9uYXJ5LA0KICAgICAgICAgICAga0NWUGl4ZWxCdWZmZXJNZXRhbENvbXBhdGliaWxpdHlLZXk6IHRydWUNCiAgICAgICAgXQ0KICAgICAgICB2YXIgcmVjb3JkID0gVlREZWNvbXByZXNzaW9uT3V0cHV0Q2FsbGJhY2tSZWNvcmQoDQogICAgICAgICAgICBkZWNvbXByZXNzaW9uT3V0cHV0Q2FsbGJhY2s6IHRhaWxpbmdEZWNvbXByZXNzaW9uQ2FsbGJhY2ssDQogICAgICAgICAgICBkZWNvbXByZXNzaW9uT3V0cHV0UmVmQ29uOiBVbm1hbmFnZWQucGFzc1VucmV0YWluZWQoY2FsbGJhY2tCb3gpLnRvT3BhcXVlKCkNCiAgICAgICAgKQ0KICAgICAgICAvLyBpT1MgbWF5IGludmFsaWRhdGUgYSBoYXJkd2FyZSBkZWNvZGVyIHdoZW4gdGhlIHBob25lIGxvY2tzLiBUaGlzIGxvdy1yZXNvbHV0aW9uDQogICAgICAgIC8vIHNlY29uZGFyeSBvdXRwdXQgdXNlcyB0aGUgc3lzdGVtIHNvZnR3YXJlIGRlY29kZXIgd2hlcmUgdGhlIHB1YmxpYyBzd2l0Y2ggZXhpc3RzLg0KICAgICAgICB2YXIgc3BlY2lmaWNhdGlvbjogQ0ZEaWN0aW9uYXJ5Pw0KICAgICAgICBpZiAjYXZhaWxhYmxlKGlPUyAxNy4wLCBtYWNPUyAxMC45LCAqKSB7DQogICAgICAgICAgICBzcGVjaWZpY2F0aW9uID0gW2tWVFZpZGVvRGVjb2RlclNwZWNpZmljYXRpb25fRW5hYmxlSGFyZHdhcmVBY2NlbGVyYXRlZFZpZGVvRGVjb2RlcjogZmFsc2VdIGFzIENGRGljdGlvbmFyeQ0KICAgICAgICB9DQogICAgICAgIHZhciBjcmVhdGVkOiBWVERlY29tcHJlc3Npb25TZXNzaW9uPw0KICAgICAgICBsZXQgc2Vzc2lvblN0YXR1cyA9IFZURGVjb21wcmVzc2lvblNlc3Npb25DcmVhdGUoDQogICAgICAgICAgICBhbGxvY2F0b3I6IGtDRkFsbG9jYXRvckRlZmF1bHQsDQogICAgICAgICAgICBmb3JtYXREZXNjcmlwdGlvbjogZGVzY3JpcHRpb24sDQogICAgICAgICAgICBkZWNvZGVyU3BlY2lmaWNhdGlvbjogc3BlY2lmaWNhdGlvbiwNCiAgICAgICAgICAgIGltYWdlQnVmZmVyQXR0cmlidXRlczogYXR0cmlidXRlcyBhcyBDRkRpY3Rpb25hcnksDQogICAgICAgICAgICBvdXRwdXRDYWxsYmFjazogJnJlY29yZCwNCiAgICAgICAgICAgIGRlY29tcHJlc3Npb25TZXNzaW9uT3V0OiAmY3JlYXRlZA0KICAgICAgICApDQogICAgICAgIGd1YXJkIHNlc3Npb25TdGF0dXMgPT0gbm9FcnIsIGxldCBjcmVhdGVkIGVsc2UgeyB0aHJvdyBOaW5lYm90SDI2NERlY29kZXJFcnJvci5jcmVhdGUoc2Vzc2lvblN0YXR1cykgfQ0KICAgICAgICBzZXNzaW9uID0gY3JlYXRlZA0KICAgICAgICBpZiAjYXZhaWxhYmxlKGlPUyAxNy4wLCBtYWNPUyAxMC45LCAqKSB7DQogICAgICAgICAgICB2YXIgdmFsdWU6IFVubWFuYWdlZDxDRkJvb2xlYW4+Pw0KICAgICAgICAgICAgbGV0IHF1ZXJpZWQgPSBWVFNlc3Npb25Db3B5UHJvcGVydHkoY3JlYXRlZCwga2V5OiBrVlREZWNvbXByZXNzaW9uUHJvcGVydHlLZXlfVXNpbmdIYXJkd2FyZUFjY2VsZXJhdGVkVmlkZW9EZWNvZGVyLA0KICAgICAgICAgICAgICAgIGFsbG9jYXRvcjogbmlsLCB2YWx1ZU91dDogJnZhbHVlKQ0KICAgICAgICAgICAgaWYgcXVlcmllZCA9PSBub0VyciwgbGV0IHZhbHVlIHsNCiAgICAgICAgICAgICAgICBiYWNrZW5kRGVzY3JpcHRpb24gPSBDRkJvb2xlYW5HZXRWYWx1ZSh2YWx1ZS50YWtlUmV0YWluZWRWYWx1ZSgpKSA/IENXTCgi56Gs5Lu26Kej56CBIikgOiBDV0woIkNQVSDova/ku7bop6PnoIEiKQ0KICAgICAgICAgICAgfSBlbHNlIHsgYmFja2VuZERlc2NyaXB0aW9uID0gQ1dMKCLor7fmsYIgQ1BVIOi9r+S7tuino+egge+8iOezu+e7n+acquaPkOS+m+exu+Wei+afpeivou+8iSIpIH0NCiAgICAgICAgfQ0KICAgICAgICBfID0gVlRTZXNzaW9uU2V0UHJvcGVydHkoY3JlYXRlZCwga2V5OiBrVlREZWNvbXByZXNzaW9uUHJvcGVydHlLZXlfUmVhbFRpbWUsIHZhbHVlOiBrQ0ZCb29sZWFuVHJ1ZSkNCiAgICB9DQp9DQoNCnByaXZhdGUgc3RydWN0IE5pbmVib3RBVkNDb25maWd1cmF0aW9uUmVjb3JkIHsNCiAgICBsZXQgbmFsVW5pdEhlYWRlckxlbmd0aDogSW50DQogICAgbGV0IHBhcmFtZXRlclNldHM6IFtEYXRhXQ0KDQogICAgaW5pdChkYXRhOiBEYXRhKSB0aHJvd3Mgew0KICAgICAgICBsZXQgYnl0ZXMgPSBbVUludDhdKGRhdGEpDQogICAgICAgIGd1YXJkIGJ5dGVzLmNvdW50ID49IDcsIGJ5dGVzWzBdID09IDEgZWxzZSB7IHRocm93IE5pbmVib3RIMjY0RGVjb2RlckVycm9yLmludmFsaWRDb25maWd1cmF0aW9uIH0NCiAgICAgICAgbmFsVW5pdEhlYWRlckxlbmd0aCA9IEludChieXRlc1s0XSAmIDB4MDMpICsgMQ0KICAgICAgICB2YXIgaW5kZXggPSA1DQogICAgICAgIGxldCBzcHNDb3VudCA9IEludChieXRlc1tpbmRleF0gJiAweDFmKQ0KICAgICAgICBpbmRleCArPSAxDQogICAgICAgIHZhciBzZXRzOiBbRGF0YV0gPSBbXQ0KICAgICAgICBmb3IgXyBpbiAwLi48c3BzQ291bnQgew0KICAgICAgICAgICAgc2V0cy5hcHBlbmQodHJ5IFNlbGYucmVhZFBhcmFtZXRlclNldChieXRlcywgaW5kZXg6ICZpbmRleCkpDQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgaW5kZXggPCBieXRlcy5jb3VudCBlbHNlIHsgdGhyb3cgTmluZWJvdEgyNjREZWNvZGVyRXJyb3IuaW52YWxpZENvbmZpZ3VyYXRpb24gfQ0KICAgICAgICBsZXQgcHBzQ291bnQgPSBJbnQoYnl0ZXNbaW5kZXhdKQ0KICAgICAgICBpbmRleCArPSAxDQogICAgICAgIGZvciBfIGluIDAuLjxwcHNDb3VudCB7DQogICAgICAgICAgICBzZXRzLmFwcGVuZCh0cnkgU2VsZi5yZWFkUGFyYW1ldGVyU2V0KGJ5dGVzLCBpbmRleDogJmluZGV4KSkNCiAgICAgICAgfQ0KICAgICAgICBndWFyZCBzcHNDb3VudCA+IDAsIHBwc0NvdW50ID4gMCBlbHNlIHsgdGhyb3cgTmluZWJvdEgyNjREZWNvZGVyRXJyb3IubWlzc2luZ1BhcmFtZXRlclNldHMgfQ0KICAgICAgICBwYXJhbWV0ZXJTZXRzID0gc2V0cw0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgcmVhZFBhcmFtZXRlclNldChfIGJ5dGVzOiBbVUludDhdLCBpbmRleDogaW5vdXQgSW50KSB0aHJvd3MgLT4gRGF0YSB7DQogICAgICAgIGd1YXJkIGluZGV4ICsgMiA8PSBieXRlcy5jb3VudCBlbHNlIHsgdGhyb3cgTmluZWJvdEgyNjREZWNvZGVyRXJyb3IuaW52YWxpZENvbmZpZ3VyYXRpb24gfQ0KICAgICAgICBsZXQgY291bnQgPSBJbnQoYnl0ZXNbaW5kZXhdKSA8PCA4IHwgSW50KGJ5dGVzW2luZGV4ICsgMV0pDQogICAgICAgIGluZGV4ICs9IDINCiAgICAgICAgZ3VhcmQgY291bnQgPiAwLCBpbmRleCArIGNvdW50IDw9IGJ5dGVzLmNvdW50IGVsc2UgeyB0aHJvdyBOaW5lYm90SDI2NERlY29kZXJFcnJvci5pbnZhbGlkQ29uZmlndXJhdGlvbiB9DQogICAgICAgIGxldCByZXN1bHQgPSBEYXRhKGJ5dGVzW2luZGV4Li48KGluZGV4ICsgY291bnQpXSkNCiAgICAgICAgaW5kZXggKz0gY291bnQNCiAgICAgICAgcmV0dXJuIHJlc3VsdA0KICAgIH0NCn0NCg0KZW51bSBOaW5lYm90SDI2NERlY29kZXJFcnJvcjogTG9jYWxpemVkRXJyb3Igew0KICAgIGNhc2UgaW52YWxpZENvbmZpZ3VyYXRpb24NCiAgICBjYXNlIG1pc3NpbmdQYXJhbWV0ZXJTZXRzDQogICAgY2FzZSBmb3JtYXQoT1NTdGF0dXMpDQogICAgY2FzZSBjcmVhdGUoT1NTdGF0dXMpDQogICAgY2FzZSBibG9ja0J1ZmZlcihPU1N0YXR1cykNCiAgICBjYXNlIGJsb2NrQ29weShPU1N0YXR1cykNCiAgICBjYXNlIHNhbXBsZUJ1ZmZlcihPU1N0YXR1cykNCiAgICBjYXNlIGRlY29kZShPU1N0YXR1cykNCiAgICBjYXNlIGludmFsaWRhdGVkDQoNCiAgICB2YXIgZXJyb3JEZXNjcmlwdGlvbjogU3RyaW5nPyB7DQogICAgICAgIHN3aXRjaCBzZWxmIHsNCiAgICAgICAgY2FzZSAuaW52YWxpZENvbmZpZ3VyYXRpb246IENXTCgi5Luq6KGo6L6T5Ye6IEguMjY0IOmFjee9ruS4jeaYr+acieaViOeahCBhdmNDIOaVsOaNriIpDQogICAgICAgIGNhc2UgLm1pc3NpbmdQYXJhbWV0ZXJTZXRzOiBDV0woIuS7quihqOi+k+WHuiBILjI2NCDphY3nva7nvLrlsJEgU1BTL1BQUyIpDQogICAgICAgIGNhc2UgLmZvcm1hdChsZXQgY29kZSk6IENXTCgi5Yib5bu6IEguMjY0IOino+eggeagvOW8j+Wksei0pe+8iHsxfe+8iSIsIFtTdHJpbmcoZGVzY3JpYmluZzogY29kZSldKQ0KICAgICAgICBjYXNlIC5jcmVhdGUobGV0IGNvZGUpOiBDV0woIuWIm+W7uiBWaWRlb1Rvb2xib3gg6Kej56CB5Zmo5aSx6LSl77yIezF977yJIiwgW1N0cmluZyhkZXNjcmliaW5nOiBjb2RlKV0pDQogICAgICAgIGNhc2UgLmJsb2NrQnVmZmVyKGxldCBjb2RlKTogQ1dMKCLliJvlu7rop4bpopHljovnvKnmlbDmja7lnZflpLHotKXvvIh7MX3vvIkiLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGNvZGUpXSkNCiAgICAgICAgY2FzZSAuYmxvY2tDb3B5KGxldCBjb2RlKTogQ1dMKCLlpI3liLbop4bpopHljovnvKnmlbDmja7lpLHotKXvvIh7MX3vvIkiLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGNvZGUpXSkNCiAgICAgICAgY2FzZSAuc2FtcGxlQnVmZmVyKGxldCBjb2RlKTogQ1dMKCLliJvlu7rop4bpopHmoLfmnKzlpLHotKXvvIh7MX3vvIkiLCBbU3RyaW5nKGRlc2NyaWJpbmc6IGNvZGUpXSkNCiAgICAgICAgY2FzZSAuZGVjb2RlKGxldCBjb2RlKTogQ1dMKCJWaWRlb1Rvb2xib3gg6Kej56CB5aSx6LSl77yIezF977yJIiwgW1N0cmluZyhkZXNjcmliaW5nOiBjb2RlKV0pDQogICAgICAgIGNhc2UgLmludmFsaWRhdGVkOiBDV0woIkguMjY0IOino+eggeWZqOW3suWBnOatoiIpDQogICAgICAgIH0NCiAgICB9DQp9DQo=
+// 九号 5 寸 H.264 解码器（源自 ninebot_pro，仅保留 5 寸链路所需部分）。
+import AVFoundation
+import Foundation
+import VideoToolbox
+
+private final class NinebotH264DecoderCallbackBox {
+    var output: ((CVPixelBuffer) -> Void)?
+    var failure: ((Error) -> Void)?
+}
+
+private let tailingDecompressionCallback: VTDecompressionOutputCallback = { reference, _, status, _, imageBuffer, _, _ in
+    guard let reference else { return }
+    let box = Unmanaged<NinebotH264DecoderCallbackBox>.fromOpaque(reference).takeUnretainedValue()
+    guard status == noErr else {
+        box.failure?(NinebotH264DecoderError.decode(status))
+        return
+    }
+    guard let imageBuffer else { return }
+    box.output?(imageBuffer)
+}
+
+final class NinebotH264Decoder {
+    private var session: VTDecompressionSession?
+    private var formatDescription: CMVideoFormatDescription?
+    private let callbackBox = NinebotH264DecoderCallbackBox()
+    private(set) var nalUnitHeaderLength = 4
+    private(set) var backendDescription = CWL("系统解码")
+
+    init(
+        configuration: Data,
+        output: @escaping (CVPixelBuffer) -> Void,
+        failure: @escaping (Error) -> Void
+    ) throws {
+        callbackBox.output = output
+        callbackBox.failure = failure
+        try configure(configuration: configuration)
+    }
+
+    deinit { invalidate() }
+
+    func decode(_ data: Data, presentationTimeMicroseconds: Int64, isKeyframe: Bool) throws {
+        guard let session, let formatDescription else { throw NinebotH264DecoderError.invalidated }
+
+        var blockBuffer: CMBlockBuffer?
+        let createBlockStatus = CMBlockBufferCreateWithMemoryBlock(
+            allocator: kCFAllocatorDefault,
+            memoryBlock: nil,
+            blockLength: data.count,
+            blockAllocator: kCFAllocatorDefault,
+            customBlockSource: nil,
+            offsetToData: 0,
+            dataLength: data.count,
+            flags: 0,
+            blockBufferOut: &blockBuffer
+        )
+        guard createBlockStatus == kCMBlockBufferNoErr, let blockBuffer else {
+            throw NinebotH264DecoderError.blockBuffer(createBlockStatus)
+        }
+        let copyStatus = data.withUnsafeBytes { bytes -> OSStatus in
+            guard let source = bytes.baseAddress else { return kCMBlockBufferBadLengthParameterErr }
+            return CMBlockBufferReplaceDataBytes(
+                with: source,
+                blockBuffer: blockBuffer,
+                offsetIntoDestination: 0,
+                dataLength: data.count
+            )
+        }
+        guard copyStatus == kCMBlockBufferNoErr else { throw NinebotH264DecoderError.blockCopy(copyStatus) }
+
+        var timing = CMSampleTimingInfo(
+            duration: .invalid,
+            presentationTimeStamp: CMTime(value: presentationTimeMicroseconds, timescale: 1_000_000),
+            decodeTimeStamp: .invalid
+        )
+        var sampleSize = data.count
+        var sampleBuffer: CMSampleBuffer?
+        let sampleStatus = CMSampleBufferCreateReady(
+            allocator: kCFAllocatorDefault,
+            dataBuffer: blockBuffer,
+            formatDescription: formatDescription,
+            sampleCount: 1,
+            sampleTimingEntryCount: 1,
+            sampleTimingArray: &timing,
+            sampleSizeEntryCount: 1,
+            sampleSizeArray: &sampleSize,
+            sampleBufferOut: &sampleBuffer
+        )
+        guard sampleStatus == noErr, let sampleBuffer else { throw NinebotH264DecoderError.sampleBuffer(sampleStatus) }
+        if !isKeyframe {
+            CMSetAttachment(
+                sampleBuffer,
+                key: kCMSampleAttachmentKey_NotSync,
+                value: kCFBooleanTrue,
+                attachmentMode: kCMAttachmentMode_ShouldNotPropagate
+            )
+        }
+
+        var infoFlags = VTDecodeInfoFlags()
+        let decodeStatus = VTDecompressionSessionDecodeFrame(
+            session,
+            sampleBuffer: sampleBuffer,
+            flags: [._EnableAsynchronousDecompression, ._1xRealTimePlayback],
+            frameRefcon: nil,
+            infoFlagsOut: &infoFlags
+        )
+        guard decodeStatus == noErr else { throw NinebotH264DecoderError.decode(decodeStatus) }
+    }
+
+    /// Called on the dedicated decode worker so VT cannot build an unbounded frame backlog.
+    func waitForFrames() {
+        if let session { VTDecompressionSessionWaitForAsynchronousFrames(session) }
+    }
+
+    func invalidate() {
+        guard let session else { return }
+        VTDecompressionSessionWaitForAsynchronousFrames(session)
+        VTDecompressionSessionInvalidate(session)
+        self.session = nil
+        formatDescription = nil
+        callbackBox.output = nil
+        callbackBox.failure = nil
+    }
+
+    private func configure(configuration: Data) throws {
+        let parsed = try NinebotAVCConfigurationRecord(data: configuration)
+        nalUnitHeaderLength = parsed.nalUnitHeaderLength
+        let retainedSets = parsed.parameterSets.map { $0 as NSData }
+        var pointers = retainedSets.map { $0.bytes.assumingMemoryBound(to: UInt8.self) }
+        var sizes = retainedSets.map(\.length)
+        var description: CMFormatDescription?
+        let formatStatus = CMVideoFormatDescriptionCreateFromH264ParameterSets(
+            allocator: kCFAllocatorDefault,
+            parameterSetCount: pointers.count,
+            parameterSetPointers: &pointers,
+            parameterSetSizes: &sizes,
+            nalUnitHeaderLength: Int32(parsed.nalUnitHeaderLength),
+            formatDescriptionOut: &description
+        )
+        guard formatStatus == noErr, let description else { throw NinebotH264DecoderError.format(formatStatus) }
+        formatDescription = description
+
+        let attributes: [CFString: Any] = [
+            kCVPixelBufferPixelFormatTypeKey: kCVPixelFormatType_32BGRA,
+            kCVPixelBufferIOSurfacePropertiesKey: [:] as CFDictionary,
+            kCVPixelBufferMetalCompatibilityKey: true
+        ]
+        var record = VTDecompressionOutputCallbackRecord(
+            decompressionOutputCallback: tailingDecompressionCallback,
+            decompressionOutputRefCon: Unmanaged.passUnretained(callbackBox).toOpaque()
+        )
+        // iOS may invalidate a hardware decoder when the phone locks. This low-resolution
+        // secondary output uses the system software decoder where the public switch exists.
+        var specification: CFDictionary?
+        if #available(iOS 17.0, macOS 10.9, *) {
+            specification = [kVTVideoDecoderSpecification_EnableHardwareAcceleratedVideoDecoder: false] as CFDictionary
+        }
+        var created: VTDecompressionSession?
+        let sessionStatus = VTDecompressionSessionCreate(
+            allocator: kCFAllocatorDefault,
+            formatDescription: description,
+            decoderSpecification: specification,
+            imageBufferAttributes: attributes as CFDictionary,
+            outputCallback: &record,
+            decompressionSessionOut: &created
+        )
+        guard sessionStatus == noErr, let created else { throw NinebotH264DecoderError.create(sessionStatus) }
+        session = created
+        if #available(iOS 17.0, macOS 10.9, *) {
+            var value: Unmanaged<CFBoolean>?
+            let queried = VTSessionCopyProperty(created, key: kVTDecompressionPropertyKey_UsingHardwareAcceleratedVideoDecoder,
+                allocator: nil, valueOut: &value)
+            if queried == noErr, let value {
+                backendDescription = CFBooleanGetValue(value.takeRetainedValue()) ? CWL("硬件解码") : CWL("CPU 软件解码")
+            } else { backendDescription = CWL("请求 CPU 软件解码（系统未提供类型查询）") }
+        }
+        _ = VTSessionSetProperty(created, key: kVTDecompressionPropertyKey_RealTime, value: kCFBooleanTrue)
+    }
+}
+
+private struct NinebotAVCConfigurationRecord {
+    let nalUnitHeaderLength: Int
+    let parameterSets: [Data]
+
+    init(data: Data) throws {
+        let bytes = [UInt8](data)
+        guard bytes.count >= 7, bytes[0] == 1 else { throw NinebotH264DecoderError.invalidConfiguration }
+        nalUnitHeaderLength = Int(bytes[4] & 0x03) + 1
+        var index = 5
+        let spsCount = Int(bytes[index] & 0x1f)
+        index += 1
+        var sets: [Data] = []
+        for _ in 0..<spsCount {
+            sets.append(try Self.readParameterSet(bytes, index: &index))
+        }
+        guard index < bytes.count else { throw NinebotH264DecoderError.invalidConfiguration }
+        let ppsCount = Int(bytes[index])
+        index += 1
+        for _ in 0..<ppsCount {
+            sets.append(try Self.readParameterSet(bytes, index: &index))
+        }
+        guard spsCount > 0, ppsCount > 0 else { throw NinebotH264DecoderError.missingParameterSets }
+        parameterSets = sets
+    }
+
+    private static func readParameterSet(_ bytes: [UInt8], index: inout Int) throws -> Data {
+        guard index + 2 <= bytes.count else { throw NinebotH264DecoderError.invalidConfiguration }
+        let count = Int(bytes[index]) << 8 | Int(bytes[index + 1])
+        index += 2
+        guard count > 0, index + count <= bytes.count else { throw NinebotH264DecoderError.invalidConfiguration }
+        let result = Data(bytes[index..<(index + count)])
+        index += count
+        return result
+    }
+}
+
+enum NinebotH264DecoderError: LocalizedError {
+    case invalidConfiguration
+    case missingParameterSets
+    case format(OSStatus)
+    case create(OSStatus)
+    case blockBuffer(OSStatus)
+    case blockCopy(OSStatus)
+    case sampleBuffer(OSStatus)
+    case decode(OSStatus)
+    case invalidated
+
+    var errorDescription: String? {
+        switch self {
+        case .invalidConfiguration: CWL("仪表输出 H.264 配置不是有效的 avcC 数据")
+        case .missingParameterSets: CWL("仪表输出 H.264 配置缺少 SPS/PPS")
+        case .format(let code): CWL("创建 H.264 解码格式失败（{1}）", [String(describing: code)])
+        case .create(let code): CWL("创建 VideoToolbox 解码器失败（{1}）", [String(describing: code)])
+        case .blockBuffer(let code): CWL("创建视频压缩数据块失败（{1}）", [String(describing: code)])
+        case .blockCopy(let code): CWL("复制视频压缩数据失败（{1}）", [String(describing: code)])
+        case .sampleBuffer(let code): CWL("创建视频样本失败（{1}）", [String(describing: code)])
+        case .decode(let code): CWL("VideoToolbox 解码失败（{1}）", [String(describing: code)])
+        case .invalidated: CWL("H.264 解码器已停止")
+        }
+    }
+}

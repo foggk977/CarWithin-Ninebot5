@@ -1,1 +1,165 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBDb3JlQmx1ZXRvb3RoDQoNCi8vLyBCbHVldG9vdGggZGlzY292ZXJ5IGFuZCBoYW5kb2ZmLiBSdW5zIG9uIHRoZSBtYWluIHF1ZXVlL3J1biBsb29wLg0KZmluYWwgY2xhc3MgQkxFQm9vdHN0cmFwOiBOU09iamVjdCwgQ0JQZXJpcGhlcmFsTWFuYWdlckRlbGVnYXRlLCBTdHJlYW1EZWxlZ2F0ZSB7DQogICAgLy8gVXNlIHRoZSBmdWxsIFVVSUQgZm9yIEdBVFQgcmVnaXN0cmF0aW9uIGFuZCB0aGUgc2hvcnQgVVVJRCBmb3IgYWR2ZXJ0aXNpbmcuDQogICAgcHJpdmF0ZSBsZXQgc2VydmljZUlEID0gQ0JVVUlEKHN0cmluZzogIjAwMDBGQzk0LTAwMDAtMTAwMC04MDAwLTAwODA1RjlCMzRGQiIpDQogICAgcHJpdmF0ZSBsZXQgYWR2ZXJ0aXNlZFNlcnZpY2VJRCA9IENCVVVJRChzdHJpbmc6ICJGQzk0IikNCiAgICBwcml2YXRlIGxldCBwc21JRCA9IENCVVVJRChzdHJpbmc6ICJGMjBCRkNEQi1CNUIxLTQ4NEYtQUZCQS0yOURERTg2Qzk3MkUiKQ0KICAgIHByaXZhdGUgdmFyIG1hbmFnZXI6IENCUGVyaXBoZXJhbE1hbmFnZXI/DQogICAgcHJpdmF0ZSB2YXIgY2hhcmFjdGVyaXN0aWM6IENCTXV0YWJsZUNoYXJhY3RlcmlzdGljPw0KICAgIHByaXZhdGUgdmFyIHBzbTogQ0JMMkNBUFBTTT8NCiAgICBwcml2YXRlIHZhciBjaGFubmVsOiBDQkwyQ0FQQ2hhbm5lbD8NCiAgICBwcml2YXRlIHZhciBjb25maWd1cmF0aW9uOiBSZWNlaXZlckNvbmZpZ3VyYXRpb24/DQogICAgcHJpdmF0ZSB2YXIgcGVuZGluZyA9IERhdGEoKQ0KICAgIHByaXZhdGUgdmFyIHBhcnNlciA9IEJMRUZyYW1lUGFyc2VyKCkNCiAgICBwcml2YXRlIHZhciBhY3RpdmUgPSBmYWxzZQ0KICAgIHZhciBvbkxvZzogKChTdHJpbmcpIC0+IFZvaWQpPw0KICAgIHZhciBvbkZhaWx1cmU6ICgoU3RyaW5nKSAtPiBWb2lkKT8NCiAgICB2YXIgb25BZHZlcnRpc2luZzogKCgpIC0+IFZvaWQpPw0KDQogICAgZnVuYyBzdGFydChjb25maWd1cmF0aW9uOiBSZWNlaXZlckNvbmZpZ3VyYXRpb24pIHsNCiAgICAgICAgc3RvcCgpOyBhY3RpdmUgPSB0cnVlOyBzZWxmLmNvbmZpZ3VyYXRpb24gPSBjb25maWd1cmF0aW9uDQogICAgICAgIG1hbmFnZXIgPSBDQlBlcmlwaGVyYWxNYW5hZ2VyKGRlbGVnYXRlOiBzZWxmLCBxdWV1ZTogLm1haW4pDQogICAgfQ0KICAgIGZ1bmMgc3RvcCgpIHsNCiAgICAgICAgYWN0aXZlID0gZmFsc2UNCiAgICAgICAgY2xvc2VDaGFubmVsKCkNCiAgICAgICAgbWFuYWdlcj8uc3RvcEFkdmVydGlzaW5nKCkNCiAgICAgICAgaWYgbGV0IHBzbSB7IG1hbmFnZXI/LnVucHVibGlzaEwyQ0FQQ2hhbm5lbChwc20pIH0NCiAgICAgICAgbWFuYWdlcj8ucmVtb3ZlQWxsU2VydmljZXMoKTsgbWFuYWdlcj8uZGVsZWdhdGUgPSBuaWw7IG1hbmFnZXIgPSBuaWwNCiAgICAgICAgcHNtID0gbmlsOyBjaGFyYWN0ZXJpc3RpYyA9IG5pbDsgY29uZmlndXJhdGlvbiA9IG5pbA0KICAgIH0NCiAgICBmdW5jIHBlcmlwaGVyYWxNYW5hZ2VyRGlkVXBkYXRlU3RhdGUoXyBwZXJpcGhlcmFsOiBDQlBlcmlwaGVyYWxNYW5hZ2VyKSB7DQogICAgICAgIGd1YXJkIGFjdGl2ZSwgcGVyaXBoZXJhbCA9PT0gbWFuYWdlciBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgc3dpdGNoIHBlcmlwaGVyYWwuc3RhdGUgew0KICAgICAgICBjYXNlIC5wb3dlcmVkT246IHBlcmlwaGVyYWwucHVibGlzaEwyQ0FQQ2hhbm5lbCh3aXRoRW5jcnlwdGlvbjogZmFsc2UpDQogICAgICAgIGNhc2UgLnVuYXV0aG9yaXplZDogZmFpbChDV0woIuiTneeJmeadg+mZkOiiq+aLkue7neOAguivt+WcqOezu+e7n+makOengeiuvue9ruS4reS4uiBURFMgQ2FyIEtpdCDlvIDlkK/ok53niZnmnYPpmZDjgIIiKSkNCiAgICAgICAgY2FzZSAudW5zdXBwb3J0ZWQ6IGZhaWwoQ1dMKCLlvZPliY3ov5DooYznjq/looPkuI3mlK/mjIHok53niZnlpJborr7mqKHlvI8vTDJDQVDjgIIiKSkNCiAgICAgICAgY2FzZSAucG93ZXJlZE9mZjogb25Mb2c/KENXTCgi6K+35byA5ZCv6JOd54mZ5Lul5bm/5pKt5o6l5pS256uv44CCIikpDQogICAgICAgIGRlZmF1bHQ6IG9uTG9nPyhDV0woIuiTneeJmeeKtuaAge+8mnsxfSIsIFtTdHJpbmcoZGVzY3JpYmluZzogcGVyaXBoZXJhbC5zdGF0ZS5yYXdWYWx1ZSldKSkNCiAgICAgICAgfQ0KICAgIH0NCiAgICBmdW5jIHBlcmlwaGVyYWxNYW5hZ2VyKF8gcGVyaXBoZXJhbDogQ0JQZXJpcGhlcmFsTWFuYWdlciwgZGlkUHVibGlzaEwyQ0FQQ2hhbm5lbCBQU006IENCTDJDQVBQU00sIGVycm9yOiBFcnJvcj8pIHsNCiAgICAgICAgZ3VhcmQgYWN0aXZlLCBwZXJpcGhlcmFsID09PSBtYW5hZ2VyIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBpZiBsZXQgZXJyb3IgeyBmYWlsKENXTCgiTDJDQVAg6YCa6YGT5Y+R5biD5aSx6LSlIiksIGVycm9yOiBlcnJvcik7IHJldHVybiB9DQogICAgICAgIHBzbSA9IFBTTQ0KICAgICAgICBsZXQgdmFsdWUgPSBDQk11dGFibGVDaGFyYWN0ZXJpc3RpYyh0eXBlOiBwc21JRCwgcHJvcGVydGllczogWy5yZWFkLCAubm90aWZ5XSwgdmFsdWU6IG5pbCwgcGVybWlzc2lvbnM6IFsucmVhZGFibGVdKQ0KICAgICAgICBjaGFyYWN0ZXJpc3RpYyA9IHZhbHVlDQogICAgICAgIGxldCBzZXJ2aWNlID0gQ0JNdXRhYmxlU2VydmljZSh0eXBlOiBzZXJ2aWNlSUQsIHByaW1hcnk6IHRydWUpOyBzZXJ2aWNlLmNoYXJhY3RlcmlzdGljcyA9IFt2YWx1ZV0NCiAgICAgICAgb25Mb2c/KENXTCgi5q2j5Zyo5rOo5YaM6JOd54mZ5pyN5YqhIHsxfe+8iHsyfSDlrZfoioIgVVVJRO+8iSIsIFtTdHJpbmcoZGVzY3JpYmluZzogc2VydmljZUlELnV1aWRTdHJpbmcpLCBTdHJpbmcoZGVzY3JpYmluZzogc2VydmljZUlELmRhdGEuY291bnQpXSkpDQogICAgICAgIHBlcmlwaGVyYWwuYWRkKHNlcnZpY2UpDQogICAgICAgIG9uTG9nPyhDV0woIuiTneeJmeaOp+WItumAmumBk+W3suWPkeW4g++8iFBTTSB7MX3vvIkiLCBbU3RyaW5nKGRlc2NyaWJpbmc6IFBTTSldKSkNCiAgICB9DQogICAgZnVuYyBwZXJpcGhlcmFsTWFuYWdlcihfIHBlcmlwaGVyYWw6IENCUGVyaXBoZXJhbE1hbmFnZXIsIGRpZEFkZCBzZXJ2aWNlOiBDQlNlcnZpY2UsIGVycm9yOiBFcnJvcj8pIHsNCiAgICAgICAgZ3VhcmQgYWN0aXZlLCBwZXJpcGhlcmFsID09PSBtYW5hZ2VyLCBsZXQgY29uZmlndXJhdGlvbiBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgaWYgbGV0IGVycm9yIHsgZmFpbChDV0woIuiTneeJmeacjeWKoSB7MX0g5rOo5YaM5aSx6LSlIiwgW1N0cmluZyhkZXNjcmliaW5nOiBzZXJ2aWNlLnV1aWQudXVpZFN0cmluZyldKSwgZXJyb3I6IGVycm9yKTsgcmV0dXJuIH0NCiAgICAgICAgb25Mb2c/KENXTCgi6JOd54mZ5pyN5Yqh5bey5rOo5YaM77yM5q2j5Zyo5bm/5pKtIHsxfSIsIFtTdHJpbmcoZGVzY3JpYmluZzogYWR2ZXJ0aXNlZFNlcnZpY2VJRC51dWlkU3RyaW5nKV0pKQ0KICAgICAgICBwZXJpcGhlcmFsLnN0YXJ0QWR2ZXJ0aXNpbmcoW0NCQWR2ZXJ0aXNlbWVudERhdGFTZXJ2aWNlVVVJRHNLZXk6IFthZHZlcnRpc2VkU2VydmljZUlEXSwgQ0JBZHZlcnRpc2VtZW50RGF0YUxvY2FsTmFtZUtleTogY29uZmlndXJhdGlvbi5uYW1lXSkNCiAgICB9DQogICAgZnVuYyBwZXJpcGhlcmFsTWFuYWdlckRpZFN0YXJ0QWR2ZXJ0aXNpbmcoXyBwZXJpcGhlcmFsOiBDQlBlcmlwaGVyYWxNYW5hZ2VyLCBlcnJvcjogRXJyb3I/KSB7DQogICAgICAgIGd1YXJkIGFjdGl2ZSwgcGVyaXBoZXJhbCA9PT0gbWFuYWdlciBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgaWYgbGV0IGVycm9yIHsgZmFpbChDV0woIuW5v+aSreWksei0pSIpLCBlcnJvcjogZXJyb3IpOyByZXR1cm4gfQ0KICAgICAgICBvbkxvZz8oQ1dMKCLmraPlnKjpgJrov4fok53niZnlub/mkq3ljp/nlJ/mjqXmlLbnq68iKSkNCiAgICAgICAgb25BZHZlcnRpc2luZz8oKQ0KICAgIH0NCiAgICBwcml2YXRlIGZ1bmMgZmFpbChfIG1lc3NhZ2U6IFN0cmluZywgZXJyb3I6IEVycm9yPyA9IG5pbCkgew0KICAgICAgICBsZXQgZGV0YWlsOiBTdHJpbmcNCiAgICAgICAgaWYgbGV0IGVycm9yIHsNCiAgICAgICAgICAgIGxldCBuc0Vycm9yID0gZXJyb3IgYXMgTlNFcnJvcg0KICAgICAgICAgICAgZGV0YWlsID0gIlwobWVzc2FnZSk6IFwobnNFcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbikgW1wobnNFcnJvci5kb21haW4pIFwobnNFcnJvci5jb2RlKV0iDQogICAgICAgIH0gZWxzZSB7IGRldGFpbCA9IG1lc3NhZ2UgfQ0KICAgICAgICBvbkxvZz8oZGV0YWlsKQ0KICAgICAgICBzdG9wKCkNCiAgICAgICAgb25GYWlsdXJlPyhkZXRhaWwpDQogICAgfQ0KICAgIHByaXZhdGUgdmFyIHBzbURhdGE6IERhdGEgew0KICAgICAgICBsZXQgdmFsdWUgPSBwc20gPz8gMA0KICAgICAgICByZXR1cm4gRGF0YShbVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiB2YWx1ZSA+PiA4KSwgVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiB2YWx1ZSldKQ0KICAgIH0NCiAgICBmdW5jIHBlcmlwaGVyYWxNYW5hZ2VyKF8gcGVyaXBoZXJhbDogQ0JQZXJpcGhlcmFsTWFuYWdlciwgZGlkUmVjZWl2ZVJlYWQgcmVxdWVzdDogQ0JBVFRSZXF1ZXN0KSB7DQogICAgICAgIGd1YXJkIHJlcXVlc3QuY2hhcmFjdGVyaXN0aWMudXVpZCA9PSBwc21JRCBlbHNlIHsgcGVyaXBoZXJhbC5yZXNwb25kKHRvOiByZXF1ZXN0LCB3aXRoUmVzdWx0OiAucmVxdWVzdE5vdFN1cHBvcnRlZCk7IHJldHVybiB9DQogICAgICAgIGd1YXJkIHJlcXVlc3Qub2Zmc2V0IDw9IHBzbURhdGEuY291bnQgZWxzZSB7IHBlcmlwaGVyYWwucmVzcG9uZCh0bzogcmVxdWVzdCwgd2l0aFJlc3VsdDogLmludmFsaWRPZmZzZXQpOyByZXR1cm4gfQ0KICAgICAgICByZXF1ZXN0LnZhbHVlID0gcHNtRGF0YS5kcm9wRmlyc3QocmVxdWVzdC5vZmZzZXQpOyBwZXJpcGhlcmFsLnJlc3BvbmQodG86IHJlcXVlc3QsIHdpdGhSZXN1bHQ6IC5zdWNjZXNzKQ0KICAgIH0NCiAgICBmdW5jIHBlcmlwaGVyYWxNYW5hZ2VyKF8gcGVyaXBoZXJhbDogQ0JQZXJpcGhlcmFsTWFuYWdlciwgY2VudHJhbDogQ0JDZW50cmFsLCBkaWRTdWJzY3JpYmVUbyBjaGFyYWN0ZXJpc3RpYzogQ0JDaGFyYWN0ZXJpc3RpYykgew0KICAgICAgICBpZiBsZXQgY2hhcmFjdGVyaXN0aWMgPSBzZWxmLmNoYXJhY3RlcmlzdGljIHsgcGVyaXBoZXJhbC51cGRhdGVWYWx1ZShwc21EYXRhLCBmb3I6IGNoYXJhY3RlcmlzdGljLCBvblN1YnNjcmliZWRDZW50cmFsczogW2NlbnRyYWxdKSB9DQogICAgfQ0KICAgIGZ1bmMgcGVyaXBoZXJhbE1hbmFnZXIoXyBwZXJpcGhlcmFsOiBDQlBlcmlwaGVyYWxNYW5hZ2VyLCBkaWRPcGVuIGNoYW5uZWw6IENCTDJDQVBDaGFubmVsPywgZXJyb3I6IEVycm9yPykgew0KICAgICAgICBndWFyZCBhY3RpdmUsIHBlcmlwaGVyYWwgPT09IG1hbmFnZXIgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGlmIGxldCBlcnJvciB7IG9uTG9nPyhDV0woIkwyQ0FQIOaJk+W8gOWksei0pe+8mnsxfSIsIFtTdHJpbmcoZGVzY3JpYmluZzogZXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24pXSkpOyByZXR1cm4gfQ0KICAgICAgICBndWFyZCBsZXQgY2hhbm5lbCBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgY2xvc2VDaGFubmVsKCk7IHNlbGYuY2hhbm5lbCA9IGNoYW5uZWwNCiAgICAgICAgZm9yIHN0cmVhbTogU3RyZWFtIGluIFtjaGFubmVsLmlucHV0U3RyZWFtLCBjaGFubmVsLm91dHB1dFN0cmVhbV0gew0KICAgICAgICAgICAgc3RyZWFtLmRlbGVnYXRlID0gc2VsZjsgc3RyZWFtLnNjaGVkdWxlKGluOiAubWFpbiwgZm9yTW9kZTogLmNvbW1vbik7IHN0cmVhbS5vcGVuKCkNCiAgICAgICAgfQ0KICAgICAgICBvbkxvZz8oQ1dMKCJpUGhvbmUg5bey5omT5byA6JOd54mZ5o6n5Yi26YCa6YGTIikpDQogICAgICAgIHNlbmRJZGVudGlmaWNhdGlvbigpDQogICAgfQ0KICAgIHByaXZhdGUgZnVuYyBjbG9zZUNoYW5uZWwoKSB7DQogICAgICAgIGlmIGxldCBjaGFubmVsIHsNCiAgICAgICAgICAgIGZvciBzdHJlYW06IFN0cmVhbSBpbiBbY2hhbm5lbC5pbnB1dFN0cmVhbSwgY2hhbm5lbC5vdXRwdXRTdHJlYW1dIHsNCiAgICAgICAgICAgICAgICBzdHJlYW0uY2xvc2UoKTsgc3RyZWFtLnJlbW92ZShmcm9tOiAubWFpbiwgZm9yTW9kZTogLmNvbW1vbik7IHN0cmVhbS5kZWxlZ2F0ZSA9IG5pbA0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIGNoYW5uZWwgPSBuaWw7IHBlbmRpbmcgPSBEYXRhKCk7IHBhcnNlciA9IEJMRUZyYW1lUGFyc2VyKCkNCiAgICB9DQogICAgcHJpdmF0ZSBmdW5jIHNlbmRJZGVudGlmaWNhdGlvbigpIHsNCiAgICAgICAgZ3VhcmQgbGV0IGNvbmZpZ3VyYXRpb24gZWxzZSB7IHJldHVybiB9DQogICAgICAgIHNlbmQodHlwZTogMSwgZGljdGlvbmFyeTogWw0KICAgICAgICAgICAgImRpc3BsYXlOYW1lIjogLnN0cmluZyhjb25maWd1cmF0aW9uLm5hbWUpLCAibW9kZWxOYW1lIjogLnN0cmluZygiVERTIENhciBLaXQiKSwNCiAgICAgICAgICAgICJQUElEIjogLnN0cmluZygiVERTX0NBUl9LSVQtMDAwMSIpLCAiYXV0aFNlcmlhbCI6IC5kYXRhKERhdGEoY29uZmlndXJhdGlvbi5kZXZpY2VJRC51dGY4LnByZWZpeCgxNikpKSwNCiAgICAgICAgICAgICJhY2Nlc3NvcnlQcm90b2NvbHMiOiAuYXJyYXkoW10pLCAic3VwcG9ydHNXaXJlZCI6IC5ib29sKGZhbHNlKSwNCiAgICAgICAgICAgICJzdXBwb3J0c09PQlBhaXJpbmciOiAuYm9vbChmYWxzZSksICJzdXBwb3J0c0VuaGFuY2VkSW50ZWdyYXRpb24iOiAuYm9vbChmYWxzZSksICJzdXBwb3J0c1RoZW1lQXNzZXRzIjogLmJvb2woZmFsc2UpDQogICAgICAgIF0pDQogICAgfQ0KICAgIHByaXZhdGUgZnVuYyBzZW5kU3RhcnRTZXNzaW9uKCkgew0KICAgICAgICBndWFyZCBsZXQgY29uZmlndXJhdGlvbiBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgc2VuZCh0eXBlOiAzLCBkaWN0aW9uYXJ5OiBbDQogICAgICAgICAgICAid2lyZWxlc3MiOiAuZGljdGlvbmFyeShbIlNTSUQiOiAuc3RyaW5nKGNvbmZpZ3VyYXRpb24uc3NpZCksICJwYXNzcGhyYXNlIjogLnN0cmluZyhjb25maWd1cmF0aW9uLnBhc3N3b3JkKSwNCiAgICAgICAgICAgICAgICAiY2hhbm5lbCI6IC51aW50KFVJbnQ2NChjb25maWd1cmF0aW9uLndpZmlDaGFubmVsKSksICJzZWN1cml0eVR5cGUiOiAudWludChjb25maWd1cmF0aW9uLnBhc3N3b3JkLmlzRW1wdHkgPyAwIDogMiksDQogICAgICAgICAgICAgICAgImlwQWRkcmVzc2VzIjogLmFycmF5KFsuc3RyaW5nKGNvbmZpZ3VyYXRpb24uYWRkcmVzcyldKV0pLA0KICAgICAgICAgICAgInBvcnQiOiAudWludChVSW50NjQoY29uZmlndXJhdGlvbi5wb3J0KSksICJkZXZpY2VJRCI6IC5zdHJpbmcoY29uZmlndXJhdGlvbi5kZXZpY2VJRCksDQogICAgICAgICAgICAicHVibGljS2V5IjogLnN0cmluZygiIiksICJzb3VyY2VWZXJzaW9uIjogLnN0cmluZygiNTA5LjExIiksICJzZGtWZXJzaW9uIjogLnN0cmluZygiMjYuMCIpDQogICAgICAgIF0pDQogICAgfQ0KICAgIHByaXZhdGUgZnVuYyBzZW5kKHR5cGU6IFVJbnQxNiwgZGljdGlvbmFyeTogW1N0cmluZzogT1BBQ0tWYWx1ZV0pIHsNCiAgICAgICAgZG8gew0KICAgICAgICAgICAgbGV0IGRhdGEgPSB0cnkgQkxFRnJhbWUodHlwZTogdHlwZSwgcGF5bG9hZDogT1BBQ0suZW5jb2RlKC5kaWN0aW9uYXJ5KGRpY3Rpb25hcnkpKSkuZW5jb2RlZCgpDQogICAgICAgICAgICBndWFyZCBwZW5kaW5nLmNvdW50ICsgZGF0YS5jb3VudCA8PSAxMzEwNzIgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubGltaXRFeGNlZWRlZChDV0woIkJMRSDovpPlh7rpmJ/liJciKSkgfQ0KICAgICAgICAgICAgcGVuZGluZy5hcHBlbmQoZGF0YSk7IGZsdXNoKCkNCiAgICAgICAgICAgIG9uTG9nPyhDV0woIuW3suWPkemAgSBCTEUg5raI5oGvIHsxfe+8iHsyfSDlrZfoioLvvIkiLCBbU3RyaW5nKGRlc2NyaWJpbmc6IHR5cGUpLCBTdHJpbmcoZGVzY3JpYmluZzogZGF0YS5jb3VudCldKSkNCiAgICAgICAgfSBjYXRjaCB7IG9uTG9nPyhDV0woIuiTneeJmee8lueggeWksei0pe+8mnsxfSIsIFtTdHJpbmcoZGVzY3JpYmluZzogZXJyb3IpXSkpOyBjbG9zZUNoYW5uZWwoKSB9DQogICAgfQ0KICAgIHByaXZhdGUgZnVuYyBmbHVzaCgpIHsNCiAgICAgICAgZ3VhcmQgbGV0IG91dHB1dCA9IGNoYW5uZWw/Lm91dHB1dFN0cmVhbSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgd2hpbGUgIXBlbmRpbmcuaXNFbXB0eSwgb3V0cHV0Lmhhc1NwYWNlQXZhaWxhYmxlIHsNCiAgICAgICAgICAgIGxldCBjb3VudCA9IHBlbmRpbmcud2l0aFVuc2FmZUJ5dGVzIHsgb3V0cHV0LndyaXRlKCQwLmJpbmRNZW1vcnkodG86IFVJbnQ4LnNlbGYpLmJhc2VBZGRyZXNzISwgbWF4TGVuZ3RoOiBtaW4oNDA5NiwgcGVuZGluZy5jb3VudCkpIH0NCiAgICAgICAgICAgIGlmIGNvdW50IDwgMCB7IG9uTG9nPyhDV0woIuiTneeJmeWGmeWFpeWksei0pSIpKTsgY2xvc2VDaGFubmVsKCk7IHJldHVybiB9DQogICAgICAgICAgICBpZiBjb3VudCA9PSAwIHsgcmV0dXJuIH0NCiAgICAgICAgICAgIHBlbmRpbmcgPSBEYXRhKHBlbmRpbmcuZHJvcEZpcnN0KGNvdW50KSkNCiAgICAgICAgfQ0KICAgIH0NCiAgICBmdW5jIHN0cmVhbShfIHN0cmVhbTogU3RyZWFtLCBoYW5kbGUgZXZlbnRDb2RlOiBTdHJlYW0uRXZlbnQpIHsNCiAgICAgICAgc3dpdGNoIGV2ZW50Q29kZSB7DQogICAgICAgIGNhc2UgLmhhc1NwYWNlQXZhaWxhYmxlOiBmbHVzaCgpDQogICAgICAgIGNhc2UgLmhhc0J5dGVzQXZhaWxhYmxlOg0KICAgICAgICAgICAgZ3VhcmQgbGV0IGlucHV0ID0gc3RyZWFtIGFzPyBJbnB1dFN0cmVhbSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgIHZhciBieXRlcyA9IFtVSW50OF0ocmVwZWF0aW5nOiAwLCBjb3VudDogNDA5NikNCiAgICAgICAgICAgIHdoaWxlIGlucHV0Lmhhc0J5dGVzQXZhaWxhYmxlIHsNCiAgICAgICAgICAgICAgICBsZXQgY291bnQgPSBpbnB1dC5yZWFkKCZieXRlcywgbWF4TGVuZ3RoOiBieXRlcy5jb3VudCkNCiAgICAgICAgICAgICAgICBpZiBjb3VudCA8PSAwIHsgaWYgY291bnQgPCAwIHsgY2xvc2VDaGFubmVsKCkgfTsgcmV0dXJuIH0NCiAgICAgICAgICAgICAgICBkbyB7DQogICAgICAgICAgICAgICAgICAgIGZvciBmcmFtZSBpbiB0cnkgcGFyc2VyLmFwcGVuZChEYXRhKGJ5dGVzLnByZWZpeChjb3VudCkpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBvbkxvZz8oQ1dMKCLmlLbliLAgQkxFIOa2iOaBryB7MX3vvIh7Mn0g5a2X6IqC77yJIiwgW1N0cmluZyhkZXNjcmliaW5nOiBmcmFtZS50eXBlKSwgU3RyaW5nKGRlc2NyaWJpbmc6IGZyYW1lLnBheWxvYWQuY291bnQpXSkpDQogICAgICAgICAgICAgICAgICAgICAgICAvLyBNZXNzYWdlIHR5cGUgMiByZXF1ZXN0cyBTdGFydFNlc3Npb24uDQogICAgICAgICAgICAgICAgICAgICAgICBpZiBmcmFtZS50eXBlID09IDIgeyBzZW5kU3RhcnRTZXNzaW9uKCkgfQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfSBjYXRjaCB7IG9uTG9nPyhDV0woIuiTneeJmeW4p+iiq+aLkue7ne+8mnsxfSIsIFtTdHJpbmcoZGVzY3JpYmluZzogZXJyb3IpXSkpOyBjbG9zZUNoYW5uZWwoKTsgcmV0dXJuIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgY2FzZSAuZXJyb3JPY2N1cnJlZCwgLmVuZEVuY291bnRlcmVkOiBvbkxvZz8oQ1dMKCLok53niZnmjqfliLbpgJrpgZPlt7LlhbPpl60iKSk7IGNsb3NlQ2hhbm5lbCgpDQogICAgICAgIGRlZmF1bHQ6IGJyZWFrDQogICAgICAgIH0NCiAgICB9DQp9DQo=
+import Foundation
+import CoreBluetooth
+
+/// Bluetooth discovery and handoff. Runs on the main queue/run loop.
+final class BLEBootstrap: NSObject, CBPeripheralManagerDelegate, StreamDelegate {
+    // Use the full UUID for GATT registration and the short UUID for advertising.
+    private let serviceID = CBUUID(string: "0000FC94-0000-1000-8000-00805F9B34FB")
+    private let advertisedServiceID = CBUUID(string: "FC94")
+    private let psmID = CBUUID(string: "F20BFCDB-B5B1-484F-AFBA-29DDE86C972E")
+    private var manager: CBPeripheralManager?
+    private var characteristic: CBMutableCharacteristic?
+    private var psm: CBL2CAPPSM?
+    private var channel: CBL2CAPChannel?
+    private var configuration: ReceiverConfiguration?
+    private var pending = Data()
+    private var parser = BLEFrameParser()
+    private var active = false
+    var onLog: ((String) -> Void)?
+    var onFailure: ((String) -> Void)?
+    var onAdvertising: (() -> Void)?
+
+    func start(configuration: ReceiverConfiguration) {
+        stop(); active = true; self.configuration = configuration
+        manager = CBPeripheralManager(delegate: self, queue: .main)
+    }
+    func stop() {
+        active = false
+        closeChannel()
+        manager?.stopAdvertising()
+        if let psm { manager?.unpublishL2CAPChannel(psm) }
+        manager?.removeAllServices(); manager?.delegate = nil; manager = nil
+        psm = nil; characteristic = nil; configuration = nil
+    }
+    func peripheralManagerDidUpdateState(_ peripheral: CBPeripheralManager) {
+        guard active, peripheral === manager else { return }
+        switch peripheral.state {
+        case .poweredOn: peripheral.publishL2CAPChannel(withEncryption: false)
+        case .unauthorized: fail(CWL("蓝牙权限被拒绝。请在系统隐私设置中为 TDS Car Kit 开启蓝牙权限。"))
+        case .unsupported: fail(CWL("当前运行环境不支持蓝牙外设模式/L2CAP。"))
+        case .poweredOff: onLog?(CWL("请开启蓝牙以广播接收端。"))
+        default: onLog?(CWL("蓝牙状态：{1}", [String(describing: peripheral.state.rawValue)]))
+        }
+    }
+    func peripheralManager(_ peripheral: CBPeripheralManager, didPublishL2CAPChannel PSM: CBL2CAPPSM, error: Error?) {
+        guard active, peripheral === manager else { return }
+        if let error { fail(CWL("L2CAP 通道发布失败"), error: error); return }
+        psm = PSM
+        let value = CBMutableCharacteristic(type: psmID, properties: [.read, .notify], value: nil, permissions: [.readable])
+        characteristic = value
+        let service = CBMutableService(type: serviceID, primary: true); service.characteristics = [value]
+        onLog?(CWL("正在注册蓝牙服务 {1}（{2} 字节 UUID）", [String(describing: serviceID.uuidString), String(describing: serviceID.data.count)]))
+        peripheral.add(service)
+        onLog?(CWL("蓝牙控制通道已发布（PSM {1}）", [String(describing: PSM)]))
+    }
+    func peripheralManager(_ peripheral: CBPeripheralManager, didAdd service: CBService, error: Error?) {
+        guard active, peripheral === manager, let configuration else { return }
+        if let error { fail(CWL("蓝牙服务 {1} 注册失败", [String(describing: service.uuid.uuidString)]), error: error); return }
+        onLog?(CWL("蓝牙服务已注册，正在广播 {1}", [String(describing: advertisedServiceID.uuidString)]))
+        peripheral.startAdvertising([CBAdvertisementDataServiceUUIDsKey: [advertisedServiceID], CBAdvertisementDataLocalNameKey: configuration.name])
+    }
+    func peripheralManagerDidStartAdvertising(_ peripheral: CBPeripheralManager, error: Error?) {
+        guard active, peripheral === manager else { return }
+        if let error { fail(CWL("广播失败"), error: error); return }
+        onLog?(CWL("正在通过蓝牙广播原生接收端"))
+        onAdvertising?()
+    }
+    private func fail(_ message: String, error: Error? = nil) {
+        let detail: String
+        if let error {
+            let nsError = error as NSError
+            detail = "\(message): \(nsError.localizedDescription) [\(nsError.domain) \(nsError.code)]"
+        } else { detail = message }
+        onLog?(detail)
+        stop()
+        onFailure?(detail)
+    }
+    private var psmData: Data {
+        let value = psm ?? 0
+        return Data([UInt8(truncatingIfNeeded: value >> 8), UInt8(truncatingIfNeeded: value)])
+    }
+    func peripheralManager(_ peripheral: CBPeripheralManager, didReceiveRead request: CBATTRequest) {
+        guard request.characteristic.uuid == psmID else { peripheral.respond(to: request, withResult: .requestNotSupported); return }
+        guard request.offset <= psmData.count else { peripheral.respond(to: request, withResult: .invalidOffset); return }
+        request.value = psmData.dropFirst(request.offset); peripheral.respond(to: request, withResult: .success)
+    }
+    func peripheralManager(_ peripheral: CBPeripheralManager, central: CBCentral, didSubscribeTo characteristic: CBCharacteristic) {
+        if let characteristic = self.characteristic { peripheral.updateValue(psmData, for: characteristic, onSubscribedCentrals: [central]) }
+    }
+    func peripheralManager(_ peripheral: CBPeripheralManager, didOpen channel: CBL2CAPChannel?, error: Error?) {
+        guard active, peripheral === manager else { return }
+        if let error { onLog?(CWL("L2CAP 打开失败：{1}", [String(describing: error.localizedDescription)])); return }
+        guard let channel else { return }
+        closeChannel(); self.channel = channel
+        for stream: Stream in [channel.inputStream, channel.outputStream] {
+            stream.delegate = self; stream.schedule(in: .main, forMode: .common); stream.open()
+        }
+        onLog?(CWL("iPhone 已打开蓝牙控制通道"))
+        sendIdentification()
+    }
+    private func closeChannel() {
+        if let channel {
+            for stream: Stream in [channel.inputStream, channel.outputStream] {
+                stream.close(); stream.remove(from: .main, forMode: .common); stream.delegate = nil
+            }
+        }
+        channel = nil; pending = Data(); parser = BLEFrameParser()
+    }
+    private func sendIdentification() {
+        guard let configuration else { return }
+        send(type: 1, dictionary: [
+            "displayName": .string(configuration.name), "modelName": .string("TDS Car Kit"),
+            "PPID": .string("TDS_CAR_KIT-0001"), "authSerial": .data(Data(configuration.deviceID.utf8.prefix(16))),
+            "accessoryProtocols": .array([]), "supportsWired": .bool(false),
+            "supportsOOBPairing": .bool(false), "supportsEnhancedIntegration": .bool(false), "supportsThemeAssets": .bool(false)
+        ])
+    }
+    private func sendStartSession() {
+        guard let configuration else { return }
+        send(type: 3, dictionary: [
+            "wireless": .dictionary(["SSID": .string(configuration.ssid), "passphrase": .string(configuration.password),
+                "channel": .uint(UInt64(configuration.wifiChannel)), "securityType": .uint(configuration.password.isEmpty ? 0 : 2),
+                "ipAddresses": .array([.string(configuration.address)])]),
+            "port": .uint(UInt64(configuration.port)), "deviceID": .string(configuration.deviceID),
+            "publicKey": .string(""), "sourceVersion": .string("509.11"), "sdkVersion": .string("26.0")
+        ])
+    }
+    private func send(type: UInt16, dictionary: [String: OPACKValue]) {
+        do {
+            let data = try BLEFrame(type: type, payload: OPACK.encode(.dictionary(dictionary))).encoded()
+            guard pending.count + data.count <= 131072 else { throw ProtocolError.limitExceeded(CWL("BLE 输出队列")) }
+            pending.append(data); flush()
+            onLog?(CWL("已发送 BLE 消息 {1}（{2} 字节）", [String(describing: type), String(describing: data.count)]))
+        } catch { onLog?(CWL("蓝牙编码失败：{1}", [String(describing: error)])); closeChannel() }
+    }
+    private func flush() {
+        guard let output = channel?.outputStream else { return }
+        while !pending.isEmpty, output.hasSpaceAvailable {
+            let count = pending.withUnsafeBytes { output.write($0.bindMemory(to: UInt8.self).baseAddress!, maxLength: min(4096, pending.count)) }
+            if count < 0 { onLog?(CWL("蓝牙写入失败")); closeChannel(); return }
+            if count == 0 { return }
+            pending = Data(pending.dropFirst(count))
+        }
+    }
+    func stream(_ stream: Stream, handle eventCode: Stream.Event) {
+        switch eventCode {
+        case .hasSpaceAvailable: flush()
+        case .hasBytesAvailable:
+            guard let input = stream as? InputStream else { return }
+            var bytes = [UInt8](repeating: 0, count: 4096)
+            while input.hasBytesAvailable {
+                let count = input.read(&bytes, maxLength: bytes.count)
+                if count <= 0 { if count < 0 { closeChannel() }; return }
+                do {
+                    for frame in try parser.append(Data(bytes.prefix(count))) {
+                        onLog?(CWL("收到 BLE 消息 {1}（{2} 字节）", [String(describing: frame.type), String(describing: frame.payload.count)]))
+                        // Message type 2 requests StartSession.
+                        if frame.type == 2 { sendStartSession() }
+                    }
+                } catch { onLog?(CWL("蓝牙帧被拒绝：{1}", [String(describing: error)])); closeChannel(); return }
+            }
+        case .errorOccurred, .endEncountered: onLog?(CWL("蓝牙控制通道已关闭")); closeChannel()
+        default: break
+        }
+    }
+}

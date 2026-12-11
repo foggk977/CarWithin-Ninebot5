@@ -1,1 +1,35 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0Kc3RydWN0IE5pbmVib3RWZWhpY2xlOiBDb2RhYmxlLCBFcXVhdGFibGUsIElkZW50aWZpYWJsZSB7DQogICAgbGV0IGlkOiBVVUlEDQogICAgbGV0IG5hbWU6IFN0cmluZw0KICAgIGxldCBwcm90b2NvbFZlcnNpb246IFVJbnQ4DQogICAgbGV0IHNlcmlhbExlbmd0aDogSW50Pw0KfQ0KDQovLy8gT25seSBjb25maXJtZWQgdmVoaWNsZXMgYXJlIGxpc3RlZC4gUGFpcmluZyBhIG5ldyB2ZWhpY2xlIGxlYXZlcyB0aGUgY3VycmVudA0KLy8vIHNlbGVjdGlvbiBpbiBwbGFjZSB1bnRpbCB0aGUgdXNlciBwaWNrcyBhIGRpZmZlcmVudCBvbmUuDQpzdHJ1Y3QgTmluZWJvdFZlaGljbGVTZWxlY3Rpb246IENvZGFibGUsIEVxdWF0YWJsZSB7DQogICAgcHJpdmF0ZShzZXQpIHZhciB2ZWhpY2xlczogW05pbmVib3RWZWhpY2xlXSA9IFtdDQogICAgcHJpdmF0ZShzZXQpIHZhciBzZWxlY3RlZElEOiBVVUlEPw0KDQogICAgdmFyIHNlbGVjdGVkOiBOaW5lYm90VmVoaWNsZT8geyB2ZWhpY2xlcy5maXJzdCB7ICQwLmlkID09IHNlbGVjdGVkSUQgfSB9DQoNCiAgICBtdXRhdGluZyBmdW5jIHNhdmUoXyB2ZWhpY2xlOiBOaW5lYm90VmVoaWNsZSkgew0KICAgICAgICBpZiBsZXQgaW5kZXggPSB2ZWhpY2xlcy5maXJzdEluZGV4KHdoZXJlOiB7ICQwLmlkID09IHZlaGljbGUuaWQgfSkgew0KICAgICAgICAgICAgdmVoaWNsZXNbaW5kZXhdID0gdmVoaWNsZQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgdmVoaWNsZXMuYXBwZW5kKHZlaGljbGUpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBtdXRhdGluZyBmdW5jIHNlbGVjdChfIGlkOiBVVUlEPykgew0KICAgICAgICBndWFyZCBpZCA9PSBuaWwgfHwgdmVoaWNsZXMuY29udGFpbnMod2hlcmU6IHsgJDAuaWQgPT0gaWQgfSkgZWxzZSB7IHJldHVybiB9DQogICAgICAgIHNlbGVjdGVkSUQgPSBpZA0KICAgIH0NCg0KICAgIG11dGF0aW5nIGZ1bmMgcmVtb3ZlKF8gaWQ6IFVVSUQpIHsNCiAgICAgICAgdmVoaWNsZXMucmVtb3ZlQWxsIHsgJDAuaWQgPT0gaWQgfQ0KICAgICAgICBpZiBzZWxlY3RlZElEID09IGlkIHsgc2VsZWN0ZWRJRCA9IG5pbCB9DQogICAgfQ0KfQ0K
+import Foundation
+
+struct NinebotVehicle: Codable, Equatable, Identifiable {
+    let id: UUID
+    let name: String
+    let protocolVersion: UInt8
+    let serialLength: Int?
+}
+
+/// Only confirmed vehicles are listed. Pairing a new vehicle leaves the current
+/// selection in place until the user picks a different one.
+struct NinebotVehicleSelection: Codable, Equatable {
+    private(set) var vehicles: [NinebotVehicle] = []
+    private(set) var selectedID: UUID?
+
+    var selected: NinebotVehicle? { vehicles.first { $0.id == selectedID } }
+
+    mutating func save(_ vehicle: NinebotVehicle) {
+        if let index = vehicles.firstIndex(where: { $0.id == vehicle.id }) {
+            vehicles[index] = vehicle
+        } else {
+            vehicles.append(vehicle)
+        }
+    }
+
+    mutating func select(_ id: UUID?) {
+        guard id == nil || vehicles.contains(where: { $0.id == id }) else { return }
+        selectedID = id
+    }
+
+    mutating func remove(_ id: UUID) {
+        vehicles.removeAll { $0.id == id }
+        if selectedID == id { selectedID = nil }
+    }
+}

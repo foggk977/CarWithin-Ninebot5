@@ -1,1 +1,75 @@
-aW1wb3J0IENyeXB0b0tpdA0KaW1wb3J0IERhcndpbg0KaW1wb3J0IEZvdW5kYXRpb24NCg0KLy8gVGhlIG5hdGl2ZSBzbW9rZSBiaW5hcnkgb21pdHMgdGhlIGFwcCdzIEhJRCBjYXBhYmlsaXR5IGJ1aWxkZXIgYW5kIG5ldmVyIHNlbmRzIHRvdWNoIGlucHV0Lg0KZW51bSBDYXJQbGF5SW5mbyB7DQogICAgZW51bSBISUQgeyBzdGF0aWMgbGV0IHRvdWNoID0gIjJhMmEyYTJhIiB9DQogICAgc3RydWN0IFRvdWNoQ29udGFjdCB7fQ0KICAgIHN0YXRpYyBmdW5jIHRvdWNoUmVwb3J0KF8gY29udGFjdHM6IFtUb3VjaENvbnRhY3RdKSAtPiBEYXRhIHsgcHJlY29uZGl0aW9uRmFpbHVyZSgiVW5leHBlY3RlZCB0b3VjaCBpbnB1dCIpIH0NCn0NCg0KQG1haW4NCnN0cnVjdCBGaXJzdFZpZGVvU21va2Ugew0KICAgIGVudW0gRmFpbHVyZTogRXJyb3IgeyBjYXNlIHNvY2tldCwgc2V0dXAsIG5vUmVxdWVzdCB9DQoNCiAgICBzdGF0aWMgZnVuYyBjb25uZWN0KHRvIHBvcnQ6IFVJbnQxNikgdGhyb3dzIC0+IEludDMyIHsNCiAgICAgICAgbGV0IGZkID0gc29ja2V0KEFGX0lORVQsIFNPQ0tfU1RSRUFNLCAwKQ0KICAgICAgICBndWFyZCBmZCA+PSAwIGVsc2UgeyB0aHJvdyBGYWlsdXJlLnNvY2tldCB9DQogICAgICAgIHZhciBhZGRyZXNzID0gc29ja2FkZHJfaW4oKQ0KICAgICAgICBhZGRyZXNzLnNpbl9mYW1pbHkgPSBzYV9mYW1pbHlfdChBRl9JTkVUKQ0KICAgICAgICBhZGRyZXNzLnNpbl9sZW4gPSBVSW50OChNZW1vcnlMYXlvdXQ8c29ja2FkZHJfaW4+LnNpemUpDQogICAgICAgIGFkZHJlc3Muc2luX3BvcnQgPSBwb3J0LmJpZ0VuZGlhbg0KICAgICAgICBhZGRyZXNzLnNpbl9hZGRyLnNfYWRkciA9IGluZXRfYWRkcigiMTI3LjAuMC4xIikNCiAgICAgICAgbGV0IHJlc3VsdCA9IHdpdGhVbnNhZmVQb2ludGVyKHRvOiAmYWRkcmVzcykgew0KICAgICAgICAgICAgJDAud2l0aE1lbW9yeVJlYm91bmQodG86IHNvY2thZGRyLnNlbGYsIGNhcGFjaXR5OiAxKSB7IERhcndpbi5jb25uZWN0KGZkLCAkMCwgc29ja2xlbl90KE1lbW9yeUxheW91dDxzb2NrYWRkcl9pbj4uc2l6ZSkpIH0NCiAgICAgICAgfQ0KICAgICAgICBndWFyZCByZXN1bHQgPT0gMCBlbHNlIHsgY2xvc2UoZmQpOyB0aHJvdyBGYWlsdXJlLnNvY2tldCB9DQogICAgICAgIHJldHVybiBmZA0KICAgIH0NCg0KICAgIHN0YXRpYyBmdW5jIHRlc3QodmlkZW9GaXJzdDogQm9vbCwgdmVyaWZpZWQ6IEJvb2wpIHRocm93cyB7DQogICAgICAgIGxldCBxdWV1ZSA9IERpc3BhdGNoUXVldWUobGFiZWw6ICJDYXJXaXRoaW4uZmlyc3QtdmlkZW8tdGVzdCIpDQogICAgICAgIGxldCBtZWRpYSA9IENhclBsYXlNZWRpYVNlc3Npb24ocXVldWU6IHF1ZXVlLCBzZWNyZXQ6IFN5bW1ldHJpY0tleShzaXplOiAuYml0czI1NiksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcGVlckFkZHJlc3M6ICIxMjcuMC4wLjEiLCBhdWRpb0VuYWJsZWQ6IGZhbHNlLCBoZXZjOiBmYWxzZSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2ZXJpZmllZFN0cmVhbXM6IHZlcmlmaWVkID8gLmluaXQoKSA6IG5pbCkNCiAgICAgICAgbGV0IHJlcXVlc3RTZW50ID0gRGlzcGF0Y2hTZW1hcGhvcmUodmFsdWU6IDApDQogICAgICAgIG1lZGlhLm9uTG9nID0geyBtZXNzYWdlIGluDQogICAgICAgICAgICBpZiBtZXNzYWdlID09IENXTCgi562J5b6F6aaW5bin77ya6KeG6aKRIFRDUCDlt7Lor7sgezF9IOWtl+iKgu+8jOesrCB7Mn0g5qyh5YWz6ZSu5bin6K+35rGCezN9IiwgWyIwIiwgIjEiLCBDV0woIuW3suWPkemAgSIpXSkgew0KICAgICAgICAgICAgICAgIHJlcXVlc3RTZW50LnNpZ25hbCgpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgZGVmZXIgeyBxdWV1ZS5zeW5jIHsgbWVkaWEuc3RvcCgpIH0gfQ0KICAgICAgICBmdW5jIHNldHVwKF8gcmVxdWVzdDogW1N0cmluZzogQW55XSkgdGhyb3dzIC0+IFtTdHJpbmc6IEFueV0gew0KICAgICAgICAgICAgbGV0IGJvZHkgPSB0cnkgUHJvcGVydHlMaXN0U2VyaWFsaXphdGlvbi5kYXRhKGZyb21Qcm9wZXJ0eUxpc3Q6IHJlcXVlc3QsIGZvcm1hdDogLmJpbmFyeSwgb3B0aW9uczogMCkNCiAgICAgICAgICAgIGxldCByZXNwb25zZSA9IHRyeSBxdWV1ZS5zeW5jIHsgdHJ5IG1lZGlhLnNldHVwKGJvZHkpIH0NCiAgICAgICAgICAgIGd1YXJkIGxldCBmaWVsZHMgPSB0cnkgUHJvcGVydHlMaXN0U2VyaWFsaXphdGlvbi5wcm9wZXJ0eUxpc3QoZnJvbTogcmVzcG9uc2UsIGZvcm1hdDogbmlsKSBhcz8gW1N0cmluZzogQW55XSBlbHNlIHsNCiAgICAgICAgICAgICAgICB0aHJvdyBGYWlsdXJlLnNldHVwDQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gZmllbGRzDQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgbGV0IGV2ZW50UG9ydCA9IHRyeSBzZXR1cChbOl0pWyJldmVudFBvcnQiXSBhcz8gTlNOdW1iZXIsDQogICAgICAgICAgICAgIGxldCBzdHJlYW1zID0gdHJ5IHNldHVwKFsic3RyZWFtcyI6IFtbInR5cGUiOiAxMTAsICJzdHJlYW1Db25uZWN0aW9uSUQiOiAxXV1dKVsic3RyZWFtcyJdIGFzPyBbW1N0cmluZzogQW55XV0sDQogICAgICAgICAgICAgIGxldCB2aWRlb1BvcnQgPSBzdHJlYW1zLmZpcnN0P1siZGF0YVBvcnQiXSBhcz8gTlNOdW1iZXIgZWxzZSB7IHRocm93IEZhaWx1cmUuc2V0dXAgfQ0KICAgICAgICBsZXQgZmlyc3QgPSB0cnkgY29ubmVjdCh0bzogKHZpZGVvRmlyc3QgPyB2aWRlb1BvcnQgOiBldmVudFBvcnQpLnVpbnQxNlZhbHVlKQ0KICAgICAgICBkZWZlciB7IGNsb3NlKGZpcnN0KSB9DQogICAgICAgIC8vIFRoZSBwcmV2aW91cyBjb2RlIGNvbnN1bWVkIGJvdGggYXR0ZW1wdHMgYWZ0ZXIgdHdvIGFuZCBmaXZlIHNlY29uZHMuDQogICAgICAgIGlmIHZpZGVvRmlyc3QgeyBUaHJlYWQuc2xlZXAoZm9yVGltZUludGVydmFsOiA2KSB9DQogICAgICAgIGxldCBzZWNvbmQgPSB0cnkgY29ubmVjdCh0bzogKHZpZGVvRmlyc3QgPyBldmVudFBvcnQgOiB2aWRlb1BvcnQpLnVpbnQxNlZhbHVlKQ0KICAgICAgICBkZWZlciB7IGNsb3NlKHNlY29uZCkgfQ0KICAgICAgICBsZXQgZXZlbnQgPSB2aWRlb0ZpcnN0ID8gc2Vjb25kIDogZmlyc3QNCiAgICAgICAgdmFyIHJlYWR5ID0gcG9sbGZkKGZkOiBldmVudCwgZXZlbnRzOiBJbnQxNihQT0xMSU4pLCByZXZlbnRzOiAwKQ0KICAgICAgICBndWFyZCBwb2xsKCZyZWFkeSwgMSwgNF8wMDApID09IDEgZWxzZSB7IHRocm93IEZhaWx1cmUubm9SZXF1ZXN0IH0NCiAgICAgICAgdmFyIGJ5dGVzID0gW1VJbnQ4XShyZXBlYXRpbmc6IDAsIGNvdW50OiA0MDk2KQ0KICAgICAgICBndWFyZCByZWN2KGV2ZW50LCAmYnl0ZXMsIGJ5dGVzLmNvdW50LCAwKSA+IDAgZWxzZSB7IHRocm93IEZhaWx1cmUubm9SZXF1ZXN0IH0NCiAgICAgICAgZ3VhcmQgcmVxdWVzdFNlbnQud2FpdCh0aW1lb3V0OiAubm93KCkgKyAxKSA9PSAuc3VjY2VzcyBlbHNlIHsgdGhyb3cgRmFpbHVyZS5ub1JlcXVlc3QgfQ0KICAgICAgICBwcmludCgiUEFTUzogZmlyc3QtcGljdHVyZSByZXF1ZXN0IHdpdGggIiArICh2aWRlb0ZpcnN0ID8gImxhdGUgZXZlbnQgY2hhbm5lbCIgOiAiZXZlbnQgY2hhbm5lbCBmaXJzdCIpKQ0KICAgIH0NCg0KICAgIHN0YXRpYyBmdW5jIG1haW4oKSB0aHJvd3Mgew0KICAgICAgICBmb3IgdmVyaWZpZWQgaW4gW2ZhbHNlLCB0cnVlXSB7DQogICAgICAgICAgICB0cnkgdGVzdCh2aWRlb0ZpcnN0OiB0cnVlLCB2ZXJpZmllZDogdmVyaWZpZWQpDQogICAgICAgICAgICB0cnkgdGVzdCh2aWRlb0ZpcnN0OiBmYWxzZSwgdmVyaWZpZWQ6IHZlcmlmaWVkKQ0KICAgICAgICB9DQogICAgfQ0KfQ0K
+import CryptoKit
+import Darwin
+import Foundation
+
+// The native smoke binary omits the app's HID capability builder and never sends touch input.
+enum CarPlayInfo {
+    enum HID { static let touch = "2a2a2a2a" }
+    struct TouchContact {}
+    static func touchReport(_ contacts: [TouchContact]) -> Data { preconditionFailure("Unexpected touch input") }
+}
+
+@main
+struct FirstVideoSmoke {
+    enum Failure: Error { case socket, setup, noRequest }
+
+    static func connect(to port: UInt16) throws -> Int32 {
+        let fd = socket(AF_INET, SOCK_STREAM, 0)
+        guard fd >= 0 else { throw Failure.socket }
+        var address = sockaddr_in()
+        address.sin_family = sa_family_t(AF_INET)
+        address.sin_len = UInt8(MemoryLayout<sockaddr_in>.size)
+        address.sin_port = port.bigEndian
+        address.sin_addr.s_addr = inet_addr("127.0.0.1")
+        let result = withUnsafePointer(to: &address) {
+            $0.withMemoryRebound(to: sockaddr.self, capacity: 1) { Darwin.connect(fd, $0, socklen_t(MemoryLayout<sockaddr_in>.size)) }
+        }
+        guard result == 0 else { close(fd); throw Failure.socket }
+        return fd
+    }
+
+    static func test(videoFirst: Bool, verified: Bool) throws {
+        let queue = DispatchQueue(label: "CarWithin.first-video-test")
+        let media = CarPlayMediaSession(queue: queue, secret: SymmetricKey(size: .bits256),
+                                        peerAddress: "127.0.0.1", audioEnabled: false, hevc: false,
+                                        verifiedStreams: verified ? .init() : nil)
+        let requestSent = DispatchSemaphore(value: 0)
+        media.onLog = { message in
+            if message == CWL("等待首帧：视频 TCP 已读 {1} 字节，第 {2} 次关键帧请求{3}", ["0", "1", CWL("已发送")]) {
+                requestSent.signal()
+            }
+        }
+        defer { queue.sync { media.stop() } }
+        func setup(_ request: [String: Any]) throws -> [String: Any] {
+            let body = try PropertyListSerialization.data(fromPropertyList: request, format: .binary, options: 0)
+            let response = try queue.sync { try media.setup(body) }
+            guard let fields = try PropertyListSerialization.propertyList(from: response, format: nil) as? [String: Any] else {
+                throw Failure.setup
+            }
+            return fields
+        }
+        guard let eventPort = try setup([:])["eventPort"] as? NSNumber,
+              let streams = try setup(["streams": [["type": 110, "streamConnectionID": 1]]])["streams"] as? [[String: Any]],
+              let videoPort = streams.first?["dataPort"] as? NSNumber else { throw Failure.setup }
+        let first = try connect(to: (videoFirst ? videoPort : eventPort).uint16Value)
+        defer { close(first) }
+        // The previous code consumed both attempts after two and five seconds.
+        if videoFirst { Thread.sleep(forTimeInterval: 6) }
+        let second = try connect(to: (videoFirst ? eventPort : videoPort).uint16Value)
+        defer { close(second) }
+        let event = videoFirst ? second : first
+        var ready = pollfd(fd: event, events: Int16(POLLIN), revents: 0)
+        guard poll(&ready, 1, 4_000) == 1 else { throw Failure.noRequest }
+        var bytes = [UInt8](repeating: 0, count: 4096)
+        guard recv(event, &bytes, bytes.count, 0) > 0 else { throw Failure.noRequest }
+        guard requestSent.wait(timeout: .now() + 1) == .success else { throw Failure.noRequest }
+        print("PASS: first-picture request with " + (videoFirst ? "late event channel" : "event channel first"))
+    }
+
+    static func main() throws {
+        for verified in [false, true] {
+            try test(videoFirst: true, verified: verified)
+            try test(videoFirst: false, verified: verified)
+        }
+    }
+}

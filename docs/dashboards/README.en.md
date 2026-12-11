@@ -1,1 +1,22 @@
-IyBOaW5lYm90IDUtaW5jaCBEYXNoYm9hcmQgQ29ubmVjdGlvbiBTdGVwcw0KDQoqKkVuZ2xpc2gqKiDCtyBb566A5L2T5Lit5paHXShSRUFETUUubWQpIMK3IFtCYWNrIHRvIFByb2plY3QgSG9tZV0oLi4vLi4vUkVBRE1FLmVuLm1kKQ0KDQpUaGUgdHJpbW1lZCBDYXJXaXRoaW4gc3VwcG9ydHMgZXhhY3RseSBvbmUgZGFzaGJvYXJkIG91dHB1dDogKipOaW5lYm90IDUtaW5jaCoqICg4NDjDlzQ4MCBAIDMwIEZQUywgSC4yNjQgQmFzZWxpbmUsIFVEUCA1MDEyIC8gNTAxMykuIFNlZSB0aGUgW3Byb2plY3QgaG9tZV0oLi4vLi4vUkVBRE1FLmVuLm1kI2Jyb3dzZXItaHR0cGh0dHBzLWFuZC1hdWRpbykgZm9yIGJyb3dzZXIgb3V0cHV0Lg0KDQpBbGwgZGFzaGJvYXJkIGNhc3RpbmcgcmVxdWlyZXMgKipqb2luaW5nIHRoZSBkYXNoYm9hcmQncyBvd24gV2ktRmkgb24gdGhlIGlQaG9uZSBmaXJzdCoqIChhbmQgc2F2aW5nIGl0IHVuZGVyIFdpLUZpICYgTmV0d29yayBvciBXaS1GaSBQcmVzZXRzKS4gQXVkaW8gc3RheXMgb24gdGhlIGlQaG9uZSBzcGVha2VyIG9yIHBhaXJlZCBCbHVldG9vdGggaGVhZHNldC9oZWxtZXQsIGFuZCB0b3VjaCBzdGF5cyBvbiB0aGUgaVBob25lLg0KDQojIyBOaW5lYm90IDUtaW5jaA0KDQotICoqRGVmYXVsdCBJUCoqOiBgMTkyLjE2OC4xLjFgOyBhZnRlciBzZWxlY3RpbmcgIk5pbmVib3QgNS1pbmNoIiB1bmRlciBDdXJyZW50IE91dHB1dCwgY29uZmlybSB0aGUgaW5zdHJ1bWVudCBJUCBpbiBPdXRwdXQgU2V0dGluZ3MuDQotICoqUGFpcmVkIHZlaGljbGUqKjogY29tcGxldGUgQmx1ZXRvb3RoIHBhaXJpbmcgdW5kZXIgIlNldHRpbmdzIOKGkiBOaW5lYm90IFZlaGljbGUgUGFpcmluZyIgYW5kIHNlbGVjdCB0aGUgdmVoaWNsZSB0byBlbmFibGUgYXV0by13YWtlLCBuYXZpZ2F0aW9uLXN0YXJ0IGNvbmZpcm1hdGlvbiBhbmQgcmVjb3ZlcnkgYWZ0ZXIgZGlzY29ubmVjdGlvbi4NCi0gKipVbnBhaXJlZCB2ZWhpY2xlKio6IHRhcCAiU3RhcnQgTG9jYWwgQ2FyUGxheSIgaW4gQ2FyV2l0aGluOyBpZiB0aGVyZSBpcyBubyBwaWN0dXJlLCBrZWVwIENhcldpdGhpbiBydW5uaW5nIGFuZCBzdGFydCBjYXN0aW5nL25hdmlnYXRpb24gaW4gdGhlIE5pbmVib3QgYXBwLiBPbmNlIHRoZSBkYXNoYm9hcmQgc2hvd3MgdmlkZW8sIHlvdSBjYW4gZGlzbWlzcyB0aGUgTmluZWJvdCBhcHAgKHdoZXRoZXIgaXQgbXVzdCBzdGF5IGluIHRoZSBiYWNrZ3JvdW5kIGRlcGVuZHMgb24gZmlybXdhcmUpLg0KLSBMb2NrLXNjcmVlbiB1cGRhdGVzIGFuZCByZWNvdmVyeSBhZnRlciBsZWF2aW5nIHRoZSB2ZWhpY2xlIGhhdmUgYmVlbiB2ZXJpZmllZDsgYW4gb3B0aW9uYWwgQk1TIGJhdHRlcnkgY2FyZCBjYW4gYmUgY29tcG9zaXRlZCDigJQgc2VlIFtOaW5lYm90IEJNUyBkaXNwbGF5XSguLi9uaW5lYm90LWJtcy1kaXNwbGF5Lm1kKS4NCg0KIyMgUG9ydCBjb25mbGljdA0KDQpEbyBub3QgbGV0IHRoZSBOaW5lYm90IGFwcCBjbGFpbSB0aGUgY2FzdGluZyBwb3J0IGJlZm9yZSBzdGFydGluZyBDYXJXaXRoaW4uIElmIHlvdSBzZWUgYGJpbmQg4oCmOjUwMTIgZmFpbGVkOiBBZGRyZXNzIGFscmVhZHkgaW4gdXNlIChlcnJubyA0OClgOg0KDQoxLiBTdG9wIENhcldpdGhpbjsNCjIuIGZ1bGx5IHF1aXQgdGhlIE5pbmVib3QgY2FzdGluZy9uYXZpZ2F0aW9uIGFwcCBhbmQgb3RoZXIgY2FzdGluZyBhcHBzOw0KMy4gcmV0cnkgaW4gdGhlIG9yZGVyICJDYXJXaXRoaW4gZmlyc3QsIE5pbmVib3QgYXBwIHNlY29uZCIuDQo=
+# Ninebot 5-inch Dashboard Connection Steps
+
+**English** · [简体中文](README.md) · [Back to Project Home](../../README.en.md)
+
+The trimmed CarWithin supports exactly one dashboard output: **Ninebot 5-inch** (848×480 @ 30 FPS, H.264 Baseline, UDP 5012 / 5013). See the [project home](../../README.en.md#browser-httphttps-and-audio) for browser output.
+
+All dashboard casting requires **joining the dashboard's own Wi-Fi on the iPhone first** (and saving it under Wi-Fi & Network or Wi-Fi Presets). Audio stays on the iPhone speaker or paired Bluetooth headset/helmet, and touch stays on the iPhone.
+
+## Ninebot 5-inch
+
+- **Default IP**: `192.168.1.1`; after selecting "Ninebot 5-inch" under Current Output, confirm the instrument IP in Output Settings.
+- **Paired vehicle**: complete Bluetooth pairing under "Settings → Ninebot Vehicle Pairing" and select the vehicle to enable auto-wake, navigation-start confirmation and recovery after disconnection.
+- **Unpaired vehicle**: tap "Start Local CarPlay" in CarWithin; if there is no picture, keep CarWithin running and start casting/navigation in the Ninebot app. Once the dashboard shows video, you can dismiss the Ninebot app (whether it must stay in the background depends on firmware).
+- Lock-screen updates and recovery after leaving the vehicle have been verified; an optional BMS battery card can be composited — see [Ninebot BMS display](../ninebot-bms-display.md).
+
+## Port conflict
+
+Do not let the Ninebot app claim the casting port before starting CarWithin. If you see `bind …:5012 failed: Address already in use (errno 48)`:
+
+1. Stop CarWithin;
+2. fully quit the Ninebot casting/navigation app and other casting apps;
+3. retry in the order "CarWithin first, Ninebot app second".

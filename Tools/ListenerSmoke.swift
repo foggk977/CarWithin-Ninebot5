@@ -1,1 +1,54 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBOZXR3b3JrDQppbXBvcnQgRGFyd2luDQoNCi8vLyBSZXNlcnZlcyBhIFRDUCBwb3J0LCBleGVyY2lzZXMgdGhlIGFjdHVhbCBhcHAgbGlzdGVuZXIncyBmYWxsYmFjaywgdGhlbiBzZW5kcyBSVFNQIGxvY2FsbHkuDQovLy8gRG9lcyBub3QgYWR2ZXJ0aXNlIEJsdWV0b290aCBvciBoYW5kIFdpLUZpIGNyZWRlbnRpYWxzIHRvIGFub3RoZXIgZGV2aWNlLg0KQG1haW4NCnN0cnVjdCBMaXN0ZW5lclNtb2tlIHsNCiAgICBzdGF0aWMgZnVuYyBtYWluKCkgdGhyb3dzIHsNCiAgICAgICAgbGV0IGRpcmVjdG9yeSA9IFVSTChmaWxlVVJMV2l0aFBhdGg6IENvbW1hbmRMaW5lLmFyZ3VtZW50c1sxXSkNCiAgICAgICAgbGV0IGlkZW50aXR5ID0gdHJ5IEFjY2Vzc29yeUlkZW50aXR5KGNlcnRpZmljYXRlQ2hhaW46IERhdGEoY29udGVudHNPZjogZGlyZWN0b3J5LmFwcGVuZGluZ1BhdGhDb21wb25lbnQoImNlcnRpZmljYXRlLnA3YiIpKSwNCiAgICAgICAgICAgIGxlYWZDZXJ0aWZpY2F0ZTogRGF0YShjb250ZW50c09mOiBkaXJlY3RvcnkuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgibGVhZi5jZXIiKSksDQogICAgICAgICAgICBwcml2YXRlS2V5WDk2MzogRGF0YShjb250ZW50c09mOiBkaXJlY3RvcnkuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgicHJpdmF0ZS54OTYzIikpKQ0KICAgICAgICBsZXQgcmVzZXJ2YXRpb24gPSBzb2NrZXQoQUZfSU5FVCwgU09DS19TVFJFQU0sIDApDQogICAgICAgIGd1YXJkIHJlc2VydmF0aW9uID49IDAgZWxzZSB7IGV4aXQoMSkgfQ0KICAgICAgICB2YXIgYWRkcmVzcyA9IHNvY2thZGRyX2luKCk7IGFkZHJlc3Muc2luX2ZhbWlseSA9IHNhX2ZhbWlseV90KEFGX0lORVQpDQogICAgICAgIGFkZHJlc3Muc2luX2xlbiA9IFVJbnQ4KE1lbW9yeUxheW91dDxzb2NrYWRkcl9pbj4uc2l6ZSkNCiAgICAgICAgYWRkcmVzcy5zaW5fYWRkci5zX2FkZHIgPSBJTkFERFJfQU5ZDQogICAgICAgIGxldCBib3VuZCA9IHdpdGhVbnNhZmVQb2ludGVyKHRvOiAmYWRkcmVzcykgeyBwb2ludGVyIGluDQogICAgICAgICAgICBwb2ludGVyLndpdGhNZW1vcnlSZWJvdW5kKHRvOiBzb2NrYWRkci5zZWxmLCBjYXBhY2l0eTogMSkgeyBEYXJ3aW4uYmluZChyZXNlcnZhdGlvbiwgJDAsIHNvY2tsZW5fdChNZW1vcnlMYXlvdXQ8c29ja2FkZHJfaW4+LnNpemUpKSB9DQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgYm91bmQgPT0gMCwgRGFyd2luLmxpc3RlbihyZXNlcnZhdGlvbiwgMSkgPT0gMCBlbHNlIHsgZXhpdCgyKSB9DQogICAgICAgIHZhciBzaXplID0gc29ja2xlbl90KE1lbW9yeUxheW91dDxzb2NrYWRkcl9pbj4uc2l6ZSkNCiAgICAgICAgXyA9IHdpdGhVbnNhZmVNdXRhYmxlUG9pbnRlcih0bzogJmFkZHJlc3MpIHsgcG9pbnRlciBpbg0KICAgICAgICAgICAgcG9pbnRlci53aXRoTWVtb3J5UmVib3VuZCh0bzogc29ja2FkZHIuc2VsZiwgY2FwYWNpdHk6IDEpIHsgZ2V0c29ja25hbWUocmVzZXJ2YXRpb24sICQwLCAmc2l6ZSkgfQ0KICAgICAgICB9DQogICAgICAgIGxldCBvY2N1cGllZFBvcnQgPSBVSW50MTYoYmlnRW5kaWFuOiBhZGRyZXNzLnNpbl9wb3J0KQ0KICAgICAgICBsZXQgcmVjZWl2ZXIgPSBOYXRpdmVSZWNlaXZlcigpDQogICAgICAgIHJlY2VpdmVyLm9uTG9nID0geyBwcmludCgkMCkgfQ0KICAgICAgICByZWNlaXZlci5vbkZhaWx1cmUgPSB7IHByaW50KCJGQUlMOiBsaXN0ZW5lciIpOyBleGl0KDMpIH0NCiAgICAgICAgcmVjZWl2ZXIub25MaXN0ZW5pbmcgPSB7IGFjdHVhbCBpbg0KICAgICAgICAgICAgZ3VhcmQgYWN0dWFsICE9IG9jY3VwaWVkUG9ydCBlbHNlIHsgcHJpbnQoIkZBSUw6IGRpZCBub3QgZmFsbCBiYWNrIik7IGV4aXQoNCkgfQ0KICAgICAgICAgICAgbGV0IGNvbm5lY3Rpb24gPSBOV0Nvbm5lY3Rpb24oaG9zdDogIjEyNy4wLjAuMSIsIHBvcnQ6IE5XRW5kcG9pbnQuUG9ydChyYXdWYWx1ZTogYWN0dWFsKSEsIHVzaW5nOiAudGNwKQ0KICAgICAgICAgICAgY29ubmVjdGlvbi5zdGF0ZVVwZGF0ZUhhbmRsZXIgPSB7IHN0YXRlIGluDQogICAgICAgICAgICAgICAgaWYgY2FzZSAucmVhZHkgPSBzdGF0ZSB7DQogICAgICAgICAgICAgICAgICAgIGNvbm5lY3Rpb24uc2VuZChjb250ZW50OiBEYXRhKCJPUFRJT05TICogUlRTUC8xLjBcclxuQ1NlcTogNDJcclxuXHJcbiIudXRmOCksIGNvbXBsZXRpb246IC5jb250ZW50UHJvY2Vzc2VkIHsgZXJyb3IgaW4NCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIGVycm9yICE9IG5pbCB7IGV4aXQoNSkgfQ0KICAgICAgICAgICAgICAgICAgICB9KQ0KICAgICAgICAgICAgICAgICAgICBjb25uZWN0aW9uLnJlY2VpdmUobWluaW11bUluY29tcGxldGVMZW5ndGg6IDEsIG1heGltdW1MZW5ndGg6IDQwOTYpIHsgZGF0YSwgXywgXywgZXJyb3IgaW4NCiAgICAgICAgICAgICAgICAgICAgICAgIGxldCB0ZXh0ID0gU3RyaW5nKGRlY29kaW5nOiBkYXRhID8/IERhdGEoKSwgYXM6IFVURjguc2VsZikNCiAgICAgICAgICAgICAgICAgICAgICAgIGd1YXJkIGVycm9yID09IG5pbCwgdGV4dC5jb250YWlucygiMjAwIE9LIiksIHRleHQuY29udGFpbnMoIkNTZXE6IDQyIikgZWxzZSB7IHByaW50KCJGQUlMOiByZXNwb25zZSIpOyBleGl0KDYpIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbm5lY3Rpb24uY2FuY2VsKCk7IHJlY2VpdmVyLnN0b3AoKTsgY2xvc2UocmVzZXJ2YXRpb24pDQogICAgICAgICAgICAgICAgICAgICAgICBwcmludCgiUEFTUzogb2NjdXBpZWQtcG9ydCBmYWxsYmFjayBhbmQgbmF0aXZlIFJUU1AgcmVxdWVzdC9yZXNwb25zZSIpOyBleGl0KDApDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgaWYgY2FzZSAuZmFpbGVkID0gc3RhdGUgeyBleGl0KDcpIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGNvbm5lY3Rpb24uc3RhcnQocXVldWU6IC5tYWluKQ0KICAgICAgICB9DQogICAgICAgIHJlY2VpdmVyLnN0YXJ0KGNvbmZpZ3VyYXRpb246IFJlY2VpdmVyQ29uZmlndXJhdGlvbihhZGRyZXNzOiAiMTI3LjAuMC4xIiwgc3NpZDogIiIsIHBhc3N3b3JkOiAiIiwgcG9ydDogb2NjdXBpZWRQb3J0LCBkZXZpY2VJRDogIjAyOjAwOjAwOjAwOjAwOjAxIiksIGlkZW50aXR5OiBpZGVudGl0eSwgYWR2ZXJ0aXNlOiBmYWxzZSkNCiAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jQWZ0ZXIoZGVhZGxpbmU6IC5ub3coKSArIDEwKSB7IHByaW50KCJGQUlMOiB0aW1lb3V0Iik7IGV4aXQoOCkgfQ0KICAgICAgICBkaXNwYXRjaE1haW4oKQ0KICAgIH0NCn0NCg==
+import Foundation
+import Network
+import Darwin
+
+/// Reserves a TCP port, exercises the actual app listener's fallback, then sends RTSP locally.
+/// Does not advertise Bluetooth or hand Wi-Fi credentials to another device.
+@main
+struct ListenerSmoke {
+    static func main() throws {
+        let directory = URL(fileURLWithPath: CommandLine.arguments[1])
+        let identity = try AccessoryIdentity(certificateChain: Data(contentsOf: directory.appendingPathComponent("certificate.p7b")),
+            leafCertificate: Data(contentsOf: directory.appendingPathComponent("leaf.cer")),
+            privateKeyX963: Data(contentsOf: directory.appendingPathComponent("private.x963")))
+        let reservation = socket(AF_INET, SOCK_STREAM, 0)
+        guard reservation >= 0 else { exit(1) }
+        var address = sockaddr_in(); address.sin_family = sa_family_t(AF_INET)
+        address.sin_len = UInt8(MemoryLayout<sockaddr_in>.size)
+        address.sin_addr.s_addr = INADDR_ANY
+        let bound = withUnsafePointer(to: &address) { pointer in
+            pointer.withMemoryRebound(to: sockaddr.self, capacity: 1) { Darwin.bind(reservation, $0, socklen_t(MemoryLayout<sockaddr_in>.size)) }
+        }
+        guard bound == 0, Darwin.listen(reservation, 1) == 0 else { exit(2) }
+        var size = socklen_t(MemoryLayout<sockaddr_in>.size)
+        _ = withUnsafeMutablePointer(to: &address) { pointer in
+            pointer.withMemoryRebound(to: sockaddr.self, capacity: 1) { getsockname(reservation, $0, &size) }
+        }
+        let occupiedPort = UInt16(bigEndian: address.sin_port)
+        let receiver = NativeReceiver()
+        receiver.onLog = { print($0) }
+        receiver.onFailure = { print("FAIL: listener"); exit(3) }
+        receiver.onListening = { actual in
+            guard actual != occupiedPort else { print("FAIL: did not fall back"); exit(4) }
+            let connection = NWConnection(host: "127.0.0.1", port: NWEndpoint.Port(rawValue: actual)!, using: .tcp)
+            connection.stateUpdateHandler = { state in
+                if case .ready = state {
+                    connection.send(content: Data("OPTIONS * RTSP/1.0\r\nCSeq: 42\r\n\r\n".utf8), completion: .contentProcessed { error in
+                        if error != nil { exit(5) }
+                    })
+                    connection.receive(minimumIncompleteLength: 1, maximumLength: 4096) { data, _, _, error in
+                        let text = String(decoding: data ?? Data(), as: UTF8.self)
+                        guard error == nil, text.contains("200 OK"), text.contains("CSeq: 42") else { print("FAIL: response"); exit(6) }
+                        connection.cancel(); receiver.stop(); close(reservation)
+                        print("PASS: occupied-port fallback and native RTSP request/response"); exit(0)
+                    }
+                }
+                if case .failed = state { exit(7) }
+            }
+            connection.start(queue: .main)
+        }
+        receiver.start(configuration: ReceiverConfiguration(address: "127.0.0.1", ssid: "", password: "", port: occupiedPort, deviceID: "02:00:00:00:00:01"), identity: identity, advertise: false)
+        DispatchQueue.main.asyncAfter(deadline: .now() + 10) { print("FAIL: timeout"); exit(8) }
+        dispatchMain()
+    }
+}

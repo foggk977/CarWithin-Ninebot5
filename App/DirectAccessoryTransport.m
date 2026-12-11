@@ -1,1 +1,104 @@
-I2ltcG9ydCAiRGlyZWN0QWNjZXNzb3J5VHJhbnNwb3J0LmgiDQojaW1wb3J0IDxUYXJnZXRDb25kaXRpb25hbHMuaD4NCiNpbXBvcnQgPG9iamMvbWVzc2FnZS5oPg0KDQpAaW50ZXJmYWNlIERpcmVjdEFjY2Vzc29yeVRyYW5zcG9ydCAoKQ0KQHByb3BlcnR5KG5vbmF0b21pYywgc3Ryb25nKSBpZCBjbGllbnQ7DQpAcHJvcGVydHkobm9uYXRvbWljLCBjb3B5KSBOU1N0cmluZyAqY29ubmVjdGlvbjsNCkBwcm9wZXJ0eShub25hdG9taWMsIGNvcHkpIE5TU3RyaW5nICplbmRwb2ludDsNCkBwcm9wZXJ0eShub25hdG9taWMsIHN0cm9uZykgTlNVVUlEICpnZW5lcmF0aW9uOw0KQGVuZA0KDQpAaW1wbGVtZW50YXRpb24gRGlyZWN0QWNjZXNzb3J5VHJhbnNwb3J0DQpzdGF0aWMgQk9PTCBGYWlsZWQoTlNFcnJvciAqKmVycm9yLCBOU1N0cmluZyAqbWVzc2FnZSkgew0KICAgIGlmIChlcnJvcikgKmVycm9yID0gW05TRXJyb3IgZXJyb3JXaXRoRG9tYWluOkAiVERTQ2FyS2l0LkRpcmVjdFRyYW5zcG9ydCIgY29kZToxDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVzZXJJbmZvOkB7TlNMb2NhbGl6ZWREZXNjcmlwdGlvbktleTptZXNzYWdlfV07DQogICAgcmV0dXJuIE5POw0KfQ0Kc3RhdGljIEJPT0wgSGFzTWV0aG9kKGlkIG9iamVjdCwgTlNTdHJpbmcgKm5hbWUsIE5TVUludGVnZXIgYXJndW1lbnRzKSB7DQogICAgU0VMIHNlbGVjdG9yID0gTlNTZWxlY3RvckZyb21TdHJpbmcobmFtZSk7DQogICAgcmV0dXJuIFtvYmplY3QgcmVzcG9uZHNUb1NlbGVjdG9yOnNlbGVjdG9yXSAmJg0KICAgICAgICAgICBbb2JqZWN0IG1ldGhvZFNpZ25hdHVyZUZvclNlbGVjdG9yOnNlbGVjdG9yXS5udW1iZXJPZkFyZ3VtZW50cyA9PSBhcmd1bWVudHMgKyAyOw0KfQ0KLSAoQk9PTClzdGFydFdpdGhJZGVudGlmaWVyOihOU1N0cmluZyAqKWlkZW50aWZpZXIgdHJhbnNwb3J0VHlwZTooTlNVSW50ZWdlcil0cmFuc3BvcnRUeXBlIGVycm9yOihOU0Vycm9yICoqKWVycm9yIHsNCiAgICBbc2VsZiBzdG9wXTsNCiAgICBpZiAodHJhbnNwb3J0VHlwZSAhPSAyICYmIHRyYW5zcG9ydFR5cGUgIT0gOCkgcmV0dXJuIEZhaWxlZChlcnJvciwgQCLkuI3mlK/mjIHnmoTmnKzmnLrkvKDovpPnsbvlnovjgIIiKTsNCiNpZiBUQVJHRVRfT1NfTUFDQ0FUQUxZU1QgfHwgVEFSR0VUX09TX1NJTVVMQVRPUg0KICAgIHJldHVybiBGYWlsZWQoZXJyb3IsIEAiVGhpcyB0cmFuc3BvcnQgdGVzdCByZXF1aXJlcyBhIHBoeXNpY2FsIGlQaG9uZTsgQ2F0YWx5c3QgYW5kIFNpbXVsYXRvciBhcmUgbm90IHN1cHBvcnRlZC4iKTsNCiNlbHNlDQogICAgQHRyeSB7DQogICAgICAgIENsYXNzIGNscyA9IE5TQ2xhc3NGcm9tU3RyaW5nKEAiQUNDVHJhbnNwb3J0Q2xpZW50Iik7DQogICAgICAgIGlmICghY2xzKSB7DQogICAgICAgICAgICBbW05TQnVuZGxlIGJ1bmRsZVdpdGhQYXRoOkAiL1N5c3RlbS9MaWJyYXJ5L1ByaXZhdGVGcmFtZXdvcmtzL0NvcmVBY2Nlc3Nvcmllcy5mcmFtZXdvcmsiXSBsb2FkXTsNCiAgICAgICAgICAgIGNscyA9IE5TQ2xhc3NGcm9tU3RyaW5nKEAiQUNDVHJhbnNwb3J0Q2xpZW50Iik7DQogICAgICAgIH0NCiAgICAgICAgaWYgKCFjbHMgfHwgIUhhc01ldGhvZChjbHMsIEAic2hhcmVkQ2xpZW50IiwgMCkpDQogICAgICAgICAgICByZXR1cm4gRmFpbGVkKGVycm9yLCBAIkNvcmVBY2Nlc3NvcmllcyBBQ0NUcmFuc3BvcnRDbGllbnQgaXMgdW5hdmFpbGFibGUgb24gdGhpcyBpT1MgYnVpbGQuIik7DQogICAgICAgIHNlbGYuY2xpZW50ID0gKChpZCAoKikoaWQsIFNFTCkpb2JqY19tc2dTZW5kKShjbHMsIE5TU2VsZWN0b3JGcm9tU3RyaW5nKEAic2hhcmVkQ2xpZW50IikpOw0KICAgICAgICBOU1N0cmluZyAqY3JlYXRlID0gQCJjcmVhdGVDb25uZWN0aW9uV2l0aFR5cGU6YW5kSWRlbnRpZmllcjoiOw0KICAgICAgICBOU1N0cmluZyAqZW5kcG9pbnQgPSBAImNyZWF0ZUVuZHBvaW50V2l0aFRyYW5zcG9ydFR5cGU6YW5kUHJvdG9jb2w6YW5kSWRlbnRpZmllcjphbmREYXRhT3V0SGFuZGxlcjpmb3JDb25uZWN0aW9uV2l0aFVVSUQ6cHVibGlzaENvbm5lY3Rpb246IjsNCiAgICAgICAgaWYgKCFIYXNNZXRob2Qoc2VsZi5jbGllbnQsIGNyZWF0ZSwgMikgfHwgIUhhc01ldGhvZChzZWxmLmNsaWVudCwgZW5kcG9pbnQsIDYpIHx8DQogICAgICAgICAgICAhSGFzTWV0aG9kKHNlbGYuY2xpZW50LCBAInByb2Nlc3NJbmNvbWluZ0RhdGE6Zm9yRW5kcG9pbnRXaXRoVVVJRDoiLCAyKSB8fA0KICAgICAgICAgICAgIUhhc01ldGhvZChzZWxmLmNsaWVudCwgQCJkZXN0cm95RW5kcG9pbnRXaXRoVVVJRDoiLCAxKSB8fA0KICAgICAgICAgICAgIUhhc01ldGhvZChzZWxmLmNsaWVudCwgQCJkZXN0cm95Q29ubmVjdGlvbldpdGhVVUlEOiIsIDEpKSB7DQogICAgICAgICAgICBbc2VsZiBzdG9wXTsNCiAgICAgICAgICAgIHJldHVybiBGYWlsZWQoZXJyb3IsIEAiQ29yZUFjY2Vzc29yaWVzIHRyYW5zcG9ydCBtZXRob2RzIGFyZSB1bmF2YWlsYWJsZSBvciBoYXZlIGNoYW5nZWQuIik7DQogICAgICAgIH0NCiAgICAgICAgLy8gVHJ5IGNvbm5lY3Rpb24gdHlwZSAyLCB0aGVuIDE7IHRoZSBXaS1GaSBlbmRwb2ludCB1c2VzIHRyYW5zcG9ydCB0eXBlIDIuDQogICAgICAgIGlkIGNvbm5lY3Rpb24gPSAoKGlkICgqKShpZCwgU0VMLCBOU1VJbnRlZ2VyLCBpZCkpb2JqY19tc2dTZW5kKShzZWxmLmNsaWVudCwgTlNTZWxlY3RvckZyb21TdHJpbmcoY3JlYXRlKSwgMiwgaWRlbnRpZmllcik7DQogICAgICAgIGlmICghY29ubmVjdGlvbikgY29ubmVjdGlvbiA9ICgoaWQgKCopKGlkLCBTRUwsIE5TVUludGVnZXIsIGlkKSlvYmpjX21zZ1NlbmQpKHNlbGYuY2xpZW50LCBOU1NlbGVjdG9yRnJvbVN0cmluZyhjcmVhdGUpLCAxLCBpZGVudGlmaWVyKTsNCiAgICAgICAgaWYgKCFbY29ubmVjdGlvbiBpc0tpbmRPZkNsYXNzOk5TU3RyaW5nLmNsYXNzXSkgew0KICAgICAgICAgICAgW3NlbGYgc3RvcF07DQogICAgICAgICAgICByZXR1cm4gRmFpbGVkKGVycm9yLCBAIkNvcmVBY2Nlc3NvcmllcyByZWZ1c2VkIHRoZSBjb25uZWN0aW9uLiBUaGlzIHNpZ25lZCBhcHAgbWF5IGxhY2sgYWNjZXNzIHRvIHRoZSBwcml2YXRlIHRyYW5zcG9ydC4iKTsNCiAgICAgICAgfQ0KICAgICAgICBzZWxmLmNvbm5lY3Rpb24gPSBjb25uZWN0aW9uOw0KICAgICAgICBzZWxmLmdlbmVyYXRpb24gPSBOU1VVSUQuVVVJRDsNCiAgICAgICAgTlNVVUlEICpnZW5lcmF0aW9uID0gc2VsZi5nZW5lcmF0aW9uOw0KICAgICAgICBfX3dlYWsgRGlyZWN0QWNjZXNzb3J5VHJhbnNwb3J0ICp3ZWFrU2VsZiA9IHNlbGY7DQogICAgICAgIC8vIFRyYW5zcG9ydCBjYWxsYmFjayBzaWduYXR1cmU6IHYzMkA/MEBcIk5TU3RyaW5nXCI4QFwiTlNTdHJpbmdcIjE2QFwiTlNEYXRhXCIyNC4NCiAgICAgICAgdm9pZCAoXmhhbmRsZXIpKE5TU3RyaW5nICosIE5TU3RyaW5nICosIE5TRGF0YSAqKSA9IF4oTlNTdHJpbmcgKmEsIE5TU3RyaW5nICpiLCBOU0RhdGEgKmRhdGEpIHsNCiAgICAgICAgICAgIGlmICghW2RhdGEgaXNLaW5kT2ZDbGFzczpOU0RhdGEuY2xhc3NdIHx8IGRhdGEubGVuZ3RoID4gNjU1MzYpIHJldHVybjsNCiAgICAgICAgICAgIE5TRGF0YSAqY29weSA9IFtkYXRhIGNvcHldOw0KICAgICAgICAgICAgZGlzcGF0Y2hfYXN5bmMoZGlzcGF0Y2hfZ2V0X21haW5fcXVldWUoKSwgXnsNCiAgICAgICAgICAgICAgICBEaXJlY3RBY2Nlc3NvcnlUcmFuc3BvcnQgKnN0cm9uZ1NlbGYgPSB3ZWFrU2VsZjsNCiAgICAgICAgICAgICAgICBpZiAoW3N0cm9uZ1NlbGYuZ2VuZXJhdGlvbiBpc0VxdWFsOmdlbmVyYXRpb25dICYmIHN0cm9uZ1NlbGYub25EYXRhKSBzdHJvbmdTZWxmLm9uRGF0YShjb3B5KTsNCiAgICAgICAgICAgIH0pOw0KICAgICAgICB9Ow0KICAgICAgICBpZCByZXN1bHQgPSAoKGlkICgqKShpZCwgU0VMLCBOU1VJbnRlZ2VyLCBOU1VJbnRlZ2VyLCBpZCwgaWQsIGlkLCBCT09MKSlvYmpjX21zZ1NlbmQpKA0KICAgICAgICAgICAgc2VsZi5jbGllbnQsIE5TU2VsZWN0b3JGcm9tU3RyaW5nKGVuZHBvaW50KSwgdHJhbnNwb3J0VHlwZSwgNCwgbmlsLCBoYW5kbGVyLCBzZWxmLmNvbm5lY3Rpb24sIFlFUyk7DQogICAgICAgIGlmICghW3Jlc3VsdCBpc0tpbmRPZkNsYXNzOk5TU3RyaW5nLmNsYXNzXSkgew0KICAgICAgICAgICAgW3NlbGYgc3RvcF07DQogICAgICAgICAgICByZXR1cm4gRmFpbGVkKGVycm9yLCBAIkNvcmVBY2Nlc3NvcmllcyByZWZ1c2VkIHRvIHB1Ymxpc2ggYW4gaUFQMiBlbmRwb2ludC4iKTsNCiAgICAgICAgfQ0KICAgICAgICBzZWxmLmVuZHBvaW50ID0gcmVzdWx0Ow0KICAgICAgICByZXR1cm4gWUVTOw0KICAgIH0gQGNhdGNoIChOU0V4Y2VwdGlvbiAqZXhjZXB0aW9uKSB7DQogICAgICAgIFtzZWxmIHN0b3BdOw0KICAgICAgICByZXR1cm4gRmFpbGVkKGVycm9yLCBbTlNTdHJpbmcgc3RyaW5nV2l0aEZvcm1hdDpAIkNvcmVBY2Nlc3NvcmllcyBleGNlcHRpb246ICVAIiwgZXhjZXB0aW9uLm5hbWVdKTsNCiAgICB9DQojZW5kaWYNCn0NCi0gKEJPT0wpc2VuZERhdGE6KE5TRGF0YSAqKWRhdGEgZXJyb3I6KE5TRXJyb3IgKiopZXJyb3Igew0KICAgIGlmICghc2VsZi5lbmRwb2ludCB8fCAhc2VsZi5jbGllbnQpIHJldHVybiBGYWlsZWQoZXJyb3IsIEAiRGlyZWN0IHRyYW5zcG9ydCBpcyBub3Qgb3Blbi4iKTsNCiAgICBAdHJ5IHsNCiAgICAgICAgKCh2b2lkICgqKShpZCwgU0VMLCBpZCwgaWQpKW9iamNfbXNnU2VuZCkoc2VsZi5jbGllbnQsDQogICAgICAgICAgICBOU1NlbGVjdG9yRnJvbVN0cmluZyhAInByb2Nlc3NJbmNvbWluZ0RhdGE6Zm9yRW5kcG9pbnRXaXRoVVVJRDoiKSwgZGF0YSwgc2VsZi5lbmRwb2ludCk7DQogICAgICAgIHJldHVybiBZRVM7DQogICAgfSBAY2F0Y2ggKE5TRXhjZXB0aW9uICpleGNlcHRpb24pIHsNCiAgICAgICAgcmV0dXJuIEZhaWxlZChlcnJvciwgW05TU3RyaW5nIHN0cmluZ1dpdGhGb3JtYXQ6QCJDb3JlQWNjZXNzb3JpZXMgd3JpdGUgZXhjZXB0aW9uOiAlQCIsIGV4Y2VwdGlvbi5uYW1lXSk7DQogICAgfQ0KfQ0KLSAodm9pZClzdG9wIHsNCiAgICBzZWxmLmdlbmVyYXRpb24gPSBuaWw7DQogICAgQHRyeSB7DQogICAgICAgIGlmIChzZWxmLmVuZHBvaW50ICYmIEhhc01ldGhvZChzZWxmLmNsaWVudCwgQCJkZXN0cm95RW5kcG9pbnRXaXRoVVVJRDoiLCAxKSkNCiAgICAgICAgICAgICgodm9pZCAoKikoaWQsIFNFTCwgaWQpKW9iamNfbXNnU2VuZCkoc2VsZi5jbGllbnQsIE5TU2VsZWN0b3JGcm9tU3RyaW5nKEAiZGVzdHJveUVuZHBvaW50V2l0aFVVSUQ6IiksIHNlbGYuZW5kcG9pbnQpOw0KICAgIH0gQGNhdGNoIChOU0V4Y2VwdGlvbiAqZXhjZXB0aW9uKSB7IC8qIENvbnRpbnVlIGNsZWFuaW5nIHVwIHRoZSBjb25uZWN0aW9uLiAqLyB9DQogICAgQHRyeSB7DQogICAgICAgIGlmIChzZWxmLmNvbm5lY3Rpb24gJiYgSGFzTWV0aG9kKHNlbGYuY2xpZW50LCBAImRlc3Ryb3lDb25uZWN0aW9uV2l0aFVVSUQ6IiwgMSkpDQogICAgICAgICAgICAoKHZvaWQgKCopKGlkLCBTRUwsIGlkKSlvYmpjX21zZ1NlbmQpKHNlbGYuY2xpZW50LCBOU1NlbGVjdG9yRnJvbVN0cmluZyhAImRlc3Ryb3lDb25uZWN0aW9uV2l0aFVVSUQ6IiksIHNlbGYuY29ubmVjdGlvbik7DQogICAgfSBAY2F0Y2ggKE5TRXhjZXB0aW9uICpleGNlcHRpb24pIHsgLyogU3RhdGUgaXMgY2xlYXJlZCBldmVuIHdoZW4gdGhlIE9TIHJlZnVzZXMgY2xlYW51cC4gKi8gfQ0KICAgIHNlbGYuZW5kcG9pbnQgPSBuaWw7IHNlbGYuY29ubmVjdGlvbiA9IG5pbDsgc2VsZi5jbGllbnQgPSBuaWw7DQp9DQotICh2b2lkKWRlYWxsb2MgeyBbc2VsZiBzdG9wXTsgfQ0KQGVuZA0K
+#import "DirectAccessoryTransport.h"
+#import <TargetConditionals.h>
+#import <objc/message.h>
+
+@interface DirectAccessoryTransport ()
+@property(nonatomic, strong) id client;
+@property(nonatomic, copy) NSString *connection;
+@property(nonatomic, copy) NSString *endpoint;
+@property(nonatomic, strong) NSUUID *generation;
+@end
+
+@implementation DirectAccessoryTransport
+static BOOL Failed(NSError **error, NSString *message) {
+    if (error) *error = [NSError errorWithDomain:@"TDSCarKit.DirectTransport" code:1
+                                      userInfo:@{NSLocalizedDescriptionKey:message}];
+    return NO;
+}
+static BOOL HasMethod(id object, NSString *name, NSUInteger arguments) {
+    SEL selector = NSSelectorFromString(name);
+    return [object respondsToSelector:selector] &&
+           [object methodSignatureForSelector:selector].numberOfArguments == arguments + 2;
+}
+- (BOOL)startWithIdentifier:(NSString *)identifier transportType:(NSUInteger)transportType error:(NSError **)error {
+    [self stop];
+    if (transportType != 2 && transportType != 8) return Failed(error, @"不支持的本机传输类型。");
+#if TARGET_OS_MACCATALYST || TARGET_OS_SIMULATOR
+    return Failed(error, @"This transport test requires a physical iPhone; Catalyst and Simulator are not supported.");
+#else
+    @try {
+        Class cls = NSClassFromString(@"ACCTransportClient");
+        if (!cls) {
+            [[NSBundle bundleWithPath:@"/System/Library/PrivateFrameworks/CoreAccessories.framework"] load];
+            cls = NSClassFromString(@"ACCTransportClient");
+        }
+        if (!cls || !HasMethod(cls, @"sharedClient", 0))
+            return Failed(error, @"CoreAccessories ACCTransportClient is unavailable on this iOS build.");
+        self.client = ((id (*)(id, SEL))objc_msgSend)(cls, NSSelectorFromString(@"sharedClient"));
+        NSString *create = @"createConnectionWithType:andIdentifier:";
+        NSString *endpoint = @"createEndpointWithTransportType:andProtocol:andIdentifier:andDataOutHandler:forConnectionWithUUID:publishConnection:";
+        if (!HasMethod(self.client, create, 2) || !HasMethod(self.client, endpoint, 6) ||
+            !HasMethod(self.client, @"processIncomingData:forEndpointWithUUID:", 2) ||
+            !HasMethod(self.client, @"destroyEndpointWithUUID:", 1) ||
+            !HasMethod(self.client, @"destroyConnectionWithUUID:", 1)) {
+            [self stop];
+            return Failed(error, @"CoreAccessories transport methods are unavailable or have changed.");
+        }
+        // Try connection type 2, then 1; the Wi-Fi endpoint uses transport type 2.
+        id connection = ((id (*)(id, SEL, NSUInteger, id))objc_msgSend)(self.client, NSSelectorFromString(create), 2, identifier);
+        if (!connection) connection = ((id (*)(id, SEL, NSUInteger, id))objc_msgSend)(self.client, NSSelectorFromString(create), 1, identifier);
+        if (![connection isKindOfClass:NSString.class]) {
+            [self stop];
+            return Failed(error, @"CoreAccessories refused the connection. This signed app may lack access to the private transport.");
+        }
+        self.connection = connection;
+        self.generation = NSUUID.UUID;
+        NSUUID *generation = self.generation;
+        __weak DirectAccessoryTransport *weakSelf = self;
+        // Transport callback signature: v32@?0@\"NSString\"8@\"NSString\"16@\"NSData\"24.
+        void (^handler)(NSString *, NSString *, NSData *) = ^(NSString *a, NSString *b, NSData *data) {
+            if (![data isKindOfClass:NSData.class] || data.length > 65536) return;
+            NSData *copy = [data copy];
+            dispatch_async(dispatch_get_main_queue(), ^{
+                DirectAccessoryTransport *strongSelf = weakSelf;
+                if ([strongSelf.generation isEqual:generation] && strongSelf.onData) strongSelf.onData(copy);
+            });
+        };
+        id result = ((id (*)(id, SEL, NSUInteger, NSUInteger, id, id, id, BOOL))objc_msgSend)(
+            self.client, NSSelectorFromString(endpoint), transportType, 4, nil, handler, self.connection, YES);
+        if (![result isKindOfClass:NSString.class]) {
+            [self stop];
+            return Failed(error, @"CoreAccessories refused to publish an iAP2 endpoint.");
+        }
+        self.endpoint = result;
+        return YES;
+    } @catch (NSException *exception) {
+        [self stop];
+        return Failed(error, [NSString stringWithFormat:@"CoreAccessories exception: %@", exception.name]);
+    }
+#endif
+}
+- (BOOL)sendData:(NSData *)data error:(NSError **)error {
+    if (!self.endpoint || !self.client) return Failed(error, @"Direct transport is not open.");
+    @try {
+        ((void (*)(id, SEL, id, id))objc_msgSend)(self.client,
+            NSSelectorFromString(@"processIncomingData:forEndpointWithUUID:"), data, self.endpoint);
+        return YES;
+    } @catch (NSException *exception) {
+        return Failed(error, [NSString stringWithFormat:@"CoreAccessories write exception: %@", exception.name]);
+    }
+}
+- (void)stop {
+    self.generation = nil;
+    @try {
+        if (self.endpoint && HasMethod(self.client, @"destroyEndpointWithUUID:", 1))
+            ((void (*)(id, SEL, id))objc_msgSend)(self.client, NSSelectorFromString(@"destroyEndpointWithUUID:"), self.endpoint);
+    } @catch (NSException *exception) { /* Continue cleaning up the connection. */ }
+    @try {
+        if (self.connection && HasMethod(self.client, @"destroyConnectionWithUUID:", 1))
+            ((void (*)(id, SEL, id))objc_msgSend)(self.client, NSSelectorFromString(@"destroyConnectionWithUUID:"), self.connection);
+    } @catch (NSException *exception) { /* State is cleared even when the OS refuses cleanup. */ }
+    self.endpoint = nil; self.connection = nil; self.client = nil;
+}
+- (void)dealloc { [self stop]; }
+@end

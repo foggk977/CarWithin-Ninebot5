@@ -1,1 +1,63 @@
-Ly8NCi8vICBDb21wYXJhYmxlLnN3aWZ0DQovLyAgQmlnSW50DQovLw0KLy8gIENyZWF0ZWQgYnkgS8Ohcm9seSBMxZFyZW50ZXkgb24gMjAxNi0wMS0wMy4NCi8vICBDb3B5cmlnaHQgwqkgMjAxNi0yMDE3IEvDoXJvbHkgTMWRcmVudGV5Lg0KLy8NCg0KaW1wb3J0IEZvdW5kYXRpb24NCg0KZXh0ZW5zaW9uIEJpZ1VJbnQ6IENvbXBhcmFibGUgew0KICAgIC8vTUFSSzogQ29tcGFyaXNvbg0KICAgIA0KICAgIC8vLyBDb21wYXJlIGBhYCB0byBgYmAgYW5kIHJldHVybiBhbiBgTlNDb21wYXJpc29uUmVzdWx0YCBpbmRpY2F0aW5nIHRoZWlyIG9yZGVyLg0KICAgIC8vLw0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oY291bnQpDQogICAgcHVibGljIHN0YXRpYyBmdW5jIGNvbXBhcmUoXyBhOiBCaWdVSW50LCBfIGI6IEJpZ1VJbnQpIC0+IENvbXBhcmlzb25SZXN1bHQgew0KICAgICAgICBpZiBhLmNvdW50ICE9IGIuY291bnQgeyByZXR1cm4gYS5jb3VudCA+IGIuY291bnQgPyAub3JkZXJlZERlc2NlbmRpbmcgOiAub3JkZXJlZEFzY2VuZGluZyB9DQogICAgICAgIGZvciBpIGluICgwIC4uPCBhLmNvdW50KS5yZXZlcnNlZCgpIHsNCiAgICAgICAgICAgIGxldCBhZCA9IGFbaV0NCiAgICAgICAgICAgIGxldCBiZCA9IGJbaV0NCiAgICAgICAgICAgIGlmIGFkICE9IGJkIHsgcmV0dXJuIGFkID4gYmQgPyAub3JkZXJlZERlc2NlbmRpbmcgOiAub3JkZXJlZEFzY2VuZGluZyB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIC5vcmRlcmVkU2FtZQ0KICAgIH0NCg0KICAgIC8vLyBSZXR1cm4gdHJ1ZSBpZmYgYGFgIGlzIGVxdWFsIHRvIGBiYC4NCiAgICAvLy8NCiAgICAvLy8gLSBDb21wbGV4aXR5OiBPKGNvdW50KQ0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyA9PShhOiBCaWdVSW50LCBiOiBCaWdVSW50KSAtPiBCb29sIHsNCiAgICAgICAgcmV0dXJuIEJpZ1VJbnQuY29tcGFyZShhLCBiKSA9PSAub3JkZXJlZFNhbWUNCiAgICB9DQoNCiAgICAvLy8gUmV0dXJuIHRydWUgaWZmIGBhYCBpcyBsZXNzIHRoYW4gYGJgLg0KICAgIC8vLw0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oY291bnQpDQogICAgcHVibGljIHN0YXRpYyBmdW5jIDwoYTogQmlnVUludCwgYjogQmlnVUludCkgLT4gQm9vbCB7DQogICAgICAgIHJldHVybiBCaWdVSW50LmNvbXBhcmUoYSwgYikgPT0gLm9yZGVyZWRBc2NlbmRpbmcNCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBCaWdJbnQ6IENvbXBhcmFibGUgew0KICAgIC8vLyBSZXR1cm4gdHJ1ZSBpZmYgYGFgIGlzIGVxdWFsIHRvIGBiYC4NCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgPT0oYTogQmlnSW50LCBiOiBCaWdJbnQpIC0+IEJvb2wgew0KICAgICAgICByZXR1cm4gYS5zaWduID09IGIuc2lnbiAmJiBhLm1hZ25pdHVkZSA9PSBiLm1hZ25pdHVkZQ0KICAgIH0NCg0KICAgIC8vLyBSZXR1cm4gdHJ1ZSBpZmYgYGFgIGlzIGxlc3MgdGhhbiBgYmAuDQogICAgcHVibGljIHN0YXRpYyBmdW5jIDwoYTogQmlnSW50LCBiOiBCaWdJbnQpIC0+IEJvb2wgew0KICAgICAgICBzd2l0Y2ggKGEuc2lnbiwgYi5zaWduKSB7DQogICAgICAgIGNhc2UgKC5wbHVzLCAucGx1cyk6DQogICAgICAgICAgICByZXR1cm4gYS5tYWduaXR1ZGUgPCBiLm1hZ25pdHVkZQ0KICAgICAgICBjYXNlICgucGx1cywgLm1pbnVzKToNCiAgICAgICAgICAgIHJldHVybiBmYWxzZQ0KICAgICAgICBjYXNlICgubWludXMsIC5wbHVzKToNCiAgICAgICAgICAgIHJldHVybiB0cnVlDQogICAgICAgIGNhc2UgKC5taW51cywgLm1pbnVzKToNCiAgICAgICAgICAgIHJldHVybiBhLm1hZ25pdHVkZSA+IGIubWFnbml0dWRlDQogICAgICAgIH0NCiAgICB9DQp9DQoNCg0K
+//
+//  Comparable.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2016-01-03.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+import Foundation
+
+extension BigUInt: Comparable {
+    //MARK: Comparison
+    
+    /// Compare `a` to `b` and return an `NSComparisonResult` indicating their order.
+    ///
+    /// - Complexity: O(count)
+    public static func compare(_ a: BigUInt, _ b: BigUInt) -> ComparisonResult {
+        if a.count != b.count { return a.count > b.count ? .orderedDescending : .orderedAscending }
+        for i in (0 ..< a.count).reversed() {
+            let ad = a[i]
+            let bd = b[i]
+            if ad != bd { return ad > bd ? .orderedDescending : .orderedAscending }
+        }
+        return .orderedSame
+    }
+
+    /// Return true iff `a` is equal to `b`.
+    ///
+    /// - Complexity: O(count)
+    public static func ==(a: BigUInt, b: BigUInt) -> Bool {
+        return BigUInt.compare(a, b) == .orderedSame
+    }
+
+    /// Return true iff `a` is less than `b`.
+    ///
+    /// - Complexity: O(count)
+    public static func <(a: BigUInt, b: BigUInt) -> Bool {
+        return BigUInt.compare(a, b) == .orderedAscending
+    }
+}
+
+extension BigInt: Comparable {
+    /// Return true iff `a` is equal to `b`.
+    public static func ==(a: BigInt, b: BigInt) -> Bool {
+        return a.sign == b.sign && a.magnitude == b.magnitude
+    }
+
+    /// Return true iff `a` is less than `b`.
+    public static func <(a: BigInt, b: BigInt) -> Bool {
+        switch (a.sign, b.sign) {
+        case (.plus, .plus):
+            return a.magnitude < b.magnitude
+        case (.plus, .minus):
+            return false
+        case (.minus, .plus):
+            return true
+        case (.minus, .minus):
+            return a.magnitude > b.magnitude
+        }
+    }
+}
+
+

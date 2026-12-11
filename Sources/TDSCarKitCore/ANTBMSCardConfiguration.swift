@@ -1,1 +1,196 @@
-aW1wb3J0IENvcmVHcmFwaGljcw0KaW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIFNoYXJlZCBjYXJkIGNvbnRlbnQgYW5kIHNjYWxlIGZvciB0aGUgcGhvbmUgYW5kIGluc3RydW1lbnQgdmlkZW8uDQpwdWJsaWMgc3RydWN0IEFOVEJNU0NhcmRDb25maWd1cmF0aW9uOiBFcXVhdGFibGUsIFNlbmRhYmxlIHsNCiAgICBwdWJsaWMgZW51bSBGaWVsZDogU3RyaW5nLCBDYXNlSXRlcmFibGUsIFNlbmRhYmxlIHsNCiAgICAgICAgY2FzZSBjaGFyZ2UsIHZvbHRhZ2UsIHRlbXBlcmF0dXJlLCBjdXJyZW50LCBwb3dlciwgY2VsbERlbHRhLCBjYXBhY2l0eVN1bW1hcnksIGNhcGFjaXR5LCByZW1haW5pbmcNCg0KICAgICAgICBwdWJsaWMgdmFyIHRpdGxlOiBTdHJpbmcgew0KICAgICAgICAgICAgc3dpdGNoIHNlbGYgew0KICAgICAgICAgICAgY2FzZSAuY2hhcmdlOiAi55S16YePIg0KICAgICAgICAgICAgY2FzZSAudm9sdGFnZTogIuaAu+WOiyINCiAgICAgICAgICAgIGNhc2UgLnRlbXBlcmF0dXJlOiAi5pyA6auY5rip5bqmIg0KICAgICAgICAgICAgY2FzZSAuY3VycmVudDogIueUtea1gSINCiAgICAgICAgICAgIGNhc2UgLnBvd2VyOiAi5Yqf546HIg0KICAgICAgICAgICAgY2FzZSAuY2VsbERlbHRhOiAi5Y2V5L2T5Y6L5beuIg0KICAgICAgICAgICAgY2FzZSAuY2FwYWNpdHlTdW1tYXJ5OiAi5Ymp5L2ZIC8g5oC75a656YePIg0KICAgICAgICAgICAgY2FzZSAuY2FwYWNpdHk6ICLmgLvlrrnph48iDQogICAgICAgICAgICBjYXNlIC5yZW1haW5pbmc6ICLliankvZnlrrnph48iDQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICBwdWJsaWMgZnVuYyB0ZXh0KF8gcmVhZGluZzogQU5UQk1TUmVhZGluZykgLT4gU3RyaW5nIHsNCiAgICAgICAgICAgIGlmIHNlbGYgPT0gLmNhcGFjaXR5IHx8IHNlbGYgPT0gLnJlbWFpbmluZyB7DQogICAgICAgICAgICAgICAgZ3VhcmQgcmVhZGluZy5hdmFpbGFibGUuY29udGFpbnMocmF3VmFsdWUpIGVsc2UgeyByZXR1cm4gIi0tQWgiIH0NCiAgICAgICAgICAgICAgICByZXR1cm4gU3RyaW5nKGZvcm1hdDogIiUuMmZBaCIsIHNlbGYgPT0gLmNhcGFjaXR5ID8gcmVhZGluZy5jYXBhY2l0eUFoIDogcmVhZGluZy5yZW1haW5pbmdBaCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIFsuY2hhcmdlLCAudm9sdGFnZSwgLmN1cnJlbnQsIC5wb3dlcl0uY29udGFpbnMoc2VsZiksICFyZWFkaW5nLmF2YWlsYWJsZS5jb250YWlucyhyYXdWYWx1ZSkgew0KICAgICAgICAgICAgICAgIHJldHVybiBzZWxmID09IC5jaGFyZ2UgPyAiLS0lIiA6IHNlbGYgPT0gLnZvbHRhZ2UgPyAiLS1WIiA6IHNlbGYgPT0gLmN1cnJlbnQgPyAiLS1BIiA6ICItLVciDQogICAgICAgICAgICB9DQogICAgICAgICAgICBzd2l0Y2ggc2VsZiB7DQogICAgICAgICAgICBjYXNlIC5jaGFyZ2U6IHJldHVybiAiXChyZWFkaW5nLnN0YXRlT2ZDaGFyZ2UpJSINCiAgICAgICAgICAgIGNhc2UgLnZvbHRhZ2U6IHJldHVybiBTdHJpbmcoZm9ybWF0OiAiJS4yZlYiLCByZWFkaW5nLnZvbHRhZ2UpDQogICAgICAgICAgICBjYXNlIC50ZW1wZXJhdHVyZTogcmV0dXJuIHJlYWRpbmcubWF4aW11bVRlbXBlcmF0dXJlLm1hcCB7IFN0cmluZyhmb3JtYXQ6ICIlLjBmwrBDIiwgJDApIH0gPz8gIi0twrBDIg0KICAgICAgICAgICAgY2FzZSAuY3VycmVudDogcmV0dXJuIFN0cmluZyhmb3JtYXQ6ICIlKy4xZkEiLCByZWFkaW5nLmN1cnJlbnQpDQogICAgICAgICAgICBjYXNlIC5wb3dlcjogcmV0dXJuICJcKHJlYWRpbmcucG93ZXIpVyINCiAgICAgICAgICAgIGNhc2UgLmNhcGFjaXR5LCAucmVtYWluaW5nOiByZXR1cm4gIi0tQWgiIC8vIEhhbmRsZWQgYWJvdmUgd2l0aCBleHBsaWNpdCBhdmFpbGFiaWxpdHkuDQogICAgICAgICAgICBjYXNlIC5jZWxsRGVsdGE6IHJldHVybiAi5Y6L5beuICIgKyAocmVhZGluZy5jZWxsRGVsdGEubWFwIHsgU3RyaW5nKGZvcm1hdDogIiUuMGZtViIsICQwICogMTAwMCkgfSA/PyAiLS1tViIpDQogICAgICAgICAgICBjYXNlIC5jYXBhY2l0eVN1bW1hcnk6DQogICAgICAgICAgICAgICAgLy8gQU5UIEJNUyBhbHJlYWR5IHBhcnNlcyBjYXBhY2l0eUFoICh0b3RhbCkgYW5kIHJlbWFpbmluZ0FoDQogICAgICAgICAgICAgICAgLy8gKGN1cnJlbnQpIGZyb20gdGhlIHByb3RvY29sLiBTaG93IHJlbWFpbmluZy90b3RhbCBpbiB0aGUNCiAgICAgICAgICAgICAgICAvLyBjb21wYWN0IGZvcm0gcmVxdWVzdGVkIGZvciB0aGUgZGFzaGJvYXJkIGNhcmQuDQogICAgICAgICAgICAgICAgLy8gQU5UIOWNj+iuruW3suino+aekOaAu+WuuemHjyBjYXBhY2l0eUFoIOS4juW9k+WJjeWuuemHjyByZW1haW5pbmdBaO+8mw0KICAgICAgICAgICAgICAgIC8vIOaMieWwj+eoi+W6j+agt+W8j+aYvuekuuOAjOW9k+WJjS/mgLvlrrnph4/jgI3vvIzkvovlpoIgMTE2Ljc5LzIxMC4wQeOAgg0KICAgICAgICAgICAgICAgIGd1YXJkIHJlYWRpbmcuYXZhaWxhYmxlLmNvbnRhaW5zKCJjYXBhY2l0eSIpLA0KICAgICAgICAgICAgICAgICAgICAgIHJlYWRpbmcuYXZhaWxhYmxlLmNvbnRhaW5zKCJyZW1haW5pbmciKSBlbHNlIHsgcmV0dXJuICItLS8tLUFoIiB9DQogICAgICAgICAgICAgICAgcmV0dXJuIFN0cmluZyhmb3JtYXQ6ICIlLjJmLyUuMWZBaCIsIHJlYWRpbmcucmVtYWluaW5nQWgsIHJlYWRpbmcuY2FwYWNpdHlBaCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHB1YmxpYyBlbnVtIFNpemU6IEludCwgQ2FzZUl0ZXJhYmxlLCBTZW5kYWJsZSB7DQogICAgICAgIGNhc2Ugc21hbGwsIG1lZGl1bSwgbGFyZ2UNCiAgICAgICAgcHVibGljIHZhciB0aXRsZTogU3RyaW5nIHsgWyLlsI8iLCAi5LitIiwgIuWkpyJdW3Jhd1ZhbHVlXSB9DQogICAgICAgIC8vLyBCb3RoIGNvbXBvc2l0b3JzIHVzZSB0aGlzIGZyYWN0aW9uIG9mIHRoZWlyIHZpZGVvIHdpZHRoLg0KICAgICAgICBwdWJsaWMgdmFyIHdpZHRoRnJhY3Rpb246IERvdWJsZSB7IFswLjM2LCAwLjQ2LCAwLjU4XVtyYXdWYWx1ZV0gfQ0KICAgIH0NCg0KICAgIC8vLyBLZWVwIHRoZSB0d28gb3JpZ2luYWwgcmlnaHQtc2lkZSB2YWx1ZXMgc28gZXhpc3RpbmcgcHJlZmVyZW5jZXMgbWlncmF0ZS4NCiAgICBwdWJsaWMgZW51bSBQb3NpdGlvbjogSW50LCBDYXNlSXRlcmFibGUsIFNlbmRhYmxlIHsNCiAgICAgICAgY2FzZSB0b3BSaWdodCwgYm90dG9tUmlnaHQsIHRvcExlZnQsIGJvdHRvbUxlZnQNCiAgICAgICAgcHVibGljIHZhciB0aXRsZTogU3RyaW5nIHsgWyLlj7PkuIrop5IiLCAi5Y+z5LiL6KeSIiwgIuW3puS4iuinkiIsICLlt6bkuIvop5IiXVtyYXdWYWx1ZV0gfQ0KICAgICAgICBwdWJsaWMgdmFyIGlzQXRUb3A6IEJvb2wgeyBzZWxmID09IC50b3BSaWdodCB8fCBzZWxmID09IC50b3BMZWZ0IH0NCiAgICAgICAgcHVibGljIHZhciBpc0F0UmlnaHQ6IEJvb2wgeyBzZWxmID09IC50b3BSaWdodCB8fCBzZWxmID09IC5ib3R0b21SaWdodCB9DQogICAgfQ0KDQogICAgcHVibGljIGVudW0gQmFja2dyb3VuZDogSW50LCBDYXNlSXRlcmFibGUsIFNlbmRhYmxlIHsNCiAgICAgICAgY2FzZSBsaWdodCwgc3RhbmRhcmQsIG9wYXF1ZQ0KICAgICAgICBwdWJsaWMgdmFyIHRpdGxlOiBTdHJpbmcgeyBbIui9u+mAjyIsICLmoIflh4YiLCAi5LiN6YCP5piOIl1bcmF3VmFsdWVdIH0NCiAgICAgICAgcHVibGljIHZhciBvcGFjaXR5OiBEb3VibGUgeyBbMC40NSwgMC44NiwgMV1bcmF3VmFsdWVdIH0NCiAgICB9DQoNCiAgICBwdWJsaWMgZW51bSBNb2RlOiBJbnQsIENhc2VJdGVyYWJsZSwgU2VuZGFibGUgew0KICAgICAgICBjYXNlIGF1dG9tYXRpYywgY3VzdG9tDQogICAgICAgIHB1YmxpYyB2YXIgdGl0bGU6IFN0cmluZyB7IHNlbGYgPT0gLmF1dG9tYXRpYyA/ICLoh6rliqjmjqjojZAiIDogIuiHquWumuS5iSIgfQ0KICAgIH0NCiAgICBwdWJsaWMgZW51bSBTdHlsZTogSW50LCBDYXNlSXRlcmFibGUsIFNlbmRhYmxlIHsNCiAgICAgICAgY2FzZSBjbGFzc2ljLCBwcm9taW5lbnQNCiAgICAgICAgcHVibGljIHZhciB0aXRsZTogU3RyaW5nIHsgc2VsZiA9PSAuY2xhc3NpYyA/ICLnu4/lhbjkuKTooYwiIDogIuWkp+Wtl+WNoeeJhyIgfQ0KICAgIH0NCiAgICBwdWJsaWMgZW51bSBMb3NzRGlzcGxheTogSW50LCBDYXNlSXRlcmFibGUsIFNlbmRhYmxlIHsNCiAgICAgICAgY2FzZSBjb21wYWN0LCBoaWRkZW4sIGxlZ2FjeQ0KICAgICAgICBwdWJsaWMgdmFyIHRpdGxlOiBTdHJpbmcgew0KICAgICAgICAgICAgc3dpdGNoIHNlbGYgew0KICAgICAgICAgICAgY2FzZSAuY29tcGFjdDogIue0p+WHkeaPkOekuiINCiAgICAgICAgICAgIGNhc2UgLmhpZGRlbjogIumakOiXj+WNoeeJhyINCiAgICAgICAgICAgIGNhc2UgLmxlZ2FjeTogIui/nuaOpeeKtuaAgSINCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCiAgICBwdWJsaWMgZW51bSBTY2VuZTogU3RyaW5nLCBDYXNlSXRlcmFibGUsIFNlbmRhYmxlIHsNCiAgICAgICAgY2FzZSByaWRpbmcsIG1vbml0b3JpbmcsIGNoYXJnaW5nDQogICAgICAgIHB1YmxpYyB2YXIgdGl0bGU6IFN0cmluZyB7DQogICAgICAgICAgICBzd2l0Y2ggc2VsZiB7IGNhc2UgLnJpZGluZzogIumqkeihjOeugOa0gSI7IGNhc2UgLm1vbml0b3Jpbmc6ICLnlLXmsaDnm5HmtYsiOyBjYXNlIC5jaGFyZ2luZzogIuWFheeUtSIgfQ0KICAgICAgICB9DQogICAgICAgIHB1YmxpYyB2YXIgZmllbGRzOiBbRmllbGRdIHsNCiAgICAgICAgICAgIHN3aXRjaCBzZWxmIHsNCiAgICAgICAgICAgIGNhc2UgLnJpZGluZzogWy5jaGFyZ2UsIC52b2x0YWdlLCAucG93ZXJdDQogICAgICAgICAgICBjYXNlIC5tb25pdG9yaW5nOiBbLmNoYXJnZSwgLnZvbHRhZ2UsIC50ZW1wZXJhdHVyZSwgLmNlbGxEZWx0YV0NCiAgICAgICAgICAgIGNhc2UgLmNoYXJnaW5nOiBbLmNoYXJnZSwgLmN1cnJlbnQsIC5wb3dlciwgLnRlbXBlcmF0dXJlLCAuY2FwYWNpdHksIC5yZW1haW5pbmddDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQogICAgcHVibGljIHN0cnVjdCBBbmNob3I6IEVxdWF0YWJsZSwgU2VuZGFibGUgew0KICAgICAgICBwdWJsaWMgbGV0IHg6IERvdWJsZQ0KICAgICAgICBwdWJsaWMgbGV0IHk6IERvdWJsZQ0KICAgICAgICBwdWJsaWMgaW5pdCh4OiBEb3VibGUsIHk6IERvdWJsZSkgew0KICAgICAgICAgICAgc2VsZi54ID0geC5pc0Zpbml0ZSA/IG1pbigxLCBtYXgoMCwgeCkpIDogMC41DQogICAgICAgICAgICBzZWxmLnkgPSB5LmlzRmluaXRlID8gbWluKDEsIG1heCgwLCB5KSkgOiAwLjUNCiAgICAgICAgfQ0KICAgIH0NCiAgICBwdWJsaWMgdmFyIHN0eWxlOiBTdHlsZQ0KICAgIHB1YmxpYyB2YXIgbG9zc0Rpc3BsYXk6IExvc3NEaXNwbGF5DQogICAgcHVibGljIHZhciBjdXN0b21BbmNob3I6IEFuY2hvcj8NCiAgICBwdWJsaWMgdmFyIGFuY2hvcjogQW5jaG9yIHsNCiAgICAgICAgY3VzdG9tQW5jaG9yID8/IEFuY2hvcih4OiBwb3NpdGlvbi5pc0F0UmlnaHQgPyAxIDogMCwgeTogcG9zaXRpb24uaXNBdFRvcCA/IDAgOiAxKQ0KICAgIH0NCiAgICAvLy8gVG9wLWxlZnQgY29vcmRpbmF0ZXMgc2hhcmVkIGJ5IHNldHRpbmdzIGFuZCB2aWRlbzsgcG9zaXRpb24gaXMgYSBmcmFjdGlvbiBvZiBhdmFpbGFibGUgdHJhdmVsLg0KICAgIHB1YmxpYyBmdW5jIG92ZXJsYXlGcmFtZShpbiBib3VuZHM6IENHUmVjdCwgaW1hZ2VTaXplOiBDR1NpemUpIC0+IENHUmVjdCB7DQogICAgICAgIGd1YXJkIGJvdW5kcy53aWR0aCA+IDAsIGJvdW5kcy5oZWlnaHQgPiAwLCBpbWFnZVNpemUud2lkdGggPiAwLCBpbWFnZVNpemUuaGVpZ2h0ID4gMCBlbHNlIHsgcmV0dXJuIC56ZXJvIH0NCiAgICAgICAgbGV0IG1hcmdpbiA9IG1pbihtYXgoNiwgYm91bmRzLndpZHRoICogMC4wMDcpLCBtaW4oYm91bmRzLndpZHRoLCBib3VuZHMuaGVpZ2h0KSAvIDQpDQogICAgICAgIGxldCBzY2FsZSA9IG1pbihib3VuZHMud2lkdGggKiBDR0Zsb2F0KHNpemUud2lkdGhGcmFjdGlvbikgLyBpbWFnZVNpemUud2lkdGgsDQogICAgICAgICAgICAgICAgICAgICAgICAoYm91bmRzLmhlaWdodCAtIDIgKiBtYXJnaW4pIC8gaW1hZ2VTaXplLmhlaWdodCwNCiAgICAgICAgICAgICAgICAgICAgICAgIChib3VuZHMud2lkdGggLSAyICogbWFyZ2luKSAvIGltYWdlU2l6ZS53aWR0aCkNCiAgICAgICAgbGV0IHdpZHRoID0gaW1hZ2VTaXplLndpZHRoICogc2NhbGUsIGhlaWdodCA9IGltYWdlU2l6ZS5oZWlnaHQgKiBzY2FsZQ0KICAgICAgICByZXR1cm4gQ0dSZWN0KHg6IGJvdW5kcy5taW5YICsgbWFyZ2luICsgKGJvdW5kcy53aWR0aCAtIDIgKiBtYXJnaW4gLSB3aWR0aCkgKiBDR0Zsb2F0KGFuY2hvci54KSwNCiAgICAgICAgICAgICAgICAgICAgICB5OiBib3VuZHMubWluWSArIG1hcmdpbiArIChib3VuZHMuaGVpZ2h0IC0gMiAqIG1hcmdpbiAtIGhlaWdodCkgKiBDR0Zsb2F0KGFuY2hvci55KSwNCiAgICAgICAgICAgICAgICAgICAgICB3aWR0aDogd2lkdGgsIGhlaWdodDogaGVpZ2h0KQ0KICAgIH0NCiAgICBwdWJsaWMgbXV0YXRpbmcgZnVuYyBzbmFwKHRvIHBvc2l0aW9uOiBQb3NpdGlvbikgeyBzZWxmLnBvc2l0aW9uID0gcG9zaXRpb247IGN1c3RvbUFuY2hvciA9IG5pbCB9DQogICAgcHVibGljIG11dGF0aW5nIGZ1bmMgYXBwbHkoXyBzY2VuZTogU2NlbmUpIHsNCiAgICAgICAgZmllbGRzID0gc2NlbmUuZmllbGRzOyBtb2RlID0gLmN1c3RvbTsgc3R5bGUgPSAucHJvbWluZW50DQogICAgfQ0KICAgIHB1YmxpYyB2YXIgbW9kZTogTW9kZQ0KICAgIHB1YmxpYyBzdGF0aWMgbGV0IGxlZ2FjeUZpZWxkczogW0ZpZWxkXSA9IFsuY2hhcmdlLCAudm9sdGFnZSwgLnRlbXBlcmF0dXJlLCAuY3VycmVudCwgLnBvd2VyLCAuY2VsbERlbHRhXQ0KICAgIHB1YmxpYyBzdGF0aWMgbGV0IGNvbXBhY3RGaWVsZHM6IFtGaWVsZF0gPSBbLmNoYXJnZSwgLnZvbHRhZ2UsIC5jZWxsRGVsdGFdDQogICAgcHVibGljIHByaXZhdGUoc2V0KSB2YXIgZmllbGRzOiBbRmllbGRdDQogICAgcHVibGljIHZhciBzaXplOiBTaXplDQogICAgcHVibGljIHZhciBwb3NpdGlvbjogUG9zaXRpb24NCiAgICBwdWJsaWMgdmFyIGJhY2tncm91bmQ6IEJhY2tncm91bmQNCg0KICAgIC8vLyBNaXNzaW5nL2ludmFsaWQgc2F2ZWQgcHJlZmVyZW5jZXMgcHJlc2VydmUgdGhlIG9yaWdpbmFsIHNpeC1maWVsZCBjYXJkLg0KICAgIHB1YmxpYyBpbml0KHNhdmVkRmllbGRzOiBbU3RyaW5nXT8gPSBuaWwsIHNpemVSYXdWYWx1ZTogSW50PyA9IG5pbCwNCiAgICAgICAgICAgICAgICBwb3NpdGlvblJhd1ZhbHVlOiBJbnQ/ID0gbmlsLCBiYWNrZ3JvdW5kUmF3VmFsdWU6IEludD8gPSBuaWwsIG1vZGVSYXdWYWx1ZTogSW50PyA9IG5pbCwNCiAgICAgICAgICAgICAgICBzdHlsZVJhd1ZhbHVlOiBJbnQ/ID0gbmlsLCBsb3NzRGlzcGxheVJhd1ZhbHVlOiBJbnQ/ID0gbmlsLA0KICAgICAgICAgICAgICAgIGFuY2hvclg6IERvdWJsZT8gPSBuaWwsIGFuY2hvclk6IERvdWJsZT8gPSBuaWwpIHsNCiAgICAgICAgc3R5bGUgPSBzdHlsZVJhd1ZhbHVlLmZsYXRNYXAoU3R5bGUuaW5pdChyYXdWYWx1ZTopKSA/PyAuY2xhc3NpYw0KICAgICAgICBsb3NzRGlzcGxheSA9IGxvc3NEaXNwbGF5UmF3VmFsdWUuZmxhdE1hcChMb3NzRGlzcGxheS5pbml0KHJhd1ZhbHVlOikpID8/IC5sZWdhY3kNCiAgICAgICAgaWYgbGV0IGFuY2hvclgsIGxldCBhbmNob3JZLCBhbmNob3JYLmlzRmluaXRlLCBhbmNob3JZLmlzRmluaXRlIHsNCiAgICAgICAgICAgIGN1c3RvbUFuY2hvciA9IEFuY2hvcih4OiBhbmNob3JYLCB5OiBhbmNob3JZKQ0KICAgICAgICB9IGVsc2UgeyBjdXN0b21BbmNob3IgPSBuaWwgfQ0KICAgICAgICBtb2RlID0gbW9kZVJhd1ZhbHVlLmZsYXRNYXAoTW9kZS5pbml0KHJhd1ZhbHVlOikpID8/IC5jdXN0b20NCiAgICAgICAgdmFyIHNlZW4gPSBTZXQ8RmllbGQ+KCkNCiAgICAgICAgbGV0IG5vcm1hbGl6ZWQgPSAoc2F2ZWRGaWVsZHM/LmNvbXBhY3RNYXAoRmllbGQuaW5pdChyYXdWYWx1ZTopKSA/PyBTZWxmLmxlZ2FjeUZpZWxkcykNCiAgICAgICAgICAgIC5maWx0ZXIgeyBzZWVuLmluc2VydCgkMCkuaW5zZXJ0ZWQgfQ0KICAgICAgICBmaWVsZHMgPSBub3JtYWxpemVkLmlzRW1wdHkgPyBTZWxmLmxlZ2FjeUZpZWxkcyA6IG5vcm1hbGl6ZWQNCiAgICAgICAgc2l6ZSA9IHNpemVSYXdWYWx1ZS5mbGF0TWFwKFNpemUuaW5pdChyYXdWYWx1ZTopKSA/PyAubWVkaXVtDQogICAgICAgIHBvc2l0aW9uID0gcG9zaXRpb25SYXdWYWx1ZS5mbGF0TWFwKFBvc2l0aW9uLmluaXQocmF3VmFsdWU6KSkgPz8gLnRvcFJpZ2h0DQogICAgICAgIGJhY2tncm91bmQgPSBiYWNrZ3JvdW5kUmF3VmFsdWUuZmxhdE1hcChCYWNrZ3JvdW5kLmluaXQocmF3VmFsdWU6KSkgPz8gLnN0YW5kYXJkDQogICAgfQ0KDQogICAgLy8vIFJlc29sdmUgYSB0ZW1wb3JhcnkgcmVuZGVyIGxheW91dCB3aXRob3V0IGNoYW5naW5nIHRoZSBzYXZlZCBjdXN0b20gZmllbGRzLg0KICAgIHB1YmxpYyBmdW5jIHJlc29sdmluZyhyZWNvbW1lbmRlZEZpZWxkczogW0ZpZWxkXSkgLT4gU2VsZiB7DQogICAgICAgIGd1YXJkIG1vZGUgPT0gLmF1dG9tYXRpYywgIXJlY29tbWVuZGVkRmllbGRzLmlzRW1wdHkgZWxzZSB7IHJldHVybiBzZWxmIH0NCiAgICAgICAgdmFyIHJlc3VsdCA9IHNlbGYNCiAgICAgICAgcmVzdWx0LmZpZWxkcyA9IHJlY29tbWVuZGVkRmllbGRzDQogICAgICAgIHJldHVybiByZXN1bHQNCiAgICB9DQoNCiAgICAvLy8gS2VlcCBhdCBsZWFzdCBvbmUgbWV0cmljIHZpc2libGUsIHByZXNlcnZpbmcgdGhlIHVzZXIncyBwcmVmZXJyZWQgb3JkZXIuDQogICAgQGRpc2NhcmRhYmxlUmVzdWx0DQogICAgcHVibGljIG11dGF0aW5nIGZ1bmMgc2V0KF8gZmllbGQ6IEZpZWxkLCB2aXNpYmxlOiBCb29sKSAtPiBCb29sIHsNCiAgICAgICAgaWYgIXZpc2libGUsIGZpZWxkcyA9PSBbZmllbGRdIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgbW9kZSA9IC5jdXN0b20NCiAgICAgICAgaWYgdmlzaWJsZSB7DQogICAgICAgICAgICBpZiAhZmllbGRzLmNvbnRhaW5zKGZpZWxkKSB7IGZpZWxkcy5hcHBlbmQoZmllbGQpIH0NCiAgICAgICAgfSBlbHNlIHsgZmllbGRzLnJlbW92ZUFsbCB7ICQwID09IGZpZWxkIH0gfQ0KICAgICAgICByZXR1cm4gdHJ1ZQ0KICAgIH0NCg0KICAgIHB1YmxpYyBtdXRhdGluZyBmdW5jIG1vdmUoXyBmaWVsZDogRmllbGQsIHRvIGRlc3RpbmF0aW9uOiBJbnQpIHsNCiAgICAgICAgZ3VhcmQgbGV0IGluZGV4ID0gZmllbGRzLmZpcnN0SW5kZXgob2Y6IGZpZWxkKSwgZmllbGRzLmluZGljZXMuY29udGFpbnMoZGVzdGluYXRpb24pIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBtb2RlID0gLmN1c3RvbQ0KICAgICAgICBmaWVsZHMucmVtb3ZlKGF0OiBpbmRleCkNCiAgICAgICAgZmllbGRzLmluc2VydChmaWVsZCwgYXQ6IGRlc3RpbmF0aW9uKQ0KICAgIH0NCg0KICAgIHB1YmxpYyBmdW5jIGxpbmVzKGZvciByZWFkaW5nOiBBTlRCTVNSZWFkaW5nKSAtPiBbU3RyaW5nXSB7DQogICAgICAgIGxldCB0b2tlbnMgPSBmaWVsZHMubWFwIHsgJDAudGV4dChyZWFkaW5nKSB9DQogICAgICAgIGxldCBzcGxpdCA9IHRva2Vucy5jb3VudCA8PSAzID8gdG9rZW5zLmNvdW50IDogKHRva2Vucy5jb3VudCArIDEpIC8gMg0KICAgICAgICB2YXIgbGluZXMgPSBbcmVhZGluZy5mYW1pbHkuc2hvcnROYW1lICsgIiAgIiArIHRva2Vucy5wcmVmaXgoc3BsaXQpLmpvaW5lZChzZXBhcmF0b3I6ICIgICIpXQ0KICAgICAgICBpZiByZWFkaW5nLmhhc0FsYXJtIHsgbGluZXNbMF0gKz0gIiDCtyDlkYroraYiIH0NCiAgICAgICAgaWYgc3BsaXQgPCB0b2tlbnMuY291bnQgeyBsaW5lcy5hcHBlbmQodG9rZW5zLmRyb3BGaXJzdChzcGxpdCkuam9pbmVkKHNlcGFyYXRvcjogIiAgIikpIH0NCiAgICAgICAgcmV0dXJuIGxpbmVzDQogICAgfQ0KfQ0K
+import CoreGraphics
+import Foundation
+
+/// Shared card content and scale for the phone and instrument video.
+public struct ANTBMSCardConfiguration: Equatable, Sendable {
+    public enum Field: String, CaseIterable, Sendable {
+        case charge, voltage, temperature, current, power, cellDelta, capacitySummary, capacity, remaining
+
+        public var title: String {
+            switch self {
+            case .charge: "电量"
+            case .voltage: "总压"
+            case .temperature: "最高温度"
+            case .current: "电流"
+            case .power: "功率"
+            case .cellDelta: "单体压差"
+            case .capacitySummary: "剩余 / 总容量"
+            case .capacity: "总容量"
+            case .remaining: "剩余容量"
+            }
+        }
+
+        public func text(_ reading: ANTBMSReading) -> String {
+            if self == .capacity || self == .remaining {
+                guard reading.available.contains(rawValue) else { return "--Ah" }
+                return String(format: "%.2fAh", self == .capacity ? reading.capacityAh : reading.remainingAh)
+            }
+            if [.charge, .voltage, .current, .power].contains(self), !reading.available.contains(rawValue) {
+                return self == .charge ? "--%" : self == .voltage ? "--V" : self == .current ? "--A" : "--W"
+            }
+            switch self {
+            case .charge: return "\(reading.stateOfCharge)%"
+            case .voltage: return String(format: "%.2fV", reading.voltage)
+            case .temperature: return reading.maximumTemperature.map { String(format: "%.0f°C", $0) } ?? "--°C"
+            case .current: return String(format: "%+.1fA", reading.current)
+            case .power: return "\(reading.power)W"
+            case .capacity, .remaining: return "--Ah" // Handled above with explicit availability.
+            case .cellDelta: return "压差 " + (reading.cellDelta.map { String(format: "%.0fmV", $0 * 1000) } ?? "--mV")
+            case .capacitySummary:
+                // ANT BMS already parses capacityAh (total) and remainingAh
+                // (current) from the protocol. Show remaining/total in the
+                // compact form requested for the dashboard card.
+                // ANT 协议已解析总容量 capacityAh 与当前容量 remainingAh；
+                // 按小程序样式显示「当前/总容量」，例如 116.79/210.0A。
+                guard reading.available.contains("capacity"),
+                      reading.available.contains("remaining") else { return "--/--Ah" }
+                return String(format: "%.2f/%.1fAh", reading.remainingAh, reading.capacityAh)
+            }
+        }
+    }
+
+    public enum Size: Int, CaseIterable, Sendable {
+        case small, medium, large
+        public var title: String { ["小", "中", "大"][rawValue] }
+        /// Both compositors use this fraction of their video width.
+        public var widthFraction: Double { [0.36, 0.46, 0.58][rawValue] }
+    }
+
+    /// Keep the two original right-side values so existing preferences migrate.
+    public enum Position: Int, CaseIterable, Sendable {
+        case topRight, bottomRight, topLeft, bottomLeft
+        public var title: String { ["右上角", "右下角", "左上角", "左下角"][rawValue] }
+        public var isAtTop: Bool { self == .topRight || self == .topLeft }
+        public var isAtRight: Bool { self == .topRight || self == .bottomRight }
+    }
+
+    public enum Background: Int, CaseIterable, Sendable {
+        case light, standard, opaque
+        public var title: String { ["轻透", "标准", "不透明"][rawValue] }
+        public var opacity: Double { [0.45, 0.86, 1][rawValue] }
+    }
+
+    public enum Mode: Int, CaseIterable, Sendable {
+        case automatic, custom
+        public var title: String { self == .automatic ? "自动推荐" : "自定义" }
+    }
+    public enum Style: Int, CaseIterable, Sendable {
+        case classic, prominent
+        public var title: String { self == .classic ? "经典两行" : "大字卡片" }
+    }
+    public enum LossDisplay: Int, CaseIterable, Sendable {
+        case compact, hidden, legacy
+        public var title: String {
+            switch self {
+            case .compact: "紧凑提示"
+            case .hidden: "隐藏卡片"
+            case .legacy: "连接状态"
+            }
+        }
+    }
+    public enum Scene: String, CaseIterable, Sendable {
+        case riding, monitoring, charging
+        public var title: String {
+            switch self { case .riding: "骑行简洁"; case .monitoring: "电池监测"; case .charging: "充电" }
+        }
+        public var fields: [Field] {
+            switch self {
+            case .riding: [.charge, .voltage, .power]
+            case .monitoring: [.charge, .voltage, .temperature, .cellDelta]
+            case .charging: [.charge, .current, .power, .temperature, .capacity, .remaining]
+            }
+        }
+    }
+    public struct Anchor: Equatable, Sendable {
+        public let x: Double
+        public let y: Double
+        public init(x: Double, y: Double) {
+            self.x = x.isFinite ? min(1, max(0, x)) : 0.5
+            self.y = y.isFinite ? min(1, max(0, y)) : 0.5
+        }
+    }
+    public var style: Style
+    public var lossDisplay: LossDisplay
+    public var customAnchor: Anchor?
+    public var anchor: Anchor {
+        customAnchor ?? Anchor(x: position.isAtRight ? 1 : 0, y: position.isAtTop ? 0 : 1)
+    }
+    /// Top-left coordinates shared by settings and video; position is a fraction of available travel.
+    public func overlayFrame(in bounds: CGRect, imageSize: CGSize) -> CGRect {
+        guard bounds.width > 0, bounds.height > 0, imageSize.width > 0, imageSize.height > 0 else { return .zero }
+        let margin = min(max(6, bounds.width * 0.007), min(bounds.width, bounds.height) / 4)
+        let scale = min(bounds.width * CGFloat(size.widthFraction) / imageSize.width,
+                        (bounds.height - 2 * margin) / imageSize.height,
+                        (bounds.width - 2 * margin) / imageSize.width)
+        let width = imageSize.width * scale, height = imageSize.height * scale
+        return CGRect(x: bounds.minX + margin + (bounds.width - 2 * margin - width) * CGFloat(anchor.x),
+                      y: bounds.minY + margin + (bounds.height - 2 * margin - height) * CGFloat(anchor.y),
+                      width: width, height: height)
+    }
+    public mutating func snap(to position: Position) { self.position = position; customAnchor = nil }
+    public mutating func apply(_ scene: Scene) {
+        fields = scene.fields; mode = .custom; style = .prominent
+    }
+    public var mode: Mode
+    public static let legacyFields: [Field] = [.charge, .voltage, .temperature, .current, .power, .cellDelta]
+    public static let compactFields: [Field] = [.charge, .voltage, .cellDelta]
+    public private(set) var fields: [Field]
+    public var size: Size
+    public var position: Position
+    public var background: Background
+
+    /// Missing/invalid saved preferences preserve the original six-field card.
+    public init(savedFields: [String]? = nil, sizeRawValue: Int? = nil,
+                positionRawValue: Int? = nil, backgroundRawValue: Int? = nil, modeRawValue: Int? = nil,
+                styleRawValue: Int? = nil, lossDisplayRawValue: Int? = nil,
+                anchorX: Double? = nil, anchorY: Double? = nil) {
+        style = styleRawValue.flatMap(Style.init(rawValue:)) ?? .classic
+        lossDisplay = lossDisplayRawValue.flatMap(LossDisplay.init(rawValue:)) ?? .legacy
+        if let anchorX, let anchorY, anchorX.isFinite, anchorY.isFinite {
+            customAnchor = Anchor(x: anchorX, y: anchorY)
+        } else { customAnchor = nil }
+        mode = modeRawValue.flatMap(Mode.init(rawValue:)) ?? .custom
+        var seen = Set<Field>()
+        let normalized = (savedFields?.compactMap(Field.init(rawValue:)) ?? Self.legacyFields)
+            .filter { seen.insert($0).inserted }
+        fields = normalized.isEmpty ? Self.legacyFields : normalized
+        size = sizeRawValue.flatMap(Size.init(rawValue:)) ?? .medium
+        position = positionRawValue.flatMap(Position.init(rawValue:)) ?? .topRight
+        background = backgroundRawValue.flatMap(Background.init(rawValue:)) ?? .standard
+    }
+
+    /// Resolve a temporary render layout without changing the saved custom fields.
+    public func resolving(recommendedFields: [Field]) -> Self {
+        guard mode == .automatic, !recommendedFields.isEmpty else { return self }
+        var result = self
+        result.fields = recommendedFields
+        return result
+    }
+
+    /// Keep at least one metric visible, preserving the user's preferred order.
+    @discardableResult
+    public mutating func set(_ field: Field, visible: Bool) -> Bool {
+        if !visible, fields == [field] { return false }
+        mode = .custom
+        if visible {
+            if !fields.contains(field) { fields.append(field) }
+        } else { fields.removeAll { $0 == field } }
+        return true
+    }
+
+    public mutating func move(_ field: Field, to destination: Int) {
+        guard let index = fields.firstIndex(of: field), fields.indices.contains(destination) else { return }
+        mode = .custom
+        fields.remove(at: index)
+        fields.insert(field, at: destination)
+    }
+
+    public func lines(for reading: ANTBMSReading) -> [String] {
+        let tokens = fields.map { $0.text(reading) }
+        let split = tokens.count <= 3 ? tokens.count : (tokens.count + 1) / 2
+        var lines = [reading.family.shortName + "  " + tokens.prefix(split).joined(separator: "  ")]
+        if reading.hasAlarm { lines[0] += " · 告警" }
+        if split < tokens.count { lines.append(tokens.dropFirst(split).joined(separator: "  ")) }
+        return lines
+    }
+}

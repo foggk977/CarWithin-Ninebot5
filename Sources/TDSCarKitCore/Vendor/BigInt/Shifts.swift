@@ -1,1 +1,211 @@
-Ly8NCi8vICBTaGlmdHMuc3dpZnQNCi8vICBCaWdJbnQNCi8vDQovLyAgQ3JlYXRlZCBieSBLw6Fyb2x5IEzFkXJlbnRleSBvbiAyMDE2LTAxLTAzLg0KLy8gIENvcHlyaWdodCDCqSAyMDE2LTIwMTcgS8Ohcm9seSBMxZFyZW50ZXkuDQovLw0KDQpleHRlbnNpb24gQmlnVUludCB7DQoNCiAgICAvL01BUks6IFNoaWZ0IE9wZXJhdG9ycw0KICAgIA0KICAgIGludGVybmFsIGZ1bmMgc2hpZnRlZExlZnQoYnkgYW1vdW50OiBXb3JkKSAtPiBCaWdVSW50IHsNCiAgICAgICAgZ3VhcmQgYW1vdW50ID4gMCBlbHNlIHsgcmV0dXJuIHNlbGYgfQ0KICAgICAgICANCiAgICAgICAgbGV0IGV4dCA9IEludChhbW91bnQgLyBXb3JkKFdvcmQuYml0V2lkdGgpKSAvLyBFeHRlcm5hbCBzaGlmdCBhbW91bnQgKG5ldyB3b3JkcykNCiAgICAgICAgbGV0IHVwID0gV29yZChhbW91bnQgJSBXb3JkKFdvcmQuYml0V2lkdGgpKSAvLyBJbnRlcm5hbCBzaGlmdCBhbW91bnQgKHN1YndvcmQgc2hpZnQpDQogICAgICAgIGxldCBkb3duID0gV29yZChXb3JkLmJpdFdpZHRoKSAtIHVwDQogICAgICAgIA0KICAgICAgICB2YXIgcmVzdWx0ID0gQmlnVUludCgpDQogICAgICAgIGlmIHVwID4gMCB7DQogICAgICAgICAgICB2YXIgaSA9IDANCiAgICAgICAgICAgIHZhciBsb3diaXRzOiBXb3JkID0gMA0KICAgICAgICAgICAgd2hpbGUgaSA8IHNlbGYuY291bnQgfHwgbG93Yml0cyA+IDAgew0KICAgICAgICAgICAgICAgIGxldCB3b3JkID0gc2VsZltpXQ0KICAgICAgICAgICAgICAgIHJlc3VsdFtpICsgZXh0XSA9IHdvcmQgPDwgdXAgfCBsb3diaXRzDQogICAgICAgICAgICAgICAgbG93Yml0cyA9IHdvcmQgPj4gZG93bg0KICAgICAgICAgICAgICAgIGkgKz0gMQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIGVsc2Ugew0KICAgICAgICAgICAgZm9yIGkgaW4gMCAuLjwgc2VsZi5jb3VudCB7DQogICAgICAgICAgICAgICAgcmVzdWx0W2kgKyBleHRdID0gc2VsZltpXQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiByZXN1bHQNCiAgICB9DQogICAgDQogICAgaW50ZXJuYWwgbXV0YXRpbmcgZnVuYyBzaGlmdExlZnQoYnkgYW1vdW50OiBXb3JkKSB7DQogICAgICAgIGd1YXJkIGFtb3VudCA+IDAgZWxzZSB7IHJldHVybiB9DQogICAgICAgIA0KICAgICAgICBsZXQgZXh0ID0gSW50KGFtb3VudCAvIFdvcmQoV29yZC5iaXRXaWR0aCkpIC8vIEV4dGVybmFsIHNoaWZ0IGFtb3VudCAobmV3IHdvcmRzKQ0KICAgICAgICBsZXQgdXAgPSBXb3JkKGFtb3VudCAlIFdvcmQoV29yZC5iaXRXaWR0aCkpIC8vIEludGVybmFsIHNoaWZ0IGFtb3VudCAoc3Vid29yZCBzaGlmdCkNCiAgICAgICAgbGV0IGRvd24gPSBXb3JkKFdvcmQuYml0V2lkdGgpIC0gdXANCiAgICAgICAgDQogICAgICAgIGlmIHVwID4gMCB7DQogICAgICAgICAgICB2YXIgaSA9IDANCiAgICAgICAgICAgIHZhciBsb3diaXRzOiBXb3JkID0gMA0KICAgICAgICAgICAgd2hpbGUgaSA8IHNlbGYuY291bnQgfHwgbG93Yml0cyA+IDAgew0KICAgICAgICAgICAgICAgIGxldCB3b3JkID0gc2VsZltpXQ0KICAgICAgICAgICAgICAgIHNlbGZbaV0gPSB3b3JkIDw8IHVwIHwgbG93Yml0cw0KICAgICAgICAgICAgICAgIGxvd2JpdHMgPSB3b3JkID4+IGRvd24NCiAgICAgICAgICAgICAgICBpICs9IDENCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBpZiBleHQgPiAwICYmIHNlbGYuY291bnQgPiAwIHsNCiAgICAgICAgICAgIHNlbGYuc2hpZnRMZWZ0KGJ5V29yZHM6IGV4dCkNCiAgICAgICAgfQ0KICAgIH0NCiAgICANCiAgICBpbnRlcm5hbCBmdW5jIHNoaWZ0ZWRSaWdodChieSBhbW91bnQ6IFdvcmQpIC0+IEJpZ1VJbnQgew0KICAgICAgICBndWFyZCBhbW91bnQgPiAwIGVsc2UgeyByZXR1cm4gc2VsZiB9DQogICAgICAgIGd1YXJkIGFtb3VudCA8IHNlbGYuYml0V2lkdGggZWxzZSB7IHJldHVybiAwIH0NCiAgICAgICAgDQogICAgICAgIGxldCBleHQgPSBJbnQoYW1vdW50IC8gV29yZChXb3JkLmJpdFdpZHRoKSkgLy8gRXh0ZXJuYWwgc2hpZnQgYW1vdW50IChuZXcgd29yZHMpDQogICAgICAgIGxldCBkb3duID0gV29yZChhbW91bnQgJSBXb3JkKFdvcmQuYml0V2lkdGgpKSAvLyBJbnRlcm5hbCBzaGlmdCBhbW91bnQgKHN1YndvcmQgc2hpZnQpDQogICAgICAgIGxldCB1cCA9IFdvcmQoV29yZC5iaXRXaWR0aCkgLSBkb3duDQogICAgICAgIA0KICAgICAgICB2YXIgcmVzdWx0ID0gQmlnVUludCgpDQogICAgICAgIGlmIGRvd24gPiAwIHsNCiAgICAgICAgICAgIHZhciBoaWdoYml0czogV29yZCA9IDANCiAgICAgICAgICAgIGZvciBpIGluIChleHQgLi48IHNlbGYuY291bnQpLnJldmVyc2VkKCkgew0KICAgICAgICAgICAgICAgIGxldCB3b3JkID0gc2VsZltpXQ0KICAgICAgICAgICAgICAgIHJlc3VsdFtpIC0gZXh0XSA9IGhpZ2hiaXRzIHwgd29yZCA+PiBkb3duDQogICAgICAgICAgICAgICAgaGlnaGJpdHMgPSB3b3JkIDw8IHVwDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgZWxzZSB7DQogICAgICAgICAgICBmb3IgaSBpbiAoZXh0IC4uPCBzZWxmLmNvdW50KS5yZXZlcnNlZCgpIHsNCiAgICAgICAgICAgICAgICByZXN1bHRbaSAtIGV4dF0gPSBzZWxmW2ldDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHJlc3VsdA0KICAgIH0NCg0KICAgIGludGVybmFsIG11dGF0aW5nIGZ1bmMgc2hpZnRSaWdodChieSBhbW91bnQ6IFdvcmQpIHsNCiAgICAgICAgZ3VhcmQgYW1vdW50ID4gMCBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgZ3VhcmQgYW1vdW50IDwgc2VsZi5iaXRXaWR0aCBlbHNlIHsgc2VsZi5jbGVhcigpOyByZXR1cm4gfQ0KICAgICAgICANCiAgICAgICAgbGV0IGV4dCA9IEludChhbW91bnQgLyBXb3JkKFdvcmQuYml0V2lkdGgpKSAvLyBFeHRlcm5hbCBzaGlmdCBhbW91bnQgKG5ldyB3b3JkcykNCiAgICAgICAgbGV0IGRvd24gPSBXb3JkKGFtb3VudCAlIFdvcmQoV29yZC5iaXRXaWR0aCkpIC8vIEludGVybmFsIHNoaWZ0IGFtb3VudCAoc3Vid29yZCBzaGlmdCkNCiAgICAgICAgbGV0IHVwID0gV29yZChXb3JkLmJpdFdpZHRoKSAtIGRvd24NCiAgICAgICAgDQogICAgICAgIGlmIGV4dCA+IDAgew0KICAgICAgICAgICAgc2VsZi5zaGlmdFJpZ2h0KGJ5V29yZHM6IGV4dCkNCiAgICAgICAgfQ0KICAgICAgICBpZiBkb3duID4gMCB7DQogICAgICAgICAgICB2YXIgaSA9IHNlbGYuY291bnQgLSAxDQogICAgICAgICAgICB2YXIgaGlnaGJpdHM6IFdvcmQgPSAwDQogICAgICAgICAgICB3aGlsZSBpID49IDAgew0KICAgICAgICAgICAgICAgIGxldCB3b3JkID0gc2VsZltpXQ0KICAgICAgICAgICAgICAgIHNlbGZbaV0gPSBoaWdoYml0cyB8IHdvcmQgPj4gZG93bg0KICAgICAgICAgICAgICAgIGhpZ2hiaXRzID0gd29yZCA8PCB1cA0KICAgICAgICAgICAgICAgIGkgLT0gMQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KICAgIA0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyA+Pj08T3RoZXI6IEJpbmFyeUludGVnZXI+KGxoczogaW5vdXQgQmlnVUludCwgcmhzOiBPdGhlcikgew0KICAgICAgICBpZiByaHMgPCAoMCBhcyBPdGhlcikgew0KICAgICAgICAgICAgbGhzIDw8PSAoMCAtIHJocykNCiAgICAgICAgfQ0KICAgICAgICBlbHNlIGlmIHJocyA+PSBsaHMuYml0V2lkdGggew0KICAgICAgICAgICAgbGhzLmNsZWFyKCkNCiAgICAgICAgfQ0KICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgIGxocy5zaGlmdFJpZ2h0KGJ5OiBVSW50KHJocykpDQogICAgICAgIH0NCiAgICB9DQogICAgDQogICAgcHVibGljIHN0YXRpYyBmdW5jIDw8PTxPdGhlcjogQmluYXJ5SW50ZWdlcj4obGhzOiBpbm91dCBCaWdVSW50LCByaHM6IE90aGVyKSB7DQogICAgICAgIGlmIHJocyA8ICgwIGFzIE90aGVyKSB7DQogICAgICAgICAgICBsaHMgPj49ICgwIC0gcmhzKQ0KICAgICAgICAgICAgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgbGhzLnNoaWZ0TGVmdChieTogV29yZChleGFjdGx5OiByaHMpISkNCiAgICB9DQoNCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgPj48T3RoZXI6IEJpbmFyeUludGVnZXI+KGxoczogQmlnVUludCwgcmhzOiBPdGhlcikgLT4gQmlnVUludCB7DQogICAgICAgIGlmIHJocyA8ICgwIGFzIE90aGVyKSB7DQogICAgICAgICAgICByZXR1cm4gbGhzIDw8ICgwIC0gcmhzKQ0KICAgICAgICB9DQogICAgICAgIGlmIHJocyA+IFdvcmQubWF4IHsNCiAgICAgICAgICAgIHJldHVybiAwDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIGxocy5zaGlmdGVkUmlnaHQoYnk6IFVJbnQocmhzKSkNCiAgICB9DQoNCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgPDw8T3RoZXI6IEJpbmFyeUludGVnZXI+KGxoczogQmlnVUludCwgcmhzOiBPdGhlcikgLT4gQmlnVUludCB7DQogICAgICAgIGlmIHJocyA8ICgwIGFzIE90aGVyKSB7DQogICAgICAgICAgICByZXR1cm4gbGhzID4+ICgwIC0gcmhzKQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBsaHMuc2hpZnRlZExlZnQoYnk6IFdvcmQoZXhhY3RseTogcmhzKSEpDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnSW50IHsNCiAgICBmdW5jIHNoaWZ0ZWRMZWZ0KGJ5IGFtb3VudDogV29yZCkgLT4gQmlnSW50IHsNCiAgICAgICAgcmV0dXJuIEJpZ0ludChzaWduOiBzZWxmLnNpZ24sIG1hZ25pdHVkZTogc2VsZi5tYWduaXR1ZGUuc2hpZnRlZExlZnQoYnk6IGFtb3VudCkpDQogICAgfQ0KICAgIA0KICAgIG11dGF0aW5nIGZ1bmMgc2hpZnRMZWZ0KGJ5IGFtb3VudDogV29yZCkgew0KICAgICAgICBzZWxmLm1hZ25pdHVkZS5zaGlmdExlZnQoYnk6IGFtb3VudCkNCiAgICB9DQogICAgDQogICAgZnVuYyBzaGlmdGVkUmlnaHQoYnkgYW1vdW50OiBXb3JkKSAtPiBCaWdJbnQgew0KICAgICAgICBsZXQgbSA9IHNlbGYubWFnbml0dWRlLnNoaWZ0ZWRSaWdodChieTogYW1vdW50KQ0KICAgICAgICByZXR1cm4gQmlnSW50KHNpZ246IHNlbGYuc2lnbiwgbWFnbml0dWRlOiBzZWxmLnNpZ24gPT0gLm1pbnVzICYmIG0uaXNaZXJvID8gMSA6IG0pDQogICAgfQ0KICAgIA0KICAgIG11dGF0aW5nIGZ1bmMgc2hpZnRSaWdodChieSBhbW91bnQ6IFdvcmQpIHsNCiAgICAgICAgbWFnbml0dWRlLnNoaWZ0UmlnaHQoYnk6IGFtb3VudCkNCiAgICAgICAgaWYgc2lnbiA9PSAubWludXMsIG1hZ25pdHVkZS5pc1plcm8gew0KICAgICAgICAgICAgbWFnbml0dWRlLmxvYWQoMSkNCiAgICAgICAgfQ0KICAgIH0NCiAgICANCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgJjw8KGxlZnQ6IEJpZ0ludCwgcmlnaHQ6IEJpZ0ludCkgLT4gQmlnSW50IHsNCiAgICAgICAgcmV0dXJuIGxlZnQuc2hpZnRlZExlZnQoYnk6IHJpZ2h0LndvcmRzWzBdKQ0KICAgIH0NCiAgICANCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgJjw8PShsZWZ0OiBpbm91dCBCaWdJbnQsIHJpZ2h0OiBCaWdJbnQpIHsNCiAgICAgICAgbGVmdC5zaGlmdExlZnQoYnk6IHJpZ2h0LndvcmRzWzBdKQ0KICAgIH0NCiAgICANCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgJj4+KGxlZnQ6IEJpZ0ludCwgcmlnaHQ6IEJpZ0ludCkgLT4gQmlnSW50IHsNCiAgICAgICAgcmV0dXJuIGxlZnQuc2hpZnRlZFJpZ2h0KGJ5OiByaWdodC53b3Jkc1swXSkNCiAgICB9DQogICAgDQogICAgcHVibGljIHN0YXRpYyBmdW5jICY+Pj0obGVmdDogaW5vdXQgQmlnSW50LCByaWdodDogQmlnSW50KSB7DQogICAgICAgIGxlZnQuc2hpZnRSaWdodChieTogcmlnaHQud29yZHNbMF0pDQogICAgfQ0KICAgIA0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyA8PDxPdGhlcjogQmluYXJ5SW50ZWdlcj4obGhzOiBCaWdJbnQsIHJoczogT3RoZXIpIC0+IEJpZ0ludCB7DQogICAgICAgIGd1YXJkIHJocyA+PSAoMCBhcyBPdGhlcikgZWxzZSB7IHJldHVybiBsaHMgPj4gKDAgLSByaHMpIH0NCiAgICAgICAgcmV0dXJuIGxocy5zaGlmdGVkTGVmdChieTogV29yZChyaHMpKQ0KICAgIH0NCiAgICANCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgPDw9PE90aGVyOiBCaW5hcnlJbnRlZ2VyPihsaHM6IGlub3V0IEJpZ0ludCwgcmhzOiBPdGhlcikgew0KICAgICAgICBpZiByaHMgPCAoMCBhcyBPdGhlcikgew0KICAgICAgICAgICAgbGhzID4+PSAoMCAtIHJocykNCiAgICAgICAgfQ0KICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgIGxocy5zaGlmdExlZnQoYnk6IFdvcmQocmhzKSkNCiAgICAgICAgfQ0KICAgIH0NCiAgICANCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgPj48T3RoZXI6IEJpbmFyeUludGVnZXI+KGxoczogQmlnSW50LCByaHM6IE90aGVyKSAtPiBCaWdJbnQgew0KICAgICAgICBndWFyZCByaHMgPj0gKDAgYXMgT3RoZXIpIGVsc2UgeyByZXR1cm4gbGhzIDw8ICgwIC0gcmhzKSB9DQogICAgICAgIHJldHVybiBsaHMuc2hpZnRlZFJpZ2h0KGJ5OiBXb3JkKHJocykpDQogICAgfQ0KICAgIA0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyA+Pj08T3RoZXI6IEJpbmFyeUludGVnZXI+KGxoczogaW5vdXQgQmlnSW50LCByaHM6IE90aGVyKSB7DQogICAgICAgIGlmIHJocyA8ICgwIGFzIE90aGVyKSB7DQogICAgICAgICAgICBsaHMgPDw9ICgwIC0gcmhzKQ0KICAgICAgICB9DQogICAgICAgIGVsc2Ugew0KICAgICAgICAgICAgbGhzLnNoaWZ0UmlnaHQoYnk6IFdvcmQocmhzKSkNCiAgICAgICAgfQ0KICAgIH0NCn0NCg==
+//
+//  Shifts.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2016-01-03.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+extension BigUInt {
+
+    //MARK: Shift Operators
+    
+    internal func shiftedLeft(by amount: Word) -> BigUInt {
+        guard amount > 0 else { return self }
+        
+        let ext = Int(amount / Word(Word.bitWidth)) // External shift amount (new words)
+        let up = Word(amount % Word(Word.bitWidth)) // Internal shift amount (subword shift)
+        let down = Word(Word.bitWidth) - up
+        
+        var result = BigUInt()
+        if up > 0 {
+            var i = 0
+            var lowbits: Word = 0
+            while i < self.count || lowbits > 0 {
+                let word = self[i]
+                result[i + ext] = word << up | lowbits
+                lowbits = word >> down
+                i += 1
+            }
+        }
+        else {
+            for i in 0 ..< self.count {
+                result[i + ext] = self[i]
+            }
+        }
+        return result
+    }
+    
+    internal mutating func shiftLeft(by amount: Word) {
+        guard amount > 0 else { return }
+        
+        let ext = Int(amount / Word(Word.bitWidth)) // External shift amount (new words)
+        let up = Word(amount % Word(Word.bitWidth)) // Internal shift amount (subword shift)
+        let down = Word(Word.bitWidth) - up
+        
+        if up > 0 {
+            var i = 0
+            var lowbits: Word = 0
+            while i < self.count || lowbits > 0 {
+                let word = self[i]
+                self[i] = word << up | lowbits
+                lowbits = word >> down
+                i += 1
+            }
+        }
+        if ext > 0 && self.count > 0 {
+            self.shiftLeft(byWords: ext)
+        }
+    }
+    
+    internal func shiftedRight(by amount: Word) -> BigUInt {
+        guard amount > 0 else { return self }
+        guard amount < self.bitWidth else { return 0 }
+        
+        let ext = Int(amount / Word(Word.bitWidth)) // External shift amount (new words)
+        let down = Word(amount % Word(Word.bitWidth)) // Internal shift amount (subword shift)
+        let up = Word(Word.bitWidth) - down
+        
+        var result = BigUInt()
+        if down > 0 {
+            var highbits: Word = 0
+            for i in (ext ..< self.count).reversed() {
+                let word = self[i]
+                result[i - ext] = highbits | word >> down
+                highbits = word << up
+            }
+        }
+        else {
+            for i in (ext ..< self.count).reversed() {
+                result[i - ext] = self[i]
+            }
+        }
+        return result
+    }
+
+    internal mutating func shiftRight(by amount: Word) {
+        guard amount > 0 else { return }
+        guard amount < self.bitWidth else { self.clear(); return }
+        
+        let ext = Int(amount / Word(Word.bitWidth)) // External shift amount (new words)
+        let down = Word(amount % Word(Word.bitWidth)) // Internal shift amount (subword shift)
+        let up = Word(Word.bitWidth) - down
+        
+        if ext > 0 {
+            self.shiftRight(byWords: ext)
+        }
+        if down > 0 {
+            var i = self.count - 1
+            var highbits: Word = 0
+            while i >= 0 {
+                let word = self[i]
+                self[i] = highbits | word >> down
+                highbits = word << up
+                i -= 1
+            }
+        }
+    }
+    
+    public static func >>=<Other: BinaryInteger>(lhs: inout BigUInt, rhs: Other) {
+        if rhs < (0 as Other) {
+            lhs <<= (0 - rhs)
+        }
+        else if rhs >= lhs.bitWidth {
+            lhs.clear()
+        }
+        else {
+            lhs.shiftRight(by: UInt(rhs))
+        }
+    }
+    
+    public static func <<=<Other: BinaryInteger>(lhs: inout BigUInt, rhs: Other) {
+        if rhs < (0 as Other) {
+            lhs >>= (0 - rhs)
+            return
+        }
+        lhs.shiftLeft(by: Word(exactly: rhs)!)
+    }
+
+    public static func >><Other: BinaryInteger>(lhs: BigUInt, rhs: Other) -> BigUInt {
+        if rhs < (0 as Other) {
+            return lhs << (0 - rhs)
+        }
+        if rhs > Word.max {
+            return 0
+        }
+        return lhs.shiftedRight(by: UInt(rhs))
+    }
+
+    public static func <<<Other: BinaryInteger>(lhs: BigUInt, rhs: Other) -> BigUInt {
+        if rhs < (0 as Other) {
+            return lhs >> (0 - rhs)
+        }
+        return lhs.shiftedLeft(by: Word(exactly: rhs)!)
+    }
+}
+
+extension BigInt {
+    func shiftedLeft(by amount: Word) -> BigInt {
+        return BigInt(sign: self.sign, magnitude: self.magnitude.shiftedLeft(by: amount))
+    }
+    
+    mutating func shiftLeft(by amount: Word) {
+        self.magnitude.shiftLeft(by: amount)
+    }
+    
+    func shiftedRight(by amount: Word) -> BigInt {
+        let m = self.magnitude.shiftedRight(by: amount)
+        return BigInt(sign: self.sign, magnitude: self.sign == .minus && m.isZero ? 1 : m)
+    }
+    
+    mutating func shiftRight(by amount: Word) {
+        magnitude.shiftRight(by: amount)
+        if sign == .minus, magnitude.isZero {
+            magnitude.load(1)
+        }
+    }
+    
+    public static func &<<(left: BigInt, right: BigInt) -> BigInt {
+        return left.shiftedLeft(by: right.words[0])
+    }
+    
+    public static func &<<=(left: inout BigInt, right: BigInt) {
+        left.shiftLeft(by: right.words[0])
+    }
+    
+    public static func &>>(left: BigInt, right: BigInt) -> BigInt {
+        return left.shiftedRight(by: right.words[0])
+    }
+    
+    public static func &>>=(left: inout BigInt, right: BigInt) {
+        left.shiftRight(by: right.words[0])
+    }
+    
+    public static func <<<Other: BinaryInteger>(lhs: BigInt, rhs: Other) -> BigInt {
+        guard rhs >= (0 as Other) else { return lhs >> (0 - rhs) }
+        return lhs.shiftedLeft(by: Word(rhs))
+    }
+    
+    public static func <<=<Other: BinaryInteger>(lhs: inout BigInt, rhs: Other) {
+        if rhs < (0 as Other) {
+            lhs >>= (0 - rhs)
+        }
+        else {
+            lhs.shiftLeft(by: Word(rhs))
+        }
+    }
+    
+    public static func >><Other: BinaryInteger>(lhs: BigInt, rhs: Other) -> BigInt {
+        guard rhs >= (0 as Other) else { return lhs << (0 - rhs) }
+        return lhs.shiftedRight(by: Word(rhs))
+    }
+    
+    public static func >>=<Other: BinaryInteger>(lhs: inout BigInt, rhs: Other) {
+        if rhs < (0 as Other) {
+            lhs <<= (0 - rhs)
+        }
+        else {
+            lhs.shiftRight(by: Word(rhs))
+        }
+    }
+}

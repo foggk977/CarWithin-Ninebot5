@@ -1,1 +1,49 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBYQ1Rlc3QNCkB0ZXN0YWJsZSBpbXBvcnQgVERTQ2FyS2l0Q29yZQ0KDQpmaW5hbCBjbGFzcyBCTVNTY2FuUmVzdWx0c1Rlc3RzOiBYQ1Rlc3RDYXNlIHsNCiAgICBmdW5jIHRlc3RTaWduYWxDaGFuZ2VzS2VlcEV2ZXJ5VGFwVGFyZ2V0SW5QbGFjZSgpIHsNCiAgICAgICAgdmFyIHNjYW4gPSBCTVNTY2FuUmVzdWx0cygpDQogICAgICAgIGxldCBpZHMgPSAoMC4uPDI0KS5tYXAgeyBfIGluIFVVSUQoKSB9DQogICAgICAgIGZvciBpZCBpbiBpZHMgew0KICAgICAgICAgICAgc2Nhbi5yZWNvcmQoaWQ6IGlkLCBuYW1lOiAiQk1TIiwgZmFtaWx5OiAuYW50LCByc3NpOiAtNzUpDQogICAgICAgIH0NCiAgICAgICAgbGV0IG9yaWdpbmFsUm93cyA9IHNjYW4uZGV2aWNlcw0KICAgICAgICBmb3Igcm91bmQgaW4gMC4uPDUwIHsNCiAgICAgICAgICAgIGZvciAob2Zmc2V0LCBpZCkgaW4gaWRzLnJldmVyc2VkKCkuZW51bWVyYXRlZCgpIHsNCiAgICAgICAgICAgICAgICBzY2FuLnJlY29yZChpZDogaWQsIG5hbWU6IG5pbCwgZmFtaWx5OiBuaWwsIHJzc2k6IC0zNSAtIChyb3VuZCArIG9mZnNldCkgJSA2NSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIFhDVEFzc2VydEVxdWFsKHNjYW4uZGV2aWNlcywgb3JpZ2luYWxSb3dzKQ0KICAgICAgICB9DQoNCiAgICAgICAgbGV0IGxhdGUgPSBVVUlEKCkNCiAgICAgICAgc2Nhbi5yZWNvcmQoaWQ6IGxhdGUsIG5hbWU6ICJTdHJvbmdlc3QiLCBmYW1pbHk6IC5qYmQsIHJzc2k6IC0yMCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc2Nhbi5kZXZpY2VzLm1hcChcLmlkKSwgaWRzICsgW2xhdGVdKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzY2FuLnNpZ25hbFN0cmVuZ3RoW2lkcy5sYXN0IV0sIC04NCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc2NhbltpZHNbMTBdXT8uaWQsIGlkc1sxMF0pDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0UGFydGlhbEFkdmVydGlzZW1lbnRzSW1wcm92ZUxhYmVsc1dpdGhvdXRNb3ZpbmdPckR1cGxpY2F0aW5nUm93cygpIHsNCiAgICAgICAgdmFyIHNjYW4gPSBCTVNTY2FuUmVzdWx0cygpDQogICAgICAgIGxldCBhID0gVVVJRCgpLCBiID0gVVVJRCgpDQogICAgICAgIHNjYW4ucmVjb3JkKGlkOiBhLCBuYW1lOiBuaWwsIGZhbWlseTogbmlsLCByc3NpOiAxMjcpDQogICAgICAgIHNjYW4ucmVjb3JkKGlkOiBiLCBuYW1lOiAiQU5UIiwgZmFtaWx5OiAuYW50LCByc3NpOiAtNDUpDQogICAgICAgIFhDVEFzc2VydE5pbChzY2FuLnNpZ25hbFN0cmVuZ3RoW2FdKQ0KDQogICAgICAgIHNjYW4ucmVjb3JkKGlkOiBhLCBuYW1lOiAiQU5UIiwgZmFtaWx5OiAuYW50LCByc3NpOiAtNzApDQogICAgICAgIHNjYW4ucmVjb3JkKGlkOiBhLCBuYW1lOiBuaWwsIGZhbWlseTogbmlsLCByc3NpOiAxMjcpDQogICAgICAgIHNjYW4ucmVjb3JkKGlkOiBhLCBuYW1lOiAiIiwgZmFtaWx5OiBuaWwsIHJzc2k6IDEyNykNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc2Nhbi5kZXZpY2VzLm1hcChcLmlkKSwgW2EsIGJdKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzY2FuW2FdPy5uYW1lLCAiQU5UIikNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc2NhblthXT8uZmFtaWx5LCAuYW50KQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzY2FuLnNpZ25hbFN0cmVuZ3RoW2FdLCAtNzApDQoNCiAgICAgICAgc2NhbiA9IEJNU1NjYW5SZXN1bHRzKCkNCiAgICAgICAgc2Nhbi5yZWNvcmQoaWQ6IGIsIG5hbWU6IG5pbCwgZmFtaWx5OiBuaWwsIHJzc2k6IDEyNykNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc2Nhbi5kZXZpY2VzLm1hcChcLmlkKSwgW2JdKQ0KICAgICAgICBYQ1RBc3NlcnROaWwoc2NhblthXSkNCiAgICAgICAgWENUQXNzZXJ0TmlsKHNjYW5bYl0/Lm5hbWUpDQogICAgICAgIFhDVEFzc2VydE5pbChzY2FuLnNpZ25hbFN0cmVuZ3RoW2JdKQ0KICAgIH0NCn0NCg==
+import Foundation
+import XCTest
+@testable import TDSCarKitCore
+
+final class BMSScanResultsTests: XCTestCase {
+    func testSignalChangesKeepEveryTapTargetInPlace() {
+        var scan = BMSScanResults()
+        let ids = (0..<24).map { _ in UUID() }
+        for id in ids {
+            scan.record(id: id, name: "BMS", family: .ant, rssi: -75)
+        }
+        let originalRows = scan.devices
+        for round in 0..<50 {
+            for (offset, id) in ids.reversed().enumerated() {
+                scan.record(id: id, name: nil, family: nil, rssi: -35 - (round + offset) % 65)
+            }
+            XCTAssertEqual(scan.devices, originalRows)
+        }
+
+        let late = UUID()
+        scan.record(id: late, name: "Strongest", family: .jbd, rssi: -20)
+        XCTAssertEqual(scan.devices.map(\.id), ids + [late])
+        XCTAssertEqual(scan.signalStrength[ids.last!], -84)
+        XCTAssertEqual(scan[ids[10]]?.id, ids[10])
+    }
+
+    func testPartialAdvertisementsImproveLabelsWithoutMovingOrDuplicatingRows() {
+        var scan = BMSScanResults()
+        let a = UUID(), b = UUID()
+        scan.record(id: a, name: nil, family: nil, rssi: 127)
+        scan.record(id: b, name: "ANT", family: .ant, rssi: -45)
+        XCTAssertNil(scan.signalStrength[a])
+
+        scan.record(id: a, name: "ANT", family: .ant, rssi: -70)
+        scan.record(id: a, name: nil, family: nil, rssi: 127)
+        scan.record(id: a, name: "", family: nil, rssi: 127)
+        XCTAssertEqual(scan.devices.map(\.id), [a, b])
+        XCTAssertEqual(scan[a]?.name, "ANT")
+        XCTAssertEqual(scan[a]?.family, .ant)
+        XCTAssertEqual(scan.signalStrength[a], -70)
+
+        scan = BMSScanResults()
+        scan.record(id: b, name: nil, family: nil, rssi: 127)
+        XCTAssertEqual(scan.devices.map(\.id), [b])
+        XCTAssertNil(scan[a])
+        XCTAssertNil(scan[b]?.name)
+        XCTAssertNil(scan.signalStrength[b])
+    }
+}

@@ -1,1 +1,108 @@
-aW1wb3J0IENvcmVHcmFwaGljcw0KaW1wb3J0IENvcmVUZXh0DQppbXBvcnQgRm91bmRhdGlvbg0KDQovLy8gQml0bWFwIHJlbmRlcmVyIHNoYXJlZCBieSB0aGUgcGhvbmUgYW5kIGV2ZXJ5IGluc3RydW1lbnQuIE5vIHNpbXVsYXRlZCB2YWx1ZXMgZW50ZXIgdGhpcyBwYXRoLg0KZW51bSBCTVNDYXJkUmVuZGVyZXIgew0KICAgIHN0YXRpYyBmdW5jIGxvc3NMaW5lcyhzdGF0dXM6IFN0cmluZykgLT4gW1N0cmluZ10gew0KICAgICAgICBbIkJNUyDCtyDml6Dlrp7ml7bmlbDmja4iLCBbIui/h+acnyIsICLmlq3lvIAiLCAi6YeN6L+eIl0uY29udGFpbnMod2hlcmU6IHN0YXR1cy5jb250YWlucykNCiAgICAgICAgICAgID8gIui/nuaOpeWkseiBlO+8jOetieW+heaBouWkjSIgOiAi562J5b6F55S15rGg5pWw5o2uIl0NCiAgICB9DQoNCiAgICBzdGF0aWMgZnVuYyByZW5kZXIoXyByZWFkaW5nOiBBTlRCTVNSZWFkaW5nPywgY29uZmlndXJhdGlvbjogQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24sIHN0YXR1czogU3RyaW5nID0gIiIpIC0+IENHSW1hZ2U/IHsNCiAgICAgICAgaWYgcmVhZGluZyA9PSBuaWwsIGNvbmZpZ3VyYXRpb24ubG9zc0Rpc3BsYXkgPT0gLmhpZGRlbiB7IHJldHVybiBuaWwgfQ0KICAgICAgICBsZXQgZmllbGRzID0gY29uZmlndXJhdGlvbi5maWVsZHMNCiAgICAgICAgbGV0IHNlY29uZGFyeUNvdW50ID0gbWF4KDAsIGZpZWxkcy5jb3VudCAtIDEpDQogICAgICAgIGxldCByb3dzID0gc2Vjb25kYXJ5Q291bnQgPD0gMiA/IHNlY29uZGFyeUNvdW50IDogKHNlY29uZGFyeUNvdW50ICsgMSkgLyAyDQogICAgICAgIGxldCBoZWlnaHQ6IEludA0KICAgICAgICBpZiByZWFkaW5nID09IG5pbCB7IGhlaWdodCA9IGNvbmZpZ3VyYXRpb24ubG9zc0Rpc3BsYXkgPT0gLmxlZ2FjeSA/IDEyMiA6IDY0IH0NCiAgICAgICAgZWxzZSBpZiBjb25maWd1cmF0aW9uLnN0eWxlID09IC5jbGFzc2ljIHsgaGVpZ2h0ID0gZmllbGRzLmNvdW50IDw9IDMgPyA3MiA6IDEyMiB9DQogICAgICAgIGVsc2UgeyBoZWlnaHQgPSBtYXgoMTkwLCA2NCArIHJvd3MgKiA2NikgfQ0KICAgICAgICBndWFyZCBsZXQgY29udGV4dCA9IENHQ29udGV4dChkYXRhOiBuaWwsIHdpZHRoOiA2NDAsIGhlaWdodDogaGVpZ2h0LCBiaXRzUGVyQ29tcG9uZW50OiA4LCBieXRlc1BlclJvdzogMjU2MCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3BhY2U6IENHQ29sb3JTcGFjZUNyZWF0ZURldmljZVJHQigpLCBiaXRtYXBJbmZvOiBDR0ltYWdlQWxwaGFJbmZvLnByZW11bHRpcGxpZWRMYXN0LnJhd1ZhbHVlKSBlbHNlIHsgcmV0dXJuIG5pbCB9DQogICAgICAgIGNvbnRleHQuc2V0RmlsbENvbG9yKENHQ29sb3IoZ3JheTogMCwgYWxwaGE6IGNvbmZpZ3VyYXRpb24uYmFja2dyb3VuZC5vcGFjaXR5KSkNCiAgICAgICAgY29udGV4dC5hZGRQYXRoKENHUGF0aChyb3VuZGVkUmVjdDogQ0dSZWN0KHg6IDAsIHk6IDAsIHdpZHRoOiA2NDAsIGhlaWdodDogaGVpZ2h0KSwgY29ybmVyV2lkdGg6IDE2LCBjb3JuZXJIZWlnaHQ6IDE2LCB0cmFuc2Zvcm06IG5pbCkpDQogICAgICAgIGNvbnRleHQuZmlsbFBhdGgoKQ0KICAgICAgICBsZXQgd2hpdGUgPSBDR0NvbG9yKGdyYXk6IDEsIGFscGhhOiAxKSwgbXV0ZWQgPSBDR0NvbG9yKGdyYXk6IDAuODMsIGFscGhhOiAxKQ0KICAgICAgICBsZXQgb3JhbmdlID0gQ0dDb2xvcihyZWQ6IDEsIGdyZWVuOiAwLjcsIGJsdWU6IDAuMjUsIGFscGhhOiAxKQ0KICAgICAgICBmdW5jIHRleHQoXyBzdHJpbmc6IFN0cmluZywgXyByZWN0OiBDR1JlY3QsIHNpemU6IENHRmxvYXQsIGNvbG9yOiBDR0NvbG9yID0gQ0dDb2xvcihncmF5OiAxLCBhbHBoYTogMSkpIHsNCiAgICAgICAgICAgIHZhciBmb250ID0gQ1RGb250Q3JlYXRlV2l0aE5hbWUoIk1lbmxvLUJvbGQiIGFzIENGU3RyaW5nLCBzaXplLCBuaWwpDQogICAgICAgICAgICBmdW5jIGxpbmUoXyBmb250OiBDVEZvbnQpIC0+IENUTGluZSB7DQogICAgICAgICAgICAgICAgbGV0IGF0dHJpYnV0ZXM6IFtOU0F0dHJpYnV0ZWRTdHJpbmcuS2V5OiBBbnldID0gW05TQXR0cmlidXRlZFN0cmluZy5LZXkoa0NURm9udEF0dHJpYnV0ZU5hbWUgYXMgU3RyaW5nKTogZm9udCwNCiAgICAgICAgICAgICAgICAgICAgTlNBdHRyaWJ1dGVkU3RyaW5nLktleShrQ1RGb3JlZ3JvdW5kQ29sb3JBdHRyaWJ1dGVOYW1lIGFzIFN0cmluZyk6IGNvbG9yXQ0KICAgICAgICAgICAgICAgIHJldHVybiBDVExpbmVDcmVhdGVXaXRoQXR0cmlidXRlZFN0cmluZyhOU0F0dHJpYnV0ZWRTdHJpbmcoc3RyaW5nOiBzdHJpbmcsIGF0dHJpYnV0ZXM6IGF0dHJpYnV0ZXMpKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdmFyIHZhbHVlID0gbGluZShmb250KQ0KICAgICAgICAgICAgbGV0IHdpZHRoID0gQ0dGbG9hdChDVExpbmVHZXRUeXBvZ3JhcGhpY0JvdW5kcyh2YWx1ZSwgbmlsLCBuaWwsIG5pbCkpDQogICAgICAgICAgICBpZiB3aWR0aCA+IHJlY3Qud2lkdGggew0KICAgICAgICAgICAgICAgIGZvbnQgPSBDVEZvbnRDcmVhdGVDb3B5V2l0aEF0dHJpYnV0ZXMoZm9udCwgbWF4KDEyLCBzaXplICogcmVjdC53aWR0aCAvIG1heCgxLCB3aWR0aCkpLCBuaWwsIG5pbCkNCiAgICAgICAgICAgICAgICB2YWx1ZSA9IGxpbmUoZm9udCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGNvbnRleHQuc2F2ZUdTdGF0ZSgpDQogICAgICAgICAgICBjb250ZXh0LmNsaXAodG86IENHUmVjdCh4OiByZWN0Lm1pblgsIHk6IENHRmxvYXQoaGVpZ2h0KSAtIHJlY3QubWF4WSwgd2lkdGg6IHJlY3Qud2lkdGgsIGhlaWdodDogcmVjdC5oZWlnaHQpKQ0KICAgICAgICAgICAgY29udGV4dC50ZXh0TWF0cml4ID0gLmlkZW50aXR5DQogICAgICAgICAgICBjb250ZXh0LnRleHRQb3NpdGlvbiA9IENHUG9pbnQoeDogcmVjdC5taW5YLCB5OiBDR0Zsb2F0KGhlaWdodCkgLSByZWN0Lm1pblkgLSBDVEZvbnRHZXRBc2NlbnQoZm9udCkpDQogICAgICAgICAgICBDVExpbmVEcmF3KHZhbHVlLCBjb250ZXh0KQ0KICAgICAgICAgICAgY29udGV4dC5yZXN0b3JlR1N0YXRlKCkNCiAgICAgICAgfQ0KICAgICAgICBndWFyZCBsZXQgcmVhZGluZyBlbHNlIHsNCiAgICAgICAgICAgIGlmIGNvbmZpZ3VyYXRpb24ubG9zc0Rpc3BsYXkgPT0gLmxlZ2FjeSB7DQogICAgICAgICAgICAgICAgZm9yIChpbmRleCwgbGluZSkgaW4gbG9zc0xpbmVzKHN0YXR1czogc3RhdHVzKS5lbnVtZXJhdGVkKCkgew0KICAgICAgICAgICAgICAgICAgICB0ZXh0KGxpbmUsIENHUmVjdCh4OiAxOCwgeTogMTIgKyBpbmRleCAqIDUwLCB3aWR0aDogNjA0LCBoZWlnaHQ6IDQ4KSwgc2l6ZTogMzYpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICB0ZXh0KCLnlLXmsaAgwrcg5peg5a6e5pe25pWw5o2uIiwgQ0dSZWN0KHg6IDIwLCB5OiAxMiwgd2lkdGg6IDYwMCwgaGVpZ2h0OiA0NCksIHNpemU6IDMyLCBjb2xvcjogbXV0ZWQpDQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gY29udGV4dC5tYWtlSW1hZ2UoKQ0KICAgICAgICB9DQogICAgICAgIGlmIGNvbmZpZ3VyYXRpb24uc3R5bGUgPT0gLmNsYXNzaWMgew0KICAgICAgICAgICAgZm9yIChpbmRleCwgbGluZSkgaW4gY29uZmlndXJhdGlvbi5saW5lcyhmb3I6IHJlYWRpbmcpLmVudW1lcmF0ZWQoKSB7DQogICAgICAgICAgICAgICAgdGV4dChsaW5lLCBDR1JlY3QoeDogMTgsIHk6IDEyICsgaW5kZXggKiA1MCwgd2lkdGg6IDYwNCwgaGVpZ2h0OiA0OCksIHNpemU6IDM2LCBjb2xvcjogcmVhZGluZy5oYXNBbGFybSA/IG9yYW5nZSA6IHdoaXRlKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgbGV0IHN0YXRlOiBTdHJpbmcNCiAgICAgICAgICAgIGlmIHJlYWRpbmcuaGFzQWxhcm0geyBzdGF0ZSA9ICLorr7lpIflkYroraYiIH0NCiAgICAgICAgICAgIGVsc2UgaWYgcmVhZGluZy5hdmFpbGFibGUuY29udGFpbnMoInN0YXRlIikgew0KICAgICAgICAgICAgICAgIHN0YXRlID0gWzE6ICLpnZnmraIiLCAyOiAi5YWF55S1IiwgMzogIuW+heacuiIsIDQ6ICLmlL7nlLUiXVtyZWFkaW5nLnN0YXRlQ29kZV0gPz8gIuWunuaXtiINCiAgICAgICAgICAgIH0gZWxzZSB7IHN0YXRlID0gIuWunuaXtiIgfQ0KICAgICAgICAgICAgdGV4dChyZWFkaW5nLmZhbWlseS5zaG9ydE5hbWUsIENHUmVjdCh4OiAyMCwgeTogMTIsIHdpZHRoOiAyOTAsIGhlaWdodDogMzIpLCBzaXplOiAyNiwgY29sb3I6IG11dGVkKQ0KICAgICAgICAgICAgdGV4dChzdGF0ZSwgQ0dSZWN0KHg6IDQ3MCwgeTogMTIsIHdpZHRoOiAxNTAsIGhlaWdodDogMzIpLCBzaXplOiAyNiwgY29sb3I6IHJlYWRpbmcuaGFzQWxhcm0gPyBvcmFuZ2UgOiBtdXRlZCkNCiAgICAgICAgICAgIGlmIGxldCBmaXJzdCA9IGZpZWxkcy5maXJzdCB7DQogICAgICAgICAgICAgICAgbGV0IG1ldHJpYyA9IGZpcnN0LmRpc3BsYXlNZXRyaWMocmVhZGluZykNCiAgICAgICAgICAgICAgICB0ZXh0KG1ldHJpYy52YWx1ZSwgQ0dSZWN0KHg6IDIwLCB5OiA1Miwgd2lkdGg6IDIxOCwgaGVpZ2h0OiA5NCksIHNpemU6IDgyKQ0KICAgICAgICAgICAgICAgIHRleHQobWV0cmljLnVuaXQgKyAiIMK3ICIgKyBmaXJzdC50aXRsZSwgQ0dSZWN0KHg6IDIyLCB5OiAxNDQsIHdpZHRoOiAyMjAsIGhlaWdodDogMjgpLCBzaXplOiAyMiwgY29sb3I6IG11dGVkKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgbGV0IGNvbHVtbnMgPSBzZWNvbmRhcnlDb3VudCA8PSAyID8gMSA6IDINCiAgICAgICAgICAgIGZvciAoaW5kZXgsIGZpZWxkKSBpbiBmaWVsZHMuZHJvcEZpcnN0KCkuZW51bWVyYXRlZCgpIHsNCiAgICAgICAgICAgICAgICBsZXQgbWV0cmljID0gZmllbGQuZGlzcGxheU1ldHJpYyhyZWFkaW5nKQ0KICAgICAgICAgICAgICAgIGxldCB3aWR0aDogQ0dGbG9hdCA9IGNvbHVtbnMgPT0gMSA/IDM0NiA6IDE2NA0KICAgICAgICAgICAgICAgIGxldCB4OiBDR0Zsb2F0ID0gMjcwICsgQ0dGbG9hdChpbmRleCAlIGNvbHVtbnMpICogMTgyDQogICAgICAgICAgICAgICAgbGV0IHk6IENHRmxvYXQgPSA1MiArIENHRmxvYXQoaW5kZXggLyBjb2x1bW5zKSAqIDY2DQogICAgICAgICAgICAgICAgdGV4dChmaWVsZC50aXRsZSwgQ0dSZWN0KHg6IHgsIHk6IHksIHdpZHRoOiB3aWR0aCwgaGVpZ2h0OiAyNCksIHNpemU6IDIwLCBjb2xvcjogbXV0ZWQpDQogICAgICAgICAgICAgICAgdGV4dChtZXRyaWMudmFsdWUgKyBtZXRyaWMudW5pdCwgQ0dSZWN0KHg6IHgsIHk6IHkgKyAyNSwgd2lkdGg6IHdpZHRoLCBoZWlnaHQ6IDM4KSwgc2l6ZTogMzIpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIGNvbnRleHQubWFrZUltYWdlKCkNCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBBTlRCTVNDYXJkQ29uZmlndXJhdGlvbi5GaWVsZCB7DQogICAgZnVuYyBkaXNwbGF5TWV0cmljKF8gcmVhZGluZzogQU5UQk1TUmVhZGluZykgLT4gKHZhbHVlOiBTdHJpbmcsIHVuaXQ6IFN0cmluZykgew0KICAgICAgICBsZXQgYXZhaWxhYmxlID0gcmVhZGluZy5hdmFpbGFibGUNCiAgICAgICAgc3dpdGNoIHNlbGYgew0KICAgICAgICBjYXNlIC5jaGFyZ2U6IHJldHVybiAoYXZhaWxhYmxlLmNvbnRhaW5zKCJjaGFyZ2UiKSA/IFN0cmluZyhyZWFkaW5nLnN0YXRlT2ZDaGFyZ2UpIDogIi0tIiwgIiUiKQ0KICAgICAgICBjYXNlIC52b2x0YWdlOiByZXR1cm4gKGF2YWlsYWJsZS5jb250YWlucygidm9sdGFnZSIpID8gU3RyaW5nKGZvcm1hdDogIiUuMmYiLCByZWFkaW5nLnZvbHRhZ2UpIDogIi0tIiwgIlYiKQ0KICAgICAgICBjYXNlIC5jdXJyZW50OiByZXR1cm4gKGF2YWlsYWJsZS5jb250YWlucygiY3VycmVudCIpID8gU3RyaW5nKGZvcm1hdDogIiUrLjFmIiwgcmVhZGluZy5jdXJyZW50KSA6ICItLSIsICJBIikNCiAgICAgICAgY2FzZSAucG93ZXI6DQogICAgICAgICAgICBndWFyZCBhdmFpbGFibGUuY29udGFpbnMoInBvd2VyIikgZWxzZSB7IHJldHVybiAoIi0tIiwgIlciKSB9DQogICAgICAgICAgICByZXR1cm4gYWJzKERvdWJsZShyZWFkaW5nLnBvd2VyKSkgPj0gMTAwMCA/IChTdHJpbmcoZm9ybWF0OiAiJS4yZiIsIERvdWJsZShyZWFkaW5nLnBvd2VyKSAvIDEwMDApLCAia1ciKSA6IChTdHJpbmcocmVhZGluZy5wb3dlciksICJXIikNCiAgICAgICAgY2FzZSAuY2FwYWNpdHlTdW1tYXJ5Og0KICAgICAgICAgICAgbGV0IHN1bW1hcnkgPSB0ZXh0KHJlYWRpbmcpDQogICAgICAgICAgICByZXR1cm4gKFN0cmluZyhzdW1tYXJ5LmRyb3BMYXN0KDIpKSwgIkFoIikNCiAgICAgICAgY2FzZSAuY2FwYWNpdHk6IHJldHVybiAoYXZhaWxhYmxlLmNvbnRhaW5zKCJjYXBhY2l0eSIpID8gU3RyaW5nKGZvcm1hdDogIiUuMmYiLCByZWFkaW5nLmNhcGFjaXR5QWgpIDogIi0tIiwgIkFoIikNCiAgICAgICAgY2FzZSAucmVtYWluaW5nOiByZXR1cm4gKGF2YWlsYWJsZS5jb250YWlucygicmVtYWluaW5nIikgPyBTdHJpbmcoZm9ybWF0OiAiJS4yZiIsIHJlYWRpbmcucmVtYWluaW5nQWgpIDogIi0tIiwgIkFoIikNCiAgICAgICAgY2FzZSAudGVtcGVyYXR1cmU6IHJldHVybiAocmVhZGluZy5tYXhpbXVtVGVtcGVyYXR1cmUubWFwIHsgU3RyaW5nKGZvcm1hdDogIiUuMGYiLCAkMCkgfSA/PyAiLS0iLCAiwrBDIikNCiAgICAgICAgY2FzZSAuY2VsbERlbHRhOiByZXR1cm4gKHJlYWRpbmcuY2VsbERlbHRhLm1hcCB7IFN0cmluZyhmb3JtYXQ6ICIlLjBmIiwgJDAgKiAxMDAwKSB9ID8/ICItLSIsICJtViIpDQogICAgICAgIH0NCiAgICB9DQp9DQo=
+import CoreGraphics
+import CoreText
+import Foundation
+
+/// Bitmap renderer shared by the phone and every instrument. No simulated values enter this path.
+enum BMSCardRenderer {
+    static func lossLines(status: String) -> [String] {
+        ["BMS · 无实时数据", ["过期", "断开", "重连"].contains(where: status.contains)
+            ? "连接失联，等待恢复" : "等待电池数据"]
+    }
+
+    static func render(_ reading: ANTBMSReading?, configuration: ANTBMSCardConfiguration, status: String = "") -> CGImage? {
+        if reading == nil, configuration.lossDisplay == .hidden { return nil }
+        let fields = configuration.fields
+        let secondaryCount = max(0, fields.count - 1)
+        let rows = secondaryCount <= 2 ? secondaryCount : (secondaryCount + 1) / 2
+        let height: Int
+        if reading == nil { height = configuration.lossDisplay == .legacy ? 122 : 64 }
+        else if configuration.style == .classic { height = fields.count <= 3 ? 72 : 122 }
+        else { height = max(190, 64 + rows * 66) }
+        guard let context = CGContext(data: nil, width: 640, height: height, bitsPerComponent: 8, bytesPerRow: 2560,
+                                      space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { return nil }
+        context.setFillColor(CGColor(gray: 0, alpha: configuration.background.opacity))
+        context.addPath(CGPath(roundedRect: CGRect(x: 0, y: 0, width: 640, height: height), cornerWidth: 16, cornerHeight: 16, transform: nil))
+        context.fillPath()
+        let white = CGColor(gray: 1, alpha: 1), muted = CGColor(gray: 0.83, alpha: 1)
+        let orange = CGColor(red: 1, green: 0.7, blue: 0.25, alpha: 1)
+        func text(_ string: String, _ rect: CGRect, size: CGFloat, color: CGColor = CGColor(gray: 1, alpha: 1)) {
+            var font = CTFontCreateWithName("Menlo-Bold" as CFString, size, nil)
+            func line(_ font: CTFont) -> CTLine {
+                let attributes: [NSAttributedString.Key: Any] = [NSAttributedString.Key(kCTFontAttributeName as String): font,
+                    NSAttributedString.Key(kCTForegroundColorAttributeName as String): color]
+                return CTLineCreateWithAttributedString(NSAttributedString(string: string, attributes: attributes))
+            }
+            var value = line(font)
+            let width = CGFloat(CTLineGetTypographicBounds(value, nil, nil, nil))
+            if width > rect.width {
+                font = CTFontCreateCopyWithAttributes(font, max(12, size * rect.width / max(1, width)), nil, nil)
+                value = line(font)
+            }
+            context.saveGState()
+            context.clip(to: CGRect(x: rect.minX, y: CGFloat(height) - rect.maxY, width: rect.width, height: rect.height))
+            context.textMatrix = .identity
+            context.textPosition = CGPoint(x: rect.minX, y: CGFloat(height) - rect.minY - CTFontGetAscent(font))
+            CTLineDraw(value, context)
+            context.restoreGState()
+        }
+        guard let reading else {
+            if configuration.lossDisplay == .legacy {
+                for (index, line) in lossLines(status: status).enumerated() {
+                    text(line, CGRect(x: 18, y: 12 + index * 50, width: 604, height: 48), size: 36)
+                }
+            } else {
+                text("电池 · 无实时数据", CGRect(x: 20, y: 12, width: 600, height: 44), size: 32, color: muted)
+            }
+            return context.makeImage()
+        }
+        if configuration.style == .classic {
+            for (index, line) in configuration.lines(for: reading).enumerated() {
+                text(line, CGRect(x: 18, y: 12 + index * 50, width: 604, height: 48), size: 36, color: reading.hasAlarm ? orange : white)
+            }
+        } else {
+            let state: String
+            if reading.hasAlarm { state = "设备告警" }
+            else if reading.available.contains("state") {
+                state = [1: "静止", 2: "充电", 3: "待机", 4: "放电"][reading.stateCode] ?? "实时"
+            } else { state = "实时" }
+            text(reading.family.shortName, CGRect(x: 20, y: 12, width: 290, height: 32), size: 26, color: muted)
+            text(state, CGRect(x: 470, y: 12, width: 150, height: 32), size: 26, color: reading.hasAlarm ? orange : muted)
+            if let first = fields.first {
+                let metric = first.displayMetric(reading)
+                text(metric.value, CGRect(x: 20, y: 52, width: 218, height: 94), size: 82)
+                text(metric.unit + " · " + first.title, CGRect(x: 22, y: 144, width: 220, height: 28), size: 22, color: muted)
+            }
+            let columns = secondaryCount <= 2 ? 1 : 2
+            for (index, field) in fields.dropFirst().enumerated() {
+                let metric = field.displayMetric(reading)
+                let width: CGFloat = columns == 1 ? 346 : 164
+                let x: CGFloat = 270 + CGFloat(index % columns) * 182
+                let y: CGFloat = 52 + CGFloat(index / columns) * 66
+                text(field.title, CGRect(x: x, y: y, width: width, height: 24), size: 20, color: muted)
+                text(metric.value + metric.unit, CGRect(x: x, y: y + 25, width: width, height: 38), size: 32)
+            }
+        }
+        return context.makeImage()
+    }
+}
+
+extension ANTBMSCardConfiguration.Field {
+    func displayMetric(_ reading: ANTBMSReading) -> (value: String, unit: String) {
+        let available = reading.available
+        switch self {
+        case .charge: return (available.contains("charge") ? String(reading.stateOfCharge) : "--", "%")
+        case .voltage: return (available.contains("voltage") ? String(format: "%.2f", reading.voltage) : "--", "V")
+        case .current: return (available.contains("current") ? String(format: "%+.1f", reading.current) : "--", "A")
+        case .power:
+            guard available.contains("power") else { return ("--", "W") }
+            return abs(Double(reading.power)) >= 1000 ? (String(format: "%.2f", Double(reading.power) / 1000), "kW") : (String(reading.power), "W")
+        case .capacitySummary:
+            let summary = text(reading)
+            return (String(summary.dropLast(2)), "Ah")
+        case .capacity: return (available.contains("capacity") ? String(format: "%.2f", reading.capacityAh) : "--", "Ah")
+        case .remaining: return (available.contains("remaining") ? String(format: "%.2f", reading.remainingAh) : "--", "Ah")
+        case .temperature: return (reading.maximumTemperature.map { String(format: "%.0f", $0) } ?? "--", "°C")
+        case .cellDelta: return (reading.cellDelta.map { String(format: "%.0f", $0 * 1000) } ?? "--", "mV")
+        }
+    }
+}

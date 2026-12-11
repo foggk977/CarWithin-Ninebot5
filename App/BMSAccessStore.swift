@@ -1,1 +1,32 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBTZWN1cml0eQ0KDQovLy8gVXNlci1zdXBwbGllZCBtb2R1bGUgY3JlZGVudGlhbHMsIHNjb3BlZCB0byB0aGUgc2VsZWN0ZWQgcGVyaXBoZXJhbC4gTmV2ZXIgbG9nZ2VkIG9yIGV4cG9ydGVkLg0KZW51bSBCTVNBY2Nlc3NTdG9yZSB7DQogICAgc3RydWN0IEFjY2VzczogQ29kYWJsZSB7IHZhciBwYXNzd29yZDogU3RyaW5nOyB2YXIgbWFjOiBTdHJpbmcgfQ0KICAgIHN0YXRpYyBmdW5jIGxvYWQoXyBpZDogVVVJRCkgdGhyb3dzIC0+IEFjY2Vzcz8gew0KICAgICAgICB2YXIgcXVlcnkgPSBiYXNlKGlkKTsgcXVlcnlba1NlY1JldHVybkRhdGFdID0gdHJ1ZTsgcXVlcnlba1NlY01hdGNoTGltaXRdID0ga1NlY01hdGNoTGltaXRPbmUNCiAgICAgICAgdmFyIGl0ZW06IENGVHlwZVJlZj8NCiAgICAgICAgbGV0IHN0YXR1cyA9IFNlY0l0ZW1Db3B5TWF0Y2hpbmcocXVlcnkgYXMgQ0ZEaWN0aW9uYXJ5LCAmaXRlbSkNCiAgICAgICAgaWYgc3RhdHVzID09IGVyclNlY0l0ZW1Ob3RGb3VuZCB7IHJldHVybiBuaWwgfQ0KICAgICAgICBndWFyZCBzdGF0dXMgPT0gZXJyU2VjU3VjY2VzcywgbGV0IGRhdGEgPSBpdGVtIGFzPyBEYXRhIGVsc2UgeyB0aHJvdyBGYWlsdXJlLmtleWNoYWluKHN0YXR1cykgfQ0KICAgICAgICByZXR1cm4gdHJ5IEpTT05EZWNvZGVyKCkuZGVjb2RlKEFjY2Vzcy5zZWxmLCBmcm9tOiBkYXRhKQ0KICAgIH0NCiAgICBzdGF0aWMgZnVuYyBzYXZlKF8gYWNjZXNzOiBBY2Nlc3MsIGlkOiBVVUlEKSB0aHJvd3Mgew0KICAgICAgICBsZXQgZGF0YSA9IHRyeSBKU09ORW5jb2RlcigpLmVuY29kZShhY2Nlc3MpLCBxdWVyeSA9IGJhc2UoaWQpDQogICAgICAgIGxldCB2YWx1ZXM6IFtDRlN0cmluZzogQW55XSA9IFtrU2VjVmFsdWVEYXRhOiBkYXRhLCBrU2VjQXR0ckFjY2Vzc2libGU6IGtTZWNBdHRyQWNjZXNzaWJsZUFmdGVyRmlyc3RVbmxvY2tUaGlzRGV2aWNlT25seV0NCiAgICAgICAgbGV0IHJlc3VsdCA9IFNlY0l0ZW1VcGRhdGUocXVlcnkgYXMgQ0ZEaWN0aW9uYXJ5LCB2YWx1ZXMgYXMgQ0ZEaWN0aW9uYXJ5KQ0KICAgICAgICBpZiByZXN1bHQgPT0gZXJyU2VjSXRlbU5vdEZvdW5kIHsNCiAgICAgICAgICAgIGxldCBhZGRlZCA9IFNlY0l0ZW1BZGQocXVlcnkubWVyZ2luZyh2YWx1ZXMpIHsgXyxuZXcgaW4gbmV3IH0gYXMgQ0ZEaWN0aW9uYXJ5LG5pbCkNCiAgICAgICAgICAgIGd1YXJkIGFkZGVkID09IGVyclNlY1N1Y2Nlc3MgZWxzZSB7IHRocm93IEZhaWx1cmUua2V5Y2hhaW4oYWRkZWQpIH0NCiAgICAgICAgfSBlbHNlIGlmIHJlc3VsdCAhPSBlcnJTZWNTdWNjZXNzIHsgdGhyb3cgRmFpbHVyZS5rZXljaGFpbihyZXN1bHQpIH0NCiAgICB9DQogICAgc3RhdGljIGZ1bmMgcmVtb3ZlKF8gaWQ6IFVVSUQpIHsgU2VjSXRlbURlbGV0ZShiYXNlKGlkKSBhcyBDRkRpY3Rpb25hcnkpIH0NCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIGJhc2UoXyBpZDogVVVJRCkgLT4gW0NGU3RyaW5nOiBBbnldIHsNCiAgICAgICAgW2tTZWNDbGFzczprU2VjQ2xhc3NHZW5lcmljUGFzc3dvcmQsa1NlY0F0dHJTZXJ2aWNlOiJsb2NhbC5jYXJ3aXRoaW4uYm1zLm1vZHVsZS1hY2Nlc3MiLGtTZWNBdHRyQWNjb3VudDppZC51dWlkU3RyaW5nXQ0KICAgIH0NCiAgICBlbnVtIEZhaWx1cmU6IExvY2FsaXplZEVycm9yIHsNCiAgICAgICAgY2FzZSBrZXljaGFpbihPU1N0YXR1cykNCiAgICAgICAgdmFyIGVycm9yRGVzY3JpcHRpb246IFN0cmluZz8geyAi5peg5rOV6K+75Y+W5oiW5L+d5a2Y5pys5py6IEJNUyDnmbvlvZXkv6Hmga/vvIzor7fop6PplIHorr7lpIflkI7ph43or5XjgIIiIH0NCiAgICB9DQp9DQo=
+import Foundation
+import Security
+
+/// User-supplied module credentials, scoped to the selected peripheral. Never logged or exported.
+enum BMSAccessStore {
+    struct Access: Codable { var password: String; var mac: String }
+    static func load(_ id: UUID) throws -> Access? {
+        var query = base(id); query[kSecReturnData] = true; query[kSecMatchLimit] = kSecMatchLimitOne
+        var item: CFTypeRef?
+        let status = SecItemCopyMatching(query as CFDictionary, &item)
+        if status == errSecItemNotFound { return nil }
+        guard status == errSecSuccess, let data = item as? Data else { throw Failure.keychain(status) }
+        return try JSONDecoder().decode(Access.self, from: data)
+    }
+    static func save(_ access: Access, id: UUID) throws {
+        let data = try JSONEncoder().encode(access), query = base(id)
+        let values: [CFString: Any] = [kSecValueData: data, kSecAttrAccessible: kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly]
+        let result = SecItemUpdate(query as CFDictionary, values as CFDictionary)
+        if result == errSecItemNotFound {
+            let added = SecItemAdd(query.merging(values) { _,new in new } as CFDictionary,nil)
+            guard added == errSecSuccess else { throw Failure.keychain(added) }
+        } else if result != errSecSuccess { throw Failure.keychain(result) }
+    }
+    static func remove(_ id: UUID) { SecItemDelete(base(id) as CFDictionary) }
+    private static func base(_ id: UUID) -> [CFString: Any] {
+        [kSecClass:kSecClassGenericPassword,kSecAttrService:"local.carwithin.bms.module-access",kSecAttrAccount:id.uuidString]
+    }
+    enum Failure: LocalizedError {
+        case keychain(OSStatus)
+        var errorDescription: String? { "无法读取或保存本机 BMS 登录信息，请解锁设备后重试。" }
+    }
+}

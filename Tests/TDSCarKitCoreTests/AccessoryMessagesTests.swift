@@ -1,1 +1,49 @@
-aW1wb3J0IFhDVGVzdA0KQHRlc3RhYmxlIGltcG9ydCBURFNDYXJLaXRDb3JlDQoNCmZpbmFsIGNsYXNzIEFjY2Vzc29yeU1lc3NhZ2VzVGVzdHM6IFhDVGVzdENhc2Ugew0KICAgIGZ1bmMgdGVzdFdpcmVsZXNzU2Vzc2lvbkZpZWxkc1ByZXNlcnZlU1NJRCgpIHRocm93cyB7DQogICAgICAgIGxldCB3aWZpID0gdHJ5IEFjY2Vzc29yeU1lc3NhZ2VzLldpRmkoc3NpZDogIlRlc3QgTmV0d29yayIsIHBhc3N3b3JkOiAidGVzdC1wYXNzcGhyYXNlIiwgY2hhbm5lbDogNDQpDQogICAgICAgIGxldCBtZXNzYWdlID0gdHJ5IEFjY2Vzc29yeU1lc3NhZ2VzLnN0YXJ0U2Vzc2lvbihhZGRyZXNzOiAiMTAuMC4yLjEyNiIsIHBvcnQ6IDcwMDAsIGRldmljZUlEOiAiMDI6MDM6MDQ6MDU6MDY6MDciLCB3aWZpOiB3aWZpKQ0KICAgICAgICBsZXQgZGVjb2RlZCA9IHRyeSBJQVAyTWVzc2FnZS5wYXJzZShtZXNzYWdlLmVuY29kZWQoKSkNCiAgICAgICAgbGV0IHdpcmVsZXNzID0gdHJ5IElBUDJQYXJhbWV0ZXIucGFyc2UoWENUVW53cmFwKGRlY29kZWQucGFyYW1ldGVycy5maXJzdCB7ICQwLmlkID09IDEgfSkudmFsdWUpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHdpcmVsZXNzLCBbDQogICAgICAgICAgICAuaW5pdChpZDogMCwgdmFsdWU6IERhdGEoIlRlc3QgTmV0d29ya1wwIi51dGY4KSksDQogICAgICAgICAgICAuaW5pdChpZDogMSwgdmFsdWU6IERhdGEoInRlc3QtcGFzc3BocmFzZVwwIi51dGY4KSksDQogICAgICAgICAgICAuaW5pdChpZDogMiwgdmFsdWU6IERhdGEoWzQ0XSkpLA0KICAgICAgICAgICAgLmluaXQoaWQ6IDMsIHZhbHVlOiBEYXRhKCIxMC4wLjIuMTI2XDAiLnV0ZjgpKSwNCiAgICAgICAgICAgIC5pbml0KGlkOiA0LCB2YWx1ZTogRGF0YShbMl0pKV0pDQogICAgfQ0KICAgIGZ1bmMgdGVzdE9wZW5OZXR3b3JrQW5kSW52YWxpZENyZWRlbnRpYWxzKCkgdGhyb3dzIHsNCiAgICAgICAgbGV0IG1lc3NhZ2UgPSB0cnkgQWNjZXNzb3J5TWVzc2FnZXMuc3RhcnRTZXNzaW9uKGFkZHJlc3M6ICIxMC4wLjIuMTI2IiwgcG9ydDogNzAwMCwgZGV2aWNlSUQ6ICIwMjowMzowNDowNTowNjowNyIsDQogICAgICAgICAgICB3aWZpOiAuaW5pdChzc2lkOiAiT3BlbiIsIHBhc3N3b3JkOiAiIikpDQogICAgICAgIGxldCB3aXJlbGVzcyA9IHRyeSBJQVAyUGFyYW1ldGVyLnBhcnNlKFhDVFVud3JhcChtZXNzYWdlLnBhcmFtZXRlcnMuZmlyc3QgeyAkMC5pZCA9PSAxIH0pLnZhbHVlKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbCh3aXJlbGVzcy5maXJzdCB7ICQwLmlkID09IDQgfT8udmFsdWUsIERhdGEoWzBdKSkNCiAgICAgICAgWENUQXNzZXJ0VGhyb3dzRXJyb3IodHJ5IEFjY2Vzc29yeU1lc3NhZ2VzLldpRmkoc3NpZDogIiIsIHBhc3N3b3JkOiAiIikpDQogICAgICAgIFhDVEFzc2VydFRocm93c0Vycm9yKHRyeSBBY2Nlc3NvcnlNZXNzYWdlcy5XaUZpKHNzaWQ6ICJUZXN0IiwgcGFzc3dvcmQ6ICJzaG9ydCIpKQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgQWNjZXNzb3J5TWVzc2FnZXMuV2lGaShzc2lkOiBTdHJpbmcocmVwZWF0aW5nOiAiw6kiLCBjb3VudDogMTcpLCBwYXNzd29yZDogIiIpKQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgQWNjZXNzb3J5TWVzc2FnZXMuV2lGaShzc2lkOiAiVGVzdFwwYmFkIiwgcGFzc3dvcmQ6ICIiKSkNCiAgICAgICAgWENUQXNzZXJ0VGhyb3dzRXJyb3IodHJ5IEFjY2Vzc29yeU1lc3NhZ2VzLldpRmkoc3NpZDogIlRlc3QiLCBwYXNzd29yZDogIiIsIGNoYW5uZWw6IDApKQ0KICAgIH0NCiAgICBmdW5jIHRlc3RTZXNzaW9uUG9ydFVzZXNVSW50MzJFbmNvZGluZ0FuZE5lc3RlZEFkZHJlc3MoKSB0aHJvd3Mgew0KICAgICAgICBsZXQgbWVzc2FnZSA9IHRyeSBBY2Nlc3NvcnlNZXNzYWdlcy5zdGFydFNlc3Npb24oYWRkcmVzczogIjEyNy4wLjAuMSIsIHBvcnQ6IDUxOTYyLCBkZXZpY2VJRDogIjAyOjAzOjA0OjA1OjA2OjA3IikNCiAgICAgICAgbGV0IGRlY29kZWQgPSB0cnkgSUFQMk1lc3NhZ2UucGFyc2UobWVzc2FnZS5lbmNvZGVkKCkpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKGRlY29kZWQuaWQsIDB4NDMwMSkNCiAgICAgICAgbGV0IHBvcnQgPSB0cnkgWENUVW53cmFwKGRlY29kZWQucGFyYW1ldGVycy5maXJzdCB7ICQwLmlkID09IDIgfSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocG9ydC52YWx1ZSwgRGF0YShbMCwgMCwgMHhjYSwgMHhmYV0pKQ0KICAgICAgICBsZXQgZ3JvdXAgPSB0cnkgWENUVW53cmFwKGRlY29kZWQucGFyYW1ldGVycy5maXJzdCB7ICQwLmlkID09IDAgfSkNCiAgICAgICAgbGV0IGFkZHJlc3MgPSB0cnkgSUFQMlBhcmFtZXRlci5wYXJzZShncm91cC52YWx1ZSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoYWRkcmVzcywgWy5pbml0KGlkOiAwLCB2YWx1ZTogRGF0YSgiMTI3LjAuMC4xXDAiLnV0ZjgpKV0pDQogICAgICAgIFhDVEFzc2VydE5pbChkZWNvZGVkLnBhcmFtZXRlcnMuZmlyc3QgeyAkMC5pZCA9PSAxIH0sICJMb2NhbCBtb2RlIG11c3Qgbm90IHN1cHBseSBpbnZlbnRlZCBXaS1GaSBjcmVkZW50aWFscyIpDQogICAgfQ0KICAgIGZ1bmMgdGVzdElkZW50aWZpY2F0aW9uVHJhbnNwb3J0SURzQW5kQmx1ZXRvb3RoQWRkcmVzcygpIHRocm93cyB7DQogICAgICAgIGxldCBtZXNzYWdlID0gdHJ5IEFjY2Vzc29yeU1lc3NhZ2VzLmlkZW50aWZpY2F0aW9uKG5hbWU6ICJUZXN0IiwgZGV2aWNlSUQ6ICIwMjowMzowNDowNTowNjowNyIpDQogICAgICAgIGZvciAoZ3JvdXBJRCwgdHJhbnNwb3J0SUQpIGluIFsoVUludDE2KDE2KSwgVUludDgoMSkpLCAoMTcsIDIpLCAoMjQsIDMpXSB7DQogICAgICAgICAgICBsZXQgZ3JvdXAgPSB0cnkgWENUVW53cmFwKG1lc3NhZ2UucGFyYW1ldGVycy5maXJzdCB7ICQwLmlkID09IGdyb3VwSUQgfSkNCiAgICAgICAgICAgIGxldCB2YWx1ZXMgPSB0cnkgSUFQMlBhcmFtZXRlci5wYXJzZShncm91cC52YWx1ZSkNCiAgICAgICAgICAgIFhDVEFzc2VydEVxdWFsKHZhbHVlcy5maXJzdCB7ICQwLmlkID09IDAgfT8udmFsdWUsIERhdGEoWzAsIHRyYW5zcG9ydElEXSkpDQogICAgICAgICAgICBpZiBncm91cElEID09IDE3IHsgWENUQXNzZXJ0RXF1YWwodmFsdWVzLmZpcnN0IHsgJDAuaWQgPT0gMyB9Py52YWx1ZSwgRGF0YShbMiwgMywgNCwgNSwgNiwgN10pKSB9DQogICAgICAgIH0NCiAgICAgICAgWENUQXNzZXJ0VGhyb3dzRXJyb3IodHJ5IEFjY2Vzc29yeU1lc3NhZ2VzLmlkZW50aWZpY2F0aW9uKG5hbWU6ICJUZXN0IiwgZGV2aWNlSUQ6ICJiYWQiKSkNCiAgICB9DQp9DQo=
+import XCTest
+@testable import TDSCarKitCore
+
+final class AccessoryMessagesTests: XCTestCase {
+    func testWirelessSessionFieldsPreserveSSID() throws {
+        let wifi = try AccessoryMessages.WiFi(ssid: "Test Network", password: "test-passphrase", channel: 44)
+        let message = try AccessoryMessages.startSession(address: "10.0.2.126", port: 7000, deviceID: "02:03:04:05:06:07", wifi: wifi)
+        let decoded = try IAP2Message.parse(message.encoded())
+        let wireless = try IAP2Parameter.parse(XCTUnwrap(decoded.parameters.first { $0.id == 1 }).value)
+        XCTAssertEqual(wireless, [
+            .init(id: 0, value: Data("Test Network\0".utf8)),
+            .init(id: 1, value: Data("test-passphrase\0".utf8)),
+            .init(id: 2, value: Data([44])),
+            .init(id: 3, value: Data("10.0.2.126\0".utf8)),
+            .init(id: 4, value: Data([2]))])
+    }
+    func testOpenNetworkAndInvalidCredentials() throws {
+        let message = try AccessoryMessages.startSession(address: "10.0.2.126", port: 7000, deviceID: "02:03:04:05:06:07",
+            wifi: .init(ssid: "Open", password: ""))
+        let wireless = try IAP2Parameter.parse(XCTUnwrap(message.parameters.first { $0.id == 1 }).value)
+        XCTAssertEqual(wireless.first { $0.id == 4 }?.value, Data([0]))
+        XCTAssertThrowsError(try AccessoryMessages.WiFi(ssid: "", password: ""))
+        XCTAssertThrowsError(try AccessoryMessages.WiFi(ssid: "Test", password: "short"))
+        XCTAssertThrowsError(try AccessoryMessages.WiFi(ssid: String(repeating: "é", count: 17), password: ""))
+        XCTAssertThrowsError(try AccessoryMessages.WiFi(ssid: "Test\0bad", password: ""))
+        XCTAssertThrowsError(try AccessoryMessages.WiFi(ssid: "Test", password: "", channel: 0))
+    }
+    func testSessionPortUsesUInt32EncodingAndNestedAddress() throws {
+        let message = try AccessoryMessages.startSession(address: "127.0.0.1", port: 51962, deviceID: "02:03:04:05:06:07")
+        let decoded = try IAP2Message.parse(message.encoded())
+        XCTAssertEqual(decoded.id, 0x4301)
+        let port = try XCTUnwrap(decoded.parameters.first { $0.id == 2 })
+        XCTAssertEqual(port.value, Data([0, 0, 0xca, 0xfa]))
+        let group = try XCTUnwrap(decoded.parameters.first { $0.id == 0 })
+        let address = try IAP2Parameter.parse(group.value)
+        XCTAssertEqual(address, [.init(id: 0, value: Data("127.0.0.1\0".utf8))])
+        XCTAssertNil(decoded.parameters.first { $0.id == 1 }, "Local mode must not supply invented Wi-Fi credentials")
+    }
+    func testIdentificationTransportIDsAndBluetoothAddress() throws {
+        let message = try AccessoryMessages.identification(name: "Test", deviceID: "02:03:04:05:06:07")
+        for (groupID, transportID) in [(UInt16(16), UInt8(1)), (17, 2), (24, 3)] {
+            let group = try XCTUnwrap(message.parameters.first { $0.id == groupID })
+            let values = try IAP2Parameter.parse(group.value)
+            XCTAssertEqual(values.first { $0.id == 0 }?.value, Data([0, transportID]))
+            if groupID == 17 { XCTAssertEqual(values.first { $0.id == 3 }?.value, Data([2, 3, 4, 5, 6, 7])) }
+        }
+        XCTAssertThrowsError(try AccessoryMessages.identification(name: "Test", deviceID: "bad"))
+    }
+}

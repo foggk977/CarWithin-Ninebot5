@@ -1,1 +1,84 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBYQ1Rlc3QNCkB0ZXN0YWJsZSBpbXBvcnQgVERTQ2FyS2l0Q29yZQ0KDQpmaW5hbCBjbGFzcyBCTVNSZWNvcmRpbmdDb3ZlcmFnZVRlc3RzOiBYQ1Rlc3RDYXNlIHsNCiAgICBwcml2YXRlIGZ1bmMgc2FtcGxlKF8gdGltZTogRG91YmxlKSAtPiBBTlRCTVNTYW1wbGUgew0KICAgICAgICBBTlRCTVNTYW1wbGUocmVhZGluZzogQU5UQk1TUmVhZGluZyh2b2x0YWdlOiA4MiwgY3VycmVudDogMSwgcG93ZXI6IDgyLCBzdGF0ZU9mQ2hhcmdlOiA4MCwNCiAgICAgICAgICAgIHN0YXRlT2ZIZWFsdGg6IG5pbCwgc3RhdGVDb2RlOiA0LCBjYXBhY2l0eUFoOiAxMDAsIHJlbWFpbmluZ0FoOiA4MCwgY2VsbHM6IFtdLA0KICAgICAgICAgICAgdGVtcGVyYXR1cmVzOiBbXSwgbW9zVGVtcGVyYXR1cmU6IG5pbCwgcHJvdGVjdGlvbkJpdHM6IDAsIHdhcm5pbmdCaXRzOiAwKSwgdXB0aW1lOiB0aW1lKQ0KICAgIH0NCiAgICBmdW5jIHRlc3RDb250aW51b3VzRGF0YUNvdmVyYWdlVXNlc1JlY29yZGluZ1N0YXJ0QW5kRmluaXNoVGltZXMoKSB7DQogICAgICAgIHZhciBzID0gQU5UQk1TU2Vzc2lvblN0YXRpc3RpY3MoKTsgcy5zdGFydFJlY29yZGluZyhhdDogMTAwKQ0KICAgICAgICBmb3IgdCBpbiAxMDAuLi4xMTAgeyBYQ1RBc3NlcnRUcnVlKHMuYXBwZW5kKHNhbXBsZShEb3VibGUodCkpLCBub3c6IERvdWJsZSh0KSkpIH0NCiAgICAgICAgcy5maW5pc2hSZWNvcmRpbmcoYXQ6IDExMCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocy5jb3ZlcmFnZT8ucmVjb3JkaW5nU2Vjb25kcywgMTApDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHMuY292ZXJhZ2VSYXRpbywgMSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocy5jb3ZlcmFnZT8uaW50ZXJydXB0aW9uQ291bnQsIDApDQogICAgICAgIFhDVEFzc2VydEZhbHNlKHMuYXBwZW5kKHNhbXBsZSgxMTEpLCBub3c6IDExMSkpDQogICAgICAgIHMuYWR2YW5jZVJlY29yZGluZyh0bzogMjAwKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzLmNvdmVyYWdlPy5yZWNvcmRpbmdTZWNvbmRzLCAxMCkNCiAgICB9DQogICAgZnVuYyB0ZXN0SW5pdGlhbFdhaXRpbmdMb3dlcnNDb3ZlcmFnZVdpdGhvdXRJbnZlbnRpbmdEaXNjb25uZWN0cygpIHsNCiAgICAgICAgdmFyIHMgPSBBTlRCTVNTZXNzaW9uU3RhdGlzdGljcygpOyBzLnN0YXJ0UmVjb3JkaW5nKGF0OiAwKQ0KICAgICAgICBzLmFkdmFuY2VSZWNvcmRpbmcodG86IDEwKQ0KICAgICAgICBzLmFwcGVuZChzYW1wbGUoMTApLCBub3c6IDEwKTsgcy5hcHBlbmQoc2FtcGxlKDExKSwgbm93OiAxMSkNCiAgICAgICAgcy5maW5pc2hSZWNvcmRpbmcoYXQ6IDIwKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzLmNvdmVyYWdlPy5yZWNvcmRpbmdTZWNvbmRzLCAyMCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocy5zYW1wbGVkU2Vjb25kcywgMSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocy5jb3ZlcmFnZVJhdGlvISwgMC4wNSwgYWNjdXJhY3k6IDAuMDAwMDEpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHMuY292ZXJhZ2U/LmludGVycnVwdGlvbkNvdW50LCAxKSAvLyBMYXN0IGRhdGEgZXhwaXJlZCBhdCAxNi4NCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocy5jb3ZlcmFnZT8ubG9uZ2VzdEludGVycnVwdGlvbiwgNCkNCiAgICB9DQogICAgZnVuYyB0ZXN0T3V0YWdlU3RhcnRzQWZ0ZXJGcmVzaG5lc3NXaW5kb3dBbmRDb3VudHNPbmNlQWNyb3NzUmVwZWF0ZWRUaWNrcygpIHsNCiAgICAgICAgdmFyIHMgPSBBTlRCTVNTZXNzaW9uU3RhdGlzdGljcygpOyBzLnN0YXJ0UmVjb3JkaW5nKGF0OiAwKTsgcy5hcHBlbmQoc2FtcGxlKDApLCBub3c6IDApDQogICAgICAgIHMuYWR2YW5jZVJlY29yZGluZyh0bzogNSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocy5jb3ZlcmFnZT8uaW50ZXJydXB0aW9uQ291bnQsIDApDQogICAgICAgIHMuYWR2YW5jZVJlY29yZGluZyh0bzogNik7IHMuYWR2YW5jZVJlY29yZGluZyh0bzogNyk7IHMuYWR2YW5jZVJlY29yZGluZyh0bzogOCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocy5jb3ZlcmFnZT8uaW50ZXJydXB0aW9uQ291bnQsIDEpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHMuY292ZXJhZ2U/Lmxvbmdlc3RJbnRlcnJ1cHRpb24sIDMpDQogICAgICAgIHMuYXBwZW5kKHNhbXBsZSgxMCksIG5vdzogMTApDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHMuY292ZXJhZ2U/Lmxvbmdlc3RJbnRlcnJ1cHRpb24sIDUpDQogICAgICAgIHMuYXBwZW5kKHNhbXBsZSgxMSksIG5vdzogMTEpDQogICAgICAgIHMuYWR2YW5jZVJlY29yZGluZyh0bzogMTcpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHMuY292ZXJhZ2U/LmludGVycnVwdGlvbkNvdW50LCAyKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzLnNhbXBsZWRTZWNvbmRzLCAxKQ0KICAgIH0NCiAgICBmdW5jIHRlc3RCYWNrZ3JvdW5kR2FwSXNEZXRlY3RlZFdoZW5EYXRhUmV0dXJuc1dpdGhvdXRJbnRlcm1lZGlhdGVUaWNrcygpIHsNCiAgICAgICAgdmFyIHMgPSBBTlRCTVNTZXNzaW9uU3RhdGlzdGljcygpOyBzLnN0YXJ0UmVjb3JkaW5nKGF0OiAxMDApDQogICAgICAgIHMuYXBwZW5kKHNhbXBsZSgxMDApLCBub3c6IDEwMCk7IHMuYXBwZW5kKHNhbXBsZSgxMzApLCBub3c6IDEzMCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocy5jb3ZlcmFnZT8uaW50ZXJydXB0aW9uQ291bnQsIDEpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHMuY292ZXJhZ2U/Lmxvbmdlc3RJbnRlcnJ1cHRpb24sIDI1KQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzLnNhbXBsZWRTZWNvbmRzLCAwKQ0KICAgIH0NCiAgICBmdW5jIHRlc3REdXBsaWNhdGVTdGFsZUFuZFJldmVyc2VkU2FtcGxlc0Nhbm5vdEltcHJvdmVDb3ZlcmFnZSgpIHsNCiAgICAgICAgdmFyIHMgPSBBTlRCTVNTZXNzaW9uU3RhdGlzdGljcygpOyBzLnN0YXJ0UmVjb3JkaW5nKGF0OiAxMDApOyBzLmFwcGVuZChzYW1wbGUoMTAwKSwgbm93OiAxMDApDQogICAgICAgIHMuYWR2YW5jZVJlY29yZGluZyh0bzogMTEwKQ0KICAgICAgICBYQ1RBc3NlcnRGYWxzZShzLmFwcGVuZChzYW1wbGUoMTAwKSwgbm93OiAxMTApKQ0KICAgICAgICBYQ1RBc3NlcnRGYWxzZShzLmFwcGVuZChzYW1wbGUoMTA4KSwgbm93OiAxMTApKQ0KICAgICAgICBzLmFkdmFuY2VSZWNvcmRpbmcodG86IDEwNSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocy5jb3ZlcmFnZT8ucmVjb3JkaW5nU2Vjb25kcywgMTApDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHMuY292ZXJhZ2U/LmludGVycnVwdGlvbkNvdW50LCAxKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzLnNhbXBsZUNvdW50LCAxKQ0KICAgIH0NCiAgICBmdW5jIHRlc3RFbXB0eVJlY29yZGluZ0hhc05vRmFrZUNvdmVyYWdlQW5kQ2FuU3RpbGxUcmFja1dhaXRUaW1lKCkgew0KICAgICAgICB2YXIgcyA9IEFOVEJNU1Nlc3Npb25TdGF0aXN0aWNzKCk7IHMuc3RhcnRSZWNvcmRpbmcoYXQ6IDApDQogICAgICAgIFhDVEFzc2VydE5pbChzLmNvdmVyYWdlUmF0aW8pDQogICAgICAgIHMuZmluaXNoUmVjb3JkaW5nKGF0OiAzMCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocy5jb3ZlcmFnZVJhdGlvLCAwKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzLmNvdmVyYWdlPy5pbnRlcnJ1cHRpb25Db3VudCwgMCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocy5jb3ZlcmFnZT8ucmVjb3JkaW5nU2Vjb25kcywgMzApDQogICAgfQ0KICAgIGZ1bmMgdGVzdE5ld0NvdmVyYWdlUm91bmRUcmlwQW5kTGVnYWN5TWlzc2luZ0NvdmVyYWdlUmVtYWluUmVhZGFibGUoKSB0aHJvd3Mgew0KICAgICAgICB2YXIgcyA9IEFOVEJNU1Nlc3Npb25TdGF0aXN0aWNzKCk7IHMuc3RhcnRSZWNvcmRpbmcoYXQ6IDEwMCkNCiAgICAgICAgcy5hcHBlbmQoc2FtcGxlKDEwMCksIG5vdzogMTAwKTsgcy5hZHZhbmNlUmVjb3JkaW5nKHRvOiAxMTUpDQogICAgICAgIGxldCBlbmNvZGVyID0gSlNPTkVuY29kZXIoKSwgZGVjb2RlciA9IEpTT05EZWNvZGVyKCkNCiAgICAgICAgbGV0IGVuY29kZWQgPSB0cnkgZW5jb2Rlci5lbmNvZGUocykNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwodHJ5IGRlY29kZXIuZGVjb2RlKEFOVEJNU1Nlc3Npb25TdGF0aXN0aWNzLnNlbGYsIGZyb206IGVuY29kZWQpLCBzKQ0KICAgICAgICB2YXIgb2xkID0gdHJ5IFhDVFVud3JhcChKU09OU2VyaWFsaXphdGlvbi5qc29uT2JqZWN0KHdpdGg6IGVuY29kZWQpIGFzPyBbU3RyaW5nOiBBbnldKQ0KICAgICAgICBvbGQucmVtb3ZlVmFsdWUoZm9yS2V5OiAiY292ZXJhZ2UiKQ0KICAgICAgICBsZXQgbGVnYWN5ID0gdHJ5IGRlY29kZXIuZGVjb2RlKEFOVEJNU1Nlc3Npb25TdGF0aXN0aWNzLnNlbGYsIGZyb206IEpTT05TZXJpYWxpemF0aW9uLmRhdGEod2l0aEpTT05PYmplY3Q6IG9sZCkpDQogICAgICAgIFhDVEFzc2VydE5pbChsZWdhY3kuY292ZXJhZ2UpOyBYQ1RBc3NlcnROaWwobGVnYWN5LmNvdmVyYWdlUmF0aW8pDQogICAgICAgIFhDVEFzc2VydEVxdWFsKGxlZ2FjeS5zYW1wbGVDb3VudCwgcy5zYW1wbGVDb3VudCkNCiAgICB9DQp9DQo=
+import Foundation
+import XCTest
+@testable import TDSCarKitCore
+
+final class BMSRecordingCoverageTests: XCTestCase {
+    private func sample(_ time: Double) -> ANTBMSSample {
+        ANTBMSSample(reading: ANTBMSReading(voltage: 82, current: 1, power: 82, stateOfCharge: 80,
+            stateOfHealth: nil, stateCode: 4, capacityAh: 100, remainingAh: 80, cells: [],
+            temperatures: [], mosTemperature: nil, protectionBits: 0, warningBits: 0), uptime: time)
+    }
+    func testContinuousDataCoverageUsesRecordingStartAndFinishTimes() {
+        var s = ANTBMSSessionStatistics(); s.startRecording(at: 100)
+        for t in 100...110 { XCTAssertTrue(s.append(sample(Double(t)), now: Double(t))) }
+        s.finishRecording(at: 110)
+        XCTAssertEqual(s.coverage?.recordingSeconds, 10)
+        XCTAssertEqual(s.coverageRatio, 1)
+        XCTAssertEqual(s.coverage?.interruptionCount, 0)
+        XCTAssertFalse(s.append(sample(111), now: 111))
+        s.advanceRecording(to: 200)
+        XCTAssertEqual(s.coverage?.recordingSeconds, 10)
+    }
+    func testInitialWaitingLowersCoverageWithoutInventingDisconnects() {
+        var s = ANTBMSSessionStatistics(); s.startRecording(at: 0)
+        s.advanceRecording(to: 10)
+        s.append(sample(10), now: 10); s.append(sample(11), now: 11)
+        s.finishRecording(at: 20)
+        XCTAssertEqual(s.coverage?.recordingSeconds, 20)
+        XCTAssertEqual(s.sampledSeconds, 1)
+        XCTAssertEqual(s.coverageRatio!, 0.05, accuracy: 0.00001)
+        XCTAssertEqual(s.coverage?.interruptionCount, 1) // Last data expired at 16.
+        XCTAssertEqual(s.coverage?.longestInterruption, 4)
+    }
+    func testOutageStartsAfterFreshnessWindowAndCountsOnceAcrossRepeatedTicks() {
+        var s = ANTBMSSessionStatistics(); s.startRecording(at: 0); s.append(sample(0), now: 0)
+        s.advanceRecording(to: 5)
+        XCTAssertEqual(s.coverage?.interruptionCount, 0)
+        s.advanceRecording(to: 6); s.advanceRecording(to: 7); s.advanceRecording(to: 8)
+        XCTAssertEqual(s.coverage?.interruptionCount, 1)
+        XCTAssertEqual(s.coverage?.longestInterruption, 3)
+        s.append(sample(10), now: 10)
+        XCTAssertEqual(s.coverage?.longestInterruption, 5)
+        s.append(sample(11), now: 11)
+        s.advanceRecording(to: 17)
+        XCTAssertEqual(s.coverage?.interruptionCount, 2)
+        XCTAssertEqual(s.sampledSeconds, 1)
+    }
+    func testBackgroundGapIsDetectedWhenDataReturnsWithoutIntermediateTicks() {
+        var s = ANTBMSSessionStatistics(); s.startRecording(at: 100)
+        s.append(sample(100), now: 100); s.append(sample(130), now: 130)
+        XCTAssertEqual(s.coverage?.interruptionCount, 1)
+        XCTAssertEqual(s.coverage?.longestInterruption, 25)
+        XCTAssertEqual(s.sampledSeconds, 0)
+    }
+    func testDuplicateStaleAndReversedSamplesCannotImproveCoverage() {
+        var s = ANTBMSSessionStatistics(); s.startRecording(at: 100); s.append(sample(100), now: 100)
+        s.advanceRecording(to: 110)
+        XCTAssertFalse(s.append(sample(100), now: 110))
+        XCTAssertFalse(s.append(sample(108), now: 110))
+        s.advanceRecording(to: 105)
+        XCTAssertEqual(s.coverage?.recordingSeconds, 10)
+        XCTAssertEqual(s.coverage?.interruptionCount, 1)
+        XCTAssertEqual(s.sampleCount, 1)
+    }
+    func testEmptyRecordingHasNoFakeCoverageAndCanStillTrackWaitTime() {
+        var s = ANTBMSSessionStatistics(); s.startRecording(at: 0)
+        XCTAssertNil(s.coverageRatio)
+        s.finishRecording(at: 30)
+        XCTAssertEqual(s.coverageRatio, 0)
+        XCTAssertEqual(s.coverage?.interruptionCount, 0)
+        XCTAssertEqual(s.coverage?.recordingSeconds, 30)
+    }
+    func testNewCoverageRoundTripAndLegacyMissingCoverageRemainReadable() throws {
+        var s = ANTBMSSessionStatistics(); s.startRecording(at: 100)
+        s.append(sample(100), now: 100); s.advanceRecording(to: 115)
+        let encoder = JSONEncoder(), decoder = JSONDecoder()
+        let encoded = try encoder.encode(s)
+        XCTAssertEqual(try decoder.decode(ANTBMSSessionStatistics.self, from: encoded), s)
+        var old = try XCTUnwrap(JSONSerialization.jsonObject(with: encoded) as? [String: Any])
+        old.removeValue(forKey: "coverage")
+        let legacy = try decoder.decode(ANTBMSSessionStatistics.self, from: JSONSerialization.data(withJSONObject: old))
+        XCTAssertNil(legacy.coverage); XCTAssertNil(legacy.coverageRatio)
+        XCTAssertEqual(legacy.sampleCount, s.sampleCount)
+    }
+}

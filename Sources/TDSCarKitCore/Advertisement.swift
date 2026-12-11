@@ -1,1 +1,103 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KcHVibGljIGVudW0gQWR2ZXJ0aXNlbWVudEVycm9yOiBFcnJvciwgTG9jYWxpemVkRXJyb3IsIEVxdWF0YWJsZSB7DQogICAgY2FzZSB1bnN1cHBvcnRlZE1hbnVmYWN0dXJlcihVSW50MTYpDQogICAgY2FzZSBtYWxmb3JtZWQNCiAgICBjYXNlIGNoZWNrc3VtTWlzbWF0Y2gNCg0KICAgIHB1YmxpYyB2YXIgZXJyb3JEZXNjcmlwdGlvbjogU3RyaW5nPyB7DQogICAgICAgIHN3aXRjaCBzZWxmIHsNCiAgICAgICAgY2FzZSAudW5zdXBwb3J0ZWRNYW51ZmFjdHVyZXI6IHJldHVybiBDV0woIuS4jeaYr+aUr+aMgeeahOS5neWPt+iTneeJmeW5v+aSrSIpDQogICAgICAgIGNhc2UgLm1hbGZvcm1lZDogcmV0dXJuIENXTCgi5Lmd5Y+36JOd54mZ5bm/5pKt5qC85byP5LiN5a6M5pW0IikNCiAgICAgICAgY2FzZSAuY2hlY2tzdW1NaXNtYXRjaDogcmV0dXJuIENXTCgi5Lmd5Y+36JOd54mZ5bm/5pKt5qCh6aqM5aSx6LSlIikNCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KLy8vIElucHV0IGlzIENvcmVCbHVldG9vdGgncyBDQkFkdmVydGlzZW1lbnREYXRhTWFudWZhY3R1cmVyRGF0YUtleSB2YWx1ZSwgSU5DTFVESU5HIHRoZQ0KLy8vIHR3byBtYW51ZmFjdHVyZXIgYnl0ZXMuIElEcyBoZXJlIG1hdGNoIHRoZWlyIHJhdyBvbi1haXIgb3JkZXIsIG5vdCBCbHVldG9vdGggTEUgaW50ZWdlcnMuDQpwdWJsaWMgc3RydWN0IEFkdmVydGlzZW1lbnQ6IEVxdWF0YWJsZSwgU2VuZGFibGUgew0KICAgIHB1YmxpYyBzdHJ1Y3QgVExWOiBFcXVhdGFibGUsIFNlbmRhYmxlIHsNCiAgICAgICAgcHVibGljIGxldCB0eXBlOiBVSW50OA0KICAgICAgICBwdWJsaWMgbGV0IHZhbHVlOiBEYXRhDQogICAgfQ0KDQogICAgcHVibGljIGxldCBtYW51ZmFjdHVyZXJJRDogVUludDE2DQogICAgcHVibGljIGxldCBwcm90b2NvbFZlcnNpb246IFVJbnQ4DQogICAgcHVibGljIGxldCBtb2RlbDogVUludDE2Pw0KICAgIC8vLyBUaGUgb2ZmaWNpYWwgcGFyc2VyJ3MgYHNuYCBjYW5kaWRhdGU6IGl0cyBMQVNUIHR5cGUtMS90eXBlLTIvdHlwZS0zIHZhbHVlLg0KICAgIC8vLyBUaGlzIHByZXNlcnZlcyBhdXRoZW50aWNhdGlvbiBiZWhhdmlvciwgd2l0aG91dCBhc3NlcnRpbmcgZXZlcnkgdmFsdWUgaXMgYSBzZW1hbnRpYyBTTi4NCiAgICBwdWJsaWMgbGV0IHNlcmlhbE51bWJlcjogRGF0YT8NCiAgICBwdWJsaWMgbGV0IHJhd1RMVnM6IFtUTFZdDQogICAgcHVibGljIGxldCBpc1Bvd2VyQ29ubmVjdGVkOiBCb29sDQogICAgLy8vIEZvbGxvd3MgdGhlIG9mZmljaWFsIHBhcnNlcidzIGNhbmRpZGF0ZSBsZW5ndGguIE1pc3NpbmcgdmFsdWVzIHVzZSB0aGUgc2Vzc2lvbiBkZWZhdWx0Ow0KICAgIC8vLyB0aGUgc2Vzc2lvbiBtdXN0IHN0aWxsIHZhbGlkYXRlIFBSRV9DT01NIHBheWxvYWQgYm91bmRzIGJlZm9yZSBleHRyYWN0aW5nIGlkZW50aXR5IGJ5dGVzLg0KICAgIHB1YmxpYyB2YXIgc2VyaWFsTnVtYmVyTGVuZ3RoOiBJbnQ/IHsgc2VyaWFsTnVtYmVyPy5jb3VudCB9DQogICAgcHVibGljIHZhciBzdXBwb3J0c1YyOiBCb29sIHsgcHJvdG9jb2xWZXJzaW9uID09IDIgfQ0KICAgIC8vLyBUaGUgb2ZmaWNpYWwgbGVnYWN5IHBhdGggdXNlcyBCbGVFbmNyeXB0aW9uMlByb3RvY29sIGFuZCBFbmNyeXB0aW9uMlByb2Nlc3Nvcg0KICAgIC8vLyBmb3IgYm90aCBhZHZlcnRpc2VkIHZlcnNpb25zLiBFbGlnaWJpbGl0eSBwZXJtaXRzIGEgaGFuZHNoYWtlLCBub3QgYW4gYXV0aCBieXBhc3MuDQogICAgcHVibGljIHZhciBjYW5BdHRlbXB0TG9jYWxBdXRoZW50aWNhdGlvbjogQm9vbCB7IFNlbGYuY2FuQXR0ZW1wdExvY2FsQXV0aGVudGljYXRpb24odmVyc2lvbjogcHJvdG9jb2xWZXJzaW9uKSB9DQogICAgcHVibGljIHN0YXRpYyBmdW5jIGNhbkF0dGVtcHRMb2NhbEF1dGhlbnRpY2F0aW9uKHZlcnNpb246IFVJbnQ4KSAtPiBCb29sIHsgdmVyc2lvbiA9PSAyIHx8IHZlcnNpb24gPT0gMyB9DQoNCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgcGFyc2UobWFudWZhY3R1cmVyRGF0YTogRGF0YSkgdGhyb3dzIC0+IEFkdmVydGlzZW1lbnQgew0KICAgICAgICBsZXQgcmF3ID0gW1VJbnQ4XShtYW51ZmFjdHVyZXJEYXRhKQ0KICAgICAgICBndWFyZCByYXcuY291bnQgPj0gNCBlbHNlIHsgdGhyb3cgQWR2ZXJ0aXNlbWVudEVycm9yLm1hbGZvcm1lZCB9DQogICAgICAgIGxldCBtYW51ZmFjdHVyZXIgPSBVSW50MTYocmF3WzBdKSA8PCA4IHwgVUludDE2KHJhd1sxXSkNCiAgICAgICAgZ3VhcmQgWzB4NGU0MiwgMHg0ZTQzLCAweDFmMGZdLmNvbnRhaW5zKG1hbnVmYWN0dXJlcikgZWxzZSB7DQogICAgICAgICAgICB0aHJvdyBBZHZlcnRpc2VtZW50RXJyb3IudW5zdXBwb3J0ZWRNYW51ZmFjdHVyZXIobWFudWZhY3R1cmVyKQ0KICAgICAgICB9DQogICAgICAgIGxldCBwYXlsb2FkID0gQXJyYXkocmF3WzIuLjwocmF3LmNvdW50IC0gMSldKQ0KICAgICAgICBsZXQgY2hlY2tzdW0gPSB+cGF5bG9hZC5yZWR1Y2UoVUludDgoMCkpIHsgJDAgJisgJDEgfQ0KICAgICAgICBndWFyZCBjaGVja3N1bSA9PSByYXcubGFzdCBlbHNlIHsgdGhyb3cgQWR2ZXJ0aXNlbWVudEVycm9yLmNoZWNrc3VtTWlzbWF0Y2ggfQ0KICAgICAgICB2YXIgdmVyc2lvbjogVUludDgNCiAgICAgICAgdmFyIG1vZGVsOiBVSW50MTY/DQogICAgICAgIHZhciBzZXJpYWw6IERhdGE/DQogICAgICAgIHZhciB0bHZzID0gW1RMVl0oKQ0KICAgICAgICB2YXIgcG93ZXIgPSBmYWxzZQ0KICAgICAgICBzd2l0Y2ggbWFudWZhY3R1cmVyIHsNCiAgICAgICAgY2FzZSAweDRlNDI6DQogICAgICAgICAgICBndWFyZCBwYXlsb2FkLmNvdW50ID49IDIgZWxzZSB7IHRocm93IEFkdmVydGlzZW1lbnRFcnJvci5tYWxmb3JtZWQgfQ0KICAgICAgICAgICAgdmVyc2lvbiA9IHBheWxvYWRbMV0NCiAgICAgICAgICAgIGxldCBraW5kID0gcGF5bG9hZFswXQ0KICAgICAgICAgICAgaWYgKDEuLi4xNSkuY29udGFpbnMoa2luZCkgew0KICAgICAgICAgICAgICAgIGd1YXJkIHBheWxvYWQuY291bnQgPj0gNCBlbHNlIHsgdGhyb3cgQWR2ZXJ0aXNlbWVudEVycm9yLm1hbGZvcm1lZCB9DQogICAgICAgICAgICAgICAgbW9kZWwgPSBVSW50MTYoa2luZCkgPDwgOCB8IFVJbnQxNihwYXlsb2FkWzNdKQ0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICBtb2RlbCA9IFVJbnQxNihraW5kKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYga2luZCA9PSA1MSwgcGF5bG9hZC5jb3VudCA+PSAzIHsgcG93ZXIgPSBwYXlsb2FkWzJdICYgNCAhPSAwIH0NCiAgICAgICAgY2FzZSAweDRlNDM6DQogICAgICAgICAgICBndWFyZCBwYXlsb2FkLmNvdW50ID49IDMgZWxzZSB7IHRocm93IEFkdmVydGlzZW1lbnRFcnJvci5tYWxmb3JtZWQgfQ0KICAgICAgICAgICAgbW9kZWwgPSBVSW50MTYocGF5bG9hZFswXSkgPDwgOCB8IFVJbnQxNihwYXlsb2FkWzFdKQ0KICAgICAgICAgICAgdmVyc2lvbiA9IHBheWxvYWRbMl0NCiAgICAgICAgZGVmYXVsdDoNCiAgICAgICAgICAgIGd1YXJkICFwYXlsb2FkLmlzRW1wdHkgZWxzZSB7IHRocm93IEFkdmVydGlzZW1lbnRFcnJvci5tYWxmb3JtZWQgfQ0KICAgICAgICAgICAgdmVyc2lvbiA9IHBheWxvYWRbMF0gJiAweDBmDQogICAgICAgICAgICB2YXIgcG9zaXRpb24gPSAxDQogICAgICAgICAgICB3aGlsZSBwb3NpdGlvbiA8IHBheWxvYWQuY291bnQgew0KICAgICAgICAgICAgICAgIGxldCBtYXJrZXIgPSBwYXlsb2FkW3Bvc2l0aW9uXQ0KICAgICAgICAgICAgICAgIHBvc2l0aW9uICs9IDENCiAgICAgICAgICAgICAgICBsZXQgdHlwZSA9IG1hcmtlciA+PiA1DQogICAgICAgICAgICAgICAgbGV0IGxlbmd0aCA9IEludChtYXJrZXIgJiAzMSkNCiAgICAgICAgICAgICAgICBndWFyZCBwb3NpdGlvbiArIGxlbmd0aCA8PSBwYXlsb2FkLmNvdW50IGVsc2UgeyB0aHJvdyBBZHZlcnRpc2VtZW50RXJyb3IubWFsZm9ybWVkIH0NCiAgICAgICAgICAgICAgICBsZXQgdmFsdWUgPSBBcnJheShwYXlsb2FkW3Bvc2l0aW9uLi48KHBvc2l0aW9uICsgbGVuZ3RoKV0pDQogICAgICAgICAgICAgICAgcG9zaXRpb24gKz0gbGVuZ3RoDQogICAgICAgICAgICAgICAgdGx2cy5hcHBlbmQoVExWKHR5cGU6IHR5cGUsIHZhbHVlOiBEYXRhKHZhbHVlKSkpDQogICAgICAgICAgICAgICAgc3dpdGNoIHR5cGUgew0KICAgICAgICAgICAgICAgIGNhc2UgMDoNCiAgICAgICAgICAgICAgICAgICAgZ3VhcmQgbGVuZ3RoID09IDIgZWxzZSB7IHRocm93IEFkdmVydGlzZW1lbnRFcnJvci5tYWxmb3JtZWQgfQ0KICAgICAgICAgICAgICAgICAgICBtb2RlbCA9IFVJbnQxNih2YWx1ZVswXSkgPDwgOCB8IFVJbnQxNih2YWx1ZVsxXSkNCiAgICAgICAgICAgICAgICBjYXNlIDEsIDIsIDM6DQogICAgICAgICAgICAgICAgICAgIGd1YXJkIGxlbmd0aCA+IDAgZWxzZSB7IHRocm93IEFkdmVydGlzZW1lbnRFcnJvci5tYWxmb3JtZWQgfQ0KICAgICAgICAgICAgICAgICAgICAvLyBTb3VyY2UgY29uc3RhbnRzIG5hbWUgdGhlc2UgU04vUE4vVklOLCBidXQgdGhlIGFjdHVhbCBwYXJzZXIgc3RvcmVzDQogICAgICAgICAgICAgICAgICAgIC8vIGFsbCB0aHJlZSBpbiBgc25gOyBwcmVzZXJ2ZSBsYXN0LXZhbHVlIGJlaGF2aW9yIGZvciBQUkVfQ09NTSBsZW5ndGguDQogICAgICAgICAgICAgICAgICAgIHNlcmlhbCA9IERhdGEodmFsdWUpDQogICAgICAgICAgICAgICAgZGVmYXVsdDogYnJlYWsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIEFkdmVydGlzZW1lbnQobWFudWZhY3R1cmVySUQ6IG1hbnVmYWN0dXJlciwgcHJvdG9jb2xWZXJzaW9uOiB2ZXJzaW9uLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RlbDogbW9kZWwsIHNlcmlhbE51bWJlcjogc2VyaWFsLCByYXdUTFZzOiB0bHZzLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc1Bvd2VyQ29ubmVjdGVkOiBwb3dlcikNCiAgICB9DQp9DQo=
+import Foundation
+
+public enum AdvertisementError: Error, LocalizedError, Equatable {
+    case unsupportedManufacturer(UInt16)
+    case malformed
+    case checksumMismatch
+
+    public var errorDescription: String? {
+        switch self {
+        case .unsupportedManufacturer: return CWL("不是支持的九号蓝牙广播")
+        case .malformed: return CWL("九号蓝牙广播格式不完整")
+        case .checksumMismatch: return CWL("九号蓝牙广播校验失败")
+        }
+    }
+}
+
+/// Input is CoreBluetooth's CBAdvertisementDataManufacturerDataKey value, INCLUDING the
+/// two manufacturer bytes. IDs here match their raw on-air order, not Bluetooth LE integers.
+public struct Advertisement: Equatable, Sendable {
+    public struct TLV: Equatable, Sendable {
+        public let type: UInt8
+        public let value: Data
+    }
+
+    public let manufacturerID: UInt16
+    public let protocolVersion: UInt8
+    public let model: UInt16?
+    /// The official parser's `sn` candidate: its LAST type-1/type-2/type-3 value.
+    /// This preserves authentication behavior, without asserting every value is a semantic SN.
+    public let serialNumber: Data?
+    public let rawTLVs: [TLV]
+    public let isPowerConnected: Bool
+    /// Follows the official parser's candidate length. Missing values use the session default;
+    /// the session must still validate PRE_COMM payload bounds before extracting identity bytes.
+    public var serialNumberLength: Int? { serialNumber?.count }
+    public var supportsV2: Bool { protocolVersion == 2 }
+    /// The official legacy path uses BleEncryption2Protocol and Encryption2Processor
+    /// for both advertised versions. Eligibility permits a handshake, not an auth bypass.
+    public var canAttemptLocalAuthentication: Bool { Self.canAttemptLocalAuthentication(version: protocolVersion) }
+    public static func canAttemptLocalAuthentication(version: UInt8) -> Bool { version == 2 || version == 3 }
+
+    public static func parse(manufacturerData: Data) throws -> Advertisement {
+        let raw = [UInt8](manufacturerData)
+        guard raw.count >= 4 else { throw AdvertisementError.malformed }
+        let manufacturer = UInt16(raw[0]) << 8 | UInt16(raw[1])
+        guard [0x4e42, 0x4e43, 0x1f0f].contains(manufacturer) else {
+            throw AdvertisementError.unsupportedManufacturer(manufacturer)
+        }
+        let payload = Array(raw[2..<(raw.count - 1)])
+        let checksum = ~payload.reduce(UInt8(0)) { $0 &+ $1 }
+        guard checksum == raw.last else { throw AdvertisementError.checksumMismatch }
+        var version: UInt8
+        var model: UInt16?
+        var serial: Data?
+        var tlvs = [TLV]()
+        var power = false
+        switch manufacturer {
+        case 0x4e42:
+            guard payload.count >= 2 else { throw AdvertisementError.malformed }
+            version = payload[1]
+            let kind = payload[0]
+            if (1...15).contains(kind) {
+                guard payload.count >= 4 else { throw AdvertisementError.malformed }
+                model = UInt16(kind) << 8 | UInt16(payload[3])
+            } else {
+                model = UInt16(kind)
+            }
+            if kind == 51, payload.count >= 3 { power = payload[2] & 4 != 0 }
+        case 0x4e43:
+            guard payload.count >= 3 else { throw AdvertisementError.malformed }
+            model = UInt16(payload[0]) << 8 | UInt16(payload[1])
+            version = payload[2]
+        default:
+            guard !payload.isEmpty else { throw AdvertisementError.malformed }
+            version = payload[0] & 0x0f
+            var position = 1
+            while position < payload.count {
+                let marker = payload[position]
+                position += 1
+                let type = marker >> 5
+                let length = Int(marker & 31)
+                guard position + length <= payload.count else { throw AdvertisementError.malformed }
+                let value = Array(payload[position..<(position + length)])
+                position += length
+                tlvs.append(TLV(type: type, value: Data(value)))
+                switch type {
+                case 0:
+                    guard length == 2 else { throw AdvertisementError.malformed }
+                    model = UInt16(value[0]) << 8 | UInt16(value[1])
+                case 1, 2, 3:
+                    guard length > 0 else { throw AdvertisementError.malformed }
+                    // Source constants name these SN/PN/VIN, but the actual parser stores
+                    // all three in `sn`; preserve last-value behavior for PRE_COMM length.
+                    serial = Data(value)
+                default: break
+                }
+            }
+        }
+        return Advertisement(manufacturerID: manufacturer, protocolVersion: version,
+                             model: model, serialNumber: serial, rawTLVs: tlvs,
+                             isPowerConnected: power)
+    }
+}

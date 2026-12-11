@@ -1,1 +1,74 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KcHVibGljIHN0cnVjdCBSVFNQUmVxdWVzdDogRXF1YXRhYmxlIHsNCiAgICBwdWJsaWMgbGV0IG1ldGhvZDogU3RyaW5nDQogICAgcHVibGljIGxldCB0YXJnZXQ6IFN0cmluZw0KICAgIHB1YmxpYyBsZXQgdmVyc2lvbjogU3RyaW5nDQogICAgcHVibGljIGxldCBoZWFkZXJzOiBbU3RyaW5nOiBTdHJpbmddDQogICAgcHVibGljIGxldCBib2R5OiBEYXRhDQp9DQoNCnB1YmxpYyBzdHJ1Y3QgUlRTUFBhcnNlciB7DQogICAgcHJpdmF0ZSB2YXIgYnVmZmVyID0gRGF0YSgpDQogICAgcHJpdmF0ZSBsZXQgYWxsb3dSZXNwb25zZXM6IEJvb2wNCiAgICBwdWJsaWMgc3RhdGljIGxldCBtYXhpbXVtQm9keSA9IDIgKiAxMDI0ICogMTAyNA0KICAgIHB1YmxpYyBpbml0KGFsbG93UmVzcG9uc2VzOiBCb29sID0gZmFsc2UpIHsgc2VsZi5hbGxvd1Jlc3BvbnNlcyA9IGFsbG93UmVzcG9uc2VzIH0NCiAgICBwdWJsaWMgbXV0YXRpbmcgZnVuYyB0YWtlQnVmZmVyZWREYXRhKCkgLT4gRGF0YSB7DQogICAgICAgIGxldCBkYXRhID0gYnVmZmVyOyBidWZmZXIgPSBEYXRhKCk7IHJldHVybiBkYXRhDQogICAgfQ0KICAgIHB1YmxpYyBtdXRhdGluZyBmdW5jIGFwcGVuZChfIGRhdGE6IERhdGEsIG1heGltdW1SZXF1ZXN0czogSW50ID0gLm1heCkgdGhyb3dzIC0+IFtSVFNQUmVxdWVzdF0gew0KICAgICAgICBndWFyZCBidWZmZXIuY291bnQgKyBkYXRhLmNvdW50IDw9IFNlbGYubWF4aW11bUJvZHkgKyAzMjc2OCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5saW1pdEV4Y2VlZGVkKCJSVFNQIGJ1ZmZlciIpIH0NCiAgICAgICAgYnVmZmVyLmFwcGVuZChkYXRhKQ0KICAgICAgICB2YXIgb3V0cHV0OiBbUlRTUFJlcXVlc3RdID0gW10NCiAgICAgICAgd2hpbGUgbGV0IGJvdW5kYXJ5ID0gYnVmZmVyLnJhbmdlKG9mOiBEYXRhKCJcclxuXHJcbiIudXRmOCkpIHsNCiAgICAgICAgICAgIGxldCBoZWFkZXJTaXplID0gYnVmZmVyLmRpc3RhbmNlKGZyb206IGJ1ZmZlci5zdGFydEluZGV4LCB0bzogYm91bmRhcnkubG93ZXJCb3VuZCkNCiAgICAgICAgICAgIGd1YXJkIGhlYWRlclNpemUgPD0gMTYzODQgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubGltaXRFeGNlZWRlZCgiUlRTUCBoZWFkZXJzIikgfQ0KICAgICAgICAgICAgZ3VhcmQgbGV0IGhlYWRlclRleHQgPSBTdHJpbmcoZGF0YTogYnVmZmVyLnByZWZpeChoZWFkZXJTaXplKSwgZW5jb2Rpbmc6IC51dGY4KSBlbHNlIHsNCiAgICAgICAgICAgICAgICB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgiUlRTUCBoZWFkZXIgZW5jb2RpbmciKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdmFyIGxpbmVzID0gaGVhZGVyVGV4dC5jb21wb25lbnRzKHNlcGFyYXRlZEJ5OiAiXHJcbiIpDQogICAgICAgICAgICBsZXQgcGFydHMgPSBsaW5lcy5yZW1vdmVGaXJzdCgpLnNwbGl0KHNlcGFyYXRvcjogIiAiLCBvbWl0dGluZ0VtcHR5U3Vic2VxdWVuY2VzOiB0cnVlKQ0KICAgICAgICAgICAgbGV0IHJlc3BvbnNlID0gYWxsb3dSZXNwb25zZXMgJiYgcGFydHMuY291bnQgPj0gMyAmJiBbIlJUU1AvMS4wIiwgIkhUVFAvMS4xIl0uY29udGFpbnMoU3RyaW5nKHBhcnRzWzBdKSkNCiAgICAgICAgICAgIGd1YXJkIHJlc3BvbnNlIHx8IChwYXJ0cy5jb3VudCA9PSAzICYmIFsiUlRTUC8xLjAiLCAiSFRUUC8xLjEiXS5jb250YWlucyhTdHJpbmcocGFydHNbMl0pKSkgZWxzZSB7DQogICAgICAgICAgICAgICAgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoInJlcXVlc3QgbGluZSIpDQogICAgICAgICAgICB9DQogICAgICAgICAgICB2YXIgaGVhZGVyczogW1N0cmluZzogU3RyaW5nXSA9IFs6XQ0KICAgICAgICAgICAgZm9yIGxpbmUgaW4gbGluZXMgew0KICAgICAgICAgICAgICAgIGd1YXJkIGxldCBjb2xvbiA9IGxpbmUuZmlyc3RJbmRleChvZjogIjoiKSBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5tYWxmb3JtZWQoImhlYWRlciIpIH0NCiAgICAgICAgICAgICAgICBsZXQgbmFtZSA9IGxpbmVbLi48Y29sb25dLmxvd2VyY2FzZWQoKQ0KICAgICAgICAgICAgICAgIGd1YXJkICFuYW1lLmlzRW1wdHksIGhlYWRlcnNbbmFtZV0gPT0gbmlsIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgiZHVwbGljYXRlL2VtcHR5IGhlYWRlciIpIH0NCiAgICAgICAgICAgICAgICBoZWFkZXJzW25hbWVdID0gbGluZVtsaW5lLmluZGV4KGFmdGVyOiBjb2xvbikuLi5dLnRyaW1taW5nQ2hhcmFjdGVycyhpbjogLndoaXRlc3BhY2VzKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgZ3VhcmQgaGVhZGVyc1sidHJhbnNmZXItZW5jb2RpbmciXSA9PSBuaWwgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKCJjaHVua2VkIHRyYW5zZmVyIHVuc3VwcG9ydGVkIikgfQ0KICAgICAgICAgICAgbGV0IGxlbmd0aFRleHQgPSBoZWFkZXJzWyJjb250ZW50LWxlbmd0aCJdID8/ICIwIg0KICAgICAgICAgICAgZ3VhcmQgIWxlbmd0aFRleHQuaXNFbXB0eSwgbGVuZ3RoVGV4dC5hbGxTYXRpc2Z5KHsgJDAgPj0gIjAiICYmICQwIDw9ICI5IiB9KSwNCiAgICAgICAgICAgICAgICAgIGxldCBsZW5ndGggPSBJbnQobGVuZ3RoVGV4dCksIGxlbmd0aCA8PSBTZWxmLm1heGltdW1Cb2R5IGVsc2Ugew0KICAgICAgICAgICAgICAgIHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKCJjb250ZW50IGxlbmd0aCIpDQogICAgICAgICAgICB9DQogICAgICAgICAgICBsZXQgdG90YWwgPSBoZWFkZXJTaXplICsgNCArIGxlbmd0aA0KICAgICAgICAgICAgZ3VhcmQgYnVmZmVyLmNvdW50ID49IHRvdGFsIGVsc2UgeyByZXR1cm4gb3V0cHV0IH0NCiAgICAgICAgICAgIG91dHB1dC5hcHBlbmQoUlRTUFJlcXVlc3QobWV0aG9kOiBTdHJpbmcocGFydHNbMF0pLCB0YXJnZXQ6IFN0cmluZyhwYXJ0c1sxXSksIHZlcnNpb246IFN0cmluZyhyZXNwb25zZSA/IHBhcnRzWzBdIDogcGFydHNbMl0pLA0KICAgICAgICAgICAgICAgIGhlYWRlcnM6IGhlYWRlcnMsIGJvZHk6IERhdGEoYnVmZmVyLmRyb3BGaXJzdChoZWFkZXJTaXplICsgNCkucHJlZml4KGxlbmd0aCkpKSkNCiAgICAgICAgICAgIGJ1ZmZlciA9IERhdGEoYnVmZmVyLmRyb3BGaXJzdCh0b3RhbCkpDQogICAgICAgICAgICBpZiBvdXRwdXQuY291bnQgPj0gbWF4aW11bVJlcXVlc3RzIHsgcmV0dXJuIG91dHB1dCB9DQogICAgICAgIH0NCiAgICAgICAgaWYgYnVmZmVyLmNvdW50ID4gMTYzODQgeyB0aHJvdyBQcm90b2NvbEVycm9yLmxpbWl0RXhjZWVkZWQoInVudGVybWluYXRlZCBSVFNQIGhlYWRlciIpIH0NCiAgICAgICAgcmV0dXJuIG91dHB1dA0KICAgIH0NCn0NCg0KcHVibGljIHN0cnVjdCBSVFNQUmVzcG9uc2Ugew0KICAgIHB1YmxpYyB2YXIgc3RhdHVzOiBJbnQNCiAgICBwdWJsaWMgdmFyIHJlYXNvbjogU3RyaW5nDQogICAgcHVibGljIHZhciBib2R5OiBEYXRhDQogICAgcHVibGljIHZhciBjb250ZW50VHlwZTogU3RyaW5nDQogICAgcHVibGljIGluaXQoc3RhdHVzOiBJbnQgPSAyMDAsIHJlYXNvbjogU3RyaW5nID0gIk9LIiwgYm9keTogRGF0YSA9IERhdGEoKSwgY29udGVudFR5cGU6IFN0cmluZyA9ICJhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0iKSB7DQogICAgICAgIHNlbGYuc3RhdHVzID0gc3RhdHVzOyBzZWxmLnJlYXNvbiA9IHJlYXNvbjsgc2VsZi5ib2R5ID0gYm9keTsgc2VsZi5jb250ZW50VHlwZSA9IGNvbnRlbnRUeXBlDQogICAgfQ0KICAgIHB1YmxpYyBmdW5jIGVuY29kZWQoZm9yIHJlcXVlc3Q6IFJUU1BSZXF1ZXN0KSAtPiBEYXRhIHsNCiAgICAgICAgdmFyIGxpbmVzID0gWyJcKHJlcXVlc3QudmVyc2lvbikgXChzdGF0dXMpIFwocmVhc29uKSIsICJTZXJ2ZXI6IFREU0NhcktpdC8wLjEiLCAiQ29udGVudC1MZW5ndGg6IFwoYm9keS5jb3VudCkiLCAiQ29udGVudC1UeXBlOiBcKGNvbnRlbnRUeXBlKSJdDQogICAgICAgIGlmIGxldCBzZXF1ZW5jZSA9IHJlcXVlc3QuaGVhZGVyc1siY3NlcSJdIHsgbGluZXMuYXBwZW5kKCJDU2VxOiBcKHNlcXVlbmNlKSIpIH0NCiAgICAgICAgaWYgcmVxdWVzdC5tZXRob2QgPT0gIk9QVElPTlMiIHsgbGluZXMuYXBwZW5kKCJQdWJsaWM6IE9QVElPTlMsIEdFVCwgUE9TVCwgU0VUVVAsIFJFQ09SRCwgVEVBUkRPV04iKSB9DQogICAgICAgIHZhciBkYXRhID0gRGF0YSgobGluZXMuam9pbmVkKHNlcGFyYXRvcjogIlxyXG4iKSArICJcclxuXHJcbiIpLnV0ZjgpOyBkYXRhLmFwcGVuZChib2R5KTsgcmV0dXJuIGRhdGENCiAgICB9DQp9DQo=
+import Foundation
+
+public struct RTSPRequest: Equatable {
+    public let method: String
+    public let target: String
+    public let version: String
+    public let headers: [String: String]
+    public let body: Data
+}
+
+public struct RTSPParser {
+    private var buffer = Data()
+    private let allowResponses: Bool
+    public static let maximumBody = 2 * 1024 * 1024
+    public init(allowResponses: Bool = false) { self.allowResponses = allowResponses }
+    public mutating func takeBufferedData() -> Data {
+        let data = buffer; buffer = Data(); return data
+    }
+    public mutating func append(_ data: Data, maximumRequests: Int = .max) throws -> [RTSPRequest] {
+        guard buffer.count + data.count <= Self.maximumBody + 32768 else { throw ProtocolError.limitExceeded("RTSP buffer") }
+        buffer.append(data)
+        var output: [RTSPRequest] = []
+        while let boundary = buffer.range(of: Data("\r\n\r\n".utf8)) {
+            let headerSize = buffer.distance(from: buffer.startIndex, to: boundary.lowerBound)
+            guard headerSize <= 16384 else { throw ProtocolError.limitExceeded("RTSP headers") }
+            guard let headerText = String(data: buffer.prefix(headerSize), encoding: .utf8) else {
+                throw ProtocolError.malformed("RTSP header encoding")
+            }
+            var lines = headerText.components(separatedBy: "\r\n")
+            let parts = lines.removeFirst().split(separator: " ", omittingEmptySubsequences: true)
+            let response = allowResponses && parts.count >= 3 && ["RTSP/1.0", "HTTP/1.1"].contains(String(parts[0]))
+            guard response || (parts.count == 3 && ["RTSP/1.0", "HTTP/1.1"].contains(String(parts[2]))) else {
+                throw ProtocolError.malformed("request line")
+            }
+            var headers: [String: String] = [:]
+            for line in lines {
+                guard let colon = line.firstIndex(of: ":") else { throw ProtocolError.malformed("header") }
+                let name = line[..<colon].lowercased()
+                guard !name.isEmpty, headers[name] == nil else { throw ProtocolError.malformed("duplicate/empty header") }
+                headers[name] = line[line.index(after: colon)...].trimmingCharacters(in: .whitespaces)
+            }
+            guard headers["transfer-encoding"] == nil else { throw ProtocolError.malformed("chunked transfer unsupported") }
+            let lengthText = headers["content-length"] ?? "0"
+            guard !lengthText.isEmpty, lengthText.allSatisfy({ $0 >= "0" && $0 <= "9" }),
+                  let length = Int(lengthText), length <= Self.maximumBody else {
+                throw ProtocolError.malformed("content length")
+            }
+            let total = headerSize + 4 + length
+            guard buffer.count >= total else { return output }
+            output.append(RTSPRequest(method: String(parts[0]), target: String(parts[1]), version: String(response ? parts[0] : parts[2]),
+                headers: headers, body: Data(buffer.dropFirst(headerSize + 4).prefix(length))))
+            buffer = Data(buffer.dropFirst(total))
+            if output.count >= maximumRequests { return output }
+        }
+        if buffer.count > 16384 { throw ProtocolError.limitExceeded("unterminated RTSP header") }
+        return output
+    }
+}
+
+public struct RTSPResponse {
+    public var status: Int
+    public var reason: String
+    public var body: Data
+    public var contentType: String
+    public init(status: Int = 200, reason: String = "OK", body: Data = Data(), contentType: String = "application/octet-stream") {
+        self.status = status; self.reason = reason; self.body = body; self.contentType = contentType
+    }
+    public func encoded(for request: RTSPRequest) -> Data {
+        var lines = ["\(request.version) \(status) \(reason)", "Server: TDSCarKit/0.1", "Content-Length: \(body.count)", "Content-Type: \(contentType)"]
+        if let sequence = request.headers["cseq"] { lines.append("CSeq: \(sequence)") }
+        if request.method == "OPTIONS" { lines.append("Public: OPTIONS, GET, POST, SETUP, RECORD, TEARDOWN") }
+        var data = Data((lines.joined(separator: "\r\n") + "\r\n\r\n").utf8); data.append(body); return data
+    }
+}

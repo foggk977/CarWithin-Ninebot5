@@ -1,1 +1,79 @@
-aW1wb3J0IFhDVGVzdA0KaW1wb3J0IENyeXB0b0tpdA0KQHRlc3RhYmxlIGltcG9ydCBURFNDYXJLaXRDb3JlDQoNCmZpbmFsIGNsYXNzIFBhaXJTZXR1cFRlc3RzOiBYQ1Rlc3RDYXNlIHsNCiAgICBwcml2YXRlIGZ1bmMgYnl0ZXMoXyBoZXg6IFN0cmluZykgLT4gRGF0YSB7DQogICAgICAgIGxldCBjaGFycyA9IEFycmF5KGhleCkNCiAgICAgICAgcmV0dXJuIERhdGEoc3RyaWRlKGZyb206IDAsIHRvOiBjaGFycy5jb3VudCwgYnk6IDIpLm1hcCB7IFVJbnQ4KFN0cmluZyhjaGFyc1skMC4uLiQwKzFdKSwgcmFkaXg6IDE2KSEgfSkNCiAgICB9DQogICAgZnVuYyB0ZXN0U1JQTWF0Y2hlc0luZGVwZW5kZW50UHl0aG9uRml4dHVyZSgpIHRocm93cyB7DQogICAgICAgIGxldCBzZXJ2ZXIgPSB0cnkgU1JQU2VydmVyKHNhbHQ6IGJ5dGVzKFNSUEZpeHR1cmUuc2FsdCksIHByaXZhdGVCeXRlczogYnl0ZXMoU1JQRml4dHVyZS5wcml2YXRlQnl0ZXMpKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzZXJ2ZXIucHVibGljS2V5LCBieXRlcyhTUlBGaXh0dXJlLnB1YmxpY0tleSkpDQogICAgICAgIGxldCByZXN1bHQgPSB0cnkgc2VydmVyLnZlcmlmeShwdWJsaWNLZXk6IGJ5dGVzKFNSUEZpeHR1cmUucGVlciksIHByb29mOiBieXRlcyhTUlBGaXh0dXJlLnByb29mKSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocmVzdWx0LmtleS53aXRoVW5zYWZlQnl0ZXMgeyBEYXRhKCQwKSB9LCBieXRlcyhTUlBGaXh0dXJlLmtleSkpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHJlc3VsdC5wcm9vZiwgYnl0ZXMoU1JQRml4dHVyZS5zZXJ2ZXJQcm9vZikpDQogICAgICAgIFhDVEFzc2VydFRocm93c0Vycm9yKHRyeSBzZXJ2ZXIudmVyaWZ5KHB1YmxpY0tleTogYnl0ZXMoU1JQRml4dHVyZS5wZWVyKSwgcHJvb2Y6IGJ5dGVzKFNSUEZpeHR1cmUucHJvb2YpKSkNCiAgICB9DQogICAgZnVuYyB0ZXN0U1JQUmVqZWN0c0ludmFsaWRQcm9vZkFuZFplcm9QZWVyKCkgdGhyb3dzIHsNCiAgICAgICAgbGV0IHNlcnZlciA9IHRyeSBTUlBTZXJ2ZXIoc2FsdDogYnl0ZXMoU1JQRml4dHVyZS5zYWx0KSwgcHJpdmF0ZUJ5dGVzOiBieXRlcyhTUlBGaXh0dXJlLnByaXZhdGVCeXRlcykpDQogICAgICAgIFhDVEFzc2VydFRocm93c0Vycm9yKHRyeSBzZXJ2ZXIudmVyaWZ5KHB1YmxpY0tleTogYnl0ZXMoU1JQRml4dHVyZS5wZWVyKSwgcHJvb2Y6IERhdGEoY291bnQ6IDY0KSkpDQogICAgICAgIGxldCB6ZXJvU2VydmVyID0gdHJ5IFNSUFNlcnZlcigpDQogICAgICAgIFhDVEFzc2VydFRocm93c0Vycm9yKHRyeSB6ZXJvU2VydmVyLnZlcmlmeShwdWJsaWNLZXk6IERhdGEoY291bnQ6IDM4NCksIHByb29mOiBEYXRhKGNvdW50OiA2NCkpKQ0KICAgIH0NCiAgICBmdW5jIHRlc3RQYWlyU2V0dXBDb21wbGV0ZXNBbmRWZXJpZmllc0FjY2Vzc29yeVNpZ25hdHVyZSgpIHRocm93cyB7IHRyeSBleGNoYW5nZSh0YW1wZXI6IGZhbHNlKSB9DQogICAgZnVuYyB0ZXN0UGFpclNldHVwTmV2ZXJTYXZlc0ludmFsaWRDb250cm9sbGVyU2lnbmF0dXJlKCkgdGhyb3dzIHsgdHJ5IGV4Y2hhbmdlKHRhbXBlcjogdHJ1ZSkgfQ0KICAgIGZ1bmMgdGVzdFBhaXJTZXR1cFJlamVjdHNPdXRPZlNlcXVlbmNlKCkgdGhyb3dzIHsNCiAgICAgICAgbGV0IHNlcnZlciA9IFBhaXJTZXR1cChpZGVudGlmaWVyOiAicmVjZWl2ZXIiLCBzaWduaW5nS2V5OiAuaW5pdCgpKSB7IF8sIF8gaW4gWENURmFpbCgibXVzdCBub3Qgc2F2ZSIpIH0NCiAgICAgICAgWENUQXNzZXJ0VGhyb3dzRXJyb3IodHJ5IHNlcnZlci5oYW5kbGUoVExWOC5lbmNvZGUoWyg2LCBEYXRhKFs1XSkpLCAoNSwgRGF0YShjb3VudDogMTYpKV0pKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2Uoc2VydmVyLmNvbXBsZXRlKQ0KICAgIH0NCiAgICBmdW5jIHRlc3RQYXJzZXJQcmVzZXJ2ZXNDaXBoZXJ0ZXh0QXRQYWlyVmVyaWZ5Qm91bmRhcnkoKSB0aHJvd3Mgew0KICAgICAgICB2YXIgcGFyc2VyID0gUlRTUFBhcnNlcigpDQogICAgICAgIGxldCB0YWlsID0gRGF0YShbMSwgMCwgMHhmZiwgMHgwMF0pDQogICAgICAgIGxldCByZXN1bHQgPSB0cnkgcGFyc2VyLmFwcGVuZChEYXRhKCJQT1NUIC9wYWlyLXZlcmlmeSBSVFNQLzEuMFxyXG5Db250ZW50LUxlbmd0aDogMFxyXG5cclxuIi51dGY4KSArIHRhaWwsIG1heGltdW1SZXF1ZXN0czogMSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwocmVzdWx0LmNvdW50LCAxKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChwYXJzZXIudGFrZUJ1ZmZlcmVkRGF0YSgpLCB0YWlsKQ0KICAgICAgICBYQ1RBc3NlcnRUcnVlKHBhcnNlci50YWtlQnVmZmVyZWREYXRhKCkuaXNFbXB0eSkNCiAgICB9DQogICAgcHJpdmF0ZSBmdW5jIGV4Y2hhbmdlKHRhbXBlcjogQm9vbCkgdGhyb3dzIHsNCiAgICAgICAgbGV0IGFjY2Vzc29yeSA9IEN1cnZlMjU1MTkuU2lnbmluZy5Qcml2YXRlS2V5KCksIGNvbnRyb2xsZXIgPSBDdXJ2ZTI1NTE5LlNpZ25pbmcuUHJpdmF0ZUtleSgpDQogICAgICAgIHZhciBzYXZlZDogKFN0cmluZywgRGF0YSk/DQogICAgICAgIGxldCBzZXJ2ZXIgPSBQYWlyU2V0dXAoaWRlbnRpZmllcjogInJlY2VpdmVyIiwgc2lnbmluZ0tleTogYWNjZXNzb3J5KSB7IHNhdmVkID0gKCQwLCAkMSkgfQ0KICAgICAgICBsZXQgbTIgPSB0cnkgVExWOC5kZWNvZGUoc2VydmVyLmhhbmRsZShUTFY4LmVuY29kZShbKDAsIERhdGEoWzBdKSksICg2LCBEYXRhKFsxXSkpXSkpKQ0KICAgICAgICBsZXQgc2FsdCA9IHRyeSBYQ1RVbndyYXAobTJbMl0pLCBiQnl0ZXMgPSB0cnkgWENUVW53cmFwKG0yWzNdKQ0KICAgICAgICBsZXQgbiA9IFNSUFNlcnZlci5tb2R1bHVzLCBnID0gQmlnVUludCg1KSwgYSA9IEJpZ1VJbnQoYnl0ZXMoU1JQRml4dHVyZS5wcml2YXRlQnl0ZXMpKQ0KICAgICAgICBsZXQgYUJ5dGVzID0gU1JQU2VydmVyLnBhZChnLnBvd2VyKGEsIG1vZHVsdXM6IG4pKQ0KICAgICAgICBsZXQgeCA9IEJpZ1VJbnQoU1JQU2VydmVyLmhhc2goc2FsdCwgU1JQU2VydmVyLmhhc2goRGF0YSgiUGFpci1TZXR1cDozOTM5Ii51dGY4KSkpKQ0KICAgICAgICBsZXQgdSA9IEJpZ1VJbnQoU1JQU2VydmVyLmhhc2goYUJ5dGVzLCBiQnl0ZXMpKQ0KICAgICAgICBsZXQgayA9IEJpZ1VJbnQoU1JQU2VydmVyLmhhc2goU1JQU2VydmVyLnBhZChuKSwgU1JQU2VydmVyLnBhZChnKSkpDQogICAgICAgIGxldCBiYXNlID0gKEJpZ1VJbnQoYkJ5dGVzKSArIG4gLSAoayAqIGcucG93ZXIoeCwgbW9kdWx1czogbikpICUgbikgJSBuDQogICAgICAgIGxldCBzaGFyZWQgPSBiYXNlLnBvd2VyKGEgKyB1ICogeCwgbW9kdWx1czogbikNCiAgICAgICAgbGV0IGtleUJ5dGVzID0gU1JQU2VydmVyLmhhc2goc2hhcmVkLnNlcmlhbGl6ZSgpKSwga2V5ID0gU3ltbWV0cmljS2V5KGRhdGE6IGtleUJ5dGVzKQ0KICAgICAgICBsZXQgeG9yID0gRGF0YSh6aXAoU1JQU2VydmVyLmhhc2gobi5zZXJpYWxpemUoKSksIFNSUFNlcnZlci5oYXNoKGcuc2VyaWFsaXplKCkpKS5tYXAgeyAkMCBeICQxIH0pDQogICAgICAgIGxldCBwcm9vZiA9IFNSUFNlcnZlci5oYXNoKHhvciwgU1JQU2VydmVyLmhhc2goRGF0YSgiUGFpci1TZXR1cCIudXRmOCkpLCBzYWx0LCBhQnl0ZXMsIGJCeXRlcywga2V5Qnl0ZXMpDQogICAgICAgIGxldCBtNCA9IHRyeSBUTFY4LmRlY29kZShzZXJ2ZXIuaGFuZGxlKFRMVjguZW5jb2RlKFsoNiwgRGF0YShbM10pKSwgKDMsIGFCeXRlcyksICg0LCBwcm9vZildKSkpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKG00WzRdLCBTUlBTZXJ2ZXIuaGFzaChhQnl0ZXMsIHByb29mLCBrZXlCeXRlcykpDQogICAgICAgIFhDVEFzc2VydE5pbChzYXZlZCkNCiAgICAgICAgbGV0IGVuY3J5cHRpb24gPSBQYWlyVmVyaWZ5LmRlcml2ZShrZXksIHNhbHQ6ICJQYWlyLVNldHVwLUVuY3J5cHQtU2FsdCIsIGluZm86ICJQYWlyLVNldHVwLUVuY3J5cHQtSW5mbyIpDQogICAgICAgIGxldCBzaWduaW5nID0gUGFpclZlcmlmeS5kZXJpdmUoa2V5LCBzYWx0OiAiUGFpci1TZXR1cC1Db250cm9sbGVyLVNpZ24tU2FsdCIsIGluZm86ICJQYWlyLVNldHVwLUNvbnRyb2xsZXItU2lnbi1JbmZvIikNCiAgICAgICAgbGV0IHBlZXIgPSBjb250cm9sbGVyLnB1YmxpY0tleS5yYXdSZXByZXNlbnRhdGlvbiwgaWRlbnRpZmllciA9IERhdGEoInBob25lIi51dGY4KQ0KICAgICAgICB2YXIgc2lnbmF0dXJlID0gdHJ5IGNvbnRyb2xsZXIuc2lnbmF0dXJlKGZvcjogc2lnbmluZy53aXRoVW5zYWZlQnl0ZXMgeyBEYXRhKCQwKSB9ICsgaWRlbnRpZmllciArIHBlZXIpDQogICAgICAgIGlmIHRhbXBlciB7IHNpZ25hdHVyZVswXSBePSAxIH0NCiAgICAgICAgbGV0IHN1YiA9IFRMVjguZW5jb2RlKFsoMSwgaWRlbnRpZmllciksICgzLCBwZWVyKSwgKDEwLCBzaWduYXR1cmUpXSkNCiAgICAgICAgbGV0IHNlYWxlZCA9IHRyeSBDaGFDaGFQb2x5LnNlYWwoc3ViLCB1c2luZzogZW5jcnlwdGlvbiwgbm9uY2U6IFBhaXJWZXJpZnkubm9uY2UoIlBTLU1zZzA1IikpDQogICAgICAgIGxldCBtNSA9IFRMVjguZW5jb2RlKFsoNiwgRGF0YShbNV0pKSwgKDUsIHNlYWxlZC5jaXBoZXJ0ZXh0ICsgc2VhbGVkLnRhZyldKQ0KICAgICAgICBpZiB0YW1wZXIgew0KICAgICAgICAgICAgWENUQXNzZXJ0VGhyb3dzRXJyb3IodHJ5IHNlcnZlci5oYW5kbGUobTUpKTsgWENUQXNzZXJ0TmlsKHNhdmVkKTsgWENUQXNzZXJ0RmFsc2Uoc2VydmVyLmNvbXBsZXRlKTsgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgbGV0IG02ID0gdHJ5IFRMVjguZGVjb2RlKHNlcnZlci5oYW5kbGUobTUpKQ0KICAgICAgICBsZXQgZW5jcnlwdGVkID0gdHJ5IFhDVFVud3JhcChtNls1XSkNCiAgICAgICAgbGV0IGJveCA9IHRyeSBDaGFDaGFQb2x5LlNlYWxlZEJveChub25jZTogUGFpclZlcmlmeS5ub25jZSgiUFMtTXNnMDYiKSwgY2lwaGVydGV4dDogZW5jcnlwdGVkLmRyb3BMYXN0KDE2KSwgdGFnOiBlbmNyeXB0ZWQuc3VmZml4KDE2KSkNCiAgICAgICAgbGV0IHJlc3BvbnNlID0gdHJ5IFRMVjguZGVjb2RlKENoYUNoYVBvbHkub3Blbihib3gsIHVzaW5nOiBlbmNyeXB0aW9uKSkNCiAgICAgICAgbGV0IGFjY2Vzc29yeVNpZ24gPSBQYWlyVmVyaWZ5LmRlcml2ZShrZXksIHNhbHQ6ICJQYWlyLVNldHVwLUFjY2Vzc29yeS1TaWduLVNhbHQiLCBpbmZvOiAiUGFpci1TZXR1cC1BY2Nlc3NvcnktU2lnbi1JbmZvIikNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShhY2Nlc3NvcnkucHVibGljS2V5LmlzVmFsaWRTaWduYXR1cmUodHJ5IFhDVFVud3JhcChyZXNwb25zZVsxMF0pLA0KICAgICAgICAgICAgZm9yOiBhY2Nlc3NvcnlTaWduLndpdGhVbnNhZmVCeXRlcyB7IERhdGEoJDApIH0gKyBEYXRhKCJyZWNlaXZlciIudXRmOCkgKyBhY2Nlc3NvcnkucHVibGljS2V5LnJhd1JlcHJlc2VudGF0aW9uKSkNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShzZXJ2ZXIuY29tcGxldGUpOyBYQ1RBc3NlcnRFcXVhbChzYXZlZD8uMCwgInBob25lIik7IFhDVEFzc2VydEVxdWFsKHNhdmVkPy4xLCBwZWVyKQ0KICAgICAgICBYQ1RBc3NlcnRUaHJvd3NFcnJvcih0cnkgc2VydmVyLmhhbmRsZShtNSkpDQogICAgfQ0KfQ0K
+import XCTest
+import CryptoKit
+@testable import TDSCarKitCore
+
+final class PairSetupTests: XCTestCase {
+    private func bytes(_ hex: String) -> Data {
+        let chars = Array(hex)
+        return Data(stride(from: 0, to: chars.count, by: 2).map { UInt8(String(chars[$0...$0+1]), radix: 16)! })
+    }
+    func testSRPMatchesIndependentPythonFixture() throws {
+        let server = try SRPServer(salt: bytes(SRPFixture.salt), privateBytes: bytes(SRPFixture.privateBytes))
+        XCTAssertEqual(server.publicKey, bytes(SRPFixture.publicKey))
+        let result = try server.verify(publicKey: bytes(SRPFixture.peer), proof: bytes(SRPFixture.proof))
+        XCTAssertEqual(result.key.withUnsafeBytes { Data($0) }, bytes(SRPFixture.key))
+        XCTAssertEqual(result.proof, bytes(SRPFixture.serverProof))
+        XCTAssertThrowsError(try server.verify(publicKey: bytes(SRPFixture.peer), proof: bytes(SRPFixture.proof)))
+    }
+    func testSRPRejectsInvalidProofAndZeroPeer() throws {
+        let server = try SRPServer(salt: bytes(SRPFixture.salt), privateBytes: bytes(SRPFixture.privateBytes))
+        XCTAssertThrowsError(try server.verify(publicKey: bytes(SRPFixture.peer), proof: Data(count: 64)))
+        let zeroServer = try SRPServer()
+        XCTAssertThrowsError(try zeroServer.verify(publicKey: Data(count: 384), proof: Data(count: 64)))
+    }
+    func testPairSetupCompletesAndVerifiesAccessorySignature() throws { try exchange(tamper: false) }
+    func testPairSetupNeverSavesInvalidControllerSignature() throws { try exchange(tamper: true) }
+    func testPairSetupRejectsOutOfSequence() throws {
+        let server = PairSetup(identifier: "receiver", signingKey: .init()) { _, _ in XCTFail("must not save") }
+        XCTAssertThrowsError(try server.handle(TLV8.encode([(6, Data([5])), (5, Data(count: 16))])))
+        XCTAssertFalse(server.complete)
+    }
+    func testParserPreservesCiphertextAtPairVerifyBoundary() throws {
+        var parser = RTSPParser()
+        let tail = Data([1, 0, 0xff, 0x00])
+        let result = try parser.append(Data("POST /pair-verify RTSP/1.0\r\nContent-Length: 0\r\n\r\n".utf8) + tail, maximumRequests: 1)
+        XCTAssertEqual(result.count, 1)
+        XCTAssertEqual(parser.takeBufferedData(), tail)
+        XCTAssertTrue(parser.takeBufferedData().isEmpty)
+    }
+    private func exchange(tamper: Bool) throws {
+        let accessory = Curve25519.Signing.PrivateKey(), controller = Curve25519.Signing.PrivateKey()
+        var saved: (String, Data)?
+        let server = PairSetup(identifier: "receiver", signingKey: accessory) { saved = ($0, $1) }
+        let m2 = try TLV8.decode(server.handle(TLV8.encode([(0, Data([0])), (6, Data([1]))])))
+        let salt = try XCTUnwrap(m2[2]), bBytes = try XCTUnwrap(m2[3])
+        let n = SRPServer.modulus, g = BigUInt(5), a = BigUInt(bytes(SRPFixture.privateBytes))
+        let aBytes = SRPServer.pad(g.power(a, modulus: n))
+        let x = BigUInt(SRPServer.hash(salt, SRPServer.hash(Data("Pair-Setup:3939".utf8))))
+        let u = BigUInt(SRPServer.hash(aBytes, bBytes))
+        let k = BigUInt(SRPServer.hash(SRPServer.pad(n), SRPServer.pad(g)))
+        let base = (BigUInt(bBytes) + n - (k * g.power(x, modulus: n)) % n) % n
+        let shared = base.power(a + u * x, modulus: n)
+        let keyBytes = SRPServer.hash(shared.serialize()), key = SymmetricKey(data: keyBytes)
+        let xor = Data(zip(SRPServer.hash(n.serialize()), SRPServer.hash(g.serialize())).map { $0 ^ $1 })
+        let proof = SRPServer.hash(xor, SRPServer.hash(Data("Pair-Setup".utf8)), salt, aBytes, bBytes, keyBytes)
+        let m4 = try TLV8.decode(server.handle(TLV8.encode([(6, Data([3])), (3, aBytes), (4, proof)])))
+        XCTAssertEqual(m4[4], SRPServer.hash(aBytes, proof, keyBytes))
+        XCTAssertNil(saved)
+        let encryption = PairVerify.derive(key, salt: "Pair-Setup-Encrypt-Salt", info: "Pair-Setup-Encrypt-Info")
+        let signing = PairVerify.derive(key, salt: "Pair-Setup-Controller-Sign-Salt", info: "Pair-Setup-Controller-Sign-Info")
+        let peer = controller.publicKey.rawRepresentation, identifier = Data("phone".utf8)
+        var signature = try controller.signature(for: signing.withUnsafeBytes { Data($0) } + identifier + peer)
+        if tamper { signature[0] ^= 1 }
+        let sub = TLV8.encode([(1, identifier), (3, peer), (10, signature)])
+        let sealed = try ChaChaPoly.seal(sub, using: encryption, nonce: PairVerify.nonce("PS-Msg05"))
+        let m5 = TLV8.encode([(6, Data([5])), (5, sealed.ciphertext + sealed.tag)])
+        if tamper {
+            XCTAssertThrowsError(try server.handle(m5)); XCTAssertNil(saved); XCTAssertFalse(server.complete); return
+        }
+        let m6 = try TLV8.decode(server.handle(m5))
+        let encrypted = try XCTUnwrap(m6[5])
+        let box = try ChaChaPoly.SealedBox(nonce: PairVerify.nonce("PS-Msg06"), ciphertext: encrypted.dropLast(16), tag: encrypted.suffix(16))
+        let response = try TLV8.decode(ChaChaPoly.open(box, using: encryption))
+        let accessorySign = PairVerify.derive(key, salt: "Pair-Setup-Accessory-Sign-Salt", info: "Pair-Setup-Accessory-Sign-Info")
+        XCTAssertTrue(accessory.publicKey.isValidSignature(try XCTUnwrap(response[10]),
+            for: accessorySign.withUnsafeBytes { Data($0) } + Data("receiver".utf8) + accessory.publicKey.rawRepresentation))
+        XCTAssertTrue(server.complete); XCTAssertEqual(saved?.0, "phone"); XCTAssertEqual(saved?.1, peer)
+        XCTAssertThrowsError(try server.handle(m5))
+    }
+}

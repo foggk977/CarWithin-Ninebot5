@@ -1,1 +1,74 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0Kc3RydWN0IEJNU1JpZGVSZWNvcmQ6IENvZGFibGUsIElkZW50aWZpYWJsZSB7DQogICAgbGV0IGlkOiBVVUlEDQogICAgbGV0IHN0YXJ0ZWRBdDogRGF0ZQ0KICAgIGxldCBlbmRlZEF0OiBEYXRlDQogICAgbGV0IHZlaGljbGVOYW1lOiBTdHJpbmcNCiAgICBsZXQgc3RhdGlzdGljczogQU5UQk1TU2Vzc2lvblN0YXRpc3RpY3MNCiAgICBsZXQgY29tcGxldGVkOiBCb29sDQogICAgLy8vIE9wdGlvbmFsIHNvIHJlY29yZHMgc2F2ZWQgYmVmb3JlIGJ1aWxkIDI1IHJlbWFpbiByZWFkYWJsZS4NCiAgICB2YXIgdmVoaWNsZUlEOiBVVUlEPyA9IG5pbA0KICAgIHZhciBibXNJRDogVVVJRD8gPSBuaWwNCiAgICB2YXIgYm1zTmFtZTogU3RyaW5nPyA9IG5pbA0KfQ0KDQpzdHJ1Y3QgQk1TUmVjb3JkRmlsdGVyIHsNCiAgICBlbnVtIFBlcmlvZDogSW50LCBDYXNlSXRlcmFibGUgew0KICAgICAgICBjYXNlIGFsbCwgdG9kYXksIGxhc3Q3RGF5cywgbGFzdDMwRGF5cw0KICAgICAgICB2YXIgdGl0bGU6IFN0cmluZyB7IFtDV0woIuWFqOmDqOaXtumXtCIpLCBDV0woIuS7iuWkqSIpLCBDV0woIuacgOi/kSA3IOWkqSIpLCBDV0woIuacgOi/kSAzMCDlpKkiKV1bcmF3VmFsdWVdIH0NCiAgICB9DQogICAgZW51bSBDb21wbGV0aW9uOiBJbnQsIENhc2VJdGVyYWJsZSB7DQogICAgICAgIGNhc2UgYWxsLCBmaW5pc2hlZCwgZnJhZ21lbnRzLCByZWNvcmRpbmcNCiAgICAgICAgdmFyIHRpdGxlOiBTdHJpbmcgeyBbQ1dMKCLlhajpg6jnirbmgIEiKSwgQ1dMKCLlt7Lnu5PmnZ8iKSwgQ1dMKCLlt7Lkv53lrZjniYfmrrUiKSwgQ1dMKCLorrDlvZXkuK0iKV1bcmF3VmFsdWVdIH0NCiAgICB9DQogICAgdmFyIHZlaGljbGVJRDogVVVJRD8NCiAgICB2YXIgdmVoaWNsZU5hbWU6IFN0cmluZz8NCiAgICB2YXIgYm1zSUQ6IFVVSUQ/DQogICAgdmFyIHBlcmlvZDogUGVyaW9kID0gLmFsbA0KICAgIHZhciBjb21wbGV0aW9uOiBDb21wbGV0aW9uID0gLmFsbA0KDQogICAgZnVuYyBtYXRjaGVzKF8gcmVjb3JkOiBCTVNSaWRlUmVjb3JkLCBub3c6IERhdGUgPSBEYXRlKCksIGNhbGVuZGFyOiBDYWxlbmRhciA9IC5jdXJyZW50LA0KICAgICAgICAgICAgICAgICBhY3RpdmVSZWNvcmRJRDogVVVJRD8gPSBuaWwpIC0+IEJvb2wgew0KICAgICAgICBpZiBsZXQgYm1zSUQsIHJlY29yZC5ibXNJRCAhPSBibXNJRCB7IHJldHVybiBmYWxzZSB9DQogICAgICAgIGlmIGxldCB2ZWhpY2xlTmFtZSB7DQogICAgICAgICAgICBpZiBsZXQgdmVoaWNsZUlELCBsZXQgcmVjb3JkSUQgPSByZWNvcmQudmVoaWNsZUlEIHsNCiAgICAgICAgICAgICAgICBndWFyZCByZWNvcmRJRCA9PSB2ZWhpY2xlSUQgZWxzZSB7IHJldHVybiBmYWxzZSB9DQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIGd1YXJkIHJlY29yZC52ZWhpY2xlTmFtZSA9PSB2ZWhpY2xlTmFtZSBlbHNlIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBsZXQgYWN0aXZlID0gcmVjb3JkLmlkID09IGFjdGl2ZVJlY29yZElEDQogICAgICAgIHN3aXRjaCBjb21wbGV0aW9uIHsNCiAgICAgICAgY2FzZSAuYWxsOiBicmVhaw0KICAgICAgICBjYXNlIC5maW5pc2hlZDogZ3VhcmQgcmVjb3JkLmNvbXBsZXRlZCAmJiAhYWN0aXZlIGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICBjYXNlIC5mcmFnbWVudHM6IGd1YXJkICFyZWNvcmQuY29tcGxldGVkICYmICFhY3RpdmUgZWxzZSB7IHJldHVybiBmYWxzZSB9DQogICAgICAgIGNhc2UgLnJlY29yZGluZzogZ3VhcmQgYWN0aXZlIGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICB9DQogICAgICAgIGlmIHBlcmlvZCAhPSAuYWxsIHsNCiAgICAgICAgICAgIGxldCBkYXlzID0gcGVyaW9kID09IC50b2RheSA/IDAgOiBwZXJpb2QgPT0gLmxhc3Q3RGF5cyA/IDYgOiAyOQ0KICAgICAgICAgICAgbGV0IHN0YXJ0T2ZUb2RheSA9IGNhbGVuZGFyLnN0YXJ0T2ZEYXkoZm9yOiBub3cpDQogICAgICAgICAgICBndWFyZCBsZXQgbG93ZXIgPSBjYWxlbmRhci5kYXRlKGJ5QWRkaW5nOiAuZGF5LCB2YWx1ZTogLWRheXMsIHRvOiBzdGFydE9mVG9kYXkpLA0KICAgICAgICAgICAgICAgICAgbGV0IHVwcGVyID0gY2FsZW5kYXIuZGF0ZShieUFkZGluZzogLmRheSwgdmFsdWU6IDEsIHRvOiBzdGFydE9mVG9kYXkpLA0KICAgICAgICAgICAgICAgICAgcmVjb3JkLnN0YXJ0ZWRBdCA+PSBsb3dlciwgcmVjb3JkLnN0YXJ0ZWRBdCA8IHVwcGVyIGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiB0cnVlDQogICAgfQ0KfQ0KDQpzdHJ1Y3QgQk1TUmlkZVJlY29yZFN0b3JlIHsNCiAgICBwcml2YXRlIGxldCBkZWZhdWx0czogVXNlckRlZmF1bHRzDQogICAgaW5pdChkZWZhdWx0czogVXNlckRlZmF1bHRzID0gLnN0YW5kYXJkKSB7IHNlbGYuZGVmYXVsdHMgPSBkZWZhdWx0cyB9DQogICAgcHJpdmF0ZSBsZXQga2V5ID0gImJtc1JpZGVSZWNvcmRzLnYxIg0KICAgIGZ1bmMgcmVjb3JkcygpIC0+IFtCTVNSaWRlUmVjb3JkXSB7DQogICAgICAgIGd1YXJkIGxldCBkYXRhID0gZGVmYXVsdHMuZGF0YShmb3JLZXk6IGtleSkgZWxzZSB7IHJldHVybiBbXSB9DQogICAgICAgIHJldHVybiAodHJ5PyBKU09ORGVjb2RlcigpLmRlY29kZShbQk1TUmlkZVJlY29yZF0uc2VsZiwgZnJvbTogZGF0YSkpID8/IFtdDQogICAgfQ0KICAgIGZ1bmMgc2F2ZShfIHJlY29yZDogQk1TUmlkZVJlY29yZCkgdGhyb3dzIHsNCiAgICAgICAgdmFyIHZhbHVlcyA9IHJlY29yZHMoKS5maWx0ZXIgeyAkMC5pZCAhPSByZWNvcmQuaWQgfTsgdmFsdWVzLmluc2VydChyZWNvcmQsIGF0OiAwKQ0KICAgICAgICBkZWZhdWx0cy5zZXQodHJ5IEpTT05FbmNvZGVyKCkuZW5jb2RlKEFycmF5KHZhbHVlcy5wcmVmaXgoMjApKSksIGZvcktleToga2V5KQ0KICAgIH0NCiAgICBmdW5jIHJlbW92ZShfIGlkOiBVVUlEKSB0aHJvd3Mgew0KICAgICAgICBkZWZhdWx0cy5zZXQodHJ5IEpTT05FbmNvZGVyKCkuZW5jb2RlKHJlY29yZHMoKS5maWx0ZXIgeyAkMC5pZCAhPSBpZCB9KSwgZm9yS2V5OiBrZXkpDQogICAgfQ0KfQ0K
+import Foundation
+
+struct BMSRideRecord: Codable, Identifiable {
+    let id: UUID
+    let startedAt: Date
+    let endedAt: Date
+    let vehicleName: String
+    let statistics: ANTBMSSessionStatistics
+    let completed: Bool
+    /// Optional so records saved before build 25 remain readable.
+    var vehicleID: UUID? = nil
+    var bmsID: UUID? = nil
+    var bmsName: String? = nil
+}
+
+struct BMSRecordFilter {
+    enum Period: Int, CaseIterable {
+        case all, today, last7Days, last30Days
+        var title: String { [CWL("全部时间"), CWL("今天"), CWL("最近 7 天"), CWL("最近 30 天")][rawValue] }
+    }
+    enum Completion: Int, CaseIterable {
+        case all, finished, fragments, recording
+        var title: String { [CWL("全部状态"), CWL("已结束"), CWL("已保存片段"), CWL("记录中")][rawValue] }
+    }
+    var vehicleID: UUID?
+    var vehicleName: String?
+    var bmsID: UUID?
+    var period: Period = .all
+    var completion: Completion = .all
+
+    func matches(_ record: BMSRideRecord, now: Date = Date(), calendar: Calendar = .current,
+                 activeRecordID: UUID? = nil) -> Bool {
+        if let bmsID, record.bmsID != bmsID { return false }
+        if let vehicleName {
+            if let vehicleID, let recordID = record.vehicleID {
+                guard recordID == vehicleID else { return false }
+            } else {
+                guard record.vehicleName == vehicleName else { return false }
+            }
+        }
+        let active = record.id == activeRecordID
+        switch completion {
+        case .all: break
+        case .finished: guard record.completed && !active else { return false }
+        case .fragments: guard !record.completed && !active else { return false }
+        case .recording: guard active else { return false }
+        }
+        if period != .all {
+            let days = period == .today ? 0 : period == .last7Days ? 6 : 29
+            let startOfToday = calendar.startOfDay(for: now)
+            guard let lower = calendar.date(byAdding: .day, value: -days, to: startOfToday),
+                  let upper = calendar.date(byAdding: .day, value: 1, to: startOfToday),
+                  record.startedAt >= lower, record.startedAt < upper else { return false }
+        }
+        return true
+    }
+}
+
+struct BMSRideRecordStore {
+    private let defaults: UserDefaults
+    init(defaults: UserDefaults = .standard) { self.defaults = defaults }
+    private let key = "bmsRideRecords.v1"
+    func records() -> [BMSRideRecord] {
+        guard let data = defaults.data(forKey: key) else { return [] }
+        return (try? JSONDecoder().decode([BMSRideRecord].self, from: data)) ?? []
+    }
+    func save(_ record: BMSRideRecord) throws {
+        var values = records().filter { $0.id != record.id }; values.insert(record, at: 0)
+        defaults.set(try JSONEncoder().encode(Array(values.prefix(20))), forKey: key)
+    }
+    func remove(_ id: UUID) throws {
+        defaults.set(try JSONEncoder().encode(records().filter { $0.id != id }), forKey: key)
+    }
+}

@@ -1,1 +1,12 @@
-IyEvYmluL2Jhc2gNCnNldCAtZXVvIHBpcGVmYWlsDQpjZCAiJChkaXJuYW1lICIkMCIpLy4uIg0KdGVzdF9kaXI9IiQobWt0ZW1wIC1kICIke1RNUERJUjotL3RtcH0vY2Fyd2l0aGluLWZpcnN0LXZpZGVvLlhYWFhYWCIpIg0KdHJhcCAncm0gLXJmICIkdGVzdF9kaXIiJyBFWElUDQp4Y3J1biBjbGFuZyAtYyBTb3VyY2VzL0NURFNDYXJLaXRDcnlwdG8vVERTQ2FyS2l0Q3J5cHRvLmMgLUkgU291cmNlcy9DVERTQ2FyS2l0Q3J5cHRvL2luY2x1ZGUgLW8gIiR0ZXN0X2Rpci9jcnlwdG8ubyINCnhjcnVuIGNsYW5nIC1jIFNvdXJjZXMvQ1REU0NhcktpdENyeXB0by9ETFNlY3AyNTZrMS5jIC1JIFNvdXJjZXMvQ1REU0NhcktpdENyeXB0by9pbmNsdWRlIC1vICIkdGVzdF9kaXIvZGwubyINCnhjcnVuIHN3aWZ0YyAtc3dpZnQtdmVyc2lvbiA1IC1pbXBvcnQtb2JqYy1oZWFkZXIgU291cmNlcy9DVERTQ2FyS2l0Q3J5cHRvL2luY2x1ZGUvVERTQ2FyS2l0Q3J5cHRvLmggXA0KICBTb3VyY2VzL1REU0NhcktpdENvcmUvKi5zd2lmdCBTb3VyY2VzL1REU0NhcktpdENvcmUvVmVuZG9yL0JpZ0ludC8qLnN3aWZ0IFwNCiAgQXBwL3tDYXJQbGF5QXVkaW8sQ2FyUGxheU1lZGlhU2Vzc2lvbixNZWRpYVNvY2tldHN9LnN3aWZ0IFRvb2xzL0ZpcnN0VmlkZW9TbW9rZS5zd2lmdCBcDQogICIkdGVzdF9kaXIvY3J5cHRvLm8iICIkdGVzdF9kaXIvZGwubyIgLW8gIiR0ZXN0X2Rpci90ZXN0Ig0KIiR0ZXN0X2Rpci90ZXN0Ig0K
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+test_dir="$(mktemp -d "${TMPDIR:-/tmp}/carwithin-first-video.XXXXXX")"
+trap 'rm -rf "$test_dir"' EXIT
+xcrun clang -c Sources/CTDSCarKitCrypto/TDSCarKitCrypto.c -I Sources/CTDSCarKitCrypto/include -o "$test_dir/crypto.o"
+xcrun clang -c Sources/CTDSCarKitCrypto/DLSecp256k1.c -I Sources/CTDSCarKitCrypto/include -o "$test_dir/dl.o"
+xcrun swiftc -swift-version 5 -import-objc-header Sources/CTDSCarKitCrypto/include/TDSCarKitCrypto.h \
+  Sources/TDSCarKitCore/*.swift Sources/TDSCarKitCore/Vendor/BigInt/*.swift \
+  App/{CarPlayAudio,CarPlayMediaSession,MediaSockets}.swift Tools/FirstVideoSmoke.swift \
+  "$test_dir/crypto.o" "$test_dir/dl.o" -o "$test_dir/test"
+"$test_dir/test"

@@ -1,1 +1,22 @@
-IyDkuZ3lj7cgNSDlr7jku6rooajov57mjqXmraXpqqQNCg0KW0VuZ2xpc2hdKFJFQURNRS5lbi5tZCkgwrcgKirnroDkvZPkuK3mlocqKiDCtyBb6L+U5Zue6aG555uu6aaW6aG1XSguLi8uLi9SRUFETUUubWQpDQoNCueyvueugOeJiCBDYXJXaXRoaW4g5Y+q5pSv5oyB5LiA56eN5Luq6KGo6L6T5Ye677yaKirkuZ3lj7cgNSDlr7gqKu+8iDg0OMOXNDgwIEAgMzAgRlBT77yMSC4yNjQgQmFzZWxpbmXvvIxVRFAgNTAxMiAvIDUwMTPvvInjgILmtY/op4jlmajovpPlh7rnmoTov57mjqXmlrnlvI/op4Fb6aG555uu6aaW6aG1XSguLi8uLi9SRUFETUUubWQj5rWP6KeI5ZmoaHR0cGh0dHBzLeS4juWjsOmfsynjgIINCg0K5omA5pyJ5Luq6KGo5oqV5bGP6YO96KaB5rGCICoqaVBob25lIOWFiOWKoOWFpeS7quihqOiHqui6q+eahCBXaS1GaSoq77yI5bm25Zyo44CMV2ktRmkg5LiO572R57uc44CN5oiW44CMV2ktRmkg6aKE6K6+44CN5L+d5a2Y6K+l572R57uc77yJ44CC5aOw6Z+z6buY6K6k6LWwIGlQaG9uZSDmiazlo7DlmajmiJblt7Lov57mjqXnmoTok53niZnogLPmnLrvvI/lpLTnm5TvvIzop6bmjqflnKjmiYvmnLrnq6/lrozmiJDjgIINCg0KIyMg5Lmd5Y+3IDUg5a+45Luq6KGoDQoNCi0gKirpu5jorqQgSVAqKu+8mmAxOTIuMTY4LjEuMWDvvJvlnKjjgIzlvZPliY3ovpPlh7rjgI3pgInmi6njgIzkuZ3lj7cgNSDlr7jjgI3lkI7vvIzkuo7jgIzovpPlh7rorr7nva7jgI3noa7orqTku6rooaggSVDjgIINCi0gKirlt7LphY3lr7novabovoYqKu+8muWcqOOAjOiuvue9riDihpIg5Lmd5Y+36L2m6L6G6YWN5a+544CN5a6M5oiQ6JOd54mZ6YWN5a+55bm26YCJ5Lit6L2m6L6G5ZCO77yM5Y+v6Ieq5Yqo5ZSk6YaS5Luq6KGo44CB5a+86Iiq5byA5aeL5ZCO56Gu6K6k44CB5aSx6IGU5ZCO5oGi5aSN5oqV5bGP44CCDQotICoq5pyq6YWN5a+56L2m6L6GKirvvJrlhYjlnKggQ2FyV2l0aGluIOeCueOAjOWQr+WKqOacrOacuiBDYXJQbGF544CN77yb6Iul5rKh5pyJ55S76Z2i77yM5L+d5oyBIENhcldpdGhpbiDov5DooYzvvIzlho3liLDkuZ3lj7flh7rooYzlvIDlkK/mipXlsY/lr7zoiKrjgILku6rooajlh7rnlLvlkI7lj6/liJLmjonmiJbliIfotbDkuZ3lj7flh7rooYzvvIjmmK/lkKbpnIDkv53nlZnlkI7lj7Dlm6Dlm7rku7blnovlj7fogIzlvILvvInjgIINCi0g5bey6aqM6K+B6ZSB5bGP5pu05paw5LiO56a76L2m5ZCO6Ieq5Yqo5oGi5aSN5oqV5bGP77yb5pSv5oyB5ZCI5oiQ5Y+v6YCJ55qEIEJNUyDnlLXmsaDljaHniYfvvIzor6bop4EgW+S5neWPtyBCTVMg5pi+56S66K+05piOXSguLi9uaW5lYm90LWJtcy1kaXNwbGF5Lm1kKeOAgg0KDQojIyDnq6/lj6PljaDnlKjmjpLpmpwNCg0K5LiN6KaB5YWI6K6p5Lmd5Y+35Ye66KGM5Y2g55So5oqV5bGP56uv5Y+j5YaN5ZCv5YqoIENhcldpdGhpbuOAguiLpeaPkOekuiBg57uR5a6aIOKApjo1MDEyIOWksei0pe+8mkFkZHJlc3MgYWxyZWFkeSBpbiB1c2UgKGVycm5vIDQ4KWDvvJoNCg0KMS4g5YGc5q2iIENhcldpdGhpbu+8mw0KMi4g5b275bqV6YCA5Ye65Lmd5Y+35Ye66KGM5oqV5bGP5a+86Iiq5Y+K5YW25LuW5oqV5bGPIEFwcO+8mw0KMy4g5oyJ44CM5YWIIENhcldpdGhpbuOAgeWQjuS5neWPt+WHuuihjOOAjeeahOmhuuW6j+mHjeivleOAgg0K
+# 九号 5 寸仪表连接步骤
+
+[English](README.en.md) · **简体中文** · [返回项目首页](../../README.md)
+
+精简版 CarWithin 只支持一种仪表输出：**九号 5 寸**（848×480 @ 30 FPS，H.264 Baseline，UDP 5012 / 5013）。浏览器输出的连接方式见[项目首页](../../README.md#浏览器httphttps-与声音)。
+
+所有仪表投屏都要求 **iPhone 先加入仪表自身的 Wi-Fi**（并在「Wi-Fi 与网络」或「Wi-Fi 预设」保存该网络）。声音默认走 iPhone 扬声器或已连接的蓝牙耳机／头盔，触控在手机端完成。
+
+## 九号 5 寸仪表
+
+- **默认 IP**：`192.168.1.1`；在「当前输出」选择「九号 5 寸」后，于「输出设置」确认仪表 IP。
+- **已配对车辆**：在「设置 → 九号车辆配对」完成蓝牙配对并选中车辆后，可自动唤醒仪表、导航开始后确认、失联后恢复投屏。
+- **未配对车辆**：先在 CarWithin 点「启动本机 CarPlay」；若没有画面，保持 CarWithin 运行，再到九号出行开启投屏导航。仪表出画后可划掉或切走九号出行（是否需保留后台因固件型号而异）。
+- 已验证锁屏更新与离车后自动恢复投屏；支持合成可选的 BMS 电池卡片，详见 [九号 BMS 显示说明](../ninebot-bms-display.md)。
+
+## 端口占用排障
+
+不要先让九号出行占用投屏端口再启动 CarWithin。若提示 `绑定 …:5012 失败：Address already in use (errno 48)`：
+
+1. 停止 CarWithin；
+2. 彻底退出九号出行投屏导航及其他投屏 App；
+3. 按「先 CarWithin、后九号出行」的顺序重试。

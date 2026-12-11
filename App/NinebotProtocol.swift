@@ -1,1 +1,166 @@
-Ly8gQWRhcHRlZCBmcm9tIHhtejI4L25pbmVib3RfcHJvLg0KaW1wb3J0IEZvdW5kYXRpb24NCg0KZmluYWwgY2xhc3MgTmluZWJvdEgyNjRQYWNrZXRpemVyIHsNCiAgICBzdGF0aWMgbGV0IHZpZGVvUG9ydDogVUludDE2ID0gNTAxMg0KICAgIHN0YXRpYyBsZXQgY29udHJvbFBvcnQ6IFVJbnQxNiA9IDUwMTMNCiAgICBzdGF0aWMgbGV0IGhlYWRlclNpemUgPSAyMA0KICAgIHN0YXRpYyBsZXQgY2h1bmtTaXplID0gMV8zODANCg0KICAgIHByaXZhdGUgc3RhdGljIGxldCBzZXF1ZW5jZUxvY2sgPSBOU0xvY2soKQ0KICAgIHByaXZhdGUgc3RhdGljIHZhciBuZXh0U2VxdWVuY2U6IFVJbnQxNiA9IDANCg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgdGFrZVNlcXVlbmNlKCkgLT4gVUludDE2IHsNCiAgICAgICAgc2VxdWVuY2VMb2NrLmxvY2soKQ0KICAgICAgICBkZWZlciB7IHNlcXVlbmNlTG9jay51bmxvY2soKSB9DQogICAgICAgIGxldCB2YWx1ZSA9IG5leHRTZXF1ZW5jZQ0KICAgICAgICBuZXh0U2VxdWVuY2UgJis9IDENCiAgICAgICAgcmV0dXJuIHZhbHVlDQogICAgfQ0KDQogICAgZnVuYyBwYWNrZXRzKGZvciBhbm5leEI6IERhdGEsIHRpbWVzdGFtcE1pbGxpc2Vjb25kczogVUludDMyLCBpc0tleWZyYW1lOiBCb29sLCByZXBlYXRLZXlmcmFtZTogQm9vbCkgLT4gW0RhdGFdIHsNCiAgICAgICAgZ3VhcmQgIWFubmV4Qi5pc0VtcHR5IGVsc2UgeyByZXR1cm4gW10gfQ0KICAgICAgICB2YXIgcmVzdWx0OiBbRGF0YV0gPSBbXQ0KICAgICAgICBsZXQgY29waWVzID0gaXNLZXlmcmFtZSAmJiByZXBlYXRLZXlmcmFtZSA/IDIgOiAxDQogICAgICAgIGZvciBfIGluIDAuLjxjb3BpZXMgew0KICAgICAgICAgICAgdmFyIG9mZnNldCA9IDANCiAgICAgICAgICAgIHdoaWxlIG9mZnNldCA8IGFubmV4Qi5jb3VudCB7DQogICAgICAgICAgICAgICAgbGV0IGNvdW50ID0gbWluKFNlbGYuY2h1bmtTaXplLCBhbm5leEIuY291bnQgLSBvZmZzZXQpDQogICAgICAgICAgICAgICAgbGV0IGZpcnN0ID0gb2Zmc2V0ID09IDANCiAgICAgICAgICAgICAgICBsZXQgbGFzdCA9IG9mZnNldCArIGNvdW50ID09IGFubmV4Qi5jb3VudA0KICAgICAgICAgICAgICAgIHZhciBoZWFkZXIgPSBbVUludDhdKHJlcGVhdGluZzogMCwgY291bnQ6IFNlbGYuaGVhZGVyU2l6ZSkNCiAgICAgICAgICAgICAgICBoZWFkZXJbMF0gPSAweDkwDQogICAgICAgICAgICAgICAgaGVhZGVyWzFdID0gMHgyMCB8IChsYXN0ID8gMHg4MCA6IDApDQogICAgICAgICAgICAgICAgbGV0IHNlcXVlbmNlID0gU2VsZi50YWtlU2VxdWVuY2UoKQ0KICAgICAgICAgICAgICAgIGhlYWRlci53cml0ZUJFKHNlcXVlbmNlLCBhdDogMikNCiAgICAgICAgICAgICAgICBoZWFkZXIud3JpdGVCRSh0aW1lc3RhbXBNaWxsaXNlY29uZHMsIGF0OiA0KQ0KICAgICAgICAgICAgICAgIGhlYWRlclsxNV0gPSAxDQogICAgICAgICAgICAgICAgaGVhZGVyWzE3XSA9IChpc0tleWZyYW1lID8gMSA6IDIpIHwgKGZpcnN0ID8gMHgxMCA6IDApIHwgKGxhc3QgPyAweDA4IDogMCkNCiAgICAgICAgICAgICAgICBsZXQgdGltZXN0YW1wRXh0ZW5zaW9uID0gVUludDE2KHRpbWVzdGFtcE1pbGxpc2Vjb25kcyAmIDB4MDNmZikgfCAweDA0MDANCiAgICAgICAgICAgICAgICBoZWFkZXIud3JpdGVMRSh0aW1lc3RhbXBFeHRlbnNpb24sIGF0OiAxOCkNCg0KICAgICAgICAgICAgICAgIHZhciBwYWNrZXQgPSBEYXRhKGhlYWRlcikNCiAgICAgICAgICAgICAgICBwYWNrZXQuYXBwZW5kKGFubmV4Qi5zdWJkYXRhKGluOiBvZmZzZXQuLjwob2Zmc2V0ICsgY291bnQpKSkNCiAgICAgICAgICAgICAgICByZXN1bHQuYXBwZW5kKHBhY2tldCkNCiAgICAgICAgICAgICAgICBvZmZzZXQgKz0gY291bnQNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gcmVzdWx0DQogICAgfQ0KDQogICAgc3RhdGljIGZ1bmMgaGVhcnRiZWF0KGNvdW50ZXI6IFVJbnQzMikgLT4gRGF0YSB7DQogICAgICAgIHZhciBieXRlcyA9IFtVSW50OF0ocmVwZWF0aW5nOiAwLCBjb3VudDogMjApDQogICAgICAgIGJ5dGVzWzBdID0gMHg4NQ0KICAgICAgICBieXRlc1sxXSA9IDB4Y2MNCiAgICAgICAgYnl0ZXNbM10gPSA0DQogICAgICAgIGJ5dGVzLndyaXRlTEUoY291bnRlciwgYXQ6IDEyKQ0KICAgICAgICBieXRlc1sxNl0gPSAyDQogICAgICAgIHJldHVybiBEYXRhKGJ5dGVzKQ0KICAgIH0NCg0KICAgIHN0YXRpYyBsZXQgYnllID0gRGF0YShbMHg4MCwgMHhjYiwgMHgwMCwgMHgwMF0pDQoNCiAgICBzdGF0aWMgZnVuYyBoZWFydGJlYXRSZXBseUNvdW50ZXIoXyBkYXRhOiBEYXRhKSAtPiBVSW50MzI/IHsNCiAgICAgICAgbGV0IGJ5dGVzID0gW1VJbnQ4XShkYXRhKQ0KICAgICAgICBndWFyZCBieXRlcy5jb3VudCA9PSAyMCwNCiAgICAgICAgICAgICAgYnl0ZXNbMF0gPT0gMHg4NSwgYnl0ZXNbMV0gPT0gMHhjYywgYnl0ZXNbMl0gPT0gMCwgYnl0ZXNbM10gPT0gNCwNCiAgICAgICAgICAgICAgYnl0ZXNbNF0gPT0gMCwgYnl0ZXNbNV0gPT0gMCwgYnl0ZXNbNl0gPT0gMCwgYnl0ZXNbN10gPT0gMSwNCiAgICAgICAgICAgICAgYnl0ZXNbOF0gPT0gMCwgYnl0ZXNbOV0gPT0gMCwgYnl0ZXNbMTBdID09IDAsIGJ5dGVzWzExXSA9PSAwLA0KICAgICAgICAgICAgICBieXRlc1sxNl0gPT0gMiwgYnl0ZXNbMTddID09IDAsIGJ5dGVzWzE4XSA9PSAwLCBieXRlc1sxOV0gPT0gMCBlbHNlIHsNCiAgICAgICAgICAgIHJldHVybiBuaWwNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gYnl0ZXMucmVhZExFMzIoYXQ6IDEyKQ0KICAgIH0NCn0NCg0KZW51bSBIMjY0QW5uZXhCIHsNCiAgICBzdGF0aWMgZnVuYyBjb252ZXJ0RnJvbUFWQ0MoXyBkYXRhOiBEYXRhKSB0aHJvd3MgLT4gRGF0YSB7DQogICAgICAgIGxldCBieXRlcyA9IFtVSW50OF0oZGF0YSkNCiAgICAgICAgZ3VhcmQgIWJ5dGVzLmlzRW1wdHkgZWxzZSB7IHJldHVybiBkYXRhIH0NCiAgICAgICAgLy8gVmlkZW9Ub29sYm94IOi+k+WHuuWni+e7iOaYryBBVkND44CC5LiN6IO955SoIuW8gOWktOWDj+i1t+Wni+eggSLmnaXnjJzmoLzlvI/vvJoNCiAgICAgICAgLy8g6ZW/5bqmIDI1NuKAkzUxMSDlrZfoioLnmoQgTkFM77yM5YW2IDQg5a2X6IqC6ZW/5bqm5YmN57yA5pivIDAwIDAwIDAxIHh477yM5Lya6KKr6K+v5Yik5oiQIEFubmV4LUINCiAgICAgICAgLy8g6ICM5Y6f5qC35Y+R5Ye677yM5Luq6KGo6Kej5Ye65o2f5Z2P55qEIFAg5bin77yM6KGo546w5Li66YeN5b2x44CB5ouW5b2x5ZKM5Y2h6aG/44CCDQoNCiAgICAgICAgdmFyIHJlc3VsdCA9IERhdGEoKQ0KICAgICAgICByZXN1bHQucmVzZXJ2ZUNhcGFjaXR5KGJ5dGVzLmNvdW50ICsgMTYpDQogICAgICAgIHZhciBpbmRleCA9IDANCiAgICAgICAgd2hpbGUgaW5kZXggPCBieXRlcy5jb3VudCB7DQogICAgICAgICAgICBndWFyZCBieXRlcy5jb3VudCAtIGluZGV4ID49IDQgZWxzZSB7IHRocm93IE5pbmVib3RQcm90b2NvbEVycm9yLmluY29tcGxldGVBVkNDTGVuZ3RoIH0NCiAgICAgICAgICAgIGxldCBzaXplID0gSW50KGJ5dGVzLnJlYWRCRTMyKGF0OiBpbmRleCkpDQogICAgICAgICAgICBpbmRleCArPSA0DQogICAgICAgICAgICBndWFyZCBzaXplID4gMCwgc2l6ZSA8PSBieXRlcy5jb3VudCAtIGluZGV4IGVsc2UgeyB0aHJvdyBOaW5lYm90UHJvdG9jb2xFcnJvci51bmtub3duSDI2NEZyYW1pbmcgfQ0KICAgICAgICAgICAgcmVzdWx0LmFwcGVuZChjb250ZW50c09mOiBbMCwgMCwgMCwgMV0pDQogICAgICAgICAgICByZXN1bHQuYXBwZW5kKGNvbnRlbnRzT2Y6IGJ5dGVzW2luZGV4Li48KGluZGV4ICsgc2l6ZSldKQ0KICAgICAgICAgICAgaW5kZXggKz0gc2l6ZQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiByZXN1bHQNCiAgICB9DQoNCiAgICBzdGF0aWMgZnVuYyBjb250YWluc05BTCh0eXBlOiBVSW50OCwgaW4gZGF0YTogRGF0YSkgLT4gQm9vbCB7DQogICAgICAgIGxldCBieXRlcyA9IFtVSW50OF0oZGF0YSkNCiAgICAgICAgZ3VhcmQgYnl0ZXMuY291bnQgPj0gNCBlbHNlIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgZm9yIGluZGV4IGluIDAuLjwoYnl0ZXMuY291bnQgLSAzKSB7DQogICAgICAgICAgICBsZXQgbGVuZ3RoID0gc3RhcnRDb2RlTGVuZ3RoKGluOiBieXRlcywgYXQ6IGluZGV4KQ0KICAgICAgICAgICAgaWYgbGVuZ3RoID4gMCwgaW5kZXggKyBsZW5ndGggPCBieXRlcy5jb3VudCwNCiAgICAgICAgICAgICAgIGJ5dGVzW2luZGV4ICsgbGVuZ3RoXSAmIDB4MWYgPT0gdHlwZSB7IHJldHVybiB0cnVlIH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gZmFsc2UNCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIHN0YXJ0Q29kZUxlbmd0aChpbiBieXRlczogW1VJbnQ4XSwgYXQgaW5kZXg6IEludCkgLT4gSW50IHsNCiAgICAgICAgZ3VhcmQgaW5kZXggKyAyIDwgYnl0ZXMuY291bnQsIGJ5dGVzW2luZGV4XSA9PSAwLCBieXRlc1tpbmRleCArIDFdID09IDAgZWxzZSB7IHJldHVybiAwIH0NCiAgICAgICAgaWYgYnl0ZXNbaW5kZXggKyAyXSA9PSAxIHsgcmV0dXJuIDMgfQ0KICAgICAgICBpZiBpbmRleCArIDMgPCBieXRlcy5jb3VudCwgYnl0ZXNbaW5kZXggKyAyXSA9PSAwLCBieXRlc1tpbmRleCArIDNdID09IDEgeyByZXR1cm4gNCB9DQogICAgICAgIHJldHVybiAwDQogICAgfQ0KfQ0KDQplbnVtIE5pbmVib3RQcm90b2NvbEVycm9yOiBMb2NhbGl6ZWRFcnJvciB7DQogICAgY2FzZSBpbmNvbXBsZXRlQVZDQ0xlbmd0aA0KICAgIGNhc2UgdW5rbm93bkgyNjRGcmFtaW5nDQoNCiAgICB2YXIgZXJyb3JEZXNjcmlwdGlvbjogU3RyaW5nPyB7DQogICAgICAgIHN3aXRjaCBzZWxmIHsNCiAgICAgICAgY2FzZSAuaW5jb21wbGV0ZUFWQ0NMZW5ndGg6IENXTCgiSC4yNjQg6ZW/5bqm5YmN57yA5LiN5a6M5pW0IikNCiAgICAgICAgY2FzZSAudW5rbm93bkgyNjRGcmFtaW5nOiBDV0woIuacquefpSBILjI2NCDlsIHoo4UiKQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQpwcml2YXRlIGV4dGVuc2lvbiBBcnJheSB3aGVyZSBFbGVtZW50ID09IFVJbnQ4IHsNCiAgICBtdXRhdGluZyBmdW5jIHdyaXRlQkUoXyB2YWx1ZTogVUludDE2LCBhdCBpbmRleDogSW50KSB7DQogICAgICAgIHNlbGZbaW5kZXhdID0gVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiB2YWx1ZSA+PiA4KQ0KICAgICAgICBzZWxmW2luZGV4ICsgMV0gPSBVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IHZhbHVlKQ0KICAgIH0NCg0KICAgIG11dGF0aW5nIGZ1bmMgd3JpdGVCRShfIHZhbHVlOiBVSW50MzIsIGF0IGluZGV4OiBJbnQpIHsNCiAgICAgICAgZm9yIG9mZnNldCBpbiAwLi48NCB7DQogICAgICAgICAgICBzZWxmW2luZGV4ICsgb2Zmc2V0XSA9IFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogdmFsdWUgPj4gVUludDMyKDI0IC0gb2Zmc2V0ICogOCkpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBtdXRhdGluZyBmdW5jIHdyaXRlTEUoXyB2YWx1ZTogVUludDE2LCBhdCBpbmRleDogSW50KSB7DQogICAgICAgIHNlbGZbaW5kZXhdID0gVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiB2YWx1ZSkNCiAgICAgICAgc2VsZltpbmRleCArIDFdID0gVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiB2YWx1ZSA+PiA4KQ0KICAgIH0NCg0KICAgIG11dGF0aW5nIGZ1bmMgd3JpdGVMRShfIHZhbHVlOiBVSW50MzIsIGF0IGluZGV4OiBJbnQpIHsNCiAgICAgICAgZm9yIG9mZnNldCBpbiAwLi48NCB7DQogICAgICAgICAgICBzZWxmW2luZGV4ICsgb2Zmc2V0XSA9IFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogdmFsdWUgPj4gVUludDMyKG9mZnNldCAqIDgpKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgZnVuYyByZWFkQkUzMihhdCBpbmRleDogSW50KSAtPiBVSW50MzIgew0KICAgICAgICAoVUludDMyKHNlbGZbaW5kZXhdKSA8PCAyNCkgfA0KICAgICAgICAoVUludDMyKHNlbGZbaW5kZXggKyAxXSkgPDwgMTYpIHwNCiAgICAgICAgKFVJbnQzMihzZWxmW2luZGV4ICsgMl0pIDw8IDgpIHwNCiAgICAgICAgVUludDMyKHNlbGZbaW5kZXggKyAzXSkNCiAgICB9DQoNCiAgICBmdW5jIHJlYWRMRTMyKGF0IGluZGV4OiBJbnQpIC0+IFVJbnQzMiB7DQogICAgICAgIFVJbnQzMihzZWxmW2luZGV4XSkgfA0KICAgICAgICAoVUludDMyKHNlbGZbaW5kZXggKyAxXSkgPDwgOCkgfA0KICAgICAgICAoVUludDMyKHNlbGZbaW5kZXggKyAyXSkgPDwgMTYpIHwNCiAgICAgICAgKFVJbnQzMihzZWxmW2luZGV4ICsgM10pIDw8IDI0KQ0KICAgIH0NCn0NCg==
+// Adapted from xmz28/ninebot_pro.
+import Foundation
+
+final class NinebotH264Packetizer {
+    static let videoPort: UInt16 = 5012
+    static let controlPort: UInt16 = 5013
+    static let headerSize = 20
+    static let chunkSize = 1_380
+
+    private static let sequenceLock = NSLock()
+    private static var nextSequence: UInt16 = 0
+
+    private static func takeSequence() -> UInt16 {
+        sequenceLock.lock()
+        defer { sequenceLock.unlock() }
+        let value = nextSequence
+        nextSequence &+= 1
+        return value
+    }
+
+    func packets(for annexB: Data, timestampMilliseconds: UInt32, isKeyframe: Bool, repeatKeyframe: Bool) -> [Data] {
+        guard !annexB.isEmpty else { return [] }
+        var result: [Data] = []
+        let copies = isKeyframe && repeatKeyframe ? 2 : 1
+        for _ in 0..<copies {
+            var offset = 0
+            while offset < annexB.count {
+                let count = min(Self.chunkSize, annexB.count - offset)
+                let first = offset == 0
+                let last = offset + count == annexB.count
+                var header = [UInt8](repeating: 0, count: Self.headerSize)
+                header[0] = 0x90
+                header[1] = 0x20 | (last ? 0x80 : 0)
+                let sequence = Self.takeSequence()
+                header.writeBE(sequence, at: 2)
+                header.writeBE(timestampMilliseconds, at: 4)
+                header[15] = 1
+                header[17] = (isKeyframe ? 1 : 2) | (first ? 0x10 : 0) | (last ? 0x08 : 0)
+                let timestampExtension = UInt16(timestampMilliseconds & 0x03ff) | 0x0400
+                header.writeLE(timestampExtension, at: 18)
+
+                var packet = Data(header)
+                packet.append(annexB.subdata(in: offset..<(offset + count)))
+                result.append(packet)
+                offset += count
+            }
+        }
+        return result
+    }
+
+    static func heartbeat(counter: UInt32) -> Data {
+        var bytes = [UInt8](repeating: 0, count: 20)
+        bytes[0] = 0x85
+        bytes[1] = 0xcc
+        bytes[3] = 4
+        bytes.writeLE(counter, at: 12)
+        bytes[16] = 2
+        return Data(bytes)
+    }
+
+    static let bye = Data([0x80, 0xcb, 0x00, 0x00])
+
+    static func heartbeatReplyCounter(_ data: Data) -> UInt32? {
+        let bytes = [UInt8](data)
+        guard bytes.count == 20,
+              bytes[0] == 0x85, bytes[1] == 0xcc, bytes[2] == 0, bytes[3] == 4,
+              bytes[4] == 0, bytes[5] == 0, bytes[6] == 0, bytes[7] == 1,
+              bytes[8] == 0, bytes[9] == 0, bytes[10] == 0, bytes[11] == 0,
+              bytes[16] == 2, bytes[17] == 0, bytes[18] == 0, bytes[19] == 0 else {
+            return nil
+        }
+        return bytes.readLE32(at: 12)
+    }
+}
+
+enum H264AnnexB {
+    static func convertFromAVCC(_ data: Data) throws -> Data {
+        let bytes = [UInt8](data)
+        guard !bytes.isEmpty else { return data }
+        // VideoToolbox 输出始终是 AVCC。不能用"开头像起始码"来猜格式：
+        // 长度 256–511 字节的 NAL，其 4 字节长度前缀是 00 00 01 xx，会被误判成 Annex-B
+        // 而原样发出，仪表解出损坏的 P 帧，表现为重影、拖影和卡顿。
+
+        var result = Data()
+        result.reserveCapacity(bytes.count + 16)
+        var index = 0
+        while index < bytes.count {
+            guard bytes.count - index >= 4 else { throw NinebotProtocolError.incompleteAVCCLength }
+            let size = Int(bytes.readBE32(at: index))
+            index += 4
+            guard size > 0, size <= bytes.count - index else { throw NinebotProtocolError.unknownH264Framing }
+            result.append(contentsOf: [0, 0, 0, 1])
+            result.append(contentsOf: bytes[index..<(index + size)])
+            index += size
+        }
+        return result
+    }
+
+    static func containsNAL(type: UInt8, in data: Data) -> Bool {
+        let bytes = [UInt8](data)
+        guard bytes.count >= 4 else { return false }
+        for index in 0..<(bytes.count - 3) {
+            let length = startCodeLength(in: bytes, at: index)
+            if length > 0, index + length < bytes.count,
+               bytes[index + length] & 0x1f == type { return true }
+        }
+        return false
+    }
+
+    private static func startCodeLength(in bytes: [UInt8], at index: Int) -> Int {
+        guard index + 2 < bytes.count, bytes[index] == 0, bytes[index + 1] == 0 else { return 0 }
+        if bytes[index + 2] == 1 { return 3 }
+        if index + 3 < bytes.count, bytes[index + 2] == 0, bytes[index + 3] == 1 { return 4 }
+        return 0
+    }
+}
+
+enum NinebotProtocolError: LocalizedError {
+    case incompleteAVCCLength
+    case unknownH264Framing
+
+    var errorDescription: String? {
+        switch self {
+        case .incompleteAVCCLength: CWL("H.264 长度前缀不完整")
+        case .unknownH264Framing: CWL("未知 H.264 封装")
+        }
+    }
+}
+
+private extension Array where Element == UInt8 {
+    mutating func writeBE(_ value: UInt16, at index: Int) {
+        self[index] = UInt8(truncatingIfNeeded: value >> 8)
+        self[index + 1] = UInt8(truncatingIfNeeded: value)
+    }
+
+    mutating func writeBE(_ value: UInt32, at index: Int) {
+        for offset in 0..<4 {
+            self[index + offset] = UInt8(truncatingIfNeeded: value >> UInt32(24 - offset * 8))
+        }
+    }
+
+    mutating func writeLE(_ value: UInt16, at index: Int) {
+        self[index] = UInt8(truncatingIfNeeded: value)
+        self[index + 1] = UInt8(truncatingIfNeeded: value >> 8)
+    }
+
+    mutating func writeLE(_ value: UInt32, at index: Int) {
+        for offset in 0..<4 {
+            self[index + offset] = UInt8(truncatingIfNeeded: value >> UInt32(offset * 8))
+        }
+    }
+
+    func readBE32(at index: Int) -> UInt32 {
+        (UInt32(self[index]) << 24) |
+        (UInt32(self[index + 1]) << 16) |
+        (UInt32(self[index + 2]) << 8) |
+        UInt32(self[index + 3])
+    }
+
+    func readLE32(at index: Int) -> UInt32 {
+        UInt32(self[index]) |
+        (UInt32(self[index + 1]) << 8) |
+        (UInt32(self[index + 2]) << 16) |
+        (UInt32(self[index + 3]) << 24)
+    }
+}

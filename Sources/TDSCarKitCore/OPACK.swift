@@ -1,1 +1,48 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIFN1YnNldCB1c2VkIGJ5IEJMRSBpZGVudGlmaWNhdGlvbiBhbmQgV2ktRmkgaGFuZG9mZiBkaWN0aW9uYXJpZXMuDQovLy8gUmVmZXJlbmNlLWZyZWUgZW5jb2RpbmcgZGVsaWJlcmF0ZWx5IGF2b2lkcyBhbiBvYmplY3QtY2FjaGUgZGVwZW5kZW5jeS4NCnB1YmxpYyBpbmRpcmVjdCBlbnVtIE9QQUNLVmFsdWUgew0KICAgIGNhc2UgYm9vbChCb29sKSwgdWludChVSW50NjQpLCBzdHJpbmcoU3RyaW5nKSwgZGF0YShEYXRhKSwgYXJyYXkoW09QQUNLVmFsdWVdKSwgZGljdGlvbmFyeShbU3RyaW5nOiBPUEFDS1ZhbHVlXSkNCn0NCnB1YmxpYyBlbnVtIE9QQUNLIHsNCiAgICBwdWJsaWMgc3RhdGljIGZ1bmMgZW5jb2RlKF8gdmFsdWU6IE9QQUNLVmFsdWUpIHRocm93cyAtPiBEYXRhIHsgdHJ5IGVuY29kZSh2YWx1ZSwgZGVwdGg6IDApIH0NCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIGVuY29kZShfIHZhbHVlOiBPUEFDS1ZhbHVlLCBkZXB0aDogSW50KSB0aHJvd3MgLT4gRGF0YSB7DQogICAgICAgIGd1YXJkIGRlcHRoIDw9IDMyIGVsc2UgeyB0aHJvdyBQcm90b2NvbEVycm9yLmxpbWl0RXhjZWVkZWQoIk9QQUNLIG5lc3RpbmciKSB9DQogICAgICAgIHN3aXRjaCB2YWx1ZSB7DQogICAgICAgIGNhc2UgLmJvb2wobGV0IHZhbHVlKTogcmV0dXJuIERhdGEoW3ZhbHVlID8gMSA6IDJdKQ0KICAgICAgICBjYXNlIC51aW50KGxldCB2YWx1ZSk6DQogICAgICAgICAgICBpZiB2YWx1ZSA8PSAzOSB7IHJldHVybiBEYXRhKFtVSW50OCh2YWx1ZSkgKyA4XSkgfQ0KICAgICAgICAgICAgbGV0IGNvdW50ID0gdmFsdWUgPD0gMHhmZiA/IDEgOiB2YWx1ZSA8PSAweGZmZmYgPyAyIDogdmFsdWUgPD0gMHhmZmZmZmZmZiA/IDQgOiA4DQogICAgICAgICAgICB2YXIgZGF0YSA9IERhdGEoW2NvdW50ID09IDEgPyAweDMwIDogY291bnQgPT0gMiA/IDB4MzEgOiBjb3VudCA9PSA0ID8gMHgzMiA6IDB4MzNdKQ0KICAgICAgICAgICAgZm9yIGluZGV4IGluIDAuLjxjb3VudCB7IGRhdGEuYXBwZW5kKFVJbnQ4KHRydW5jYXRpbmdJZk5lZWRlZDogdmFsdWUgPj4gKGluZGV4ICogOCkpKSB9DQogICAgICAgICAgICByZXR1cm4gZGF0YQ0KICAgICAgICBjYXNlIC5zdHJpbmcobGV0IHRleHQpOiByZXR1cm4gdHJ5IGJ5dGVzKERhdGEodGV4dC51dGY4KSwgc2hvcnRCYXNlOiAweDQwLCBsb25nQmFzZTogMHg2MCkNCiAgICAgICAgY2FzZSAuZGF0YShsZXQgZGF0YSk6IHJldHVybiB0cnkgYnl0ZXMoZGF0YSwgc2hvcnRCYXNlOiAweDcwLCBsb25nQmFzZTogMHg5MCkNCiAgICAgICAgY2FzZSAuYXJyYXkobGV0IHZhbHVlcyk6DQogICAgICAgICAgICBndWFyZCB2YWx1ZXMuY291bnQgPD0gMTAyNCBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5saW1pdEV4Y2VlZGVkKCJPUEFDSyBhcnJheSIpIH0NCiAgICAgICAgICAgIHZhciBkYXRhID0gRGF0YShbMHhkMCArIFVJbnQ4KG1pbih2YWx1ZXMuY291bnQsIDE1KSldKQ0KICAgICAgICAgICAgZm9yIHZhbHVlIGluIHZhbHVlcyB7IGRhdGEuYXBwZW5kKHRyeSBlbmNvZGUodmFsdWUsIGRlcHRoOiBkZXB0aCArIDEpKSB9DQogICAgICAgICAgICBpZiB2YWx1ZXMuY291bnQgPj0gMTUgeyBkYXRhLmFwcGVuZCgzKSB9OyByZXR1cm4gZGF0YQ0KICAgICAgICBjYXNlIC5kaWN0aW9uYXJ5KGxldCB2YWx1ZXMpOg0KICAgICAgICAgICAgZ3VhcmQgdmFsdWVzLmNvdW50IDw9IDEwMjQgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubGltaXRFeGNlZWRlZCgiT1BBQ0sgZGljdGlvbmFyeSIpIH0NCiAgICAgICAgICAgIHZhciBkYXRhID0gRGF0YShbMHhlMCArIFVJbnQ4KG1pbih2YWx1ZXMuY291bnQsIDE1KSldKQ0KICAgICAgICAgICAgZm9yIGtleSBpbiB2YWx1ZXMua2V5cy5zb3J0ZWQoKSB7DQogICAgICAgICAgICAgICAgZGF0YS5hcHBlbmQodHJ5IGVuY29kZSguc3RyaW5nKGtleSksIGRlcHRoOiBkZXB0aCArIDEpKQ0KICAgICAgICAgICAgICAgIGRhdGEuYXBwZW5kKHRyeSBlbmNvZGUodmFsdWVzW2tleV0hLCBkZXB0aDogZGVwdGggKyAxKSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIHZhbHVlcy5jb3VudCA+PSAxNSB7IGRhdGEuYXBwZW5kKDMpIH07IHJldHVybiBkYXRhDQogICAgICAgIH0NCiAgICB9DQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBieXRlcyhfIHZhbHVlOiBEYXRhLCBzaG9ydEJhc2U6IFVJbnQ4LCBsb25nQmFzZTogVUludDgpIHRocm93cyAtPiBEYXRhIHsNCiAgICAgICAgZ3VhcmQgdmFsdWUuY291bnQgPD0gNjU1MzYgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubGltaXRFeGNlZWRlZCgiT1BBQ0sgYnl0ZSBzdHJpbmciKSB9DQogICAgICAgIHZhciBvdXRwdXQgPSBEYXRhKCkNCiAgICAgICAgaWYgdmFsdWUuY291bnQgPD0gMzIgeyBvdXRwdXQuYXBwZW5kKHNob3J0QmFzZSArIFVJbnQ4KHZhbHVlLmNvdW50KSkgfQ0KICAgICAgICBlbHNlIHsNCiAgICAgICAgICAgIGxldCBjb3VudCA9IHZhbHVlLmNvdW50IDw9IDI1NSA/IDEgOiB2YWx1ZS5jb3VudCA8PSA2NTUzNSA/IDIgOiA0DQogICAgICAgICAgICBvdXRwdXQuYXBwZW5kKGxvbmdCYXNlICsgVUludDgoY291bnQgPT0gNCA/IDMgOiBjb3VudCkpDQogICAgICAgICAgICBmb3IgaW5kZXggaW4gMC4uPGNvdW50IHsgb3V0cHV0LmFwcGVuZChVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IHZhbHVlLmNvdW50ID4+ICg4ICogaW5kZXgpKSkgfQ0KICAgICAgICB9DQogICAgICAgIG91dHB1dC5hcHBlbmQodmFsdWUpOyByZXR1cm4gb3V0cHV0DQogICAgfQ0KfQ0K
+import Foundation
+
+/// Subset used by BLE identification and Wi-Fi handoff dictionaries.
+/// Reference-free encoding deliberately avoids an object-cache dependency.
+public indirect enum OPACKValue {
+    case bool(Bool), uint(UInt64), string(String), data(Data), array([OPACKValue]), dictionary([String: OPACKValue])
+}
+public enum OPACK {
+    public static func encode(_ value: OPACKValue) throws -> Data { try encode(value, depth: 0) }
+    private static func encode(_ value: OPACKValue, depth: Int) throws -> Data {
+        guard depth <= 32 else { throw ProtocolError.limitExceeded("OPACK nesting") }
+        switch value {
+        case .bool(let value): return Data([value ? 1 : 2])
+        case .uint(let value):
+            if value <= 39 { return Data([UInt8(value) + 8]) }
+            let count = value <= 0xff ? 1 : value <= 0xffff ? 2 : value <= 0xffffffff ? 4 : 8
+            var data = Data([count == 1 ? 0x30 : count == 2 ? 0x31 : count == 4 ? 0x32 : 0x33])
+            for index in 0..<count { data.append(UInt8(truncatingIfNeeded: value >> (index * 8))) }
+            return data
+        case .string(let text): return try bytes(Data(text.utf8), shortBase: 0x40, longBase: 0x60)
+        case .data(let data): return try bytes(data, shortBase: 0x70, longBase: 0x90)
+        case .array(let values):
+            guard values.count <= 1024 else { throw ProtocolError.limitExceeded("OPACK array") }
+            var data = Data([0xd0 + UInt8(min(values.count, 15))])
+            for value in values { data.append(try encode(value, depth: depth + 1)) }
+            if values.count >= 15 { data.append(3) }; return data
+        case .dictionary(let values):
+            guard values.count <= 1024 else { throw ProtocolError.limitExceeded("OPACK dictionary") }
+            var data = Data([0xe0 + UInt8(min(values.count, 15))])
+            for key in values.keys.sorted() {
+                data.append(try encode(.string(key), depth: depth + 1))
+                data.append(try encode(values[key]!, depth: depth + 1))
+            }
+            if values.count >= 15 { data.append(3) }; return data
+        }
+    }
+    private static func bytes(_ value: Data, shortBase: UInt8, longBase: UInt8) throws -> Data {
+        guard value.count <= 65536 else { throw ProtocolError.limitExceeded("OPACK byte string") }
+        var output = Data()
+        if value.count <= 32 { output.append(shortBase + UInt8(value.count)) }
+        else {
+            let count = value.count <= 255 ? 1 : value.count <= 65535 ? 2 : 4
+            output.append(longBase + UInt8(count == 4 ? 3 : count))
+            for index in 0..<count { output.append(UInt8(truncatingIfNeeded: value.count >> (8 * index))) }
+        }
+        output.append(value); return output
+    }
+}

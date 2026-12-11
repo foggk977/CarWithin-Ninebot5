@@ -1,1 +1,395 @@
-aW1wb3J0IFVJS2l0DQoNCi8vLyBBIHB1bGwtZG93biBjaG9pY2Ugd2l0aCB0aGUgc3Vic2V0IG9mIHRoZSBVSVNlZ21lbnRlZENvbnRyb2wgQVBJIHRoZSBhcHAgdXNlcywgc28gYSBzZXR0aW5nIGNhbg0KLy8vIHN3aXRjaCBmcm9tIHNlZ21lbnRzIHRvIGEgbWVudSB3aXRob3V0IHRvdWNoaW5nIHRoZSBjb2RlIHRoYXQgcmVhZHMgaXQuDQpmaW5hbCBjbGFzcyBDaG9pY2VNZW51OiBVSUNvbnRyb2wgew0KICAgIHN0cnVjdCBHcm91cCB7DQogICAgICAgIGxldCB0aXRsZTogU3RyaW5nDQogICAgICAgIGxldCBpbmRpY2VzOiBbSW50XQ0KICAgIH0NCiAgICAvLy8gR3JvdXBzIHJlZmVyZW5jZSB0aGUgb3JpZ2luYWwgZmxhdCBpbmRpY2VzLCBwcmVzZXJ2aW5nIGNhbGxlcnMgYW5kIHNhdmVkIHNlbGVjdGlvbnMuDQogICAgdmFyIGxlYWRpbmdHcm91cHM6IFtHcm91cF0gPSBbXSB7IGRpZFNldCB7IHJlZnJlc2goKSB9IH0NCiAgICB2YXIgZ3JvdXBzOiBbR3JvdXBdID0gW10geyBkaWRTZXQgeyByZWZyZXNoKCkgfSB9DQogICAgcHJpdmF0ZSB2YXIgaXRlbXM6IFtTdHJpbmddDQogICAgcHJpdmF0ZSBsZXQgd3JhcHNUaXRsZTogQm9vbA0KICAgIHByaXZhdGUgdmFyIGFjY2Vzc29yeVdpZHRoTGltaXQ6IENHRmxvYXQgPSAuZ3JlYXRlc3RGaW5pdGVNYWduaXR1ZGUNCiAgICBwcml2YXRlIHZhciBkaXNhYmxlZEl0ZW1zID0gU2V0PEludD4oKQ0KICAgIHByaXZhdGUgbGV0IGJ1dHRvbiA9IFVJQnV0dG9uKHR5cGU6IC5zeXN0ZW0pDQogICAgdmFyIHNlbGVjdGVkU2VnbWVudEluZGV4OiBJbnQgPSAwIHsgZGlkU2V0IHsgcmVmcmVzaCgpIH0gfQ0KICAgIC8vLyBQb3NpdGlvbiBwaWNrZXJzIGNhbiByZWFwcGx5IHRoZSBzZWxlY3RlZCBjb3JuZXIgYWZ0ZXIgYSBmcmVlIGRyYWcuDQogICAgdmFyIHJlYXBwbGllc1NlbGVjdGlvbiA9IGZhbHNlDQogICAgdmFyIG51bWJlck9mU2VnbWVudHM6IEludCB7IGl0ZW1zLmNvdW50IH0NCiAgICB2YXIgc2VsZWN0ZWRUaXRsZTogU3RyaW5nIHsgaXRlbXMuaW5kaWNlcy5jb250YWlucyhzZWxlY3RlZFNlZ21lbnRJbmRleCkgPyBpdGVtc1tzZWxlY3RlZFNlZ21lbnRJbmRleF0gOiAiIiB9DQoNCiAgICBpbml0KGl0ZW1zOiBbU3RyaW5nXSwgd3JhcHNUaXRsZTogQm9vbCA9IGZhbHNlKSB7DQogICAgICAgIHNlbGYuaXRlbXMgPSBpdGVtcw0KICAgICAgICBzZWxmLndyYXBzVGl0bGUgPSB3cmFwc1RpdGxlDQogICAgICAgIHN1cGVyLmluaXQoZnJhbWU6IC56ZXJvKQ0KICAgICAgICB2YXIgY29uZmlndXJhdGlvbiA9IFVJQnV0dG9uLkNvbmZpZ3VyYXRpb24ucGxhaW4oKQ0KICAgICAgICBjb25maWd1cmF0aW9uLmltYWdlID0gVUlJbWFnZShzeXN0ZW1OYW1lOiAiY2hldnJvbi51cC5jaGV2cm9uLmRvd24iLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3aXRoQ29uZmlndXJhdGlvbjogVUlJbWFnZS5TeW1ib2xDb25maWd1cmF0aW9uKHRleHRTdHlsZTogLmZvb3Rub3RlLCBzY2FsZTogLnNtYWxsKSkNCiAgICAgICAgY29uZmlndXJhdGlvbi5pbWFnZVBsYWNlbWVudCA9IC50cmFpbGluZzsgY29uZmlndXJhdGlvbi5pbWFnZVBhZGRpbmcgPSA0DQogICAgICAgIGNvbmZpZ3VyYXRpb24udGl0bGVMaW5lQnJlYWtNb2RlID0gd3JhcHNUaXRsZSA/IC5ieVdvcmRXcmFwcGluZyA6IC5ieVRydW5jYXRpbmdUYWlsDQogICAgICAgIGlmIHdyYXBzVGl0bGUgeyBjb25maWd1cmF0aW9uLnRpdGxlQWxpZ25tZW50ID0gLnRyYWlsaW5nIH0NCiAgICAgICAgY29uZmlndXJhdGlvbi5iYXNlRm9yZWdyb3VuZENvbG9yID0gLnNlY29uZGFyeUxhYmVsDQogICAgICAgIGNvbmZpZ3VyYXRpb24uY29udGVudEluc2V0cyA9IE5TRGlyZWN0aW9uYWxFZGdlSW5zZXRzKHRvcDogNiwgbGVhZGluZzogNiwgYm90dG9tOiA2LCB0cmFpbGluZzogMCkNCiAgICAgICAgYnV0dG9uLmNvbmZpZ3VyYXRpb24gPSBjb25maWd1cmF0aW9uDQogICAgICAgIGJ1dHRvbi50aXRsZUxhYmVsPy5udW1iZXJPZkxpbmVzID0gd3JhcHNUaXRsZSA/IDIgOiAxDQogICAgICAgIGlmIHdyYXBzVGl0bGUgeyBidXR0b24uY29udGVudEhvcml6b250YWxBbGlnbm1lbnQgPSAudHJhaWxpbmcgfQ0KICAgICAgICBidXR0b24uc2hvd3NNZW51QXNQcmltYXJ5QWN0aW9uID0gdHJ1ZQ0KICAgICAgICBidXR0b24udHJhbnNsYXRlc0F1dG9yZXNpemluZ01hc2tJbnRvQ29uc3RyYWludHMgPSBmYWxzZQ0KICAgICAgICBhZGRTdWJ2aWV3KGJ1dHRvbikNCiAgICAgICAgTlNMYXlvdXRDb25zdHJhaW50LmFjdGl2YXRlKFtidXR0b24ubGVhZGluZ0FuY2hvci5jb25zdHJhaW50KGVxdWFsVG86IGxlYWRpbmdBbmNob3IpLCBidXR0b24udHJhaWxpbmdBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiB0cmFpbGluZ0FuY2hvciksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYnV0dG9uLnRvcEFuY2hvci5jb25zdHJhaW50KGVxdWFsVG86IHRvcEFuY2hvciksIGJ1dHRvbi5ib3R0b21BbmNob3IuY29uc3RyYWludChlcXVhbFRvOiBib3R0b21BbmNob3IpXSkNCiAgICAgICAgcmVmcmVzaCgpDQogICAgfQ0KICAgIHJlcXVpcmVkIGluaXQ/KGNvZGVyOiBOU0NvZGVyKSB7IGZhdGFsRXJyb3IoImluaXQoY29kZXI6KSBpcyBub3Qgc3VwcG9ydGVkIikgfQ0KDQogICAgZnVuYyByZXBsYWNlSXRlbXMoXyB0aXRsZXM6IFtTdHJpbmddKSB7DQogICAgICAgIGl0ZW1zID0gdGl0bGVzDQogICAgICAgIHJlZnJlc2goKQ0KICAgIH0NCg0KICAgIGZ1bmMgc2V0VGl0bGUoXyB0aXRsZTogU3RyaW5nPywgZm9yU2VnbWVudEF0IGluZGV4OiBJbnQpIHsNCiAgICAgICAgZ3VhcmQgaXRlbXMuaW5kaWNlcy5jb250YWlucyhpbmRleCkgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGl0ZW1zW2luZGV4XSA9IHRpdGxlID8/ICIiOyByZWZyZXNoKCkNCiAgICB9DQogICAgZnVuYyBzZXRFbmFibGVkKF8gZW5hYmxlZDogQm9vbCwgZm9yU2VnbWVudEF0IGluZGV4OiBJbnQpIHsNCiAgICAgICAgaWYgZW5hYmxlZCB7IGRpc2FibGVkSXRlbXMucmVtb3ZlKGluZGV4KSB9IGVsc2UgeyBkaXNhYmxlZEl0ZW1zLmluc2VydChpbmRleCkgfQ0KICAgICAgICByZWZyZXNoKCkNCiAgICB9DQogICAgb3ZlcnJpZGUgdmFyIGlzRW5hYmxlZDogQm9vbCB7IGRpZFNldCB7IGJ1dHRvbi5pc0VuYWJsZWQgPSBpc0VuYWJsZWQgfSB9DQogICAgb3ZlcnJpZGUgdmFyIGludHJpbnNpY0NvbnRlbnRTaXplOiBDR1NpemUgew0KICAgICAgICBsZXQgbWVhc3VyZWQgPSBidXR0b24uaW50cmluc2ljQ29udGVudFNpemUNCiAgICAgICAgZ3VhcmQgbGV0IGNvbmZpZ3VyYXRpb24gPSBidXR0b24uY29uZmlndXJhdGlvbiBlbHNlIHsgcmV0dXJuIG1lYXN1cmVkIH0NCiAgICAgICAgbGV0IGZvbnQgPSBidXR0b24udGl0bGVMYWJlbD8uZm9udCA/PyAucHJlZmVycmVkRm9udChmb3JUZXh0U3R5bGU6IC5ib2R5KQ0KICAgICAgICBsZXQgdGl0bGVXaWR0aCA9IChzZWxlY3RlZFRpdGxlIGFzIE5TU3RyaW5nKS5zaXplKHdpdGhBdHRyaWJ1dGVzOiBbLmZvbnQ6IGZvbnRdKS53aWR0aA0KICAgICAgICBsZXQgaW5zZXRzID0gY29uZmlndXJhdGlvbi5jb250ZW50SW5zZXRzDQogICAgICAgIGxldCBpbWFnZVdpZHRoID0gY29uZmlndXJhdGlvbi5pbWFnZS5tYXAgeyAkMC5zaXplLndpZHRoICsgY29uZmlndXJhdGlvbi5pbWFnZVBhZGRpbmcgfSA/PyAwDQogICAgICAgIGxldCB3aWR0aCA9IGNlaWwodGl0bGVXaWR0aCArIGluc2V0cy5sZWFkaW5nICsgaW5zZXRzLnRyYWlsaW5nICsgaW1hZ2VXaWR0aCArIDIpDQogICAgICAgIGxldCBuYXR1cmFsV2lkdGggPSBtYXgobWVhc3VyZWQud2lkdGgsIHdpZHRoKQ0KICAgICAgICBndWFyZCB3cmFwc1RpdGxlIGVsc2UgeyByZXR1cm4gQ0dTaXplKHdpZHRoOiBuYXR1cmFsV2lkdGgsIGhlaWdodDogbWVhc3VyZWQuaGVpZ2h0KSB9DQogICAgICAgIGxldCBsaW5lQ291bnQ6IENHRmxvYXQgPSB3aWR0aCA+IGFjY2Vzc29yeVdpZHRoTGltaXQgPyAyIDogMQ0KICAgICAgICBsZXQgaGVpZ2h0ID0gY2VpbChmb250LmxpbmVIZWlnaHQgKiBsaW5lQ291bnQgKyBpbnNldHMudG9wICsgaW5zZXRzLmJvdHRvbSkNCiAgICAgICAgcmV0dXJuIENHU2l6ZSh3aWR0aDogbWluKG5hdHVyYWxXaWR0aCwgYWNjZXNzb3J5V2lkdGhMaW1pdCksIGhlaWdodDogbGluZUNvdW50ID09IDEgPyBtaW4oaGVpZ2h0LCBtZWFzdXJlZC5oZWlnaHQpIDogaGVpZ2h0KQ0KICAgIH0NCiAgICBvdmVycmlkZSBmdW5jIHNpemVUaGF0Rml0cyhfIHNpemU6IENHU2l6ZSkgLT4gQ0dTaXplIHsgaW50cmluc2ljQ29udGVudFNpemUgfQ0KDQogICAgZnVuYyBmaXRBY2Nlc3NvcnkodGFibGVXaWR0aDogQ0dGbG9hdCwgdGl0bGU6IFN0cmluZywgaGFzSWNvbjogQm9vbCkgew0KICAgICAgICBndWFyZCB3cmFwc1RpdGxlLCB0YWJsZVdpZHRoID4gMCBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgbGV0IGZvbnQgPSBVSUZvbnQucHJlZmVycmVkRm9udChmb3JUZXh0U3R5bGU6IC5ib2R5KQ0KICAgICAgICBsZXQgdGl0bGVXaWR0aCA9IGNlaWwoKHRpdGxlIGFzIE5TU3RyaW5nKS5zaXplKHdpdGhBdHRyaWJ1dGVzOiBbLmZvbnQ6IGZvbnRdKS53aWR0aCkNCiAgICAgICAgLy8gTGVhdmUgcm9vbSBmb3IgdGhlIGdyb3VwZWQgdGFibGUgaW5zZXRzLCBjZWxsIG1hcmdpbnMgYW5kIHRoZSBsZWFkaW5nIGljb24uDQogICAgICAgIGxldCByZXNlcnZlZFdpZHRoID0gdGl0bGVXaWR0aCArIChoYXNJY29uID8gNDIgOiAwKSArIDExNA0KICAgICAgICBhY2Nlc3NvcnlXaWR0aExpbWl0ID0gbWF4KDQ0LCB0YWJsZVdpZHRoIC0gcmVzZXJ2ZWRXaWR0aCkNCiAgICAgICAgaW52YWxpZGF0ZUludHJpbnNpY0NvbnRlbnRTaXplKCkNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgcmVmcmVzaCgpIHsNCiAgICAgICAgYnV0dG9uLmNvbmZpZ3VyYXRpb24/LnRpdGxlID0gc2VsZWN0ZWRUaXRsZQ0KICAgICAgICBmdW5jIGFjdGlvbihfIGluZGV4OiBJbnQpIC0+IFVJQWN0aW9uIHsNCiAgICAgICAgICAgIFVJQWN0aW9uKHRpdGxlOiBpdGVtc1tpbmRleF0sIGF0dHJpYnV0ZXM6IGRpc2FibGVkSXRlbXMuY29udGFpbnMoaW5kZXgpID8gLmRpc2FibGVkIDogW10sDQogICAgICAgICAgICAgICAgICAgICBzdGF0ZTogaW5kZXggPT0gc2VsZWN0ZWRTZWdtZW50SW5kZXggPyAub24gOiAub2ZmKSB7IFt3ZWFrIHNlbGZdIF8gaW4NCiAgICAgICAgICAgICAgICBndWFyZCBsZXQgc2VsZiwgc2VsZi5yZWFwcGxpZXNTZWxlY3Rpb24gfHwgc2VsZi5zZWxlY3RlZFNlZ21lbnRJbmRleCAhPSBpbmRleCBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgICAgICBzZWxmLnNlbGVjdGVkU2VnbWVudEluZGV4ID0gaW5kZXgNCiAgICAgICAgICAgICAgICBzZWxmLnNlbmRBY3Rpb25zKGZvcjogLnZhbHVlQ2hhbmdlZCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBmdW5jIGdyb3VwTWVudShfIGdyb3VwOiBHcm91cCkgLT4gVUlNZW51PyB7DQogICAgICAgICAgICBsZXQgaW5kaWNlcyA9IGdyb3VwLmluZGljZXMuZmlsdGVyIHsgaXRlbXMuaW5kaWNlcy5jb250YWlucygkMCkgfQ0KICAgICAgICAgICAgZ3VhcmQgIWluZGljZXMuaXNFbXB0eSBlbHNlIHsgcmV0dXJuIG5pbCB9DQogICAgICAgICAgICByZXR1cm4gVUlNZW51KHRpdGxlOiBncm91cC50aXRsZSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgaW1hZ2U6IGluZGljZXMuY29udGFpbnMoc2VsZWN0ZWRTZWdtZW50SW5kZXgpID8gVUlJbWFnZShzeXN0ZW1OYW1lOiAiY2hlY2ttYXJrIikgOiBuaWwsDQogICAgICAgICAgICAgICAgICAgICAgICAgIG9wdGlvbnM6IGdyb3VwLnRpdGxlLmlzRW1wdHkgPyAuZGlzcGxheUlubGluZSA6IFtdLA0KICAgICAgICAgICAgICAgICAgICAgICAgICBjaGlsZHJlbjogaW5kaWNlcy5tYXAoYWN0aW9uKSkNCiAgICAgICAgfQ0KICAgICAgICBsZXQgZ3JvdXBlZCA9IFNldCgoZ3JvdXBzICsgbGVhZGluZ0dyb3VwcykuZmxhdE1hcChcLmluZGljZXMpKQ0KICAgICAgICB2YXIgY2hpbGRyZW46IFtVSU1lbnVFbGVtZW50XSA9IGl0ZW1zLmluZGljZXMuZmlsdGVyIHsgIWdyb3VwZWQuY29udGFpbnMoJDApIH0ubWFwKGFjdGlvbikNCiAgICAgICAgY2hpbGRyZW4uYXBwZW5kKGNvbnRlbnRzT2Y6IGdyb3Vwcy5jb21wYWN0TWFwKGdyb3VwTWVudSkpDQogICAgICAgIGxldCBsZWFkaW5nOiBbVUlNZW51RWxlbWVudF0gPSBsZWFkaW5nR3JvdXBzLmZsYXRNYXAgeyBncm91cCAtPiBbVUlNZW51RWxlbWVudF0gaW4NCiAgICAgICAgICAgIGlmIGdyb3VwLnRpdGxlLmlzRW1wdHkgeyByZXR1cm4gZ3JvdXAuaW5kaWNlcy5maWx0ZXIgeyBpdGVtcy5pbmRpY2VzLmNvbnRhaW5zKCQwKSB9Lm1hcChhY3Rpb24pIH0NCiAgICAgICAgICAgIHJldHVybiBncm91cE1lbnUoZ3JvdXApLm1hcCB7IFskMF0gfSA/PyBbXQ0KICAgICAgICB9DQogICAgICAgIGlmICFsZWFkaW5nLmlzRW1wdHkgeyBjaGlsZHJlbi5pbnNlcnQoVUlNZW51KHRpdGxlOiAiIiwgb3B0aW9uczogLmRpc3BsYXlJbmxpbmUsIGNoaWxkcmVuOiBsZWFkaW5nKSwgYXQ6IDApIH0NCiAgICAgICAgYnV0dG9uLm1lbnUgPSBVSU1lbnUoY2hpbGRyZW46IGNoaWxkcmVuKQ0KICAgICAgICBpbnZhbGlkYXRlSW50cmluc2ljQ29udGVudFNpemUoKQ0KICAgICAgICAvLyBBcyBhIHRhYmxlIGFjY2Vzc29yeSB2aWV3IHRoZSBmcmFtZSBpcyBub3QgbWFuYWdlZCBieSBBdXRvIExheW91dC4NCiAgICAgICAgaWYgbGV0IHN1cGVydmlldyB7IGZyYW1lLnNpemUgPSBpbnRyaW5zaWNDb250ZW50U2l6ZTsgc3VwZXJ2aWV3LnNldE5lZWRzTGF5b3V0KCkgfQ0KICAgIH0NCn0NCg0KLy8vIEEgc3RhdHVzIGxpbmUgd2hvc2UgdGV4dCBjaGFuZ2VzIHdoaWxlIGEgc2V0dGluZ3MgcGFnZSBpcyBvcGVuOyB0aGUgcGFnZSByZS1tZWFzdXJlcyBpdHMgcm93Lg0KZmluYWwgY2xhc3MgU3RhdHVzTGFiZWw6IFVJTGFiZWwgew0KICAgIHN0YXRpYyBsZXQgZGlkQ2hhbmdlID0gTm90aWZpY2F0aW9uLk5hbWUoIkNhcldpdGhpblN0YXR1c0xhYmVsRGlkQ2hhbmdlIikNCiAgICBvdmVycmlkZSB2YXIgdGV4dDogU3RyaW5nPyB7DQogICAgICAgIGRpZFNldCB7IGlmIHRleHQgIT0gb2xkVmFsdWUgeyBOb3RpZmljYXRpb25DZW50ZXIuZGVmYXVsdC5wb3N0KG5hbWU6IFNlbGYuZGlkQ2hhbmdlLCBvYmplY3Q6IHNlbGYpIH0gfQ0KICAgIH0NCn0NCg0KLy8vIFJvdW5kZWQsIGNvbG9yZWQgaWNvbiB0aWxlcyBpbiB0aGUgc3R5bGUgb2YgdGhlIGlPUyBTZXR0aW5ncyBhcHAuDQplbnVtIFNldHRpbmdzSWNvbiB7DQogICAgcHJpdmF0ZSBzdGF0aWMgdmFyIGNhY2hlOiBbU3RyaW5nOiBVSUltYWdlXSA9IFs6XQ0KICAgIHN0YXRpYyBmdW5jIGltYWdlKF8gc3ltYm9sOiBTdHJpbmcsIF8gY29sb3I6IFVJQ29sb3IpIC0+IFVJSW1hZ2Ugew0KICAgICAgICBsZXQga2V5ID0gIlwoc3ltYm9sKXxcKGNvbG9yLmRlc2NyaXB0aW9uKSINCiAgICAgICAgaWYgbGV0IGNhY2hlZCA9IGNhY2hlW2tleV0geyByZXR1cm4gY2FjaGVkIH0NCiAgICAgICAgbGV0IHNpemUgPSBDR1NpemUod2lkdGg6IDI5LCBoZWlnaHQ6IDI5KQ0KICAgICAgICBsZXQgaW1hZ2UgPSBVSUdyYXBoaWNzSW1hZ2VSZW5kZXJlcihzaXplOiBzaXplKS5pbWFnZSB7IF8gaW4NCiAgICAgICAgICAgIGNvbG9yLnNldEZpbGwoKQ0KICAgICAgICAgICAgVUlCZXppZXJQYXRoKHJvdW5kZWRSZWN0OiBDR1JlY3Qob3JpZ2luOiAuemVybywgc2l6ZTogc2l6ZSksIGNvcm5lclJhZGl1czogNykuZmlsbCgpDQogICAgICAgICAgICBsZXQgY29uZmlndXJhdGlvbiA9IFVJSW1hZ2UuU3ltYm9sQ29uZmlndXJhdGlvbihwb2ludFNpemU6IDE2LCB3ZWlnaHQ6IC5zZW1pYm9sZCkNCiAgICAgICAgICAgIGlmIGxldCBnbHlwaCA9IFVJSW1hZ2Uoc3lzdGVtTmFtZTogc3ltYm9sLCB3aXRoQ29uZmlndXJhdGlvbjogY29uZmlndXJhdGlvbik/LndpdGhUaW50Q29sb3IoLndoaXRlLCByZW5kZXJpbmdNb2RlOiAuYWx3YXlzT3JpZ2luYWwpIHsNCiAgICAgICAgICAgICAgICBsZXQgZml0dGVkID0gZ2x5cGguc2l6ZS53aWR0aCA+IDIyID8gQ0dTaXplKHdpZHRoOiAyMiwgaGVpZ2h0OiBnbHlwaC5zaXplLmhlaWdodCAqIDIyIC8gZ2x5cGguc2l6ZS53aWR0aCkgOiBnbHlwaC5zaXplDQogICAgICAgICAgICAgICAgZ2x5cGguZHJhdyhpbjogQ0dSZWN0KHg6IChzaXplLndpZHRoIC0gZml0dGVkLndpZHRoKSAvIDIsIHk6IChzaXplLmhlaWdodCAtIGZpdHRlZC5oZWlnaHQpIC8gMiwgd2lkdGg6IGZpdHRlZC53aWR0aCwgaGVpZ2h0OiBmaXR0ZWQuaGVpZ2h0KSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBjYWNoZVtrZXldID0gaW1hZ2UNCiAgICAgICAgcmV0dXJuIGltYWdlDQogICAgfQ0KfQ0KDQpzdHJ1Y3QgU2V0dGluZ3NSb3cgew0KICAgIGVudW0gS2luZCB7DQogICAgICAgIC8vLyBPcGVucyBhbm90aGVyIHBhZ2UuDQogICAgICAgIGNhc2UgcGFnZSgoKSAtPiBVSVZpZXdDb250cm9sbGVyKQ0KICAgICAgICAvLy8gQSBzd2l0Y2gsIGNob2ljZSBtZW51IG9yIG90aGVyIHNtYWxsIGNvbnRyb2wgYXQgdGhlIHRyYWlsaW5nIGVkZ2UuDQogICAgICAgIGNhc2UgY29udHJvbChVSVZpZXcpDQogICAgICAgIC8vLyBBIHRhcHBhYmxlIHJvdy4NCiAgICAgICAgY2FzZSBhY3Rpb24oKCkgLT4gVm9pZCkNCiAgICAgICAgLy8vIEEgZnVsbC13aWR0aCBjdXN0b20gdmlldyAodGV4dCBmaWVsZCByb3csIHN0YXR1cyB0ZXh0LCBsb2cpLg0KICAgICAgICBjYXNlIHZpZXcoVUlWaWV3KQ0KICAgICAgICAvLy8gUmVhZC1vbmx5IHRpdGxlIGFuZCB2YWx1ZS4NCiAgICAgICAgY2FzZSBpbmZvDQogICAgfQ0KICAgIHZhciB0aXRsZTogU3RyaW5nDQogICAgdmFyIGljb246IChzeW1ib2w6IFN0cmluZywgY29sb3I6IFVJQ29sb3IpPw0KICAgIHZhciBkZXRhaWw6ICgoKSAtPiBTdHJpbmc/KT8NCiAgICB2YXIga2luZDogS2luZA0KICAgIHZhciBkZXN0cnVjdGl2ZSA9IGZhbHNlDQogICAgdmFyIG9wZW5zRXh0ZXJuYWxMaW5rID0gZmFsc2UNCiAgICB2YXIgY2hlY2tlZDogKCgpIC0+IEJvb2wpPw0KICAgIHZhciBvbkRlbGV0ZTogKCgpIC0+IFZvaWQpPw0KICAgIHZhciBzdWJ0aXRsZTogKCgpIC0+IFN0cmluZz8pPw0KDQogICAgc3RhdGljIGZ1bmMgcGFnZShfIHRpdGxlOiBTdHJpbmcsIGljb246IChTdHJpbmcsIFVJQ29sb3IpPyA9IG5pbCwgZGV0YWlsOiAoKCkgLT4gU3RyaW5nPyk/ID0gbmlsLCBfIG1ha2U6IEBlc2NhcGluZyAoKSAtPiBVSVZpZXdDb250cm9sbGVyKSAtPiBTZWxmIHsNCiAgICAgICAgU2V0dGluZ3NSb3codGl0bGU6IHRpdGxlLCBpY29uOiBpY29uLCBkZXRhaWw6IGRldGFpbCwga2luZDogLnBhZ2UobWFrZSkpDQogICAgfQ0KICAgIHN0YXRpYyBmdW5jIGNvbnRyb2woXyB0aXRsZTogU3RyaW5nLCBpY29uOiAoU3RyaW5nLCBVSUNvbG9yKT8gPSBuaWwsIF8gY29udHJvbDogVUlWaWV3KSAtPiBTZWxmIHsNCiAgICAgICAgU2V0dGluZ3NSb3codGl0bGU6IHRpdGxlLCBpY29uOiBpY29uLCBraW5kOiAuY29udHJvbChjb250cm9sKSkNCiAgICB9DQogICAgc3RhdGljIGZ1bmMgYWN0aW9uKF8gdGl0bGU6IFN0cmluZywgaWNvbjogKFN0cmluZywgVUlDb2xvcik/ID0gbmlsLCBkZXN0cnVjdGl2ZTogQm9vbCA9IGZhbHNlLCBkZXRhaWw6ICgoKSAtPiBTdHJpbmc/KT8gPSBuaWwsDQogICAgICAgICAgICAgICAgICAgICAgIF8gcnVuOiBAZXNjYXBpbmcgKCkgLT4gVm9pZCkgLT4gU2VsZiB7DQogICAgICAgIFNldHRpbmdzUm93KHRpdGxlOiB0aXRsZSwgaWNvbjogaWNvbiwgZGV0YWlsOiBkZXRhaWwsIGtpbmQ6IC5hY3Rpb24ocnVuKSwgZGVzdHJ1Y3RpdmU6IGRlc3RydWN0aXZlKQ0KICAgIH0NCiAgICBzdGF0aWMgZnVuYyBleHRlcm5hbExpbmsoXyB0aXRsZTogU3RyaW5nLCBpY29uOiAoU3RyaW5nLCBVSUNvbG9yKSwgZGV0YWlsOiBTdHJpbmc/ID0gbmlsLCBfIG9wZW46IEBlc2NhcGluZyAoKSAtPiBWb2lkKSAtPiBTZWxmIHsNCiAgICAgICAgU2V0dGluZ3NSb3codGl0bGU6IHRpdGxlLCBpY29uOiBpY29uLCBkZXRhaWw6IHsgZGV0YWlsIH0sIGtpbmQ6IC5hY3Rpb24ob3BlbiksIG9wZW5zRXh0ZXJuYWxMaW5rOiB0cnVlKQ0KICAgIH0NCiAgICBzdGF0aWMgZnVuYyB2aWV3KF8gdmlldzogVUlWaWV3KSAtPiBTZWxmIHsgU2V0dGluZ3NSb3codGl0bGU6ICIiLCBraW5kOiAudmlldyh2aWV3KSkgfQ0KICAgIHN0YXRpYyBmdW5jIGluZm8oXyB0aXRsZTogU3RyaW5nLCBfIHZhbHVlOiBTdHJpbmcpIC0+IFNlbGYgeyBTZXR0aW5nc1Jvdyh0aXRsZTogdGl0bGUsIGRldGFpbDogeyB2YWx1ZSB9LCBraW5kOiAuaW5mbykgfQ0KDQogICAgc3RhdGljIGZ1bmMgZ3VpZGUoXyB0aXRsZTogU3RyaW5nLCBpY29uOiAoU3RyaW5nLCBVSUNvbG9yKSwgXyBkZXNjcmlwdGlvbjogU3RyaW5nKSAtPiBTZWxmIHsNCiAgICAgICAgU2V0dGluZ3NSb3codGl0bGU6IHRpdGxlLCBpY29uOiBpY29uLCBraW5kOiAuaW5mbywgc3VidGl0bGU6IHsgZGVzY3JpcHRpb24gfSkNCiAgICB9DQoNCiAgICAvLy8gIlRpdGxlIC4uLi4uLi4uLi4uLiBbdGV4dCBmaWVsZF0iIGFzIGEgZnVsbC13aWR0aCByb3cuDQogICAgc3RhdGljIGZ1bmMgZmllbGQoXyB0aXRsZTogU3RyaW5nLCBfIGZpZWxkOiBVSVRleHRGaWVsZCwgcGxhY2Vob2xkZXI6IFN0cmluZz8gPSBuaWwpIC0+IFNlbGYgew0KICAgICAgICBsZXQgbGFiZWwgPSBVSUxhYmVsKCk7IGxhYmVsLnRleHQgPSB0aXRsZQ0KICAgICAgICBsYWJlbC5zZXRDb250ZW50SHVnZ2luZ1ByaW9yaXR5KC5yZXF1aXJlZCwgZm9yOiAuaG9yaXpvbnRhbCkNCiAgICAgICAgbGFiZWwuc2V0Q29udGVudENvbXByZXNzaW9uUmVzaXN0YW5jZVByaW9yaXR5KC5yZXF1aXJlZCwgZm9yOiAuaG9yaXpvbnRhbCkNCiAgICAgICAgZmllbGQuYm9yZGVyU3R5bGUgPSAubm9uZTsgZmllbGQudGV4dEFsaWdubWVudCA9IC5yaWdodDsgZmllbGQuY2xlYXJCdXR0b25Nb2RlID0gLndoaWxlRWRpdGluZw0KICAgICAgICBmaWVsZC5hdXRvY29ycmVjdGlvblR5cGUgPSAubm87IGZpZWxkLmF1dG9jYXBpdGFsaXphdGlvblR5cGUgPSAubm9uZQ0KICAgICAgICBmaWVsZC5zbWFydFF1b3Rlc1R5cGUgPSAubm87IGZpZWxkLnNtYXJ0RGFzaGVzVHlwZSA9IC5ubzsgZmllbGQuc3BlbGxDaGVja2luZ1R5cGUgPSAubm8NCiAgICAgICAgZmllbGQuYWNjZXNzaWJpbGl0eUxhYmVsID0gdGl0bGUNCiAgICAgICAgZmllbGQuc2V0Q29udGVudEh1Z2dpbmdQcmlvcml0eSguZGVmYXVsdExvdywgZm9yOiAuaG9yaXpvbnRhbCkNCiAgICAgICAgZmllbGQuc2V0Q29udGVudENvbXByZXNzaW9uUmVzaXN0YW5jZVByaW9yaXR5KC5kZWZhdWx0TG93LCBmb3I6IC5ob3Jpem9udGFsKQ0KICAgICAgICBpZiBsZXQgcGxhY2Vob2xkZXIgeyBmaWVsZC5wbGFjZWhvbGRlciA9IHBsYWNlaG9sZGVyIH0NCiAgICAgICAgZmllbGQudGV4dENvbG9yID0gLnNlY29uZGFyeUxhYmVsDQogICAgICAgIGxldCByb3cgPSBVSVN0YWNrVmlldyhhcnJhbmdlZFN1YnZpZXdzOiBbbGFiZWwsIGZpZWxkXSk7IHJvdy5zcGFjaW5nID0gMTINCiAgICAgICAgcm93LmhlaWdodEFuY2hvci5jb25zdHJhaW50KGdyZWF0ZXJUaGFuT3JFcXVhbFRvQ29uc3RhbnQ6IDI4KS5pc0FjdGl2ZSA9IHRydWUNCiAgICAgICAgcmV0dXJuIC52aWV3KHJvdykNCiAgICB9DQogICAgLy8vIFNlY29uZGFyeSB0ZXh0IHNob3duIGFzIGl0cyBvd24gcm93IChsaXZlIHN0YXR1cyBsaW5lcykuDQogICAgc3RhdGljIGZ1bmMgbm90ZShfIGxhYmVsOiBVSUxhYmVsKSAtPiBTZWxmIHsNCiAgICAgICAgbGFiZWwuZm9udCA9IC5wcmVmZXJyZWRGb250KGZvclRleHRTdHlsZTogLmZvb3Rub3RlKTsgbGFiZWwudGV4dENvbG9yID0gLnNlY29uZGFyeUxhYmVsOyBsYWJlbC5udW1iZXJPZkxpbmVzID0gMA0KICAgICAgICByZXR1cm4gLnZpZXcobGFiZWwpDQogICAgfQ0KfQ0KDQpzdHJ1Y3QgU2V0dGluZ3NTZWN0aW9uIHsNCiAgICB2YXIgaGVhZGVyOiBTdHJpbmc/DQogICAgdmFyIGZvb3RlcjogU3RyaW5nPw0KICAgIHZhciByb3dzOiBbU2V0dGluZ3NSb3ddDQogICAgaW5pdChfIGhlYWRlcjogU3RyaW5nPywgZm9vdGVyOiBTdHJpbmc/ID0gbmlsLCBfIHJvd3M6IFtTZXR0aW5nc1Jvd10pIHsNCiAgICAgICAgc2VsZi5oZWFkZXIgPSBoZWFkZXI7IHNlbGYuZm9vdGVyID0gZm9vdGVyOyBzZWxmLnJvd3MgPSByb3dzDQogICAgfQ0KICAgIGluaXQoZm9vdGVyOiBTdHJpbmc/LCBfIHJvd3M6IFtTZXR0aW5nc1Jvd10pIHsgc2VsZi5pbml0KG5pbCwgZm9vdGVyOiBmb290ZXIsIHJvd3MpIH0NCiAgICBpbml0KF8gcm93czogW1NldHRpbmdzUm93XSkgeyBzZWxmLmluaXQobmlsLCBmb290ZXI6IG5pbCwgcm93cykgfQ0KfQ0KDQovLy8gT25lIHNldHRpbmdzIHBhZ2UuIFNlY3Rpb25zIGFyZSByZWJ1aWx0IGVhY2ggdGltZSB0aGUgcGFnZSBhcHBlYXJzLCBzbyBkZXRhaWxzIHN0YXkgY3VycmVudC4NCmZpbmFsIGNsYXNzIFNldHRpbmdzUGFnZUNvbnRyb2xsZXI6IFVJVGFibGVWaWV3Q29udHJvbGxlciB7DQogICAgcHJpdmF0ZSBsZXQgYnVpbGQ6ICgpIC0+IFtTZXR0aW5nc1NlY3Rpb25dDQogICAgcHJpdmF0ZSB2YXIgc2VjdGlvbnM6IFtTZXR0aW5nc1NlY3Rpb25dID0gW10NCiAgICBwcml2YXRlIHZhciBjZWxsczogW0luZGV4UGF0aDogVUlUYWJsZVZpZXdDZWxsXSA9IFs6XQ0KICAgIHByaXZhdGUgdmFyIHJlbG9hZFBlbmRpbmcgPSBmYWxzZQ0KICAgIHByaXZhdGUgdmFyIGxheW91dFBlbmRpbmcgPSBmYWxzZQ0KICAgIHZhciBvbkFwcGVhcjogKCgpIC0+IFZvaWQpPw0KICAgIHZhciBvbkxlYXZlOiAoKCkgLT4gVm9pZCk/DQoNCiAgICBpbml0KHRpdGxlOiBTdHJpbmcsIGJ1aWxkOiBAZXNjYXBpbmcgKCkgLT4gW1NldHRpbmdzU2VjdGlvbl0pIHsNCiAgICAgICAgc2VsZi5idWlsZCA9IGJ1aWxkDQogICAgICAgIHN1cGVyLmluaXQoc3R5bGU6IC5pbnNldEdyb3VwZWQpDQogICAgICAgIHNlbGYudGl0bGUgPSB0aXRsZQ0KICAgIH0NCiAgICByZXF1aXJlZCBpbml0Pyhjb2RlcjogTlNDb2RlcikgeyBmYXRhbEVycm9yKCJpbml0KGNvZGVyOikgaXMgbm90IHN1cHBvcnRlZCIpIH0NCg0KICAgIG92ZXJyaWRlIGZ1bmMgdmlld0RpZExvYWQoKSB7DQogICAgICAgIHN1cGVyLnZpZXdEaWRMb2FkKCkNCiAgICAgICAgdGFibGVWaWV3LmtleWJvYXJkRGlzbWlzc01vZGUgPSAuaW50ZXJhY3RpdmUNCiAgICAgICAgbmF2aWdhdGlvbkl0ZW0ubGFyZ2VUaXRsZURpc3BsYXlNb2RlID0gLm5ldmVyDQogICAgICAgIE5vdGlmaWNhdGlvbkNlbnRlci5kZWZhdWx0LmFkZE9ic2VydmVyKHNlbGYsIHNlbGVjdG9yOiAjc2VsZWN0b3Ioc3RhdHVzQ2hhbmdlZChfOikpLCBuYW1lOiBTdGF0dXNMYWJlbC5kaWRDaGFuZ2UsIG9iamVjdDogbmlsKQ0KICAgICAgICBOb3RpZmljYXRpb25DZW50ZXIuZGVmYXVsdC5hZGRPYnNlcnZlcihzZWxmLCBzZWxlY3RvcjogI3NlbGVjdG9yKGVkaXRpbmdFbmRlZChfOikpLCBuYW1lOiBVSVRleHRGaWVsZC50ZXh0RGlkRW5kRWRpdGluZ05vdGlmaWNhdGlvbiwgb2JqZWN0OiBuaWwpDQogICAgfQ0KICAgIG92ZXJyaWRlIGZ1bmMgdmlld1dpbGxBcHBlYXIoXyBhbmltYXRlZDogQm9vbCkgew0KICAgICAgICBzdXBlci52aWV3V2lsbEFwcGVhcihhbmltYXRlZCkNCiAgICAgICAgcmVsb2FkKCkNCiAgICAgICAgb25BcHBlYXI/KCkNCiAgICB9DQogICAgb3ZlcnJpZGUgZnVuYyB2aWV3V2lsbERpc2FwcGVhcihfIGFuaW1hdGVkOiBCb29sKSB7DQogICAgICAgIHZpZXcuZW5kRWRpdGluZyh0cnVlKQ0KICAgICAgICBzdXBlci52aWV3V2lsbERpc2FwcGVhcihhbmltYXRlZCkNCiAgICB9DQogICAgb3ZlcnJpZGUgZnVuYyB2aWV3RGlkRGlzYXBwZWFyKF8gYW5pbWF0ZWQ6IEJvb2wpIHsNCiAgICAgICAgc3VwZXIudmlld0RpZERpc2FwcGVhcihhbmltYXRlZCkNCiAgICAgICAgb25MZWF2ZT8oKQ0KICAgIH0NCiAgICBmdW5jIHJlbG9hZCgpIHsNCiAgICAgICAgLy8gUmVwYXJlbnRpbmcgc2hhcmVkIGZpZWxkcyBtaWQtZWRpdCBpbnRlcnJ1cHRzIHRoZSBjdXJzb3IgYW5kIG1hcmtlZCB0ZXh0IChlLmcuIFBpbnlpbikuDQogICAgICAgIGd1YXJkICFjb250YWluc0VkaXRpbmdGaWVsZCh0YWJsZVZpZXcpIGVsc2UgeyByZWxvYWRQZW5kaW5nID0gdHJ1ZTsgcmV0dXJuIH0NCiAgICAgICAgcmVsb2FkUGVuZGluZyA9IGZhbHNlDQogICAgICAgIHNlY3Rpb25zID0gYnVpbGQoKTsgY2VsbHMucmVtb3ZlQWxsKCkNCiAgICAgICAgdGFibGVWaWV3LnJlbG9hZERhdGEoKQ0KICAgIH0NCiAgICBwcml2YXRlIGZ1bmMgY29udGFpbnNFZGl0aW5nRmllbGQoXyB2aWV3OiBVSVZpZXcpIC0+IEJvb2wgew0KICAgICAgICBpZiBsZXQgZmllbGQgPSB2aWV3IGFzPyBVSVRleHRGaWVsZCwgZmllbGQuaXNGaXJzdFJlc3BvbmRlciB7IHJldHVybiB0cnVlIH0NCiAgICAgICAgcmV0dXJuIHZpZXcuc3Vidmlld3MuY29udGFpbnMgeyBjb250YWluc0VkaXRpbmdGaWVsZCgkMCkgfQ0KICAgIH0NCiAgICBAb2JqYyBwcml2YXRlIGZ1bmMgZWRpdGluZ0VuZGVkKF8gbm90ZTogTm90aWZpY2F0aW9uKSB7DQogICAgICAgIGd1YXJkIGxldCBmaWVsZCA9IG5vdGUub2JqZWN0IGFzPyBVSVRleHRGaWVsZCwgZmllbGQuaXNEZXNjZW5kYW50KG9mOiB0YWJsZVZpZXcpIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAvLyBXYWl0IGZvciBmb2N1cyB0byBtb3ZlIHRvIHRoZSBuZXh0IGZpZWxkIGJlZm9yZSBkZWNpZGluZyB3aGV0aGVyIGl0IGlzIHNhZmUgdG8gcmVidWlsZC4NCiAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jIHsgW3dlYWsgc2VsZl0gaW4NCiAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmLCAhc2VsZi5jb250YWluc0VkaXRpbmdGaWVsZChzZWxmLnRhYmxlVmlldykgZWxzZSB7IHJldHVybiB9DQogICAgICAgICAgICBpZiBzZWxmLnJlbG9hZFBlbmRpbmcgeyBzZWxmLnJlbG9hZCgpIH0NCiAgICAgICAgICAgIGlmIHNlbGYubGF5b3V0UGVuZGluZyB7DQogICAgICAgICAgICAgICAgc2VsZi5sYXlvdXRQZW5kaW5nID0gZmFsc2UNCiAgICAgICAgICAgICAgICBVSVZpZXcucGVyZm9ybVdpdGhvdXRBbmltYXRpb24geyBzZWxmLnRhYmxlVmlldy5wZXJmb3JtQmF0Y2hVcGRhdGVzKG5pbCkgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KICAgIGZ1bmMgcmVmcmVzaERldGFpbHMoKSB7DQogICAgICAgIGZvciBpbmRleFBhdGggaW4gdGFibGVWaWV3LmluZGV4UGF0aHNGb3JWaXNpYmxlUm93cyA/PyBbXSB7DQogICAgICAgICAgICBsZXQgcm93ID0gc2VjdGlvbnNbaW5kZXhQYXRoLnNlY3Rpb25dLnJvd3NbaW5kZXhQYXRoLnJvd10NCiAgICAgICAgICAgIGd1YXJkIGxldCBkZXRhaWwgPSByb3cuc3VidGl0bGUgPz8gcm93LmRldGFpbCwNCiAgICAgICAgICAgICAgICAgIGxldCBjZWxsID0gdGFibGVWaWV3LmNlbGxGb3JSb3coYXQ6IGluZGV4UGF0aCksDQogICAgICAgICAgICAgICAgICB2YXIgY29udGVudCA9IGNlbGwuY29udGVudENvbmZpZ3VyYXRpb24gYXM/IFVJTGlzdENvbnRlbnRDb25maWd1cmF0aW9uIGVsc2UgeyBjb250aW51ZSB9DQogICAgICAgICAgICBsZXQgdXBkYXRlZCA9IGRldGFpbCgpDQogICAgICAgICAgICBndWFyZCBjb250ZW50LnNlY29uZGFyeVRleHQgIT0gdXBkYXRlZCBlbHNlIHsgY29udGludWUgfQ0KICAgICAgICAgICAgY29udGVudC5zZWNvbmRhcnlUZXh0ID0gdXBkYXRlZA0KICAgICAgICAgICAgY2VsbC5jb250ZW50Q29uZmlndXJhdGlvbiA9IGNvbnRlbnQNCiAgICAgICAgfQ0KICAgIH0NCiAgICBAb2JqYyBwcml2YXRlIGZ1bmMgc3RhdHVzQ2hhbmdlZChfIG5vdGU6IE5vdGlmaWNhdGlvbikgew0KICAgICAgICBndWFyZCBsZXQgbGFiZWwgPSBub3RlLm9iamVjdCBhcz8gVUlWaWV3LCBsYWJlbC5pc0Rlc2NlbmRhbnQob2Y6IHRhYmxlVmlldykgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGd1YXJkICFjb250YWluc0VkaXRpbmdGaWVsZCh0YWJsZVZpZXcpIGVsc2UgeyBsYXlvdXRQZW5kaW5nID0gdHJ1ZTsgcmV0dXJuIH0NCiAgICAgICAgVUlWaWV3LnBlcmZvcm1XaXRob3V0QW5pbWF0aW9uIHsgdGFibGVWaWV3LnBlcmZvcm1CYXRjaFVwZGF0ZXMobmlsKSB9DQogICAgfQ0KDQogICAgb3ZlcnJpZGUgZnVuYyBudW1iZXJPZlNlY3Rpb25zKGluIHRhYmxlVmlldzogVUlUYWJsZVZpZXcpIC0+IEludCB7IHNlY3Rpb25zLmNvdW50IH0NCiAgICBvdmVycmlkZSBmdW5jIHRhYmxlVmlldyhfIHRhYmxlVmlldzogVUlUYWJsZVZpZXcsIG51bWJlck9mUm93c0luU2VjdGlvbiBzZWN0aW9uOiBJbnQpIC0+IEludCB7IHNlY3Rpb25zW3NlY3Rpb25dLnJvd3MuY291bnQgfQ0KICAgIG92ZXJyaWRlIGZ1bmMgdGFibGVWaWV3KF8gdGFibGVWaWV3OiBVSVRhYmxlVmlldywgdGl0bGVGb3JIZWFkZXJJblNlY3Rpb24gc2VjdGlvbjogSW50KSAtPiBTdHJpbmc/IHsgc2VjdGlvbnNbc2VjdGlvbl0uaGVhZGVyIH0NCiAgICBvdmVycmlkZSBmdW5jIHRhYmxlVmlldyhfIHRhYmxlVmlldzogVUlUYWJsZVZpZXcsIHRpdGxlRm9yRm9vdGVySW5TZWN0aW9uIHNlY3Rpb246IEludCkgLT4gU3RyaW5nPyB7IHNlY3Rpb25zW3NlY3Rpb25dLmZvb3RlciB9DQoNCiAgICBvdmVycmlkZSBmdW5jIHRhYmxlVmlldyhfIHRhYmxlVmlldzogVUlUYWJsZVZpZXcsIGNlbGxGb3JSb3dBdCBpbmRleFBhdGg6IEluZGV4UGF0aCkgLT4gVUlUYWJsZVZpZXdDZWxsIHsNCiAgICAgICAgaWYgbGV0IGNlbGwgPSBjZWxsc1tpbmRleFBhdGhdIHsgcmV0dXJuIGNlbGwgfQ0KICAgICAgICAvLyBDb250cm9scyBhcmUgc2hhcmVkIG9iamVjdHMgb3duZWQgYnkgdGhlIG1haW4gc2NyZWVuLCBzbyBjZWxscyBhcmUgbmV2ZXIgcmV1c2VkLg0KICAgICAgICBsZXQgcm93ID0gc2VjdGlvbnNbaW5kZXhQYXRoLnNlY3Rpb25dLnJvd3NbaW5kZXhQYXRoLnJvd10NCiAgICAgICAgbGV0IGNlbGwgPSBVSVRhYmxlVmlld0NlbGwoc3R5bGU6IC5kZWZhdWx0LCByZXVzZUlkZW50aWZpZXI6IG5pbCkNCiAgICAgICAgY2VsbC5zZWxlY3Rpb25TdHlsZSA9IC5ub25lDQogICAgICAgIGlmIGNhc2UgLnZpZXcobGV0IGN1c3RvbSkgPSByb3cua2luZCB7DQogICAgICAgICAgICBjdXN0b20ucmVtb3ZlRnJvbVN1cGVydmlldygpDQogICAgICAgICAgICBjdXN0b20udHJhbnNsYXRlc0F1dG9yZXNpemluZ01hc2tJbnRvQ29uc3RyYWludHMgPSBmYWxzZQ0KICAgICAgICAgICAgY2VsbC5jb250ZW50Vmlldy5hZGRTdWJ2aWV3KGN1c3RvbSkNCiAgICAgICAgICAgIGxldCBtYXJnaW5zID0gY2VsbC5jb250ZW50Vmlldy5sYXlvdXRNYXJnaW5zR3VpZGUNCiAgICAgICAgICAgIE5TTGF5b3V0Q29uc3RyYWludC5hY3RpdmF0ZShbY3VzdG9tLmxlYWRpbmdBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiBtYXJnaW5zLmxlYWRpbmdBbmNob3IpLA0KICAgICAgICAgICAgICAgIGN1c3RvbS50cmFpbGluZ0FuY2hvci5jb25zdHJhaW50KGVxdWFsVG86IG1hcmdpbnMudHJhaWxpbmdBbmNob3IpLA0KICAgICAgICAgICAgICAgIGN1c3RvbS50b3BBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiBtYXJnaW5zLnRvcEFuY2hvciksIGN1c3RvbS5ib3R0b21BbmNob3IuY29uc3RyYWludChlcXVhbFRvOiBtYXJnaW5zLmJvdHRvbUFuY2hvcildKQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgbGV0IHN1YnRpdGxlID0gcm93LnN1YnRpdGxlPygpDQogICAgICAgICAgICB2YXIgY29udGVudCA9IHN1YnRpdGxlID09IG5pbCA/IFVJTGlzdENvbnRlbnRDb25maWd1cmF0aW9uLnZhbHVlQ2VsbCgpIDogVUlMaXN0Q29udGVudENvbmZpZ3VyYXRpb24uc3VidGl0bGVDZWxsKCkNCiAgICAgICAgICAgIGNvbnRlbnQudGV4dCA9IHJvdy50aXRsZQ0KICAgICAgICAgICAgY29udGVudC5zZWNvbmRhcnlUZXh0ID0gc3VidGl0bGUgPz8gcm93LmRldGFpbD8oKQ0KICAgICAgICAgICAgaWYgc3VidGl0bGUgIT0gbmlsIHsNCiAgICAgICAgICAgICAgICBjb250ZW50LnNlY29uZGFyeVRleHRQcm9wZXJ0aWVzLmNvbG9yID0gLnNlY29uZGFyeUxhYmVsDQogICAgICAgICAgICAgICAgY29udGVudC5zZWNvbmRhcnlUZXh0UHJvcGVydGllcy5udW1iZXJPZkxpbmVzID0gMA0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYgbGV0IGljb24gPSByb3cuaWNvbiB7IGNvbnRlbnQuaW1hZ2UgPSBTZXR0aW5nc0ljb24uaW1hZ2UoaWNvbi5zeW1ib2wsIGljb24uY29sb3IpIH0NCiAgICAgICAgICAgIGlmIHJvdy5kZXN0cnVjdGl2ZSB7IGNvbnRlbnQudGV4dFByb3BlcnRpZXMuY29sb3IgPSAuc3lzdGVtUmVkIH0NCiAgICAgICAgICAgIHN3aXRjaCByb3cua2luZCB7DQogICAgICAgICAgICBjYXNlIC5wYWdlOg0KICAgICAgICAgICAgICAgIGNlbGwuYWNjZXNzb3J5VHlwZSA9IC5kaXNjbG9zdXJlSW5kaWNhdG9yOyBjZWxsLnNlbGVjdGlvblN0eWxlID0gLmRlZmF1bHQNCiAgICAgICAgICAgIGNhc2UgLmNvbnRyb2wobGV0IGNvbnRyb2wpOg0KICAgICAgICAgICAgICAgIGNvbnRyb2wucmVtb3ZlRnJvbVN1cGVydmlldygpDQogICAgICAgICAgICAgICAgKGNvbnRyb2wgYXM/IENob2ljZU1lbnUpPy5maXRBY2Nlc3NvcnkodGFibGVXaWR0aDogdGFibGVWaWV3LmJvdW5kcy53aWR0aCwgdGl0bGU6IHJvdy50aXRsZSwgaGFzSWNvbjogcm93Lmljb24gIT0gbmlsKQ0KICAgICAgICAgICAgICAgIGNvbnRyb2wudHJhbnNsYXRlc0F1dG9yZXNpemluZ01hc2tJbnRvQ29uc3RyYWludHMgPSB0cnVlDQogICAgICAgICAgICAgICAgY29udHJvbC5zaXplVG9GaXQoKQ0KICAgICAgICAgICAgICAgIGNlbGwuYWNjZXNzb3J5VmlldyA9IGNvbnRyb2wNCiAgICAgICAgICAgIGNhc2UgLmFjdGlvbjoNCiAgICAgICAgICAgICAgICBjZWxsLnNlbGVjdGlvblN0eWxlID0gLmRlZmF1bHQNCiAgICAgICAgICAgICAgICBpZiByb3cub3BlbnNFeHRlcm5hbExpbmsgew0KICAgICAgICAgICAgICAgICAgICBsZXQgaW5kaWNhdG9yID0gVUlJbWFnZVZpZXcoaW1hZ2U6IFVJSW1hZ2Uoc3lzdGVtTmFtZTogImFycm93LnVwLnJpZ2h0IikpDQogICAgICAgICAgICAgICAgICAgIGluZGljYXRvci50aW50Q29sb3IgPSAuc2Vjb25kYXJ5TGFiZWwNCiAgICAgICAgICAgICAgICAgICAgaW5kaWNhdG9yLnNpemVUb0ZpdCgpDQogICAgICAgICAgICAgICAgICAgIGNlbGwuYWNjZXNzb3J5VmlldyA9IGluZGljYXRvcg0KICAgICAgICAgICAgICAgICAgICBjZWxsLmFjY2Vzc2liaWxpdHlIaW50ID0gQ1dMKCLmiZPlvIDlpJbpg6jpk77mjqUiKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBpZiAhcm93LmRlc3RydWN0aXZlLCByb3cuaWNvbiA9PSBuaWwsIHJvdy5jaGVja2VkID09IG5pbCB7IGNvbnRlbnQudGV4dFByb3BlcnRpZXMuY29sb3IgPSAudGludENvbG9yIH0NCiAgICAgICAgICAgIGNhc2UgLnZpZXcsIC5pbmZvOg0KICAgICAgICAgICAgICAgIGJyZWFrDQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiBsZXQgY2hlY2tlZCA9IHJvdy5jaGVja2VkIHsgY2VsbC5hY2Nlc3NvcnlUeXBlID0gY2hlY2tlZCgpID8gLmNoZWNrbWFyayA6IC5ub25lIH0NCiAgICAgICAgICAgIGNlbGwuY29udGVudENvbmZpZ3VyYXRpb24gPSBjb250ZW50DQogICAgICAgIH0NCiAgICAgICAgY2VsbHNbaW5kZXhQYXRoXSA9IGNlbGwNCiAgICAgICAgcmV0dXJuIGNlbGwNCiAgICB9DQoNCiAgICBvdmVycmlkZSBmdW5jIHRhYmxlVmlldyhfIHRhYmxlVmlldzogVUlUYWJsZVZpZXcsIGRpZFNlbGVjdFJvd0F0IGluZGV4UGF0aDogSW5kZXhQYXRoKSB7DQogICAgICAgIHRhYmxlVmlldy5kZXNlbGVjdFJvdyhhdDogaW5kZXhQYXRoLCBhbmltYXRlZDogdHJ1ZSkNCiAgICAgICAgbGV0IHJvdyA9IHNlY3Rpb25zW2luZGV4UGF0aC5zZWN0aW9uXS5yb3dzW2luZGV4UGF0aC5yb3ddDQogICAgICAgIHN3aXRjaCByb3cua2luZCB7DQogICAgICAgIGNhc2UgLnBhZ2UobGV0IG1ha2UpOg0KICAgICAgICAgICAgdmlldy5lbmRFZGl0aW5nKHRydWUpDQogICAgICAgICAgICBuYXZpZ2F0aW9uQ29udHJvbGxlcj8ucHVzaFZpZXdDb250cm9sbGVyKG1ha2UoKSwgYW5pbWF0ZWQ6IHRydWUpDQogICAgICAgIGNhc2UgLmFjdGlvbihsZXQgcnVuKToNCiAgICAgICAgICAgIHZpZXcuZW5kRWRpdGluZyh0cnVlKQ0KICAgICAgICAgICAgcnVuKCkNCiAgICAgICAgICAgIGlmIHJvdy5jaGVja2VkICE9IG5pbCB8fCByb3cuZGV0YWlsICE9IG5pbCB7IHJlbG9hZCgpIH0NCiAgICAgICAgZGVmYXVsdDogYnJlYWsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1bmMgdGFibGVWaWV3KF8gdGFibGVWaWV3OiBVSVRhYmxlVmlldywgdHJhaWxpbmdTd2lwZUFjdGlvbnNDb25maWd1cmF0aW9uRm9yUm93QXQgaW5kZXhQYXRoOiBJbmRleFBhdGgpIC0+IFVJU3dpcGVBY3Rpb25zQ29uZmlndXJhdGlvbj8gew0KICAgICAgICBndWFyZCBsZXQgZGVsZXRlID0gc2VjdGlvbnNbaW5kZXhQYXRoLnNlY3Rpb25dLnJvd3NbaW5kZXhQYXRoLnJvd10ub25EZWxldGUgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBsZXQgdGl0bGUgPSBzZWN0aW9uc1tpbmRleFBhdGguc2VjdGlvbl0ucm93c1tpbmRleFBhdGgucm93XS50aXRsZQ0KICAgICAgICBsZXQgY29uZmlndXJhdGlvbiA9IFVJU3dpcGVBY3Rpb25zQ29uZmlndXJhdGlvbihhY3Rpb25zOiBbVUlDb250ZXh0dWFsQWN0aW9uKHN0eWxlOiAuZGVzdHJ1Y3RpdmUsIHRpdGxlOiBDV0woIuWIoOmZpCIpKSB7IFt3ZWFrIHNlbGZdIF8sIF8sIGRvbmUgaW4NCiAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmIGVsc2UgeyBkb25lKGZhbHNlKTsgcmV0dXJuIH0NCiAgICAgICAgICAgIGxldCBjb25maXJtYXRpb24gPSBVSUFsZXJ0Q29udHJvbGxlcih0aXRsZTogQ1dMKCLliKDpmaTigJx7MX3igJ3vvJ8iLCBbU3RyaW5nKGRlc2NyaWJpbmc6IHRpdGxlKV0pLCBtZXNzYWdlOiBDV0woIuWIoOmZpOWQjuaXoOazleaSpOmUgOOAgiIpLCBwcmVmZXJyZWRTdHlsZTogLmFsZXJ0KQ0KICAgICAgICAgICAgY29uZmlybWF0aW9uLmFkZEFjdGlvbihVSUFsZXJ0QWN0aW9uKHRpdGxlOiBDV0woIuWPlua2iCIpLCBzdHlsZTogLmNhbmNlbCkgeyBfIGluIGRvbmUoZmFsc2UpIH0pDQogICAgICAgICAgICBjb25maXJtYXRpb24uYWRkQWN0aW9uKFVJQWxlcnRBY3Rpb24odGl0bGU6IENXTCgi5Yig6ZmkIiksIHN0eWxlOiAuZGVzdHJ1Y3RpdmUpIHsgXyBpbg0KICAgICAgICAgICAgICAgIGRlbGV0ZSgpOyBzZWxmLnJlbG9hZCgpOyBkb25lKHRydWUpDQogICAgICAgICAgICB9KQ0KICAgICAgICAgICAgc2VsZi5wcmVzZW50KGNvbmZpcm1hdGlvbiwgYW5pbWF0ZWQ6IHRydWUpDQogICAgICAgIH1dKQ0KICAgICAgICBjb25maWd1cmF0aW9uLnBlcmZvcm1zRmlyc3RBY3Rpb25XaXRoRnVsbFN3aXBlID0gZmFsc2UNCiAgICAgICAgcmV0dXJuIGNvbmZpZ3VyYXRpb24NCiAgICB9DQp9DQo=
+import UIKit
+
+/// A pull-down choice with the subset of the UISegmentedControl API the app uses, so a setting can
+/// switch from segments to a menu without touching the code that reads it.
+final class ChoiceMenu: UIControl {
+    struct Group {
+        let title: String
+        let indices: [Int]
+    }
+    /// Groups reference the original flat indices, preserving callers and saved selections.
+    var leadingGroups: [Group] = [] { didSet { refresh() } }
+    var groups: [Group] = [] { didSet { refresh() } }
+    private var items: [String]
+    private let wrapsTitle: Bool
+    private var accessoryWidthLimit: CGFloat = .greatestFiniteMagnitude
+    private var disabledItems = Set<Int>()
+    private let button = UIButton(type: .system)
+    var selectedSegmentIndex: Int = 0 { didSet { refresh() } }
+    /// Position pickers can reapply the selected corner after a free drag.
+    var reappliesSelection = false
+    var numberOfSegments: Int { items.count }
+    var selectedTitle: String { items.indices.contains(selectedSegmentIndex) ? items[selectedSegmentIndex] : "" }
+
+    init(items: [String], wrapsTitle: Bool = false) {
+        self.items = items
+        self.wrapsTitle = wrapsTitle
+        super.init(frame: .zero)
+        var configuration = UIButton.Configuration.plain()
+        configuration.image = UIImage(systemName: "chevron.up.chevron.down",
+                                      withConfiguration: UIImage.SymbolConfiguration(textStyle: .footnote, scale: .small))
+        configuration.imagePlacement = .trailing; configuration.imagePadding = 4
+        configuration.titleLineBreakMode = wrapsTitle ? .byWordWrapping : .byTruncatingTail
+        if wrapsTitle { configuration.titleAlignment = .trailing }
+        configuration.baseForegroundColor = .secondaryLabel
+        configuration.contentInsets = NSDirectionalEdgeInsets(top: 6, leading: 6, bottom: 6, trailing: 0)
+        button.configuration = configuration
+        button.titleLabel?.numberOfLines = wrapsTitle ? 2 : 1
+        if wrapsTitle { button.contentHorizontalAlignment = .trailing }
+        button.showsMenuAsPrimaryAction = true
+        button.translatesAutoresizingMaskIntoConstraints = false
+        addSubview(button)
+        NSLayoutConstraint.activate([button.leadingAnchor.constraint(equalTo: leadingAnchor), button.trailingAnchor.constraint(equalTo: trailingAnchor),
+                                     button.topAnchor.constraint(equalTo: topAnchor), button.bottomAnchor.constraint(equalTo: bottomAnchor)])
+        refresh()
+    }
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not supported") }
+
+    func replaceItems(_ titles: [String]) {
+        items = titles
+        refresh()
+    }
+
+    func setTitle(_ title: String?, forSegmentAt index: Int) {
+        guard items.indices.contains(index) else { return }
+        items[index] = title ?? ""; refresh()
+    }
+    func setEnabled(_ enabled: Bool, forSegmentAt index: Int) {
+        if enabled { disabledItems.remove(index) } else { disabledItems.insert(index) }
+        refresh()
+    }
+    override var isEnabled: Bool { didSet { button.isEnabled = isEnabled } }
+    override var intrinsicContentSize: CGSize {
+        let measured = button.intrinsicContentSize
+        guard let configuration = button.configuration else { return measured }
+        let font = button.titleLabel?.font ?? .preferredFont(forTextStyle: .body)
+        let titleWidth = (selectedTitle as NSString).size(withAttributes: [.font: font]).width
+        let insets = configuration.contentInsets
+        let imageWidth = configuration.image.map { $0.size.width + configuration.imagePadding } ?? 0
+        let width = ceil(titleWidth + insets.leading + insets.trailing + imageWidth + 2)
+        let naturalWidth = max(measured.width, width)
+        guard wrapsTitle else { return CGSize(width: naturalWidth, height: measured.height) }
+        let lineCount: CGFloat = width > accessoryWidthLimit ? 2 : 1
+        let height = ceil(font.lineHeight * lineCount + insets.top + insets.bottom)
+        return CGSize(width: min(naturalWidth, accessoryWidthLimit), height: lineCount == 1 ? min(height, measured.height) : height)
+    }
+    override func sizeThatFits(_ size: CGSize) -> CGSize { intrinsicContentSize }
+
+    func fitAccessory(tableWidth: CGFloat, title: String, hasIcon: Bool) {
+        guard wrapsTitle, tableWidth > 0 else { return }
+        let font = UIFont.preferredFont(forTextStyle: .body)
+        let titleWidth = ceil((title as NSString).size(withAttributes: [.font: font]).width)
+        // Leave room for the grouped table insets, cell margins and the leading icon.
+        let reservedWidth = titleWidth + (hasIcon ? 42 : 0) + 114
+        accessoryWidthLimit = max(44, tableWidth - reservedWidth)
+        invalidateIntrinsicContentSize()
+    }
+
+    private func refresh() {
+        button.configuration?.title = selectedTitle
+        func action(_ index: Int) -> UIAction {
+            UIAction(title: items[index], attributes: disabledItems.contains(index) ? .disabled : [],
+                     state: index == selectedSegmentIndex ? .on : .off) { [weak self] _ in
+                guard let self, self.reappliesSelection || self.selectedSegmentIndex != index else { return }
+                self.selectedSegmentIndex = index
+                self.sendActions(for: .valueChanged)
+            }
+        }
+        func groupMenu(_ group: Group) -> UIMenu? {
+            let indices = group.indices.filter { items.indices.contains($0) }
+            guard !indices.isEmpty else { return nil }
+            return UIMenu(title: group.title,
+                          image: indices.contains(selectedSegmentIndex) ? UIImage(systemName: "checkmark") : nil,
+                          options: group.title.isEmpty ? .displayInline : [],
+                          children: indices.map(action))
+        }
+        let grouped = Set((groups + leadingGroups).flatMap(\.indices))
+        var children: [UIMenuElement] = items.indices.filter { !grouped.contains($0) }.map(action)
+        children.append(contentsOf: groups.compactMap(groupMenu))
+        let leading: [UIMenuElement] = leadingGroups.flatMap { group -> [UIMenuElement] in
+            if group.title.isEmpty { return group.indices.filter { items.indices.contains($0) }.map(action) }
+            return groupMenu(group).map { [$0] } ?? []
+        }
+        if !leading.isEmpty { children.insert(UIMenu(title: "", options: .displayInline, children: leading), at: 0) }
+        button.menu = UIMenu(children: children)
+        invalidateIntrinsicContentSize()
+        // As a table accessory view the frame is not managed by Auto Layout.
+        if let superview { frame.size = intrinsicContentSize; superview.setNeedsLayout() }
+    }
+}
+
+/// A status line whose text changes while a settings page is open; the page re-measures its row.
+final class StatusLabel: UILabel {
+    static let didChange = Notification.Name("CarWithinStatusLabelDidChange")
+    override var text: String? {
+        didSet { if text != oldValue { NotificationCenter.default.post(name: Self.didChange, object: self) } }
+    }
+}
+
+/// Rounded, colored icon tiles in the style of the iOS Settings app.
+enum SettingsIcon {
+    private static var cache: [String: UIImage] = [:]
+    static func image(_ symbol: String, _ color: UIColor) -> UIImage {
+        let key = "\(symbol)|\(color.description)"
+        if let cached = cache[key] { return cached }
+        let size = CGSize(width: 29, height: 29)
+        let image = UIGraphicsImageRenderer(size: size).image { _ in
+            color.setFill()
+            UIBezierPath(roundedRect: CGRect(origin: .zero, size: size), cornerRadius: 7).fill()
+            let configuration = UIImage.SymbolConfiguration(pointSize: 16, weight: .semibold)
+            if let glyph = UIImage(systemName: symbol, withConfiguration: configuration)?.withTintColor(.white, renderingMode: .alwaysOriginal) {
+                let fitted = glyph.size.width > 22 ? CGSize(width: 22, height: glyph.size.height * 22 / glyph.size.width) : glyph.size
+                glyph.draw(in: CGRect(x: (size.width - fitted.width) / 2, y: (size.height - fitted.height) / 2, width: fitted.width, height: fitted.height))
+            }
+        }
+        cache[key] = image
+        return image
+    }
+}
+
+struct SettingsRow {
+    enum Kind {
+        /// Opens another page.
+        case page(() -> UIViewController)
+        /// A switch, choice menu or other small control at the trailing edge.
+        case control(UIView)
+        /// A tappable row.
+        case action(() -> Void)
+        /// A full-width custom view (text field row, status text, log).
+        case view(UIView)
+        /// Read-only title and value.
+        case info
+    }
+    var title: String
+    var icon: (symbol: String, color: UIColor)?
+    var detail: (() -> String?)?
+    var kind: Kind
+    var destructive = false
+    var opensExternalLink = false
+    var checked: (() -> Bool)?
+    var onDelete: (() -> Void)?
+    var subtitle: (() -> String?)?
+
+    static func page(_ title: String, icon: (String, UIColor)? = nil, detail: (() -> String?)? = nil, _ make: @escaping () -> UIViewController) -> Self {
+        SettingsRow(title: title, icon: icon, detail: detail, kind: .page(make))
+    }
+    static func control(_ title: String, icon: (String, UIColor)? = nil, _ control: UIView) -> Self {
+        SettingsRow(title: title, icon: icon, kind: .control(control))
+    }
+    static func action(_ title: String, icon: (String, UIColor)? = nil, destructive: Bool = false, detail: (() -> String?)? = nil,
+                       _ run: @escaping () -> Void) -> Self {
+        SettingsRow(title: title, icon: icon, detail: detail, kind: .action(run), destructive: destructive)
+    }
+    static func externalLink(_ title: String, icon: (String, UIColor), detail: String? = nil, _ open: @escaping () -> Void) -> Self {
+        SettingsRow(title: title, icon: icon, detail: { detail }, kind: .action(open), opensExternalLink: true)
+    }
+    static func view(_ view: UIView) -> Self { SettingsRow(title: "", kind: .view(view)) }
+    static func info(_ title: String, _ value: String) -> Self { SettingsRow(title: title, detail: { value }, kind: .info) }
+
+    static func guide(_ title: String, icon: (String, UIColor), _ description: String) -> Self {
+        SettingsRow(title: title, icon: icon, kind: .info, subtitle: { description })
+    }
+
+    /// "Title ............ [text field]" as a full-width row.
+    static func field(_ title: String, _ field: UITextField, placeholder: String? = nil) -> Self {
+        let label = UILabel(); label.text = title
+        label.setContentHuggingPriority(.required, for: .horizontal)
+        label.setContentCompressionResistancePriority(.required, for: .horizontal)
+        field.borderStyle = .none; field.textAlignment = .right; field.clearButtonMode = .whileEditing
+        field.autocorrectionType = .no; field.autocapitalizationType = .none
+        field.smartQuotesType = .no; field.smartDashesType = .no; field.spellCheckingType = .no
+        field.accessibilityLabel = title
+        field.setContentHuggingPriority(.defaultLow, for: .horizontal)
+        field.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
+        if let placeholder { field.placeholder = placeholder }
+        field.textColor = .secondaryLabel
+        let row = UIStackView(arrangedSubviews: [label, field]); row.spacing = 12
+        row.heightAnchor.constraint(greaterThanOrEqualToConstant: 28).isActive = true
+        return .view(row)
+    }
+    /// Secondary text shown as its own row (live status lines).
+    static func note(_ label: UILabel) -> Self {
+        label.font = .preferredFont(forTextStyle: .footnote); label.textColor = .secondaryLabel; label.numberOfLines = 0
+        return .view(label)
+    }
+}
+
+struct SettingsSection {
+    var header: String?
+    var footer: String?
+    var rows: [SettingsRow]
+    init(_ header: String?, footer: String? = nil, _ rows: [SettingsRow]) {
+        self.header = header; self.footer = footer; self.rows = rows
+    }
+    init(footer: String?, _ rows: [SettingsRow]) { self.init(nil, footer: footer, rows) }
+    init(_ rows: [SettingsRow]) { self.init(nil, footer: nil, rows) }
+}
+
+/// One settings page. Sections are rebuilt each time the page appears, so details stay current.
+final class SettingsPageController: UITableViewController {
+    private let build: () -> [SettingsSection]
+    private var sections: [SettingsSection] = []
+    private var cells: [IndexPath: UITableViewCell] = [:]
+    private var reloadPending = false
+    private var layoutPending = false
+    var onAppear: (() -> Void)?
+    var onLeave: (() -> Void)?
+
+    init(title: String, build: @escaping () -> [SettingsSection]) {
+        self.build = build
+        super.init(style: .insetGrouped)
+        self.title = title
+    }
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not supported") }
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        tableView.keyboardDismissMode = .interactive
+        navigationItem.largeTitleDisplayMode = .never
+        NotificationCenter.default.addObserver(self, selector: #selector(statusChanged(_:)), name: StatusLabel.didChange, object: nil)
+        NotificationCenter.default.addObserver(self, selector: #selector(editingEnded(_:)), name: UITextField.textDidEndEditingNotification, object: nil)
+    }
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        reload()
+        onAppear?()
+    }
+    override func viewWillDisappear(_ animated: Bool) {
+        view.endEditing(true)
+        super.viewWillDisappear(animated)
+    }
+    override func viewDidDisappear(_ animated: Bool) {
+        super.viewDidDisappear(animated)
+        onLeave?()
+    }
+    func reload() {
+        // Reparenting shared fields mid-edit interrupts the cursor and marked text (e.g. Pinyin).
+        guard !containsEditingField(tableView) else { reloadPending = true; return }
+        reloadPending = false
+        sections = build(); cells.removeAll()
+        tableView.reloadData()
+    }
+    private func containsEditingField(_ view: UIView) -> Bool {
+        if let field = view as? UITextField, field.isFirstResponder { return true }
+        return view.subviews.contains { containsEditingField($0) }
+    }
+    @objc private func editingEnded(_ note: Notification) {
+        guard let field = note.object as? UITextField, field.isDescendant(of: tableView) else { return }
+        // Wait for focus to move to the next field before deciding whether it is safe to rebuild.
+        DispatchQueue.main.async { [weak self] in
+            guard let self, !self.containsEditingField(self.tableView) else { return }
+            if self.reloadPending { self.reload() }
+            if self.layoutPending {
+                self.layoutPending = false
+                UIView.performWithoutAnimation { self.tableView.performBatchUpdates(nil) }
+            }
+        }
+    }
+    func refreshDetails() {
+        for indexPath in tableView.indexPathsForVisibleRows ?? [] {
+            let row = sections[indexPath.section].rows[indexPath.row]
+            guard let detail = row.subtitle ?? row.detail,
+                  let cell = tableView.cellForRow(at: indexPath),
+                  var content = cell.contentConfiguration as? UIListContentConfiguration else { continue }
+            let updated = detail()
+            guard content.secondaryText != updated else { continue }
+            content.secondaryText = updated
+            cell.contentConfiguration = content
+        }
+    }
+    @objc private func statusChanged(_ note: Notification) {
+        guard let label = note.object as? UIView, label.isDescendant(of: tableView) else { return }
+        guard !containsEditingField(tableView) else { layoutPending = true; return }
+        UIView.performWithoutAnimation { tableView.performBatchUpdates(nil) }
+    }
+
+    override func numberOfSections(in tableView: UITableView) -> Int { sections.count }
+    override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { sections[section].rows.count }
+    override func tableView(_ tableView: UITableView, titleForHeaderInSection section: Int) -> String? { sections[section].header }
+    override func tableView(_ tableView: UITableView, titleForFooterInSection section: Int) -> String? { sections[section].footer }
+
+    override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+        if let cell = cells[indexPath] { return cell }
+        // Controls are shared objects owned by the main screen, so cells are never reused.
+        let row = sections[indexPath.section].rows[indexPath.row]
+        let cell = UITableViewCell(style: .default, reuseIdentifier: nil)
+        cell.selectionStyle = .none
+        if case .view(let custom) = row.kind {
+            custom.removeFromSuperview()
+            custom.translatesAutoresizingMaskIntoConstraints = false
+            cell.contentView.addSubview(custom)
+            let margins = cell.contentView.layoutMarginsGuide
+            NSLayoutConstraint.activate([custom.leadingAnchor.constraint(equalTo: margins.leadingAnchor),
+                custom.trailingAnchor.constraint(equalTo: margins.trailingAnchor),
+                custom.topAnchor.constraint(equalTo: margins.topAnchor), custom.bottomAnchor.constraint(equalTo: margins.bottomAnchor)])
+        } else {
+            let subtitle = row.subtitle?()
+            var content = subtitle == nil ? UIListContentConfiguration.valueCell() : UIListContentConfiguration.subtitleCell()
+            content.text = row.title
+            content.secondaryText = subtitle ?? row.detail?()
+            if subtitle != nil {
+                content.secondaryTextProperties.color = .secondaryLabel
+                content.secondaryTextProperties.numberOfLines = 0
+            }
+            if let icon = row.icon { content.image = SettingsIcon.image(icon.symbol, icon.color) }
+            if row.destructive { content.textProperties.color = .systemRed }
+            switch row.kind {
+            case .page:
+                cell.accessoryType = .disclosureIndicator; cell.selectionStyle = .default
+            case .control(let control):
+                control.removeFromSuperview()
+                (control as? ChoiceMenu)?.fitAccessory(tableWidth: tableView.bounds.width, title: row.title, hasIcon: row.icon != nil)
+                control.translatesAutoresizingMaskIntoConstraints = true
+                control.sizeToFit()
+                cell.accessoryView = control
+            case .action:
+                cell.selectionStyle = .default
+                if row.opensExternalLink {
+                    let indicator = UIImageView(image: UIImage(systemName: "arrow.up.right"))
+                    indicator.tintColor = .secondaryLabel
+                    indicator.sizeToFit()
+                    cell.accessoryView = indicator
+                    cell.accessibilityHint = CWL("打开外部链接")
+                }
+                if !row.destructive, row.icon == nil, row.checked == nil { content.textProperties.color = .tintColor }
+            case .view, .info:
+                break
+            }
+            if let checked = row.checked { cell.accessoryType = checked() ? .checkmark : .none }
+            cell.contentConfiguration = content
+        }
+        cells[indexPath] = cell
+        return cell
+    }
+
+    override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
+        tableView.deselectRow(at: indexPath, animated: true)
+        let row = sections[indexPath.section].rows[indexPath.row]
+        switch row.kind {
+        case .page(let make):
+            view.endEditing(true)
+            navigationController?.pushViewController(make(), animated: true)
+        case .action(let run):
+            view.endEditing(true)
+            run()
+            if row.checked != nil || row.detail != nil { reload() }
+        default: break
+        }
+    }
+
+    override func tableView(_ tableView: UITableView, trailingSwipeActionsConfigurationForRowAt indexPath: IndexPath) -> UISwipeActionsConfiguration? {
+        guard let delete = sections[indexPath.section].rows[indexPath.row].onDelete else { return nil }
+        let title = sections[indexPath.section].rows[indexPath.row].title
+        let configuration = UISwipeActionsConfiguration(actions: [UIContextualAction(style: .destructive, title: CWL("删除")) { [weak self] _, _, done in
+            guard let self else { done(false); return }
+            let confirmation = UIAlertController(title: CWL("删除“{1}”？", [String(describing: title)]), message: CWL("删除后无法撤销。"), preferredStyle: .alert)
+            confirmation.addAction(UIAlertAction(title: CWL("取消"), style: .cancel) { _ in done(false) })
+            confirmation.addAction(UIAlertAction(title: CWL("删除"), style: .destructive) { _ in
+                delete(); self.reload(); done(true)
+            })
+            self.present(confirmation, animated: true)
+        }])
+        configuration.performsFirstActionWithFullSwipe = false
+        return configuration
+    }
+}

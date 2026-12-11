@@ -1,1 +1,222 @@
-aW1wb3J0IFVJS2l0DQoNCi8vLyBJbi1hcHAgcmVhZGVyIGZvciBmdWxsIGRpYWdub3N0aWMgbG9nIGZpbGVzIHBlcnNpc3RlZCBpbiBEZWJ1ZyBNb2RlLCB3aXRoIGRpcmVjdCBzeXN0ZW0gU2hhcmUgc3VwcG9ydC4NCmZpbmFsIGNsYXNzIERlYnVnTG9nVmlld2VyQ29udHJvbGxlcjogVUlWaWV3Q29udHJvbGxlciB7DQogICAgcHJpdmF0ZSB2YXIgZmlsZXM6IFtEaWFnbm9zdGljTG9nU3RvcmUuTG9nRmlsZV0gPSBbXQ0KICAgIHByaXZhdGUgdmFyIHNlbGVjdGVkRmlsZTogRGlhZ25vc3RpY0xvZ1N0b3JlLkxvZ0ZpbGU/DQogICAgcHJpdmF0ZSB2YXIgbG9hZEdlbmVyYXRpb24gPSBVVUlEKCkNCg0KICAgIHByaXZhdGUgbGV0IGhlYWRlckJhciA9IFVJU3RhY2tWaWV3KCkNCiAgICBwcml2YXRlIGxldCBmaWxlTWVudUJ1dHRvbiA9IFVJQnV0dG9uKHR5cGU6IC5zeXN0ZW0pDQogICAgcHJpdmF0ZSBsZXQgY29weUJ1dHRvbiA9IFVJQnV0dG9uKHR5cGU6IC5zeXN0ZW0pDQogICAgcHJpdmF0ZSBsZXQgbm90aWNlTGFiZWwgPSBVSUxhYmVsKCkNCiAgICBwcml2YXRlIGxldCB0ZXh0VmlldyA9IFVJVGV4dFZpZXcoKQ0KICAgIHByaXZhdGUgbGV0IGVtcHR5TGFiZWwgPSBVSUxhYmVsKCkNCiAgICBwcml2YXRlIGxldCBzcGlubmVyID0gVUlBY3Rpdml0eUluZGljYXRvclZpZXcoc3R5bGU6IC5tZWRpdW0pDQogICAgcHJpdmF0ZSBsYXp5IHZhciBzaGFyZUJhckJ1dHRvbiA9IFVJQmFyQnV0dG9uSXRlbSgNCiAgICAgICAgaW1hZ2U6IFVJSW1hZ2Uoc3lzdGVtTmFtZTogInNxdWFyZS5hbmQuYXJyb3cudXAiKSwNCiAgICAgICAgc3R5bGU6IC5wbGFpbiwNCiAgICAgICAgdGFyZ2V0OiBzZWxmLA0KICAgICAgICBhY3Rpb246ICNzZWxlY3RvcihzaGFyZVRhcHBlZCkNCiAgICApDQoNCiAgICBvdmVycmlkZSBmdW5jIHZpZXdEaWRMb2FkKCkgew0KICAgICAgICBzdXBlci52aWV3RGlkTG9hZCgpDQogICAgICAgIHRpdGxlID0gQ1dMKCLmn6XnnIvml6Xlv5ciKQ0KICAgICAgICB2aWV3LmJhY2tncm91bmRDb2xvciA9IC5zeXN0ZW1Hcm91cGVkQmFja2dyb3VuZA0KICAgICAgICBuYXZpZ2F0aW9uSXRlbS5sYXJnZVRpdGxlRGlzcGxheU1vZGUgPSAubmV2ZXINCiAgICAgICAgc2hhcmVCYXJCdXR0b24uYWNjZXNzaWJpbGl0eUxhYmVsID0gQ1dMKCLliIbkuqsiKQ0KICAgICAgICBuYXZpZ2F0aW9uSXRlbS5yaWdodEJhckJ1dHRvbkl0ZW0gPSBzaGFyZUJhckJ1dHRvbg0KDQogICAgICAgIHZhciBmaWxlQ29uZmlnID0gVUlCdXR0b24uQ29uZmlndXJhdGlvbi50aW50ZWQoKQ0KICAgICAgICBmaWxlQ29uZmlnLmNvcm5lclN0eWxlID0gLm1lZGl1bQ0KICAgICAgICBmaWxlQ29uZmlnLnRpdGxlTGluZUJyZWFrTW9kZSA9IC5ieVRydW5jYXRpbmdNaWRkbGUNCiAgICAgICAgZmlsZU1lbnVCdXR0b24uY29uZmlndXJhdGlvbiA9IGZpbGVDb25maWcNCiAgICAgICAgZmlsZU1lbnVCdXR0b24uc2hvd3NNZW51QXNQcmltYXJ5QWN0aW9uID0gdHJ1ZQ0KICAgICAgICBmaWxlTWVudUJ1dHRvbi5zZXRDb250ZW50SHVnZ2luZ1ByaW9yaXR5KC5kZWZhdWx0TG93LCBmb3I6IC5ob3Jpem9udGFsKQ0KDQogICAgICAgIHZhciBjb3B5Q29uZmlnID0gVUlCdXR0b24uQ29uZmlndXJhdGlvbi50aW50ZWQoKQ0KICAgICAgICBjb3B5Q29uZmlnLmltYWdlID0gVUlJbWFnZShzeXN0ZW1OYW1lOiAiZG9jLm9uLmRvYyIpDQogICAgICAgIGNvcHlDb25maWcuY29ybmVyU3R5bGUgPSAubWVkaXVtDQogICAgICAgIGNvcHlCdXR0b24uY29uZmlndXJhdGlvbiA9IGNvcHlDb25maWcNCiAgICAgICAgY29weUJ1dHRvbi5hY2Nlc3NpYmlsaXR5TGFiZWwgPSBDV0woIuWkjeWItuaXpeW/lyIpDQogICAgICAgIGNvcHlCdXR0b24uYWRkVGFyZ2V0KHNlbGYsIGFjdGlvbjogI3NlbGVjdG9yKGNvcHlUYXBwZWQpLCBmb3I6IC50b3VjaFVwSW5zaWRlKQ0KICAgICAgICBjb3B5QnV0dG9uLnNldENvbnRlbnRIdWdnaW5nUHJpb3JpdHkoLnJlcXVpcmVkLCBmb3I6IC5ob3Jpem9udGFsKQ0KDQogICAgICAgIGhlYWRlckJhci5heGlzID0gLmhvcml6b250YWwNCiAgICAgICAgaGVhZGVyQmFyLnNwYWNpbmcgPSA4DQogICAgICAgIGhlYWRlckJhci5hbGlnbm1lbnQgPSAuY2VudGVyDQogICAgICAgIGhlYWRlckJhci5hZGRBcnJhbmdlZFN1YnZpZXcoZmlsZU1lbnVCdXR0b24pDQogICAgICAgIGhlYWRlckJhci5hZGRBcnJhbmdlZFN1YnZpZXcoY29weUJ1dHRvbikNCiAgICAgICAgaGVhZGVyQmFyLnRyYW5zbGF0ZXNBdXRvcmVzaXppbmdNYXNrSW50b0NvbnN0cmFpbnRzID0gZmFsc2UNCg0KICAgICAgICBub3RpY2VMYWJlbC5mb250ID0gLnByZWZlcnJlZEZvbnQoZm9yVGV4dFN0eWxlOiAuZm9vdG5vdGUpDQogICAgICAgIG5vdGljZUxhYmVsLnRleHRDb2xvciA9IC5zZWNvbmRhcnlMYWJlbA0KICAgICAgICBub3RpY2VMYWJlbC5udW1iZXJPZkxpbmVzID0gMA0KICAgICAgICBub3RpY2VMYWJlbC5pc0hpZGRlbiA9IHRydWUNCiAgICAgICAgbm90aWNlTGFiZWwudHJhbnNsYXRlc0F1dG9yZXNpemluZ01hc2tJbnRvQ29uc3RyYWludHMgPSBmYWxzZQ0KDQogICAgICAgIHRleHRWaWV3LmlzRWRpdGFibGUgPSBmYWxzZQ0KICAgICAgICB0ZXh0Vmlldy5mb250ID0gLm1vbm9zcGFjZWRTeXN0ZW1Gb250KG9mU2l6ZTogMTIsIHdlaWdodDogLnJlZ3VsYXIpDQogICAgICAgIHRleHRWaWV3LmJhY2tncm91bmRDb2xvciA9IC5zZWNvbmRhcnlTeXN0ZW1CYWNrZ3JvdW5kDQogICAgICAgIHRleHRWaWV3LmxheWVyLmNvcm5lclJhZGl1cyA9IDEyDQogICAgICAgIHRleHRWaWV3LmxheWVyLmNvcm5lckN1cnZlID0gLmNvbnRpbnVvdXMNCiAgICAgICAgdGV4dFZpZXcudGV4dENvbnRhaW5lckluc2V0ID0gVUlFZGdlSW5zZXRzKHRvcDogMTIsIGxlZnQ6IDEwLCBib3R0b206IDEyLCByaWdodDogMTApDQogICAgICAgIHRleHRWaWV3LmFsd2F5c0JvdW5jZVZlcnRpY2FsID0gdHJ1ZQ0KICAgICAgICB0ZXh0Vmlldy50cmFuc2xhdGVzQXV0b3Jlc2l6aW5nTWFza0ludG9Db25zdHJhaW50cyA9IGZhbHNlDQoNCiAgICAgICAgZW1wdHlMYWJlbC50ZXh0ID0gQ1dMKCLmmoLml6Dlt7LlrZjlgqjnmoTml6Xlv5fjgIJcbuW8gOWQr+OAjOiwg+ivleaooeW8j+OAjeWPr+S/neeVmeabtOWkmuiviuaWreaXpeW/l+OAgiIpDQogICAgICAgIGVtcHR5TGFiZWwuZm9udCA9IC5wcmVmZXJyZWRGb250KGZvclRleHRTdHlsZTogLnN1YmhlYWRsaW5lKQ0KICAgICAgICBlbXB0eUxhYmVsLnRleHRDb2xvciA9IC5zZWNvbmRhcnlMYWJlbA0KICAgICAgICBlbXB0eUxhYmVsLnRleHRBbGlnbm1lbnQgPSAuY2VudGVyDQogICAgICAgIGVtcHR5TGFiZWwubnVtYmVyT2ZMaW5lcyA9IDANCiAgICAgICAgZW1wdHlMYWJlbC5pc0hpZGRlbiA9IHRydWUNCiAgICAgICAgZW1wdHlMYWJlbC50cmFuc2xhdGVzQXV0b3Jlc2l6aW5nTWFza0ludG9Db25zdHJhaW50cyA9IGZhbHNlDQoNCiAgICAgICAgc3Bpbm5lci5oaWRlc1doZW5TdG9wcGVkID0gdHJ1ZQ0KICAgICAgICBzcGlubmVyLnRyYW5zbGF0ZXNBdXRvcmVzaXppbmdNYXNrSW50b0NvbnN0cmFpbnRzID0gZmFsc2UNCg0KICAgICAgICBsZXQgY29udGFpbmVyID0gVUlTdGFja1ZpZXcoYXJyYW5nZWRTdWJ2aWV3czogW2hlYWRlckJhciwgbm90aWNlTGFiZWwsIHRleHRWaWV3XSkNCiAgICAgICAgY29udGFpbmVyLmF4aXMgPSAudmVydGljYWwNCiAgICAgICAgY29udGFpbmVyLnNwYWNpbmcgPSAxMA0KICAgICAgICBjb250YWluZXIudHJhbnNsYXRlc0F1dG9yZXNpemluZ01hc2tJbnRvQ29uc3RyYWludHMgPSBmYWxzZQ0KDQogICAgICAgIHZpZXcuYWRkU3Vidmlldyhjb250YWluZXIpDQogICAgICAgIHZpZXcuYWRkU3VidmlldyhlbXB0eUxhYmVsKQ0KICAgICAgICB2aWV3LmFkZFN1YnZpZXcoc3Bpbm5lcikNCg0KICAgICAgICBsZXQgZ3VpZGUgPSB2aWV3LnNhZmVBcmVhTGF5b3V0R3VpZGUNCiAgICAgICAgTlNMYXlvdXRDb25zdHJhaW50LmFjdGl2YXRlKFsNCiAgICAgICAgICAgIGNvbnRhaW5lci50b3BBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiBndWlkZS50b3BBbmNob3IsIGNvbnN0YW50OiAxMiksDQogICAgICAgICAgICBjb250YWluZXIubGVhZGluZ0FuY2hvci5jb25zdHJhaW50KGVxdWFsVG86IGd1aWRlLmxlYWRpbmdBbmNob3IsIGNvbnN0YW50OiAxNiksDQogICAgICAgICAgICBjb250YWluZXIudHJhaWxpbmdBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiBndWlkZS50cmFpbGluZ0FuY2hvciwgY29uc3RhbnQ6IC0xNiksDQogICAgICAgICAgICBjb250YWluZXIuYm90dG9tQW5jaG9yLmNvbnN0cmFpbnQoZXF1YWxUbzogZ3VpZGUuYm90dG9tQW5jaG9yLCBjb25zdGFudDogLTEyKSwNCiAgICAgICAgICAgIGVtcHR5TGFiZWwuY2VudGVyWUFuY2hvci5jb25zdHJhaW50KGVxdWFsVG86IGd1aWRlLmNlbnRlcllBbmNob3IpLA0KICAgICAgICAgICAgZW1wdHlMYWJlbC5sZWFkaW5nQW5jaG9yLmNvbnN0cmFpbnQoZXF1YWxUbzogZ3VpZGUubGVhZGluZ0FuY2hvciwgY29uc3RhbnQ6IDMyKSwNCiAgICAgICAgICAgIGVtcHR5TGFiZWwudHJhaWxpbmdBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiBndWlkZS50cmFpbGluZ0FuY2hvciwgY29uc3RhbnQ6IC0zMiksDQogICAgICAgICAgICBzcGlubmVyLmNlbnRlclhBbmNob3IuY29uc3RyYWludChlcXVhbFRvOiB0ZXh0Vmlldy5jZW50ZXJYQW5jaG9yKSwNCiAgICAgICAgICAgIHNwaW5uZXIuY2VudGVyWUFuY2hvci5jb25zdHJhaW50KGVxdWFsVG86IHRleHRWaWV3LmNlbnRlcllBbmNob3IpDQogICAgICAgIF0pDQogICAgfQ0KDQogICAgb3ZlcnJpZGUgZnVuYyB2aWV3V2lsbEFwcGVhcihfIGFuaW1hdGVkOiBCb29sKSB7DQogICAgICAgIHN1cGVyLnZpZXdXaWxsQXBwZWFyKGFuaW1hdGVkKQ0KICAgICAgICByZWxvYWRGaWxlcygpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIHJlbG9hZEZpbGVzKCkgew0KICAgICAgICBmaWxlcyA9IExvY2FsRGlhZ25vc3RpY0xvZy5saXN0RmlsZXMoKQ0KICAgICAgICBpZiBsZXQgY3VycmVudCA9IHNlbGVjdGVkRmlsZSwgbGV0IHVwZGF0ZWQgPSBmaWxlcy5maXJzdCh3aGVyZTogeyAkMC51cmwgPT0gY3VycmVudC51cmwgfSkgew0KICAgICAgICAgICAgc2VsZWN0ZWRGaWxlID0gdXBkYXRlZA0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgc2VsZWN0ZWRGaWxlID0gZmlsZXMuZmlyc3QNCiAgICAgICAgfQ0KICAgICAgICB1cGRhdGVDb250cm9scygpDQogICAgICAgIGxvYWRTZWxlY3RlZEZpbGUoKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuYyB1cGRhdGVDb250cm9scygpIHsNCiAgICAgICAgbGV0IGhhc0ZpbGVzID0gIWZpbGVzLmlzRW1wdHkNCiAgICAgICAgaGVhZGVyQmFyLmlzSGlkZGVuID0gIWhhc0ZpbGVzDQogICAgICAgIHRleHRWaWV3LmlzSGlkZGVuID0gIWhhc0ZpbGVzDQogICAgICAgIGVtcHR5TGFiZWwuaXNIaWRkZW4gPSBoYXNGaWxlcw0KICAgICAgICBzaGFyZUJhckJ1dHRvbi5pc0VuYWJsZWQgPSBoYXNGaWxlcw0KICAgICAgICBjb3B5QnV0dG9uLmlzRW5hYmxlZCA9IGhhc0ZpbGVzDQogICAgICAgIGlmICFoYXNGaWxlcyB7IG5vdGljZUxhYmVsLmlzSGlkZGVuID0gdHJ1ZSB9DQoNCiAgICAgICAgZ3VhcmQgbGV0IHNlbGVjdGVkRmlsZSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgbGV0IHNpemVUZXh0ID0gRGlhZ25vc3RpY0xvZ1N0b3JlLmZvcm1hdEJ5dGVDb3VudChzZWxlY3RlZEZpbGUuc2l6ZUJ5dGVzKQ0KICAgICAgICBmaWxlTWVudUJ1dHRvbi5jb25maWd1cmF0aW9uPy50aXRsZSA9ICJcKHNlbGVjdGVkRmlsZS5uYW1lKSDCtyBcKHNpemVUZXh0KSINCiAgICAgICAgZmlsZU1lbnVCdXR0b24uY29uZmlndXJhdGlvbj8uaW1hZ2UgPSBmaWxlcy5jb3VudCA+IDENCiAgICAgICAgICAgID8gVUlJbWFnZShzeXN0ZW1OYW1lOiAiY2hldnJvbi51cC5jaGV2cm9uLmRvd24iLA0KICAgICAgICAgICAgICAgICAgICAgIHdpdGhDb25maWd1cmF0aW9uOiBVSUltYWdlLlN5bWJvbENvbmZpZ3VyYXRpb24odGV4dFN0eWxlOiAuZm9vdG5vdGUsIHNjYWxlOiAuc21hbGwpKQ0KICAgICAgICAgICAgOiBVSUltYWdlKHN5c3RlbU5hbWU6ICJkb2MudGV4dCIpDQogICAgICAgIGZpbGVNZW51QnV0dG9uLmNvbmZpZ3VyYXRpb24/LmltYWdlUGxhY2VtZW50ID0gZmlsZXMuY291bnQgPiAxID8gLnRyYWlsaW5nIDogLmxlYWRpbmcNCiAgICAgICAgZmlsZU1lbnVCdXR0b24uY29uZmlndXJhdGlvbj8uaW1hZ2VQYWRkaW5nID0gNg0KDQogICAgICAgIGlmIGZpbGVzLmNvdW50ID4gMSB7DQogICAgICAgICAgICBsZXQgYWN0aW9ucyA9IGZpbGVzLm1hcCB7IGZpbGUgaW4NCiAgICAgICAgICAgICAgICBsZXQgZGV0YWlsID0gRGlhZ25vc3RpY0xvZ1N0b3JlLmZvcm1hdEJ5dGVDb3VudChmaWxlLnNpemVCeXRlcykNCiAgICAgICAgICAgICAgICByZXR1cm4gVUlBY3Rpb24oDQogICAgICAgICAgICAgICAgICAgIHRpdGxlOiAiXChmaWxlLm5hbWUpIChcKGRldGFpbCkpIiwNCiAgICAgICAgICAgICAgICAgICAgc3RhdGU6IGZpbGUudXJsID09IHNlbGVjdGVkRmlsZS51cmwgPyAub24gOiAub2ZmDQogICAgICAgICAgICAgICAgKSB7IFt3ZWFrIHNlbGZdIF8gaW4NCiAgICAgICAgICAgICAgICAgICAgc2VsZj8uc2VsZWN0ZWRGaWxlID0gZmlsZQ0KICAgICAgICAgICAgICAgICAgICBzZWxmPy51cGRhdGVDb250cm9scygpDQogICAgICAgICAgICAgICAgICAgIHNlbGY/LmxvYWRTZWxlY3RlZEZpbGUoKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGZpbGVNZW51QnV0dG9uLm1lbnUgPSBVSU1lbnUoY2hpbGRyZW46IGFjdGlvbnMpDQogICAgICAgICAgICBmaWxlTWVudUJ1dHRvbi5pc1VzZXJJbnRlcmFjdGlvbkVuYWJsZWQgPSB0cnVlDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICBmaWxlTWVudUJ1dHRvbi5tZW51ID0gbmlsDQogICAgICAgICAgICBmaWxlTWVudUJ1dHRvbi5pc1VzZXJJbnRlcmFjdGlvbkVuYWJsZWQgPSBmYWxzZQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIGxvYWRTZWxlY3RlZEZpbGUoKSB7DQogICAgICAgIGd1YXJkIGxldCBzZWxlY3RlZEZpbGUgZWxzZSB7DQogICAgICAgICAgICB0ZXh0Vmlldy50ZXh0ID0gIiINCiAgICAgICAgICAgIHJldHVybg0KICAgICAgICB9DQogICAgICAgIGxldCBnZW5lcmF0aW9uID0gVVVJRCgpDQogICAgICAgIGxvYWRHZW5lcmF0aW9uID0gZ2VuZXJhdGlvbg0KICAgICAgICBzcGlubmVyLnN0YXJ0QW5pbWF0aW5nKCkNCiAgICAgICAgTG9jYWxEaWFnbm9zdGljTG9nLnJlYWRQcmV2aWV3KG9mOiBzZWxlY3RlZEZpbGUudXJsKSB7IFt3ZWFrIHNlbGZdIHByZXZpZXcgaW4NCiAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmLCBzZWxmLmxvYWRHZW5lcmF0aW9uID09IGdlbmVyYXRpb24gZWxzZSB7IHJldHVybiB9DQogICAgICAgICAgICBzZWxmLnNwaW5uZXIuc3RvcEFuaW1hdGluZygpDQogICAgICAgICAgICBndWFyZCBsZXQgcHJldmlldyBlbHNlIHsNCiAgICAgICAgICAgICAgICBzZWxmLm5vdGljZUxhYmVsLmlzSGlkZGVuID0gdHJ1ZQ0KICAgICAgICAgICAgICAgIHNlbGYudGV4dFZpZXcudGV4dCA9IENXTCgi5peg5rOV6K+75Y+W5pel5b+X5paH5Lu244CCIikNCiAgICAgICAgICAgICAgICByZXR1cm4NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIHByZXZpZXcuaXNUcnVuY2F0ZWQgew0KICAgICAgICAgICAgICAgIHNlbGYubm90aWNlTGFiZWwudGV4dCA9IENXTCgi5paH5Lu25YWxIHsxfe+8jOatpOWkhOmihOiniOacq+WwvuWGheWuueOAgueCueaMieOAjOWIhuS6q+OAjeWPr+WvvOWHuuatpOaWh+S7tuOAgiIsIFsNCiAgICAgICAgICAgICAgICAgICAgRGlhZ25vc3RpY0xvZ1N0b3JlLmZvcm1hdEJ5dGVDb3VudChwcmV2aWV3LnRvdGFsQnl0ZXMpDQogICAgICAgICAgICAgICAgXSkNCiAgICAgICAgICAgICAgICBzZWxmLm5vdGljZUxhYmVsLmlzSGlkZGVuID0gZmFsc2UNCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgc2VsZi5ub3RpY2VMYWJlbC5pc0hpZGRlbiA9IHRydWUNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHNlbGYudGV4dFZpZXcudGV4dCA9IHByZXZpZXcudGV4dA0KICAgICAgICAgICAgaWYgIXByZXZpZXcudGV4dC5pc0VtcHR5IHsNCiAgICAgICAgICAgICAgICBsZXQgZW5kID0gTlNSYW5nZShsb2NhdGlvbjogbWF4KDAsIHNlbGYudGV4dFZpZXcudGV4dC51dGYxNi5jb3VudCAtIDEpLCBsZW5ndGg6IDEpDQogICAgICAgICAgICAgICAgc2VsZi50ZXh0Vmlldy5zY3JvbGxSYW5nZVRvVmlzaWJsZShlbmQpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBAb2JqYyBwcml2YXRlIGZ1bmMgY29weVRhcHBlZCgpIHsNCiAgICAgICAgVUlQYXN0ZWJvYXJkLmdlbmVyYWwuc3RyaW5nID0gdGV4dFZpZXcudGV4dA0KICAgICAgICBsZXQgYWxlcnQgPSBVSUFsZXJ0Q29udHJvbGxlcih0aXRsZTogQ1dMKCLlt7LlpI3liLYiKSwgbWVzc2FnZTogQ1dMKCLml6Xlv5flt7LlpI3liLbliLDliarotLTmnb/jgIIiKSwgcHJlZmVycmVkU3R5bGU6IC5hbGVydCkNCiAgICAgICAgYWxlcnQuYWRkQWN0aW9uKFVJQWxlcnRBY3Rpb24odGl0bGU6IENXTCgi5aW9IiksIHN0eWxlOiAuZGVmYXVsdCkpDQogICAgICAgIHByZXNlbnQoYWxlcnQsIGFuaW1hdGVkOiB0cnVlKQ0KICAgIH0NCg0KICAgIEBvYmpjIHByaXZhdGUgZnVuYyBzaGFyZVRhcHBlZCgpIHsNCiAgICAgICAgZ3VhcmQgbGV0IHNlbGVjdGVkRmlsZSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgaWYgZmlsZXMuY291bnQgPD0gMSB7DQogICAgICAgICAgICBwcmVzZW50U2hhcmVTaGVldChmb3I6IHNlbGVjdGVkRmlsZS51cmwpDQogICAgICAgICAgICByZXR1cm4NCiAgICAgICAgfQ0KICAgICAgICBsZXQgc2hlZXQgPSBVSUFsZXJ0Q29udHJvbGxlcih0aXRsZTogQ1dMKCLliIbkuqvml6Xlv5ciKSwgbWVzc2FnZTogbmlsLCBwcmVmZXJyZWRTdHlsZTogLmFjdGlvblNoZWV0KQ0KICAgICAgICBzaGVldC5hZGRBY3Rpb24oVUlBbGVydEFjdGlvbih0aXRsZTogQ1dMKCLliIbkuqvlvZPliY3mlofku7bvvIh7MX3vvIkiLCBbc2VsZWN0ZWRGaWxlLm5hbWVdKSwgc3R5bGU6IC5kZWZhdWx0KSB7IFt3ZWFrIHNlbGZdIF8gaW4NCiAgICAgICAgICAgIHNlbGY/LnByZXNlbnRTaGFyZVNoZWV0KGZvcjogc2VsZWN0ZWRGaWxlLnVybCkNCiAgICAgICAgfSkNCiAgICAgICAgc2hlZXQuYWRkQWN0aW9uKFVJQWxlcnRBY3Rpb24odGl0bGU6IENXTCgi5YiG5Lqr5YWo6YOo5pel5b+X77yIezF9IOS4quaWh+S7tu+8iSIsIFtTdHJpbmcoZmlsZXMuY291bnQpXSksIHN0eWxlOiAuZGVmYXVsdCkgeyBbd2VhayBzZWxmXSBfIGluDQogICAgICAgICAgICBMb2NhbERpYWdub3N0aWNMb2cuZXhwb3J0IHsgW3dlYWsgc2VsZl0gdXJsIGluDQogICAgICAgICAgICAgICAgZ3VhcmQgbGV0IHNlbGYsIGxldCB1cmwgZWxzZSB7IHJldHVybiB9DQogICAgICAgICAgICAgICAgc2VsZi5wcmVzZW50U2hhcmVTaGVldChmb3I6IHVybCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfSkNCiAgICAgICAgc2hlZXQuYWRkQWN0aW9uKFVJQWxlcnRBY3Rpb24odGl0bGU6IENXTCgi5Y+W5raIIiksIHN0eWxlOiAuY2FuY2VsKSkNCiAgICAgICAgc2hlZXQucG9wb3ZlclByZXNlbnRhdGlvbkNvbnRyb2xsZXI/LmJhckJ1dHRvbkl0ZW0gPSBzaGFyZUJhckJ1dHRvbg0KICAgICAgICBwcmVzZW50KHNoZWV0LCBhbmltYXRlZDogdHJ1ZSkNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgcHJlc2VudFNoYXJlU2hlZXQoZm9yIHVybDogVVJMKSB7DQogICAgICAgIGxldCBhY3Rpdml0eSA9IFVJQWN0aXZpdHlWaWV3Q29udHJvbGxlcihhY3Rpdml0eUl0ZW1zOiBbdXJsXSwgYXBwbGljYXRpb25BY3Rpdml0aWVzOiBuaWwpDQogICAgICAgIGFjdGl2aXR5LnBvcG92ZXJQcmVzZW50YXRpb25Db250cm9sbGVyPy5iYXJCdXR0b25JdGVtID0gc2hhcmVCYXJCdXR0b24NCiAgICAgICAgcHJlc2VudChhY3Rpdml0eSwgYW5pbWF0ZWQ6IHRydWUpDQogICAgfQ0KfQ0K
+import UIKit
+
+/// In-app reader for full diagnostic log files persisted in Debug Mode, with direct system Share support.
+final class DebugLogViewerController: UIViewController {
+    private var files: [DiagnosticLogStore.LogFile] = []
+    private var selectedFile: DiagnosticLogStore.LogFile?
+    private var loadGeneration = UUID()
+
+    private let headerBar = UIStackView()
+    private let fileMenuButton = UIButton(type: .system)
+    private let copyButton = UIButton(type: .system)
+    private let noticeLabel = UILabel()
+    private let textView = UITextView()
+    private let emptyLabel = UILabel()
+    private let spinner = UIActivityIndicatorView(style: .medium)
+    private lazy var shareBarButton = UIBarButtonItem(
+        image: UIImage(systemName: "square.and.arrow.up"),
+        style: .plain,
+        target: self,
+        action: #selector(shareTapped)
+    )
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        title = CWL("查看日志")
+        view.backgroundColor = .systemGroupedBackground
+        navigationItem.largeTitleDisplayMode = .never
+        shareBarButton.accessibilityLabel = CWL("分享")
+        navigationItem.rightBarButtonItem = shareBarButton
+
+        var fileConfig = UIButton.Configuration.tinted()
+        fileConfig.cornerStyle = .medium
+        fileConfig.titleLineBreakMode = .byTruncatingMiddle
+        fileMenuButton.configuration = fileConfig
+        fileMenuButton.showsMenuAsPrimaryAction = true
+        fileMenuButton.setContentHuggingPriority(.defaultLow, for: .horizontal)
+
+        var copyConfig = UIButton.Configuration.tinted()
+        copyConfig.image = UIImage(systemName: "doc.on.doc")
+        copyConfig.cornerStyle = .medium
+        copyButton.configuration = copyConfig
+        copyButton.accessibilityLabel = CWL("复制日志")
+        copyButton.addTarget(self, action: #selector(copyTapped), for: .touchUpInside)
+        copyButton.setContentHuggingPriority(.required, for: .horizontal)
+
+        headerBar.axis = .horizontal
+        headerBar.spacing = 8
+        headerBar.alignment = .center
+        headerBar.addArrangedSubview(fileMenuButton)
+        headerBar.addArrangedSubview(copyButton)
+        headerBar.translatesAutoresizingMaskIntoConstraints = false
+
+        noticeLabel.font = .preferredFont(forTextStyle: .footnote)
+        noticeLabel.textColor = .secondaryLabel
+        noticeLabel.numberOfLines = 0
+        noticeLabel.isHidden = true
+        noticeLabel.translatesAutoresizingMaskIntoConstraints = false
+
+        textView.isEditable = false
+        textView.font = .monospacedSystemFont(ofSize: 12, weight: .regular)
+        textView.backgroundColor = .secondarySystemBackground
+        textView.layer.cornerRadius = 12
+        textView.layer.cornerCurve = .continuous
+        textView.textContainerInset = UIEdgeInsets(top: 12, left: 10, bottom: 12, right: 10)
+        textView.alwaysBounceVertical = true
+        textView.translatesAutoresizingMaskIntoConstraints = false
+
+        emptyLabel.text = CWL("暂无已存储的日志。\n开启「调试模式」可保留更多诊断日志。")
+        emptyLabel.font = .preferredFont(forTextStyle: .subheadline)
+        emptyLabel.textColor = .secondaryLabel
+        emptyLabel.textAlignment = .center
+        emptyLabel.numberOfLines = 0
+        emptyLabel.isHidden = true
+        emptyLabel.translatesAutoresizingMaskIntoConstraints = false
+
+        spinner.hidesWhenStopped = true
+        spinner.translatesAutoresizingMaskIntoConstraints = false
+
+        let container = UIStackView(arrangedSubviews: [headerBar, noticeLabel, textView])
+        container.axis = .vertical
+        container.spacing = 10
+        container.translatesAutoresizingMaskIntoConstraints = false
+
+        view.addSubview(container)
+        view.addSubview(emptyLabel)
+        view.addSubview(spinner)
+
+        let guide = view.safeAreaLayoutGuide
+        NSLayoutConstraint.activate([
+            container.topAnchor.constraint(equalTo: guide.topAnchor, constant: 12),
+            container.leadingAnchor.constraint(equalTo: guide.leadingAnchor, constant: 16),
+            container.trailingAnchor.constraint(equalTo: guide.trailingAnchor, constant: -16),
+            container.bottomAnchor.constraint(equalTo: guide.bottomAnchor, constant: -12),
+            emptyLabel.centerYAnchor.constraint(equalTo: guide.centerYAnchor),
+            emptyLabel.leadingAnchor.constraint(equalTo: guide.leadingAnchor, constant: 32),
+            emptyLabel.trailingAnchor.constraint(equalTo: guide.trailingAnchor, constant: -32),
+            spinner.centerXAnchor.constraint(equalTo: textView.centerXAnchor),
+            spinner.centerYAnchor.constraint(equalTo: textView.centerYAnchor)
+        ])
+    }
+
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        reloadFiles()
+    }
+
+    private func reloadFiles() {
+        files = LocalDiagnosticLog.listFiles()
+        if let current = selectedFile, let updated = files.first(where: { $0.url == current.url }) {
+            selectedFile = updated
+        } else {
+            selectedFile = files.first
+        }
+        updateControls()
+        loadSelectedFile()
+    }
+
+    private func updateControls() {
+        let hasFiles = !files.isEmpty
+        headerBar.isHidden = !hasFiles
+        textView.isHidden = !hasFiles
+        emptyLabel.isHidden = hasFiles
+        shareBarButton.isEnabled = hasFiles
+        copyButton.isEnabled = hasFiles
+        if !hasFiles { noticeLabel.isHidden = true }
+
+        guard let selectedFile else { return }
+        let sizeText = DiagnosticLogStore.formatByteCount(selectedFile.sizeBytes)
+        fileMenuButton.configuration?.title = "\(selectedFile.name) · \(sizeText)"
+        fileMenuButton.configuration?.image = files.count > 1
+            ? UIImage(systemName: "chevron.up.chevron.down",
+                      withConfiguration: UIImage.SymbolConfiguration(textStyle: .footnote, scale: .small))
+            : UIImage(systemName: "doc.text")
+        fileMenuButton.configuration?.imagePlacement = files.count > 1 ? .trailing : .leading
+        fileMenuButton.configuration?.imagePadding = 6
+
+        if files.count > 1 {
+            let actions = files.map { file in
+                let detail = DiagnosticLogStore.formatByteCount(file.sizeBytes)
+                return UIAction(
+                    title: "\(file.name) (\(detail))",
+                    state: file.url == selectedFile.url ? .on : .off
+                ) { [weak self] _ in
+                    self?.selectedFile = file
+                    self?.updateControls()
+                    self?.loadSelectedFile()
+                }
+            }
+            fileMenuButton.menu = UIMenu(children: actions)
+            fileMenuButton.isUserInteractionEnabled = true
+        } else {
+            fileMenuButton.menu = nil
+            fileMenuButton.isUserInteractionEnabled = false
+        }
+    }
+
+    private func loadSelectedFile() {
+        guard let selectedFile else {
+            textView.text = ""
+            return
+        }
+        let generation = UUID()
+        loadGeneration = generation
+        spinner.startAnimating()
+        LocalDiagnosticLog.readPreview(of: selectedFile.url) { [weak self] preview in
+            guard let self, self.loadGeneration == generation else { return }
+            self.spinner.stopAnimating()
+            guard let preview else {
+                self.noticeLabel.isHidden = true
+                self.textView.text = CWL("无法读取日志文件。")
+                return
+            }
+            if preview.isTruncated {
+                self.noticeLabel.text = CWL("文件共 {1}，此处预览末尾内容。点按「分享」可导出此文件。", [
+                    DiagnosticLogStore.formatByteCount(preview.totalBytes)
+                ])
+                self.noticeLabel.isHidden = false
+            } else {
+                self.noticeLabel.isHidden = true
+            }
+            self.textView.text = preview.text
+            if !preview.text.isEmpty {
+                let end = NSRange(location: max(0, self.textView.text.utf16.count - 1), length: 1)
+                self.textView.scrollRangeToVisible(end)
+            }
+        }
+    }
+
+    @objc private func copyTapped() {
+        UIPasteboard.general.string = textView.text
+        let alert = UIAlertController(title: CWL("已复制"), message: CWL("日志已复制到剪贴板。"), preferredStyle: .alert)
+        alert.addAction(UIAlertAction(title: CWL("好"), style: .default))
+        present(alert, animated: true)
+    }
+
+    @objc private func shareTapped() {
+        guard let selectedFile else { return }
+        if files.count <= 1 {
+            presentShareSheet(for: selectedFile.url)
+            return
+        }
+        let sheet = UIAlertController(title: CWL("分享日志"), message: nil, preferredStyle: .actionSheet)
+        sheet.addAction(UIAlertAction(title: CWL("分享当前文件（{1}）", [selectedFile.name]), style: .default) { [weak self] _ in
+            self?.presentShareSheet(for: selectedFile.url)
+        })
+        sheet.addAction(UIAlertAction(title: CWL("分享全部日志（{1} 个文件）", [String(files.count)]), style: .default) { [weak self] _ in
+            LocalDiagnosticLog.export { [weak self] url in
+                guard let self, let url else { return }
+                self.presentShareSheet(for: url)
+            }
+        })
+        sheet.addAction(UIAlertAction(title: CWL("取消"), style: .cancel))
+        sheet.popoverPresentationController?.barButtonItem = shareBarButton
+        present(sheet, animated: true)
+    }
+
+    private func presentShareSheet(for url: URL) {
+        let activity = UIActivityViewController(activityItems: [url], applicationActivities: nil)
+        activity.popoverPresentationController?.barButtonItem = shareBarButton
+        present(activity, animated: true)
+    }
+}

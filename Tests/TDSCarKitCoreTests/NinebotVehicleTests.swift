@@ -1,1 +1,102 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBYQ1Rlc3QNCkB0ZXN0YWJsZSBpbXBvcnQgVERTQ2FyS2l0Q29yZQ0KDQpmaW5hbCBjbGFzcyBOaW5lYm90VmVoaWNsZVRlc3RzOiBYQ1Rlc3RDYXNlIHsNCiAgICBwcml2YXRlIGZ1bmMgdmVoaWNsZShfIG5hbWU6IFN0cmluZykgLT4gTmluZWJvdFZlaGljbGUgew0KICAgICAgICBOaW5lYm90VmVoaWNsZShpZDogVVVJRCgpLCBuYW1lOiBuYW1lLCBwcm90b2NvbFZlcnNpb246IDIsIHNlcmlhbExlbmd0aDogMTQpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0T25seUFuRXhwbGljaXRseVNlbGVjdGVkUGFpcmVkVmVoaWNsZUlzUmVzdG9yZWQoKSB0aHJvd3Mgew0KICAgICAgICBsZXQgZmlyc3QgPSB2ZWhpY2xlKCJGaXJzdCIpLCBzZWNvbmQgPSB2ZWhpY2xlKCJTZWNvbmQiKQ0KICAgICAgICB2YXIgc2VsZWN0aW9uID0gTmluZWJvdFZlaGljbGVTZWxlY3Rpb24oKQ0KICAgICAgICBzZWxlY3Rpb24uc2F2ZShmaXJzdCkNCiAgICAgICAgWENUQXNzZXJ0TmlsKHNlbGVjdGlvbi5zZWxlY3RlZCkNCiAgICAgICAgc2VsZWN0aW9uLnNlbGVjdChmaXJzdC5pZCkNCiAgICAgICAgc2VsZWN0aW9uLnNhdmUoc2Vjb25kKQ0KICAgICAgICBzZWxlY3Rpb24uc2VsZWN0KFVVSUQoKSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc2VsZWN0aW9uLnNlbGVjdGVkLCBmaXJzdCkNCg0KICAgICAgICBsZXQgc3RvcmVkID0gdHJ5IEpTT05EZWNvZGVyKCkuZGVjb2RlKE5pbmVib3RWZWhpY2xlU2VsZWN0aW9uLnNlbGYsIGZyb206IEpTT05FbmNvZGVyKCkuZW5jb2RlKHNlbGVjdGlvbikpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHN0b3JlZC52ZWhpY2xlcywgW2ZpcnN0LCBzZWNvbmRdKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdG9yZWQuc2VsZWN0ZWQsIGZpcnN0KQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdEZvcmdldHRpbmdTZWxlY3RlZFZlaGljbGVEb2VzTm90U2VsZWN0QW5vdGhlckF1dG9tYXRpY2FsbHkoKSB7DQogICAgICAgIGxldCBmaXJzdCA9IHZlaGljbGUoIkZpcnN0IiksIHNlY29uZCA9IHZlaGljbGUoIlNlY29uZCIpDQogICAgICAgIHZhciBzZWxlY3Rpb24gPSBOaW5lYm90VmVoaWNsZVNlbGVjdGlvbigpDQogICAgICAgIHNlbGVjdGlvbi5zYXZlKGZpcnN0KQ0KICAgICAgICBzZWxlY3Rpb24uc2F2ZShzZWNvbmQpDQogICAgICAgIHNlbGVjdGlvbi5zZWxlY3Qoc2Vjb25kLmlkKQ0KICAgICAgICBzZWxlY3Rpb24ucmVtb3ZlKHNlY29uZC5pZCkNCiAgICAgICAgWENUQXNzZXJ0TmlsKHNlbGVjdGlvbi5zZWxlY3RlZCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc2VsZWN0aW9uLnZlaGljbGVzLCBbZmlyc3RdKQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdFJlUGFpcmluZ1VwZGF0ZXNUaGVFeGlzdGluZ1ZlaGljbGUoKSB7DQogICAgICAgIGxldCBvcmlnaW5hbCA9IHZlaGljbGUoIk9yaWdpbmFsIikNCiAgICAgICAgbGV0IHVwZGF0ZWQgPSBOaW5lYm90VmVoaWNsZShpZDogb3JpZ2luYWwuaWQsIG5hbWU6ICJVcGRhdGVkIiwgcHJvdG9jb2xWZXJzaW9uOiAzLCBzZXJpYWxMZW5ndGg6IDE2KQ0KICAgICAgICB2YXIgc2VsZWN0aW9uID0gTmluZWJvdFZlaGljbGVTZWxlY3Rpb24oKQ0KICAgICAgICBzZWxlY3Rpb24uc2F2ZShvcmlnaW5hbCkNCiAgICAgICAgc2VsZWN0aW9uLnNlbGVjdChvcmlnaW5hbC5pZCkNCiAgICAgICAgc2VsZWN0aW9uLnNhdmUodXBkYXRlZCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc2VsZWN0aW9uLnZlaGljbGVzLCBbdXBkYXRlZF0pDQogICAgICAgIFhDVEFzc2VydEVxdWFsKHNlbGVjdGlvbi5zZWxlY3RlZCwgdXBkYXRlZCkNCiAgICB9DQoNCiAgICBmdW5jIHRlc3RQYWlyaW5nV3JpdGVSZXF1aXJlc0V4cGxpY2l0UGFpcmluZ1BoYXNlKCkgew0KICAgICAgICBsZXQgcGFpciA9IFZlaGljbGVCTEVGcmFtZShzcmM6IDB4M2UsIGRzdDogMHgwNCwgY29tbWFuZDogMHg1YywgaW5kZXg6IDAsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBheWxvYWQ6IERhdGEocmVwZWF0aW5nOiAxLCBjb3VudDogMzIpKQ0KICAgICAgICBYQ1RBc3NlcnRUcnVlKFZlaGljbGVOYXZpZ2F0aW9uUG9saWN5LnBlcm1pdHMocGFpciwgcGFpcmluZzogdHJ1ZSwgYXV0aGVudGljYXRlZDogZmFsc2UsIHdhbnRzTmF2aWdhdGlvbjogZmFsc2UpKQ0KICAgICAgICBYQ1RBc3NlcnRGYWxzZShWZWhpY2xlTmF2aWdhdGlvblBvbGljeS5wZXJtaXRzKHBhaXIsIHBhaXJpbmc6IGZhbHNlLCBhdXRoZW50aWNhdGVkOiBmYWxzZSwgd2FudHNOYXZpZ2F0aW9uOiB0cnVlKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2UoVmVoaWNsZU5hdmlnYXRpb25Qb2xpY3kucGVybWl0cyhwYWlyLCBwYWlyaW5nOiB0cnVlLCBhdXRoZW50aWNhdGVkOiB0cnVlLCB3YW50c05hdmlnYXRpb246IGZhbHNlKSkNCiAgICB9DQoNCiAgICBmdW5jIHRlc3ROYXZpZ2F0aW9uQ29tbWFuZHNSZXF1aXJlQXV0aGVudGljYXRpb25BbmRNYXRjaGluZ0ludGVudCgpIHsNCiAgICAgICAgbGV0IHN0YXJ0ID0gVmVoaWNsZUJMRUZyYW1lKHNyYzogMHgzZSwgZHN0OiAweDIzLCBjb21tYW5kOiAweDcxLCBpbmRleDogMCwgcGF5bG9hZDogRGF0YShbMV0pKQ0KICAgICAgICBsZXQgc3RvcCA9IFZlaGljbGVCTEVGcmFtZShzcmM6IDB4M2UsIGRzdDogMHgyMywgY29tbWFuZDogMHg3MSwgaW5kZXg6IDAsIHBheWxvYWQ6IERhdGEoWzBdKSkNCiAgICAgICAgbGV0IGlucXVpcnlSZXBseSA9IFZlaGljbGVCTEVGcmFtZShzcmM6IDB4M2UsIGRzdDogMHgyMywgY29tbWFuZDogMHg3MSwgaW5kZXg6IDB4MzAsIHBheWxvYWQ6IERhdGEoWzFdKSkNCiAgICAgICAgbGV0IGV4aXRSZXBseSA9IFZlaGljbGVCTEVGcmFtZShzcmM6IDB4M2UsIGRzdDogMHgyMywgY29tbWFuZDogMHg3MSwgaW5kZXg6IDB4ZmYsIHBheWxvYWQ6IERhdGEoKSkNCiAgICAgICAgZm9yIGZyYW1lIGluIFtzdGFydCwgaW5xdWlyeVJlcGx5XSB7DQogICAgICAgICAgICBYQ1RBc3NlcnRUcnVlKFZlaGljbGVOYXZpZ2F0aW9uUG9saWN5LnBlcm1pdHMoZnJhbWUsIHBhaXJpbmc6IGZhbHNlLCBhdXRoZW50aWNhdGVkOiB0cnVlLCB3YW50c05hdmlnYXRpb246IHRydWUpKQ0KICAgICAgICAgICAgWENUQXNzZXJ0RmFsc2UoVmVoaWNsZU5hdmlnYXRpb25Qb2xpY3kucGVybWl0cyhmcmFtZSwgcGFpcmluZzogZmFsc2UsIGF1dGhlbnRpY2F0ZWQ6IGZhbHNlLCB3YW50c05hdmlnYXRpb246IHRydWUpKQ0KICAgICAgICAgICAgWENUQXNzZXJ0RmFsc2UoVmVoaWNsZU5hdmlnYXRpb25Qb2xpY3kucGVybWl0cyhmcmFtZSwgcGFpcmluZzogZmFsc2UsIGF1dGhlbnRpY2F0ZWQ6IHRydWUsIHdhbnRzTmF2aWdhdGlvbjogZmFsc2UpKQ0KICAgICAgICB9DQogICAgICAgIGZvciBmcmFtZSBpbiBbc3RvcCwgZXhpdFJlcGx5XSB7DQogICAgICAgICAgICBYQ1RBc3NlcnRUcnVlKFZlaGljbGVOYXZpZ2F0aW9uUG9saWN5LnBlcm1pdHMoZnJhbWUsIHBhaXJpbmc6IGZhbHNlLCBhdXRoZW50aWNhdGVkOiB0cnVlLCB3YW50c05hdmlnYXRpb246IGZhbHNlKSkNCiAgICAgICAgICAgIFhDVEFzc2VydEZhbHNlKFZlaGljbGVOYXZpZ2F0aW9uUG9saWN5LnBlcm1pdHMoZnJhbWUsIHBhaXJpbmc6IGZhbHNlLCBhdXRoZW50aWNhdGVkOiBmYWxzZSwgd2FudHNOYXZpZ2F0aW9uOiBmYWxzZSkpDQogICAgICAgICAgICBYQ1RBc3NlcnRGYWxzZShWZWhpY2xlTmF2aWdhdGlvblBvbGljeS5wZXJtaXRzKGZyYW1lLCBwYWlyaW5nOiBmYWxzZSwgYXV0aGVudGljYXRlZDogdHJ1ZSwgd2FudHNOYXZpZ2F0aW9uOiB0cnVlKSkNCiAgICAgICAgfQ0KICAgICAgICBsZXQgdGhlbWUgPSBWZWhpY2xlQkxFRnJhbWUoc3JjOiAweDNlLCBkc3Q6IDB4MjMsIGNvbW1hbmQ6IDB4MDYsIGluZGV4OiAweGY3LCBwYXlsb2FkOiBEYXRhKFsxLCAwLCAxLCAwXSkpDQogICAgICAgIFhDVEFzc2VydEZhbHNlKFZlaGljbGVOYXZpZ2F0aW9uUG9saWN5LnBlcm1pdHModGhlbWUsIHBhaXJpbmc6IGZhbHNlLCBhdXRoZW50aWNhdGVkOiB0cnVlLCB3YW50c05hdmlnYXRpb246IHRydWUpKQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdE9ubHlUaGVFbXB0eURhc2hib2FyZFN0YXJ0UmVwbHlDb3VudHNBc0Fja25vd2xlZGdlbWVudCgpIHsNCiAgICAgICAgbGV0IGFjayA9IFZlaGljbGVCTEVGcmFtZShzcmM6IDB4MjMsIGRzdDogMHgzZSwgY29tbWFuZDogMHg3MSwgaW5kZXg6IDAsIHBheWxvYWQ6IERhdGEoKSkNCiAgICAgICAgbGV0IGFja1plcm8gPSBWZWhpY2xlQkxFRnJhbWUoc3JjOiAweDIzLCBkc3Q6IDB4M2UsIGNvbW1hbmQ6IDB4NzEsIGluZGV4OiAwLCBwYXlsb2FkOiBEYXRhKFswXSkpDQogICAgICAgIGxldCBhY2tPbmUgPSBWZWhpY2xlQkxFRnJhbWUoc3JjOiAweDIzLCBkc3Q6IDB4M2UsIGNvbW1hbmQ6IDB4NzEsIGluZGV4OiAwLCBwYXlsb2FkOiBEYXRhKFsxXSkpDQogICAgICAgIGxldCBhY2tPdGhlciA9IFZlaGljbGVCTEVGcmFtZShzcmM6IDB4MjMsIGRzdDogMHgzZSwgY29tbWFuZDogMHg3MSwgaW5kZXg6IDAsIHBheWxvYWQ6IERhdGEoWzJdKSkNCiAgICAgICAgbGV0IGlucXVpcnkgPSBWZWhpY2xlQkxFRnJhbWUoc3JjOiAweDIzLCBkc3Q6IDB4M2UsIGNvbW1hbmQ6IDB4NzEsIGluZGV4OiAweDMwLCBwYXlsb2FkOiBEYXRhKCkpDQogICAgICAgIGxldCBleGl0ID0gVmVoaWNsZUJMRUZyYW1lKHNyYzogMHgyMywgZHN0OiAweDNlLCBjb21tYW5kOiAweDcxLCBpbmRleDogMHhmZiwgcGF5bG9hZDogRGF0YShbMF0pKQ0KICAgICAgICBYQ1RBc3NlcnRUcnVlKFZlaGljbGVOYXZpZ2F0aW9uUG9saWN5LmlzTmF2aWdhdGlvblN0YXJ0QWNrbm93bGVkZ2VtZW50KGFjaykpDQogICAgICAgIFhDVEFzc2VydFRydWUoVmVoaWNsZU5hdmlnYXRpb25Qb2xpY3kuaXNOYXZpZ2F0aW9uU3RhcnRBY2tub3dsZWRnZW1lbnQoYWNrWmVybykpDQogICAgICAgIFhDVEFzc2VydFRydWUoVmVoaWNsZU5hdmlnYXRpb25Qb2xpY3kuaXNOYXZpZ2F0aW9uU3RhcnRBY2tub3dsZWRnZW1lbnQoYWNrT25lKSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2UoVmVoaWNsZU5hdmlnYXRpb25Qb2xpY3kuaXNOYXZpZ2F0aW9uU3RhcnRBY2tub3dsZWRnZW1lbnQoYWNrT3RoZXIpKQ0KICAgICAgICBYQ1RBc3NlcnRGYWxzZShWZWhpY2xlTmF2aWdhdGlvblBvbGljeS5pc05hdmlnYXRpb25TdGFydEFja25vd2xlZGdlbWVudChpbnF1aXJ5KSkNCiAgICAgICAgWENUQXNzZXJ0RmFsc2UoVmVoaWNsZU5hdmlnYXRpb25Qb2xpY3kuaXNOYXZpZ2F0aW9uU3RhcnRBY2tub3dsZWRnZW1lbnQoZXhpdCkpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0TmF2aWdhdGlvblN0YXJ0TWF0Y2hlc05pbmVDYXN0V2lyZVZlY3RvcigpIHRocm93cyB7DQogICAgICAgIGxldCBzdGFydCA9IFZlaGljbGVCTEVGcmFtZShzcmM6IDB4M2UsIGRzdDogMHgzYSwgY29tbWFuZDogMHg3MSwgaW5kZXg6IDAsIHBheWxvYWQ6IERhdGEoWzFdKSkNCiAgICAgICAgbGV0IGNyeXB0byA9IFYyQ3J5cHRvKHR4Q291bnRlcjogNSwgcnhDb3VudGVyOiA1KQ0KICAgICAgICBsZXQgcGFyYW1ldGVyID0gRGF0YSgwLi48MTYpDQogICAgICAgIHRyeSBjcnlwdG8uc2V0QXV0aFBhcmFtKHBhcmFtZXRlcikNCiAgICAgICAgdHJ5IGNyeXB0by5zZXRLZXkoRGF0YSgxNi4uPDMyKSwgcGFyYW1ldGVyKQ0KICAgICAgICBsZXQgd2lyZSA9IHRyeSBjcnlwdG8uZW5jcnlwdChzdGFydC5lbmNvZGUoKSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwod2lyZSwgRGF0YShbMHg1YSwgMHhhNSwgMHgwMSwgMHg3MSwgMHhiMiwgMHhmZiwgMHg4MCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAweDYwLCAweGU5LCAweDczLCAweDEyLCAweDU0LCAweDAwLCAweDA2XSkpDQogICAgICAgIGxldCBhc3NlbWJsZXIgPSBWZWhpY2xlQkxFRnJhbWVBc3NlbWJsZXIoZW5jcnlwdGVkOiB0cnVlLCBtYXhCdWZmZXJlZEJ5dGVzOiAxMDI0KQ0KICAgICAgICBYQ1RBc3NlcnRUcnVlKGFzc2VtYmxlci5hcHBlbmQoRGF0YSh3aXJlLnByZWZpeCg1KSkpLmlzRW1wdHkpDQogICAgICAgIFhDVEFzc2VydEVxdWFsKGFzc2VtYmxlci5hcHBlbmQoRGF0YSh3aXJlLmRyb3BGaXJzdCg1KSkpLCBbd2lyZV0pDQogICAgfQ0KfQ0K
+import Foundation
+import XCTest
+@testable import TDSCarKitCore
+
+final class NinebotVehicleTests: XCTestCase {
+    private func vehicle(_ name: String) -> NinebotVehicle {
+        NinebotVehicle(id: UUID(), name: name, protocolVersion: 2, serialLength: 14)
+    }
+
+    func testOnlyAnExplicitlySelectedPairedVehicleIsRestored() throws {
+        let first = vehicle("First"), second = vehicle("Second")
+        var selection = NinebotVehicleSelection()
+        selection.save(first)
+        XCTAssertNil(selection.selected)
+        selection.select(first.id)
+        selection.save(second)
+        selection.select(UUID())
+        XCTAssertEqual(selection.selected, first)
+
+        let stored = try JSONDecoder().decode(NinebotVehicleSelection.self, from: JSONEncoder().encode(selection))
+        XCTAssertEqual(stored.vehicles, [first, second])
+        XCTAssertEqual(stored.selected, first)
+    }
+
+    func testForgettingSelectedVehicleDoesNotSelectAnotherAutomatically() {
+        let first = vehicle("First"), second = vehicle("Second")
+        var selection = NinebotVehicleSelection()
+        selection.save(first)
+        selection.save(second)
+        selection.select(second.id)
+        selection.remove(second.id)
+        XCTAssertNil(selection.selected)
+        XCTAssertEqual(selection.vehicles, [first])
+    }
+
+    func testRePairingUpdatesTheExistingVehicle() {
+        let original = vehicle("Original")
+        let updated = NinebotVehicle(id: original.id, name: "Updated", protocolVersion: 3, serialLength: 16)
+        var selection = NinebotVehicleSelection()
+        selection.save(original)
+        selection.select(original.id)
+        selection.save(updated)
+        XCTAssertEqual(selection.vehicles, [updated])
+        XCTAssertEqual(selection.selected, updated)
+    }
+
+    func testPairingWriteRequiresExplicitPairingPhase() {
+        let pair = VehicleBLEFrame(src: 0x3e, dst: 0x04, command: 0x5c, index: 0,
+                                   payload: Data(repeating: 1, count: 32))
+        XCTAssertTrue(VehicleNavigationPolicy.permits(pair, pairing: true, authenticated: false, wantsNavigation: false))
+        XCTAssertFalse(VehicleNavigationPolicy.permits(pair, pairing: false, authenticated: false, wantsNavigation: true))
+        XCTAssertFalse(VehicleNavigationPolicy.permits(pair, pairing: true, authenticated: true, wantsNavigation: false))
+    }
+
+    func testNavigationCommandsRequireAuthenticationAndMatchingIntent() {
+        let start = VehicleBLEFrame(src: 0x3e, dst: 0x23, command: 0x71, index: 0, payload: Data([1]))
+        let stop = VehicleBLEFrame(src: 0x3e, dst: 0x23, command: 0x71, index: 0, payload: Data([0]))
+        let inquiryReply = VehicleBLEFrame(src: 0x3e, dst: 0x23, command: 0x71, index: 0x30, payload: Data([1]))
+        let exitReply = VehicleBLEFrame(src: 0x3e, dst: 0x23, command: 0x71, index: 0xff, payload: Data())
+        for frame in [start, inquiryReply] {
+            XCTAssertTrue(VehicleNavigationPolicy.permits(frame, pairing: false, authenticated: true, wantsNavigation: true))
+            XCTAssertFalse(VehicleNavigationPolicy.permits(frame, pairing: false, authenticated: false, wantsNavigation: true))
+            XCTAssertFalse(VehicleNavigationPolicy.permits(frame, pairing: false, authenticated: true, wantsNavigation: false))
+        }
+        for frame in [stop, exitReply] {
+            XCTAssertTrue(VehicleNavigationPolicy.permits(frame, pairing: false, authenticated: true, wantsNavigation: false))
+            XCTAssertFalse(VehicleNavigationPolicy.permits(frame, pairing: false, authenticated: false, wantsNavigation: false))
+            XCTAssertFalse(VehicleNavigationPolicy.permits(frame, pairing: false, authenticated: true, wantsNavigation: true))
+        }
+        let theme = VehicleBLEFrame(src: 0x3e, dst: 0x23, command: 0x06, index: 0xf7, payload: Data([1, 0, 1, 0]))
+        XCTAssertFalse(VehicleNavigationPolicy.permits(theme, pairing: false, authenticated: true, wantsNavigation: true))
+    }
+
+    func testOnlyTheEmptyDashboardStartReplyCountsAsAcknowledgement() {
+        let ack = VehicleBLEFrame(src: 0x23, dst: 0x3e, command: 0x71, index: 0, payload: Data())
+        let ackZero = VehicleBLEFrame(src: 0x23, dst: 0x3e, command: 0x71, index: 0, payload: Data([0]))
+        let ackOne = VehicleBLEFrame(src: 0x23, dst: 0x3e, command: 0x71, index: 0, payload: Data([1]))
+        let ackOther = VehicleBLEFrame(src: 0x23, dst: 0x3e, command: 0x71, index: 0, payload: Data([2]))
+        let inquiry = VehicleBLEFrame(src: 0x23, dst: 0x3e, command: 0x71, index: 0x30, payload: Data())
+        let exit = VehicleBLEFrame(src: 0x23, dst: 0x3e, command: 0x71, index: 0xff, payload: Data([0]))
+        XCTAssertTrue(VehicleNavigationPolicy.isNavigationStartAcknowledgement(ack))
+        XCTAssertTrue(VehicleNavigationPolicy.isNavigationStartAcknowledgement(ackZero))
+        XCTAssertTrue(VehicleNavigationPolicy.isNavigationStartAcknowledgement(ackOne))
+        XCTAssertFalse(VehicleNavigationPolicy.isNavigationStartAcknowledgement(ackOther))
+        XCTAssertFalse(VehicleNavigationPolicy.isNavigationStartAcknowledgement(inquiry))
+        XCTAssertFalse(VehicleNavigationPolicy.isNavigationStartAcknowledgement(exit))
+    }
+
+    func testNavigationStartMatchesNineCastWireVector() throws {
+        let start = VehicleBLEFrame(src: 0x3e, dst: 0x3a, command: 0x71, index: 0, payload: Data([1]))
+        let crypto = V2Crypto(txCounter: 5, rxCounter: 5)
+        let parameter = Data(0..<16)
+        try crypto.setAuthParam(parameter)
+        try crypto.setKey(Data(16..<32), parameter)
+        let wire = try crypto.encrypt(start.encode())
+        XCTAssertEqual(wire, Data([0x5a, 0xa5, 0x01, 0x71, 0xb2, 0xff, 0x80,
+                                  0x60, 0xe9, 0x73, 0x12, 0x54, 0x00, 0x06]))
+        let assembler = VehicleBLEFrameAssembler(encrypted: true, maxBufferedBytes: 1024)
+        XCTAssertTrue(assembler.append(Data(wire.prefix(5))).isEmpty)
+        XCTAssertEqual(assembler.append(Data(wire.dropFirst(5))), [wire])
+    }
+}

@@ -1,1 +1,195 @@
-aW1wb3J0IEFWRm91bmRhdGlvbgppbXBvcnQgQ29yZUltYWdlCmltcG9ydCBDb3JlVmlkZW8KaW1wb3J0IEZvdW5kYXRpb24KaW1wb3J0IEltYWdlSU8KCkBtYWluCnN0cnVjdCBOaW5lYm90Q2FudmFzU21va2UgewogICAgc3RhdGljIGxldCBjb250ZXh0ID0gQ0lDb250ZXh0KG9wdGlvbnM6IFsudXNlU29mdHdhcmVSZW5kZXJlcjogdHJ1ZSwgLmNhY2hlSW50ZXJtZWRpYXRlczogZmFsc2VdKQogICAgc3RhdGljIGxldCBib3VuZHMgPSBDR1JlY3QoeDogMCwgeTogMCwgd2lkdGg6IDQ4MCwgaGVpZ2h0OiAyNzIpCgogICAgc3RhdGljIGZ1bmMgbWFpbigpIHRocm93cyB7CiAgICAgICAgbGV0IHNvdXJjZSA9IHRyeSBidWZmZXIod2lkdGg6IDk2MCwgaGVpZ2h0OiA1NDQpCiAgICAgICAgbGV0IHJlbmRlcmVyID0gSW5zdHJ1bWVudFZpZGVvQ2FudmFzKCkKICAgICAgICBsZXQgcmVkID0gdHJ5IG92ZXJsYXkoQ0lDb2xvcihyZWQ6IDEsIGdyZWVuOiAwLCBibHVlOiAwKSkKICAgICAgICBsZXQgZ3JlZW4gPSB0cnkgb3ZlcmxheShDSUNvbG9yKHJlZDogMCwgZ3JlZW46IDEsIGJsdWU6IDApKQogICAgICAgIHZhciBjb25maWcgPSBBTlRCTVNDYXJkQ29uZmlndXJhdGlvbigpCiAgICAgICAgZm9yIHBvc2l0aW9uIGluIEFOVEJNU0NhcmRDb25maWd1cmF0aW9uLlBvc2l0aW9uLmFsbENhc2VzIHsKICAgICAgICAgICAgY29uZmlnLnBvc2l0aW9uID0gcG9zaXRpb24KICAgICAgICAgICAgcmVuZGVyZXIuc2V0Qk1TT3ZlcmxheShyZWQsIGNvbmZpZ3VyYXRpb246IGNvbmZpZykKICAgICAgICAgICAgbGV0IGpwZWcgPSB0cnkgcmVxdWlyZWQocmVuZGVyZXIuanBlZyhzb3VyY2UsIGluOiBib3VuZHMsIHJlZnJlc2g6IGZhbHNlKSkKICAgICAgICAgICAgbGV0IGltYWdlID0gdHJ5IGRlY29kZWQoanBlZykKICAgICAgICAgICAgcHJlY29uZGl0aW9uKGltYWdlLmV4dGVudC53aWR0aCA9PSA0ODAgJiYgaW1hZ2UuZXh0ZW50LmhlaWdodCA9PSAyNzIpCiAgICAgICAgICAgIGxldCB4OiBDR0Zsb2F0ID0gcG9zaXRpb24uaXNBdFJpZ2h0ID8gNDIwIDogNjAKICAgICAgICAgICAgbGV0IHk6IENHRmxvYXQgPSBwb3NpdGlvbi5pc0F0VG9wID8gMjUyIDogMjAKICAgICAgICAgICAgdHJ5IGV4cGVjdENvbG9yKGltYWdlLCBhdDogQ0dQb2ludCh4OiB4LCB5OiB5KSwgY2hhbm5lbDogMCkKICAgICAgICAgICAgdHJ5IGV4cGVjdENvbG9yKGltYWdlLCBhdDogQ0dQb2ludCh4OiAyNDAsIHk6IDEzNiksIGNoYW5uZWw6IDIpCiAgICAgICAgfQogICAgICAgIHByaW50KCJQQVNTOiA0LjMtaW5jaCBKUEVHIGNvbnRhaW5zIHRoZSBvdmVybGF5IGluIGFsbCBmb3VyIGNvcm5lcnMsIHByZXNlcnZlcyA0ODB4MjcyIGFuZCB0aGUgYmFja2dyb3VuZCIpCgogICAgICAgIGNvbmZpZy5wb3NpdGlvbiA9IC50b3BSaWdodAogICAgICAgIHJlbmRlcmVyLnNldEJNU092ZXJsYXkocmVkLCBjb25maWd1cmF0aW9uOiBjb25maWcpCiAgICAgICAgbGV0IGZpcnN0ID0gdHJ5IHJlcXVpcmVkKHJlbmRlcmVyLmpwZWcoc291cmNlLCBpbjogYm91bmRzLCByZWZyZXNoOiBmYWxzZSkpCiAgICAgICAgbGV0IGNhY2hlZCA9IHRyeSByZXF1aXJlZChyZW5kZXJlci5qcGVnKHNvdXJjZSwgaW46IGJvdW5kcywgcmVmcmVzaDogZmFsc2UpKQogICAgICAgIHByZWNvbmRpdGlvbihmaXJzdCA9PSBjYWNoZWQpCiAgICAgICAgcmVuZGVyZXIuc2V0Qk1TT3ZlcmxheShncmVlbiwgY29uZmlndXJhdGlvbjogY29uZmlnKQogICAgICAgIGxldCBjaGFuZ2VkID0gdHJ5IHJlcXVpcmVkKHJlbmRlcmVyLmpwZWcoc291cmNlLCBpbjogYm91bmRzLCByZWZyZXNoOiBmYWxzZSkpCiAgICAgICAgcHJlY29uZGl0aW9uKGZpcnN0ICE9IGNoYW5nZWQpCiAgICAgICAgdHJ5IGV4cGVjdENvbG9yKGRlY29kZWQoY2hhbmdlZCksIGF0OiBDR1BvaW50KHg6IDQyMCwgeTogMjUyKSwgY2hhbm5lbDogMSkKICAgICAgICBwcmludCgiUEFTUzogY2hhbmdlZCBCTVMgZGF0YSBpbnZhbGlkYXRlcyBKUEVHIGNhY2hlIHdpdGhvdXQgYSBuZXcgQ2FyUGxheSBmcmFtZSIpCgogICAgICAgIGNvbmZpZy5wb3NpdGlvbiA9IC5ib3R0b21MZWZ0CiAgICAgICAgcmVuZGVyZXIuc2V0Qk1TT3ZlcmxheShncmVlbiwgY29uZmlndXJhdGlvbjogY29uZmlnKQogICAgICAgIGxldCBtb3ZlZCA9IHRyeSBkZWNvZGVkKHJlcXVpcmVkKHJlbmRlcmVyLmpwZWcoc291cmNlLCBpbjogYm91bmRzLCByZWZyZXNoOiBmYWxzZSkpKQogICAgICAgIHRyeSBleHBlY3RDb2xvcihtb3ZlZCwgYXQ6IENHUG9pbnQoeDogNjAsIHk6IDIwKSwgY2hhbm5lbDogMSkKICAgICAgICB0cnkgZXhwZWN0Q29sb3IobW92ZWQsIGF0OiBDR1BvaW50KHg6IDQyMCwgeTogMjUyKSwgY2hhbm5lbDogMikKICAgICAgICByZW5kZXJlci5zZXRCTVNPdmVybGF5KG5pbCwgY29uZmlndXJhdGlvbjogY29uZmlnKQogICAgICAgIGxldCBkaXNhYmxlZCA9IHRyeSBkZWNvZGVkKHJlcXVpcmVkKHJlbmRlcmVyLmpwZWcoc291cmNlLCBpbjogYm91bmRzLCByZWZyZXNoOiBmYWxzZSkpKQogICAgICAgIHRyeSBleHBlY3RDb2xvcihkaXNhYmxlZCwgYXQ6IENHUG9pbnQoeDogNjAsIHk6IDIwKSwgY2hhbm5lbDogMikKICAgICAgICBwcmludCgiUEFTUzogbW92aW5nIGFuZCBkaXNhYmxpbmcgQk1TIGNsZWFyIHRoZSBvbGQgY2FyZCBvbiBhIHN0YXRpYyBmcmFtZSIpCgogICAgICAgIGZvciAod2lkdGgsIGhlaWdodCkgaW4gWyg4NDgsIDQ4MCksICgxMDI0LCA2MDApXSB7CiAgICAgICAgICAgIGNvbmZpZy5wb3NpdGlvbiA9IC50b3BSaWdodAogICAgICAgICAgICByZW5kZXJlci5zZXRCTVNPdmVybGF5KHJlZCwgY29uZmlndXJhdGlvbjogY29uZmlnKQogICAgICAgICAgICBsZXQgZml0dGVkID0gdHJ5IHJlbmRlcmVyLmZpdHRlZEltYWdlKHNvdXJjZSwgd2lkdGg6IHdpZHRoLCBoZWlnaHQ6IGhlaWdodCkKICAgICAgICAgICAgcHJlY29uZGl0aW9uKENWUGl4ZWxCdWZmZXJHZXRXaWR0aChmaXR0ZWQpID09IHdpZHRoICYmIENWUGl4ZWxCdWZmZXJHZXRIZWlnaHQoZml0dGVkKSA9PSBoZWlnaHQpCiAgICAgICAgICAgIHRyeSBleHBlY3RDb2xvcihDSUltYWdlKGN2UGl4ZWxCdWZmZXI6IGZpdHRlZCksIGF0OiBDR1BvaW50KHg6IHdpZHRoIC0gNjAsIHk6IGhlaWdodCAtIDIwKSwgY2hhbm5lbDogMCkKICAgICAgICB9CiAgICAgICAgcHJpbnQoIlBBU1M6IDUvNy1pbmNoIEguMjY0IGlucHV0IGNhbnZhc2VzIHJldGFpbiB0aGUgc2FtZSBjYXJkIGNvbXBvc2l0aW9uIikKCiAgICAgICAgZm9yICh3aWR0aCwgaGVpZ2h0KSBpbiBbKDgwMCwgNDgwKSwgKDE2MDAsIDc3MCksICgxMDI0LCA0ODApLCAoNDgwLCA4MDApXSB7CiAgICAgICAgICAgIGZvciBwb3NpdGlvbiBpbiBBTlRCTVNDYXJkQ29uZmlndXJhdGlvbi5Qb3NpdGlvbi5hbGxDYXNlcyB7CiAgICAgICAgICAgICAgICBmb3Igc2l6ZSBpbiBBTlRCTVNDYXJkQ29uZmlndXJhdGlvbi5TaXplLmFsbENhc2VzIHsKICAgICAgICAgICAgICAgICAgICBjb25maWcucG9zaXRpb24gPSBwb3NpdGlvbjsgY29uZmlnLnNpemUgPSBzaXplCiAgICAgICAgICAgICAgICAgICAgcmVuZGVyZXIuc2V0Qk1TT3ZlcmxheShyZWQsIGNvbmZpZ3VyYXRpb246IGNvbmZpZykKICAgICAgICAgICAgICAgICAgICBsZXQgZml0dGVkID0gdHJ5IHJlbmRlcmVyLmZpdHRlZEltYWdlKHNvdXJjZSwgd2lkdGg6IHdpZHRoLCBoZWlnaHQ6IGhlaWdodCkKICAgICAgICAgICAgICAgICAgICBwcmVjb25kaXRpb24oQ1ZQaXhlbEJ1ZmZlckdldFdpZHRoKGZpdHRlZCkgPT0gd2lkdGggJiYgQ1ZQaXhlbEJ1ZmZlckdldEhlaWdodChmaXR0ZWQpID09IGhlaWdodCkKICAgICAgICAgICAgICAgICAgICBsZXQgeDogQ0dGbG9hdCA9IHBvc2l0aW9uLmlzQXRSaWdodCA/IENHRmxvYXQod2lkdGgpIC0gNjAgOiA2MAogICAgICAgICAgICAgICAgICAgIGxldCB5OiBDR0Zsb2F0ID0gcG9zaXRpb24uaXNBdFRvcCA/IENHRmxvYXQoaGVpZ2h0KSAtIDIwIDogMjAKICAgICAgICAgICAgICAgICAgICB0cnkgZXhwZWN0Q29sb3IoQ0lJbWFnZShjdlBpeGVsQnVmZmVyOiBmaXR0ZWQpLCBhdDogQ0dQb2ludCh4OiB4LCB5OiB5KSwgY2hhbm5lbDogMCkKICAgICAgICAgICAgICAgICAgICB0cnkgZXhwZWN0Q29sb3IoQ0lJbWFnZShjdlBpeGVsQnVmZmVyOiBmaXR0ZWQpLCBhdDogQ0dQb2ludCh4OiB3aWR0aCAvIDIsIHk6IGhlaWdodCAvIDIpLCBjaGFubmVsOiAyKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHByaW50KCJQQVNTOiBaRUVITyBTRSsvQUUyLzYuMiBjYW52YXNlcyBzdXBwb3J0IGFsbCBjb3JuZXJzIGFuZCBzaXplcywgaW5jbHVkaW5nIHJlcG9ydGVkIHBvcnRyYWl0IGRpbWVuc2lvbnMiKQoKICAgICAgICBjb25maWcucG9zaXRpb24gPSAudG9wUmlnaHQ7IGNvbmZpZy5zaXplID0gLm1lZGl1bQogICAgICAgIGZvciAod2lkdGgsIGhlaWdodCkgaW4gWyg4NDgsIDQ4MCksICgxMDI0LCA2MDApLCAoODAwLCA0ODApLCAoMTYwMCwgNzcwKSwgKDEwMjQsIDQ4MCldIHsKICAgICAgICAgICAgZm9yIChjYXJkLCBjaGFubmVsKSBpbiBbKHJlZCwgMCksIChncmVlbiwgMSldIHsKICAgICAgICAgICAgICAgIHJlbmRlcmVyLnNldEJNU092ZXJsYXkoY2FyZCwgY29uZmlndXJhdGlvbjogY29uZmlnKQogICAgICAgICAgICAgICAgbGV0IGZpdHRlZCA9IHRyeSByZW5kZXJlci5maXR0ZWRJbWFnZShzb3VyY2UsIHdpZHRoOiB3aWR0aCwgaGVpZ2h0OiBoZWlnaHQpCiAgICAgICAgICAgICAgICBsZXQgcmVjZWl2ZWQgPSB0cnkgaDI2NFJvdW5kVHJpcChmaXR0ZWQsIHdpZHRoOiB3aWR0aCwgaGVpZ2h0OiBoZWlnaHQpCiAgICAgICAgICAgICAgICB0cnkgZXhwZWN0Q29sb3IoQ0lJbWFnZShjdlBpeGVsQnVmZmVyOiByZWNlaXZlZCksCiAgICAgICAgICAgICAgICAgICAgYXQ6IENHUG9pbnQoeDogd2lkdGggLSA2MCwgeTogaGVpZ2h0IC0gMjApLCBjaGFubmVsOiBjaGFubmVsKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlbmRlcmVyLnNldEJNU092ZXJsYXkobmlsLCBjb25maWd1cmF0aW9uOiBjb25maWcpCiAgICAgICAgICAgIGxldCBmaXR0ZWQgPSB0cnkgcmVuZGVyZXIuZml0dGVkSW1hZ2Uoc291cmNlLCB3aWR0aDogd2lkdGgsIGhlaWdodDogaGVpZ2h0KQogICAgICAgICAgICBsZXQgcmVjZWl2ZWQgPSB0cnkgaDI2NFJvdW5kVHJpcChmaXR0ZWQsIHdpZHRoOiB3aWR0aCwgaGVpZ2h0OiBoZWlnaHQpCiAgICAgICAgICAgIGxldCBwaXhlbCA9IFNlbGYucGl4ZWwoQ0lJbWFnZShjdlBpeGVsQnVmZmVyOiByZWNlaXZlZCksIGF0OiBDR1BvaW50KHg6IHdpZHRoIC0gNjAsIHk6IGhlaWdodCAtIDIwKSkKICAgICAgICAgICAgcHJlY29uZGl0aW9uKHBpeGVsWzBdIDwgOTAgJiYgcGl4ZWxbMV0gPCA5MCwgIkRpc2FibGVkIGNhcmQgcmVtYWlucyBpbiBILjI2NCIpCiAgICAgICAgICAgIHRyeSBleHBlY3RDb2xvcihDSUltYWdlKGN2UGl4ZWxCdWZmZXI6IHJlY2VpdmVkKSwgYXQ6IENHUG9pbnQoeDogd2lkdGggLyAyLCB5OiBoZWlnaHQgLyAyKSwgY2hhbm5lbDogMikKICAgICAgICB9CiAgICAgICAgcHJpbnQoIlBBU1M6IGFjdHVhbCBILjI2NCBlbmNvZGUvZGVjb2RlIHJldGFpbnMgY2FyZCB1cGRhdGVzIGFuZCByZW1vdmVzIGRpc2FibGVkIGNhcmRzIGZvciBOaW5lYm90IDUvNy1pbmNoIGFuZCBaRUVITyBTRSsvQUUyLzYuMiBmb3JtYXRzIikKCiAgICAgICAgcmVuZGVyZXIuc2V0Qk1TT3ZlcmxheShuaWwsIGNvbmZpZ3VyYXRpb246IGNvbmZpZykKICAgICAgICBsZXQgc2FtZVNpemUgPSB0cnkgYnVmZmVyKHdpZHRoOiA4NDgsIGhlaWdodDogNDgwKQogICAgICAgIGxldCB1bmNoYW5nZWQgPSB0cnkgcmVuZGVyZXIuZml0dGVkSW1hZ2Uoc2FtZVNpemUsIHdpZHRoOiA4NDgsIGhlaWdodDogNDgwKQogICAgICAgIHByZWNvbmRpdGlvbih1bmNoYW5nZWQgPT09IHNhbWVTaXplKQogICAgICAgIGxldCByZXNpemVkSlBFRyA9IHRyeSBkZWNvZGVkKHJlcXVpcmVkKHJlbmRlcmVyLmpwZWcoc291cmNlLCBpbjogQ0dSZWN0KHg6IDAsIHk6IDAsIHdpZHRoOiAyNDAsIGhlaWdodDogMTM2KSwgcmVmcmVzaDogZmFsc2UpKSkKICAgICAgICBwcmVjb25kaXRpb24ocmVzaXplZEpQRUcuZXh0ZW50LndpZHRoID09IDI0MCAmJiByZXNpemVkSlBFRy5leHRlbnQuaGVpZ2h0ID09IDEzNikKICAgICAgICBwcmludCgiUEFTUzogbm8tb3ZlcmxheSBmYXN0IHBhdGggYW5kIEpQRUcgY2FudmFzIHNpemUgY2hhbmdlcyByZW1haW4gY29ycmVjdCIpCgogICAgICAgIGxldCBqcGVnTGltaXQgPSA4MCAqIDEwMjQKICAgICAgICBjb25maWcucG9zaXRpb24gPSAudG9wUmlnaHQKICAgICAgICByZW5kZXJlci5zZXRCTVNPdmVybGF5KHJlZCwgY29uZmlndXJhdGlvbjogY29uZmlnKQogICAgICAgIGxldCBib3VuZGVkID0gdHJ5IHJlcXVpcmVkKHJlbmRlcmVyLmJvdW5kZWRKUEVHKHNvdXJjZSwgaW46IGJvdW5kcywgcmVmcmVzaDogdHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJ5dGVMaW1pdDoganBlZ0xpbWl0LCBxdWFsaXRpZXM6IFswLjgsIDAuNV0pKQogICAgICAgIHByZWNvbmRpdGlvbihib3VuZGVkLmNvdW50IDw9IGpwZWdMaW1pdCkKICAgICAgICB0cnkgZXhwZWN0Q29sb3IoZGVjb2RlZChib3VuZGVkKSwgYXQ6IENHUG9pbnQoeDogNDIwLCB5OiAyNTIpLCBjaGFubmVsOiAwKQogICAgICAgIHByZWNvbmRpdGlvbihyZW5kZXJlci5ib3VuZGVkSlBFRyhzb3VyY2UsIGluOiBib3VuZHMsIHJlZnJlc2g6IGZhbHNlLCBieXRlTGltaXQ6IDEsIHF1YWxpdGllczogWzAuNV0pID09IG5pbCkKICAgICAgICBwcmludCgiUEFTUzogYm91bmRlZCBKUEVHIHJldGFpbnMgdGhlIG92ZXJsYXkgYW5kIHJlamVjdHMgYSBmcmFtZSB0aGF0IGV4Y2VlZHMgdGhlIGJ5dGUgbGltaXQiKQoKICAgICAgICByZW5kZXJlci5zZXRCTVNPdmVybGF5KG5pbCwgY29uZmlndXJhdGlvbjogY29uZmlnKQogICAgICAgIGxldCB3aWRlQm91bmRzID0gQ0dSZWN0KHg6IDAsIHk6IDAsIHdpZHRoOiA5NjAsIGhlaWdodDogNDgwKQogICAgICAgIGxldCB3aWRlU291cmNlID0gdHJ5IGJ1ZmZlcih3aWR0aDogOTYwLCBoZWlnaHQ6IDQ4MCkKICAgICAgICBsZXQgd2lkZUpQRUcgPSB0cnkgcmVxdWlyZWQocmVuZGVyZXIuYm91bmRlZEpQRUcod2lkZVNvdXJjZSwgaW46IHdpZGVCb3VuZHMsIHJlZnJlc2g6IHRydWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYnl0ZUxpbWl0OiBqcGVnTGltaXQsIHF1YWxpdGllczogWzAuOF0pKQogICAgICAgIGxldCB3aWRlSW1hZ2UgPSB0cnkgZGVjb2RlZCh3aWRlSlBFRykKICAgICAgICBwcmVjb25kaXRpb24od2lkZUltYWdlLmV4dGVudCA9PSB3aWRlQm91bmRzKQogICAgICAgIHRyeSBleHBlY3RDb2xvcih3aWRlSW1hZ2UsIGF0OiBDR1BvaW50KHg6IDE2LCB5OiAyNDApLCBjaGFubmVsOiAyKQogICAgICAgIHRyeSBleHBlY3RDb2xvcih3aWRlSW1hZ2UsIGF0OiBDR1BvaW50KHg6IDk0NCwgeTogMjQwKSwgY2hhbm5lbDogMikKICAgICAgICBwcmludCgiUEFTUzogYSA5NjDDlzQ4MCBzb3VyY2UgZmlsbHMgdGhlIEpQRUcgdG8gYm90aCBob3Jpem9udGFsIGVkZ2VzIikKICAgIH0KCiAgICBzdGF0aWMgZnVuYyBidWZmZXIod2lkdGg6IEludCwgaGVpZ2h0OiBJbnQpIHRocm93cyAtPiBDVlBpeGVsQnVmZmVyIHsKICAgICAgICB2YXIgcmVzdWx0OiBDVlBpeGVsQnVmZmVyPwogICAgICAgIHByZWNvbmRpdGlvbihDVlBpeGVsQnVmZmVyQ3JlYXRlKGtDRkFsbG9jYXRvckRlZmF1bHQsIHdpZHRoLCBoZWlnaHQsIGtDVlBpeGVsRm9ybWF0VHlwZV8zMkJHUkEsCiAgICAgICAgICAgIFtrQ1ZQaXhlbEJ1ZmZlcklPU3VyZmFjZVByb3BlcnRpZXNLZXk6IFs6XV0gYXMgQ0ZEaWN0aW9uYXJ5LCAmcmVzdWx0KSA9PSBrQ1ZSZXR1cm5TdWNjZXNzKQogICAgICAgIGxldCBpbWFnZSA9IHRyeSByZXF1aXJlZChyZXN1bHQpCiAgICAgICAgbGV0IGFyZWEgPSBDR1JlY3QoeDogMCwgeTogMCwgd2lkdGg6IHdpZHRoLCBoZWlnaHQ6IGhlaWdodCkKICAgICAgICBjb250ZXh0LnJlbmRlcihDSUltYWdlKGNvbG9yOiBDSUNvbG9yKHJlZDogMCwgZ3JlZW46IDAsIGJsdWU6IDEpKS5jcm9wcGVkKHRvOiBhcmVhKSwKICAgICAgICAgICAgdG86IGltYWdlLCBib3VuZHM6IGFyZWEsIGNvbG9yU3BhY2U6IENHQ29sb3JTcGFjZUNyZWF0ZURldmljZVJHQigpKQogICAgICAgIHJldHVybiBpbWFnZQogICAgfQoKICAgIHN0YXRpYyBmdW5jIG92ZXJsYXkoXyBjb2xvcjogQ0lDb2xvcikgdGhyb3dzIC0+IENHSW1hZ2UgewogICAgICAgIGxldCBhcmVhID0gQ0dSZWN0KHg6IDAsIHk6IDAsIHdpZHRoOiA2NDAsIGhlaWdodDogMTIyKQogICAgICAgIHJldHVybiB0cnkgcmVxdWlyZWQoY29udGV4dC5jcmVhdGVDR0ltYWdlKENJSW1hZ2UoY29sb3I6IGNvbG9yKS5jcm9wcGVkKHRvOiBhcmVhKSwgZnJvbTogYXJlYSkpCiAgICB9CiAgICBzdGF0aWMgZnVuYyBkZWNvZGVkKF8gZGF0YTogRGF0YSkgdGhyb3dzIC0+IENJSW1hZ2UgeyB0cnkgcmVxdWlyZWQoQ0lJbWFnZShkYXRhOiBkYXRhKSkgfQogICAgc3RhdGljIGZ1bmMgcmVxdWlyZWQ8VD4oXyB2YWx1ZTogVD8pIHRocm93cyAtPiBUIHsKICAgICAgICBndWFyZCBsZXQgdmFsdWUgZWxzZSB7IHRocm93IE5TRXJyb3IoZG9tYWluOiAiTmluZWJvdENhbnZhc1Ntb2tlIiwgY29kZTogMSkgfQogICAgICAgIHJldHVybiB2YWx1ZQogICAgfQogICAgc3RhdGljIGZ1bmMgZXhwZWN0Q29sb3IoXyBpbWFnZTogQ0lJbWFnZSwgYXQgcG9pbnQ6IENHUG9pbnQsIGNoYW5uZWw6IEludCkgdGhyb3dzIHsKICAgICAgICBsZXQgcGl4ZWwgPSBTZWxmLnBpeGVsKGltYWdlLCBhdDogcG9pbnQpCiAgICAgICAgcHJlY29uZGl0aW9uKHBpeGVsW2NoYW5uZWxdID4gMTcwICYmICgwLi48MykuZmlsdGVyIHsgJDAgIT0gY2hhbm5lbCB9LmFsbFNhdGlzZnkgeyBwaXhlbFskMF0gPCA5MCB9LAogICAgICAgICAgICAiVW5leHBlY3RlZCBwaXhlbCBhdCBcKHBvaW50KTogXChwaXhlbCksIGV4cGVjdGVkIGNoYW5uZWwgXChjaGFubmVsKSIpCiAgICB9CiAgICBzdGF0aWMgZnVuYyBwaXhlbChfIGltYWdlOiBDSUltYWdlLCBhdCBwb2ludDogQ0dQb2ludCkgLT4gW1VJbnQ4XSB7CiAgICAgICAgdmFyIHBpeGVsID0gW1VJbnQ4XShyZXBlYXRpbmc6IDAsIGNvdW50OiA0KQogICAgICAgIHBpeGVsLndpdGhVbnNhZmVNdXRhYmxlQnl0ZXMgeyBieXRlcyBpbgogICAgICAgICAgICBjb250ZXh0LnJlbmRlcihpbWFnZSwgdG9CaXRtYXA6IGJ5dGVzLmJhc2VBZGRyZXNzISwgcm93Qnl0ZXM6IDQsCiAgICAgICAgICAgICAgICBib3VuZHM6IENHUmVjdCh4OiBwb2ludC54LCB5OiBwb2ludC55LCB3aWR0aDogMSwgaGVpZ2h0OiAxKSwgZm9ybWF0OiAuUkdCQTgsCiAgICAgICAgICAgICAgICBjb2xvclNwYWNlOiBDR0NvbG9yU3BhY2VDcmVhdGVEZXZpY2VSR0IoKSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHBpeGVsCiAgICB9CgogICAgc3RhdGljIGZ1bmMgaDI2NFJvdW5kVHJpcChfIGltYWdlOiBDVlBpeGVsQnVmZmVyLCB3aWR0aDogSW50LCBoZWlnaHQ6IEludCkgdGhyb3dzIC0+IENWUGl4ZWxCdWZmZXIgewogICAgICAgIGxldCBlbmNvZGVkID0gQ2FudmFzVmFsdWU8UmVzdWx0PEgyNjRFbmNvZGVkRnJhbWUsIEVycm9yPj8+KG5pbCkKICAgICAgICBsZXQgZW5jb2RlciA9IHRyeSBIMjY0RW5jb2Rlcih3aWR0aDogd2lkdGgsIGhlaWdodDogaGVpZ2h0LCBmcHM6IDI1LCBiaXRyYXRlOiAyXzUwMF8wMDApIHsgZW5jb2RlZC5zZXQoJDApIH0KICAgICAgICBkZWZlciB7IGVuY29kZXIuaW52YWxpZGF0ZSgpIH0KICAgICAgICB0cnkgZW5jb2Rlci5lbmNvZGUoaW1hZ2UsIHByZXNlbnRhdGlvblRpbWU6IC56ZXJvLCBmb3JjZUtleWZyYW1lOiB0cnVlKQogICAgICAgIGVuY29kZXIuY29tcGxldGUoKQogICAgICAgIGxldCBmcmFtZSA9IHRyeSByZXF1aXJlZChlbmNvZGVkLmdldCgpKS5nZXQoKQogICAgICAgIHByZWNvbmRpdGlvbihmcmFtZS5pc0tleWZyYW1lKQogICAgICAgIHZhciBwYXJhbWV0ZXJzID0gVmlkZW9QYXJhbWV0ZXJTZXRzKGNvZGVjOiAuaDI2NCkKICAgICAgICB2YXIgcGljdHVyZTogW0RhdGFdID0gW10KICAgICAgICBmb3IgdW5pdCBpbiB0cnkgQW5uZXhCLnVuaXRzKGluOiBmcmFtZS5kYXRhKSB7CiAgICAgICAgICAgIGlmIFZpZGVvQ29kZWMuaDI2NC5wYXJhbWV0ZXJTZXQodW5pdCkgIT0gbmlsIHsgXyA9IHBhcmFtZXRlcnMuYWJzb3JiKHVuaXQpIH0KICAgICAgICAgICAgZWxzZSB7IHBpY3R1cmUuYXBwZW5kKHVuaXQpIH0KICAgICAgICB9CiAgICAgICAgcHJlY29uZGl0aW9uKHBhcmFtZXRlcnMuaXNDb21wbGV0ZSAmJiAhcGljdHVyZS5pc0VtcHR5KQogICAgICAgIGxldCBkZWNvZGVkID0gQ2FudmFzVmFsdWU8Q1ZQaXhlbEJ1ZmZlcj8+KG5pbCkKICAgICAgICBsZXQgZmFpbHVyZSA9IENhbnZhc1ZhbHVlPEVycm9yPz4obmlsKQogICAgICAgIGxldCBkZWNvZGVyID0gdHJ5IE5pbmVib3RIMjY0RGVjb2Rlcihjb25maWd1cmF0aW9uOiBwYXJhbWV0ZXJzLmRlY29kZXJDb25maWd1cmF0aW9uUmVjb3JkKCksCiAgICAgICAgICAgIG91dHB1dDogeyBkZWNvZGVkLnNldCgkMCkgfSwgZmFpbHVyZTogeyBmYWlsdXJlLnNldCgkMCkgfSkKICAgICAgICBkZWZlciB7IGRlY29kZXIuaW52YWxpZGF0ZSgpIH0KICAgICAgICB0cnkgZGVjb2Rlci5kZWNvZGUoQW5uZXhCLmxlbmd0aFByZWZpeGVkKHBpY3R1cmUpLCBwcmVzZW50YXRpb25UaW1lTWljcm9zZWNvbmRzOiAwLCBpc0tleWZyYW1lOiB0cnVlKQogICAgICAgIGRlY29kZXIud2FpdEZvckZyYW1lcygpCiAgICAgICAgaWYgbGV0IGVycm9yID0gZmFpbHVyZS5nZXQoKSB7IHRocm93IGVycm9yIH0KICAgICAgICBsZXQgcmVzdWx0ID0gdHJ5IHJlcXVpcmVkKGRlY29kZWQuZ2V0KCkpCiAgICAgICAgcHJlY29uZGl0aW9uKENWUGl4ZWxCdWZmZXJHZXRXaWR0aChyZXN1bHQpID09IHdpZHRoICYmIENWUGl4ZWxCdWZmZXJHZXRIZWlnaHQocmVzdWx0KSA9PSBoZWlnaHQpCiAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgfQp9Cgpwcml2YXRlIGZpbmFsIGNsYXNzIENhbnZhc1ZhbHVlPFZhbHVlPjogQHVuY2hlY2tlZCBTZW5kYWJsZSB7CiAgICBwcml2YXRlIGxldCBsb2NrID0gTlNMb2NrKCkKICAgIHByaXZhdGUgdmFyIHZhbHVlOiBWYWx1ZQogICAgaW5pdChfIHZhbHVlOiBWYWx1ZSkgeyBzZWxmLnZhbHVlID0gdmFsdWUgfQogICAgZnVuYyBzZXQoXyB2YWx1ZTogVmFsdWUpIHsgbG9jay53aXRoTG9jayB7IHNlbGYudmFsdWUgPSB2YWx1ZSB9IH0KICAgIGZ1bmMgZ2V0KCkgLT4gVmFsdWUgeyBsb2NrLndpdGhMb2NrIHsgdmFsdWUgfSB9Cn0K
+import AVFoundation
+import CoreImage
+import CoreVideo
+import Foundation
+import ImageIO
+
+@main
+struct NinebotCanvasSmoke {
+    static let context = CIContext(options: [.useSoftwareRenderer: true, .cacheIntermediates: false])
+    static let bounds = CGRect(x: 0, y: 0, width: 480, height: 272)
+
+    static func main() throws {
+        let source = try buffer(width: 960, height: 544)
+        let renderer = InstrumentVideoCanvas()
+        let red = try overlay(CIColor(red: 1, green: 0, blue: 0))
+        let green = try overlay(CIColor(red: 0, green: 1, blue: 0))
+        var config = ANTBMSCardConfiguration()
+        for position in ANTBMSCardConfiguration.Position.allCases {
+            config.position = position
+            renderer.setBMSOverlay(red, configuration: config)
+            let jpeg = try required(renderer.jpeg(source, in: bounds, refresh: false))
+            let image = try decoded(jpeg)
+            precondition(image.extent.width == 480 && image.extent.height == 272)
+            let x: CGFloat = position.isAtRight ? 420 : 60
+            let y: CGFloat = position.isAtTop ? 252 : 20
+            try expectColor(image, at: CGPoint(x: x, y: y), channel: 0)
+            try expectColor(image, at: CGPoint(x: 240, y: 136), channel: 2)
+        }
+        print("PASS: 4.3-inch JPEG contains the overlay in all four corners, preserves 480x272 and the background")
+
+        config.position = .topRight
+        renderer.setBMSOverlay(red, configuration: config)
+        let first = try required(renderer.jpeg(source, in: bounds, refresh: false))
+        let cached = try required(renderer.jpeg(source, in: bounds, refresh: false))
+        precondition(first == cached)
+        renderer.setBMSOverlay(green, configuration: config)
+        let changed = try required(renderer.jpeg(source, in: bounds, refresh: false))
+        precondition(first != changed)
+        try expectColor(decoded(changed), at: CGPoint(x: 420, y: 252), channel: 1)
+        print("PASS: changed BMS data invalidates JPEG cache without a new CarPlay frame")
+
+        config.position = .bottomLeft
+        renderer.setBMSOverlay(green, configuration: config)
+        let moved = try decoded(required(renderer.jpeg(source, in: bounds, refresh: false)))
+        try expectColor(moved, at: CGPoint(x: 60, y: 20), channel: 1)
+        try expectColor(moved, at: CGPoint(x: 420, y: 252), channel: 2)
+        renderer.setBMSOverlay(nil, configuration: config)
+        let disabled = try decoded(required(renderer.jpeg(source, in: bounds, refresh: false)))
+        try expectColor(disabled, at: CGPoint(x: 60, y: 20), channel: 2)
+        print("PASS: moving and disabling BMS clear the old card on a static frame")
+
+        for (width, height) in [(848, 480), (1024, 600)] {
+            config.position = .topRight
+            renderer.setBMSOverlay(red, configuration: config)
+            let fitted = try renderer.fittedImage(source, width: width, height: height)
+            precondition(CVPixelBufferGetWidth(fitted) == width && CVPixelBufferGetHeight(fitted) == height)
+            try expectColor(CIImage(cvPixelBuffer: fitted), at: CGPoint(x: width - 60, y: height - 20), channel: 0)
+        }
+        print("PASS: 5/7-inch H.264 input canvases retain the same card composition")
+
+        for (width, height) in [(800, 480), (1600, 770), (1024, 480), (480, 800)] {
+            for position in ANTBMSCardConfiguration.Position.allCases {
+                for size in ANTBMSCardConfiguration.Size.allCases {
+                    config.position = position; config.size = size
+                    renderer.setBMSOverlay(red, configuration: config)
+                    let fitted = try renderer.fittedImage(source, width: width, height: height)
+                    precondition(CVPixelBufferGetWidth(fitted) == width && CVPixelBufferGetHeight(fitted) == height)
+                    let x: CGFloat = position.isAtRight ? CGFloat(width) - 60 : 60
+                    let y: CGFloat = position.isAtTop ? CGFloat(height) - 20 : 20
+                    try expectColor(CIImage(cvPixelBuffer: fitted), at: CGPoint(x: x, y: y), channel: 0)
+                    try expectColor(CIImage(cvPixelBuffer: fitted), at: CGPoint(x: width / 2, y: height / 2), channel: 2)
+                }
+            }
+        }
+        print("PASS: ZEEHO SE+/AE2/6.2 canvases support all corners and sizes, including reported portrait dimensions")
+
+        config.position = .topRight; config.size = .medium
+        for (width, height) in [(848, 480), (1024, 600), (800, 480), (1600, 770), (1024, 480)] {
+            for (card, channel) in [(red, 0), (green, 1)] {
+                renderer.setBMSOverlay(card, configuration: config)
+                let fitted = try renderer.fittedImage(source, width: width, height: height)
+                let received = try h264RoundTrip(fitted, width: width, height: height)
+                try expectColor(CIImage(cvPixelBuffer: received),
+                    at: CGPoint(x: width - 60, y: height - 20), channel: channel)
+            }
+            renderer.setBMSOverlay(nil, configuration: config)
+            let fitted = try renderer.fittedImage(source, width: width, height: height)
+            let received = try h264RoundTrip(fitted, width: width, height: height)
+            let pixel = Self.pixel(CIImage(cvPixelBuffer: received), at: CGPoint(x: width - 60, y: height - 20))
+            precondition(pixel[0] < 90 && pixel[1] < 90, "Disabled card remains in H.264")
+            try expectColor(CIImage(cvPixelBuffer: received), at: CGPoint(x: width / 2, y: height / 2), channel: 2)
+        }
+        print("PASS: actual H.264 encode/decode retains card updates and removes disabled cards for Ninebot 5/7-inch and ZEEHO SE+/AE2/6.2 formats")
+
+        renderer.setBMSOverlay(nil, configuration: config)
+        let sameSize = try buffer(width: 848, height: 480)
+        let unchanged = try renderer.fittedImage(sameSize, width: 848, height: 480)
+        precondition(unchanged === sameSize)
+        let resizedJPEG = try decoded(required(renderer.jpeg(source, in: CGRect(x: 0, y: 0, width: 240, height: 136), refresh: false)))
+        precondition(resizedJPEG.extent.width == 240 && resizedJPEG.extent.height == 136)
+        print("PASS: no-overlay fast path and JPEG canvas size changes remain correct")
+
+        let jpegLimit = 80 * 1024
+        config.position = .topRight
+        renderer.setBMSOverlay(red, configuration: config)
+        let bounded = try required(renderer.boundedJPEG(source, in: bounds, refresh: true,
+                                                       byteLimit: jpegLimit, qualities: [0.8, 0.5]))
+        precondition(bounded.count <= jpegLimit)
+        try expectColor(decoded(bounded), at: CGPoint(x: 420, y: 252), channel: 0)
+        precondition(renderer.boundedJPEG(source, in: bounds, refresh: false, byteLimit: 1, qualities: [0.5]) == nil)
+        print("PASS: bounded JPEG retains the overlay and rejects a frame that exceeds the byte limit")
+
+        renderer.setBMSOverlay(nil, configuration: config)
+        let wideBounds = CGRect(x: 0, y: 0, width: 960, height: 480)
+        let wideSource = try buffer(width: 960, height: 480)
+        let wideJPEG = try required(renderer.boundedJPEG(wideSource, in: wideBounds, refresh: true,
+                                                        byteLimit: jpegLimit, qualities: [0.8]))
+        let wideImage = try decoded(wideJPEG)
+        precondition(wideImage.extent == wideBounds)
+        try expectColor(wideImage, at: CGPoint(x: 16, y: 240), channel: 2)
+        try expectColor(wideImage, at: CGPoint(x: 944, y: 240), channel: 2)
+        print("PASS: a 960×480 source fills the JPEG to both horizontal edges")
+    }
+
+    static func buffer(width: Int, height: Int) throws -> CVPixelBuffer {
+        var result: CVPixelBuffer?
+        precondition(CVPixelBufferCreate(kCFAllocatorDefault, width, height, kCVPixelFormatType_32BGRA,
+            [kCVPixelBufferIOSurfacePropertiesKey: [:]] as CFDictionary, &result) == kCVReturnSuccess)
+        let image = try required(result)
+        let area = CGRect(x: 0, y: 0, width: width, height: height)
+        context.render(CIImage(color: CIColor(red: 0, green: 0, blue: 1)).cropped(to: area),
+            to: image, bounds: area, colorSpace: CGColorSpaceCreateDeviceRGB())
+        return image
+    }
+
+    static func overlay(_ color: CIColor) throws -> CGImage {
+        let area = CGRect(x: 0, y: 0, width: 640, height: 122)
+        return try required(context.createCGImage(CIImage(color: color).cropped(to: area), from: area))
+    }
+    static func decoded(_ data: Data) throws -> CIImage { try required(CIImage(data: data)) }
+    static func required<T>(_ value: T?) throws -> T {
+        guard let value else { throw NSError(domain: "NinebotCanvasSmoke", code: 1) }
+        return value
+    }
+    static func expectColor(_ image: CIImage, at point: CGPoint, channel: Int) throws {
+        let pixel = Self.pixel(image, at: point)
+        precondition(pixel[channel] > 170 && (0..<3).filter { $0 != channel }.allSatisfy { pixel[$0] < 90 },
+            "Unexpected pixel at \(point): \(pixel), expected channel \(channel)")
+    }
+    static func pixel(_ image: CIImage, at point: CGPoint) -> [UInt8] {
+        var pixel = [UInt8](repeating: 0, count: 4)
+        pixel.withUnsafeMutableBytes { bytes in
+            context.render(image, toBitmap: bytes.baseAddress!, rowBytes: 4,
+                bounds: CGRect(x: point.x, y: point.y, width: 1, height: 1), format: .RGBA8,
+                colorSpace: CGColorSpaceCreateDeviceRGB())
+        }
+        return pixel
+    }
+
+    static func h264RoundTrip(_ image: CVPixelBuffer, width: Int, height: Int) throws -> CVPixelBuffer {
+        let encoded = CanvasValue<Result<H264EncodedFrame, Error>?>(nil)
+        let encoder = try H264Encoder(width: width, height: height, fps: 25, bitrate: 2_500_000) { encoded.set($0) }
+        defer { encoder.invalidate() }
+        try encoder.encode(image, presentationTime: .zero, forceKeyframe: true)
+        encoder.complete()
+        let frame = try required(encoded.get()).get()
+        precondition(frame.isKeyframe)
+        var parameters = VideoParameterSets(codec: .h264)
+        var picture: [Data] = []
+        for unit in try AnnexB.units(in: frame.data) {
+            if VideoCodec.h264.parameterSet(unit) != nil { _ = parameters.absorb(unit) }
+            else { picture.append(unit) }
+        }
+        precondition(parameters.isComplete && !picture.isEmpty)
+        let decoded = CanvasValue<CVPixelBuffer?>(nil)
+        let failure = CanvasValue<Error?>(nil)
+        let decoder = try NinebotH264Decoder(configuration: parameters.decoderConfigurationRecord(),
+            output: { decoded.set($0) }, failure: { failure.set($0) })
+        defer { decoder.invalidate() }
+        try decoder.decode(AnnexB.lengthPrefixed(picture), presentationTimeMicroseconds: 0, isKeyframe: true)
+        decoder.waitForFrames()
+        if let error = failure.get() { throw error }
+        let result = try required(decoded.get())
+        precondition(CVPixelBufferGetWidth(result) == width && CVPixelBufferGetHeight(result) == height)
+        return result
+    }
+}
+
+private final class CanvasValue<Value>: @unchecked Sendable {
+    private let lock = NSLock()
+    private var value: Value
+    init(_ value: Value) { self.value = value }
+    func set(_ value: Value) { lock.withLock { self.value = value } }
+    func get() -> Value { lock.withLock { value } }
+}

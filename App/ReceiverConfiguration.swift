@@ -1,1 +1,158 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBEYXJ3aW4NCmltcG9ydCBTZWN1cml0eQ0KDQovLy8gQ2FyV2l0aGluIOKAlCDnsr7nroDniYjvvJrku4XmlK/mjIHjgIzmtY/op4jlmajjgI3mnKzmnLrpooTop4jkuI7jgIzkuZ3lj7cgNSDlr7jjgI3ku6rooajovpPlh7rjgIINCnN0cnVjdCBSZWNlaXZlckNvbmZpZ3VyYXRpb24gew0KICAgIHZhciBuYW1lID0gIkNhcldpdGhpbiINCiAgICBzdGF0aWMgbGV0IGRpc2NvdmVyeVR5cGUgPSAiX3Rkcy1jYXJraXQuX3RjcC4iDQogICAgdmFyIGFkZHJlc3M6IFN0cmluZw0KICAgIHZhciBzc2lkOiBTdHJpbmcNCiAgICB2YXIgcGFzc3dvcmQ6IFN0cmluZw0KICAgIHZhciBwb3J0OiBVSW50MTYgPSA3MDAwDQogICAgdmFyIHdpZHRoID0gMTI4MA0KICAgIHZhciBoZWlnaHQgPSA3MjANCiAgICB2YXIgbWF4RlBTID0gNjANCiAgICB2YXIgdmlkZW9Db2RlYzogVmlkZW9Db2RlYyA9IC5oMjY0DQogICAgdmFyIHdpZmlDaGFubmVsOiBVSW50OCA9IDM2DQogICAgdmFyIGF1ZGlvRW5hYmxlZCA9IHRydWUNCiAgICB2YXIgYnJvd3NlckF1ZGlvID0gZmFsc2UNCiAgICB2YXIgYWlyUGxheVN0cmVhbUlEOiBVVUlEPw0KICAgIHZhciByaWdodEhhbmREcml2ZSA9IGZhbHNlDQogICAgdmFyIHZpZGVvT3V0cHV0UG9ydDogVUludDE2Pw0KICAgIC8vLyBIVFRQUyAoV2ViQ29kZWNzKSBwb3J0OyBuaWwgZGlzYWJsZXMgaXQuIERlZmF1bHRzIHRvIHRoZSBIVFRQIHBvcnQgKyAxLg0KICAgIHZhciBzZWN1cmVWaWRlb091dHB1dFBvcnQ6IFVJbnQxNj8NCiAgICBsZXQgZGV2aWNlSUQ6IFN0cmluZw0KDQogICAgLy8g5Lmd5Y+3IDUg5a+45Luq6KGo77ya5Yqg5YWl5Luq6KGoIFdpLUZpIOWQju+8jOWhq+WGmeS7quihqCBJUHY077yI55WZ56m65pe255Sx6LCD55So5pa55aSE55CG77yJ44CCDQogICAgdmFyIG5pbmVib3RBZGRyZXNzOiBTdHJpbmc/DQogICAgdmFyIG5pbmVib3RNb2RlOiBOaW5lYm90T3V0cHV0Lk1vZGUgPSAuZml2ZUluY2gNCg0KICAgIC8vLyBQaHlzaWNhbCB3aWR0aCBkZWNsYXJlZCB0byB0aGUgaVBob25lOyBsYXJnZXIgdmFsdWVzIGZpdCBtb3JlIChzbWFsbGVyKSBpY29ucyBwZXIgcGFnZS4NCiAgICB2YXIgd2lkdGhQaHlzaWNhbE1NID0gQ2FyUGxheUluZm8uZGVmYXVsdFdpZHRoUGh5c2ljYWxNTQ0KICAgIC8vLyBXaGVyZSBDYXJQbGF5IGRyYXdzIGluc2lkZSB0aGUgd2lkdGjDl2hlaWdodCBmcmFtZTsgdGhlIHJlc3Qgc3RheXMgYmxhY2suDQogICAgdmFyIHZpZXdBcmVhID0gRGlzcGxheVZpZXdBcmVhLmZ1bGwNCiAgICB2YXIgYnJvd3NlclBlcmZvcm1hbmNlOiBCcm93c2VyUGVyZm9ybWFuY2UgPSAuYXV0bw0KICAgIHZhciBzaG93VG91Y2hlcyA9IGZhbHNlDQogICAgLy8vIFNxdWFyZSBQTkcgKOKJpCAxOTIgcHgpIGZvciB0aGUgY2FyIGJ1dHRvbiBvbiB0aGUgQ2FyUGxheSBob21lIHNjcmVlbjsgbmlsIGhpZGVzIGl0Lg0KICAgIHZhciBvZW1JY29uUE5HOiBEYXRhPw0KICAgIHZhciBvZW1JY29uTGFiZWwgPSAiQ2FyV2l0aGluIg0KDQogICAgLy8vIENob2ljZXMgZm9yICJDYXJQbGF5IOWbvuagh+Wkp+WwjyIsIGFzIGRlY2xhcmVkIHNjcmVlbiB3aWR0aHMgKE9wZW5YUGxheSBvZmZlcnMgdGhlIHNhbWUgZm91cikuDQogICAgc3RhdGljIGxldCBpY29uU2l6ZXM6IFsodGl0bGU6IFN0cmluZywgd2lkdGhNTTogSW50KV0gPSBbKENXTCgi5aSnIiksIDEyNSksIChDV0woIum7mOiupCIpLCAyMDApLCAoQ1dMKCLovoPlsI8iKSwgMjUwKSwgKENXTCgi5pyA5bCPIiksIDMwMCldDQoNCiAgICAvLy8gQ2FyUGxheSBkYXkvbmlnaHQgYXBwZWFyYW5jZS4gUmF3IHZhbHVlcyBhcmUgcGVyc2lzdGVkLg0KICAgIGVudW0gQXBwZWFyYW5jZTogSW50LCBDYXNlSXRlcmFibGUgew0KICAgICAgICBjYXNlIHN5c3RlbSA9IDAsIGxpZ2h0ID0gMSwgZGFyayA9IDINCiAgICAgICAgdmFyIHRpdGxlOiBTdHJpbmcgeyBbQ1dMKCLot5/pmo/ns7vnu58iKSwgQ1dMKCLnmb3lpKkiKSwgQ1dMKCLlpJzpl7QiKV1bcmF3VmFsdWVdIH0NCiAgICB9DQoNCiAgICBzdHJ1Y3QgUmVzb2x1dGlvbiB7IGxldCBsYWJlbDogU3RyaW5nOyBsZXQgd2lkdGg6IEludDsgbGV0IGhlaWdodDogSW50IH0NCiAgICAvLy8gT2ZmZXJlZCBkaXNwbGF5IHNpemVzLCBsYW5kc2NhcGUuIEluZGV4IG9yZGVyIG1hdGNoZXMgdGhlIHNldHRpbmdzIGNvbnRyb2wuDQogICAgc3RhdGljIGxldCByZXNvbHV0aW9ucyA9IFsNCiAgICAgICAgUmVzb2x1dGlvbihsYWJlbDogIjQ4MFAiLCB3aWR0aDogODAwLCBoZWlnaHQ6IDQ4MCksDQogICAgICAgIFJlc29sdXRpb24obGFiZWw6ICI3MjBQIiwgd2lkdGg6IDEyODAsIGhlaWdodDogNzIwKSwNCiAgICAgICAgUmVzb2x1dGlvbihsYWJlbDogIjEwODBQIiwgd2lkdGg6IDE5MjAsIGhlaWdodDogMTA4MCksDQogICAgICAgIFJlc29sdXRpb24obGFiZWw6ICIySyIsIHdpZHRoOiAyNTYwLCBoZWlnaHQ6IDE0NDApLA0KICAgICAgICBSZXNvbHV0aW9uKGxhYmVsOiAiNEsiLCB3aWR0aDogMzg0MCwgaGVpZ2h0OiAyMTYwKQ0KICAgIF0NCiAgICBzdGF0aWMgbGV0IGRlZmF1bHRSZXNvbHV0aW9uSW5kZXggPSAxDQoNCiAgICBzdHJ1Y3QgQXNwZWN0UmF0aW8gew0KICAgICAgICBsZXQgd2lkdGg6IEludA0KICAgICAgICBsZXQgaGVpZ2h0OiBJbnQNCiAgICAgICAgdmFyIHRpdGxlOiBTdHJpbmcgeyAiXCh3aWR0aCk6XChoZWlnaHQpIiB9DQogICAgfQ0KICAgIHN0YXRpYyBsZXQgYXNwZWN0UmF0aW9zID0gWw0KICAgICAgICBBc3BlY3RSYXRpbyh3aWR0aDogMTYsIGhlaWdodDogOSksIC5pbml0KHdpZHRoOiAxNiwgaGVpZ2h0OiAxMCksDQogICAgICAgIC5pbml0KHdpZHRoOiA0LCBoZWlnaHQ6IDMpLCAuaW5pdCh3aWR0aDogMywgaGVpZ2h0OiAyKSwgLmluaXQod2lkdGg6IDEsIGhlaWdodDogMSksDQogICAgICAgIC5pbml0KHdpZHRoOiAyMSwgaGVpZ2h0OiA5KSwgLmluaXQod2lkdGg6IDMyLCBoZWlnaHQ6IDkpLA0KICAgICAgICAuaW5pdCh3aWR0aDogMywgaGVpZ2h0OiAxKSwgLmluaXQod2lkdGg6IDQsIGhlaWdodDogMSksDQogICAgICAgIC5pbml0KHdpZHRoOiAzLCBoZWlnaHQ6IDQpLCAuaW5pdCh3aWR0aDogOSwgaGVpZ2h0OiAxNiksIC5pbml0KHdpZHRoOiA5LCBoZWlnaHQ6IDE5KSwNCiAgICAgICAgLmluaXQod2lkdGg6IDksIGhlaWdodDogMjApLCAuaW5pdCh3aWR0aDogMSwgaGVpZ2h0OiAzKSwgLmluaXQod2lkdGg6IDEsIGhlaWdodDogNCkNCiAgICBdDQoNCiAgICAvLy8gVHJlYXQgdGhlIHJlc29sdXRpb24gdGllciBhcyBhIHBpeGVsIGJ1ZGdldC4gQWxpZ24gYm90aCBlZGdlcyBmb3IgdmlkZW8gZW5jb2RpbmcuDQogICAgc3RhdGljIGZ1bmMgZml4ZWREaXNwbGF5U2l6ZShhcmVhOiBJbnQsIHJhdGlvOiBBc3BlY3RSYXRpbywgbWF4V2lkdGg6IEludCwgbWF4SGVpZ2h0OiBJbnQpIC0+IChJbnQsIEludCkgew0KICAgICAgICBsZXQgYXNwZWN0ID0gbWluKG1heChEb3VibGUocmF0aW8ud2lkdGgpIC8gRG91YmxlKHJhdGlvLmhlaWdodCksIDMyMCAvIERvdWJsZShtYXhIZWlnaHQpKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICBEb3VibGUobWF4V2lkdGgpIC8gMzIwKQ0KICAgICAgICBsZXQgaGVpZ2h0ID0gbWF4KDMyMCwgMzIwIC8gYXNwZWN0LCBtaW4oRG91YmxlKG1heEhlaWdodCksIERvdWJsZShtYXhXaWR0aCkgLyBhc3BlY3QsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIChEb3VibGUoYXJlYSkgLyBhc3BlY3QpLnNxdWFyZVJvb3QoKSkpDQogICAgICAgIHJldHVybiAobWluKG1heFdpZHRoLCBtYXgoMzIwLCBJbnQoaGVpZ2h0ICogYXNwZWN0IC8gMikgKiAyKSksDQogICAgICAgICAgICAgICAgbWluKG1heEhlaWdodCwgbWF4KDMyMCwgSW50KGhlaWdodCAvIDIpICogMikpKQ0KICAgIH0NCg0KICAgIHN0YXRpYyBmdW5jIHdpZmlJUHY0QWRkcmVzcygpIC0+IFN0cmluZz8gew0KICAgICAgICBsb2NhbElQdjRBZGRyZXNzZXMoaW50ZXJmYWNlOiAiZW4wIikuZmlyc3QNCiAgICB9DQoNCiAgICBzdGF0aWMgZnVuYyBsb2NhbElQdjRBZGRyZXNzZXMoaW50ZXJmYWNlOiBTdHJpbmc/ID0gbmlsKSAtPiBbU3RyaW5nXSB7DQogICAgICAgIHZhciBmaXJzdDogVW5zYWZlTXV0YWJsZVBvaW50ZXI8aWZhZGRycz4/DQogICAgICAgIGd1YXJkIGdldGlmYWRkcnMoJmZpcnN0KSA9PSAwIGVsc2UgeyByZXR1cm4gW10gfQ0KICAgICAgICBkZWZlciB7IGZyZWVpZmFkZHJzKGZpcnN0KSB9DQogICAgICAgIHZhciByZXN1bHQ6IFtTdHJpbmddID0gW10NCiAgICAgICAgdmFyIGN1cnJlbnQgPSBmaXJzdA0KICAgICAgICB3aGlsZSBsZXQgZW50cnkgPSBjdXJyZW50IHsNCiAgICAgICAgICAgIGRlZmVyIHsgY3VycmVudCA9IGVudHJ5LnBvaW50ZWUuaWZhX25leHQgfQ0KICAgICAgICAgICAgbGV0IG5hbWUgPSBTdHJpbmcoY1N0cmluZzogZW50cnkucG9pbnRlZS5pZmFfbmFtZSkNCiAgICAgICAgICAgIGd1YXJkIGludGVyZmFjZSA9PSBuaWwgfHwgaW50ZXJmYWNlID09IG5hbWUsDQogICAgICAgICAgICAgICAgICBsZXQgYWRkcmVzcyA9IGVudHJ5LnBvaW50ZWUuaWZhX2FkZHIsIGFkZHJlc3MucG9pbnRlZS5zYV9mYW1pbHkgPT0gVUludDgoQUZfSU5FVCksDQogICAgICAgICAgICAgICAgICBlbnRyeS5wb2ludGVlLmlmYV9mbGFncyAmIFVJbnQzMihJRkZfVVApICE9IDAsDQogICAgICAgICAgICAgICAgICBlbnRyeS5wb2ludGVlLmlmYV9mbGFncyAmIFVJbnQzMihJRkZfTE9PUEJBQ0spID09IDAgZWxzZSB7IGNvbnRpbnVlIH0NCiAgICAgICAgICAgIHZhciBob3N0ID0gW0NDaGFyXShyZXBlYXRpbmc6IDAsIGNvdW50OiBJbnQoTklfTUFYSE9TVCkpDQogICAgICAgICAgICBpZiBnZXRuYW1laW5mbyhhZGRyZXNzLCBzb2NrbGVuX3QoYWRkcmVzcy5wb2ludGVlLnNhX2xlbiksICZob3N0LCBzb2NrbGVuX3QoaG9zdC5jb3VudCksIG5pbCwgMCwgTklfTlVNRVJJQ0hPU1QpID09IDAgew0KICAgICAgICAgICAgICAgIGxldCB2YWx1ZSA9IFN0cmluZyhjU3RyaW5nOiBob3N0KQ0KICAgICAgICAgICAgICAgIGlmIGludGVyZmFjZSAhPSBuaWwgJiYgKHZhbHVlLmhhc1ByZWZpeCgiMTY5LjI1NC4iKSB8fCB2YWx1ZS5oYXNQcmVmaXgoIjAuIikpIHsgY29udGludWUgfQ0KICAgICAgICAgICAgICAgIGlmIG5hbWUgPT0gImVuMCIgeyByZXN1bHQuaW5zZXJ0KHZhbHVlLCBhdDogMCkgfQ0KICAgICAgICAgICAgICAgIGVsc2UgeyByZXN1bHQuYXBwZW5kKHZhbHVlKSB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHJlc3VsdA0KICAgIH0NCg0KICAgIHN0YXRpYyBmdW5jIHBlcnNpc3RlbnREZXZpY2VJRCgpIC0+IFN0cmluZyB7DQogICAgICAgIGlmIGxldCBleGlzdGluZyA9IFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5zdHJpbmcoZm9yS2V5OiAicmVjZWl2ZXJEZXZpY2VJRCIpIHsgcmV0dXJuIGV4aXN0aW5nIH0NCiAgICAgICAgdmFyIHJhbmRvbSA9IFtVSW50OF0ocmVwZWF0aW5nOiAwLCBjb3VudDogNikNCiAgICAgICAgXyA9IFNlY1JhbmRvbUNvcHlCeXRlcyhrU2VjUmFuZG9tRGVmYXVsdCwgcmFuZG9tLmNvdW50LCAmcmFuZG9tKQ0KICAgICAgICByYW5kb21bMF0gPSAocmFuZG9tWzBdIHwgMikgJiAweGZlDQogICAgICAgIGxldCB2YWx1ZSA9IHJhbmRvbS5tYXAgeyBTdHJpbmcoZm9ybWF0OiAiJTAyWCIsICQwKSB9LmpvaW5lZChzZXBhcmF0b3I6ICI6IikNCiAgICAgICAgVXNlckRlZmF1bHRzLnN0YW5kYXJkLnNldCh2YWx1ZSwgZm9yS2V5OiAicmVjZWl2ZXJEZXZpY2VJRCIpDQogICAgICAgIHJldHVybiB2YWx1ZQ0KICAgIH0NCg0KICAgIGZ1bmMgdmFsaWRhdGUocmVxdWlyZXNMb2NhbEFkZHJlc3M6IEJvb2wgPSB0cnVlLCByZXF1aXJlc1dpRmlDcmVkZW50aWFsczogQm9vbCA9IHRydWUpIHRocm93cyB7DQogICAgICAgIHZhciBwYXJzZWQgPSBpbl9hZGRyKCkNCiAgICAgICAgZ3VhcmQgaW5ldF9wdG9uKEFGX0lORVQsIGFkZHJlc3MsICZwYXJzZWQpID09IDEgZWxzZSB7DQogICAgICAgICAgICB0aHJvdyBDb25maWd1cmF0aW9uRXJyb3IoQ1dMKCLor7fpgInmi6nmnInmlYjnmoQgSVB2NCDlnLDlnYDjgIIiKSkNCiAgICAgICAgfQ0KICAgICAgICBpZiByZXF1aXJlc0xvY2FsQWRkcmVzcyAmJiAhU2VsZi5sb2NhbElQdjRBZGRyZXNzZXMoKS5jb250YWlucyhhZGRyZXNzKSB7DQogICAgICAgICAgICB0aHJvdyBDb25maWd1cmF0aW9uRXJyb3IoQ1dMKCLor7fpgInmi6nlsZ7kuo7mnKzmnLrlvZPliY3nvZHnu5zov57mjqXnmoQgSVAg5Zyw5Z2A44CCIikpDQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgKDMyMC4uLjM4NDApLmNvbnRhaW5zKHdpZHRoKSwgKDMyMC4uLjM4NDApLmNvbnRhaW5zKGhlaWdodCksIHdpZHRoICUgMiA9PSAwLCBoZWlnaHQgJSAyID09IDAsDQogICAgICAgICAgICAgIHdpZHRoICogaGVpZ2h0IDw9IDM4NDAgKiAyMTYwLA0KICAgICAgICAgICAgICAoMzAuLi42MCkuY29udGFpbnMobWF4RlBTKSwgbWF4RlBTICUgNSA9PSAwLCAoMTAwLi4uNDAwKS5jb250YWlucyh3aWR0aFBoeXNpY2FsTU0pIGVsc2Ugew0KICAgICAgICAgICAgdGhyb3cgQ29uZmlndXJhdGlvbkVycm9yKENXTCgi6K+36YCJ5oup5Y+X5pSv5oyB55qE5YiG6L6o546H5ZKM5bin546H44CCIikpDQogICAgICAgIH0NCiAgICAgICAgaWYgbGV0IG5pbmVib3RBZGRyZXNzIHsNCiAgICAgICAgICAgIHZhciB0YXJnZXQgPSBpbl9hZGRyKCkNCiAgICAgICAgICAgIGd1YXJkIGluZXRfcHRvbihBRl9JTkVULCBuaW5lYm90QWRkcmVzcywgJnRhcmdldCkgPT0gMSwgbmluZWJvdEFkZHJlc3MgIT0gYWRkcmVzcywNCiAgICAgICAgICAgICAgICAgICFuaW5lYm90QWRkcmVzcy5oYXNQcmVmaXgoIjEyNy4iKSwgIW5pbmVib3RBZGRyZXNzLmhhc1ByZWZpeCgiMC4iKSwNCiAgICAgICAgICAgICAgICAgICFuaW5lYm90QWRkcmVzcy5oYXNQcmVmaXgoIjE2OS4yNTQuIiksIFVJbnQzMihiaWdFbmRpYW46IHRhcmdldC5zX2FkZHIpIDwgMHhlMDAwMDAwMCBlbHNlIHsNCiAgICAgICAgICAgICAgICB0aHJvdyBDb25maWd1cmF0aW9uRXJyb3IoQ1dMKCLor7fovpPlhaXmnInmlYjnmoTkuZ3lj7fku6rooaggSVB2NCDlnLDlnYDvvIzkuI7mnKzmnLogSVAg5LiN5ZCM44CCIikpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgcmVxdWlyZXNXaUZpQ3JlZGVudGlhbHMgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGd1YXJkICFzc2lkLmlzRW1wdHksIHNzaWQudXRmOC5jb3VudCA8PSAzMiBlbHNlIHsNCiAgICAgICAgICAgIHRocm93IENvbmZpZ3VyYXRpb25FcnJvcihzc2lkLmlzRW1wdHkgPyBDV0woIuWQr+WKqOWJjeivt+i+k+WFpSBXaS1GaSDlkI3np7DjgIIiKSA6IENXTCgiV2ktRmkg5ZCN56ew5LiN6IO96LaF6L+HIDMyIOS4qiBVVEYtOCDlrZfoioLjgIIiKSkNCiAgICAgICAgfQ0KICAgICAgICBndWFyZCBwYXNzd29yZC5pc0VtcHR5IHx8ICg4Li4uNjMpLmNvbnRhaW5zKHBhc3N3b3JkLnV0ZjguY291bnQpIGVsc2Ugew0KICAgICAgICAgICAgdGhyb3cgQ29uZmlndXJhdGlvbkVycm9yKENXTCgi6K+36L6T5YWlIDjigJM2MyDlrZfoioLnmoQgV2ktRmkg5a+G56CB77yM5byA5pS+572R57uc5YiZ55WZ56m644CCIikpDQogICAgICAgIH0NCiAgICB9DQp9DQoNCnN0cnVjdCBDb25maWd1cmF0aW9uRXJyb3I6IExvY2FsaXplZEVycm9yIHsNCiAgICBsZXQgbWVzc2FnZTogU3RyaW5nDQogICAgaW5pdChfIG1lc3NhZ2U6IFN0cmluZykgeyBzZWxmLm1lc3NhZ2UgPSBtZXNzYWdlIH0NCiAgICB2YXIgZXJyb3JEZXNjcmlwdGlvbjogU3RyaW5nPyB7IG1lc3NhZ2UgfQ0KfQ0K
+import Foundation
+import Darwin
+import Security
+
+/// CarWithin — 精简版：仅支持「浏览器」本机预览与「九号 5 寸」仪表输出。
+struct ReceiverConfiguration {
+    var name = "CarWithin"
+    static let discoveryType = "_tds-carkit._tcp."
+    var address: String
+    var ssid: String
+    var password: String
+    var port: UInt16 = 7000
+    var width = 1280
+    var height = 720
+    var maxFPS = 60
+    var videoCodec: VideoCodec = .h264
+    var wifiChannel: UInt8 = 36
+    var audioEnabled = true
+    var browserAudio = false
+    var airPlayStreamID: UUID?
+    var rightHandDrive = false
+    var videoOutputPort: UInt16?
+    /// HTTPS (WebCodecs) port; nil disables it. Defaults to the HTTP port + 1.
+    var secureVideoOutputPort: UInt16?
+    let deviceID: String
+
+    // 九号 5 寸仪表：加入仪表 Wi-Fi 后，填写仪表 IPv4（留空时由调用方处理）。
+    var ninebotAddress: String?
+    var ninebotMode: NinebotOutput.Mode = .fiveInch
+
+    /// Physical width declared to the iPhone; larger values fit more (smaller) icons per page.
+    var widthPhysicalMM = CarPlayInfo.defaultWidthPhysicalMM
+    /// Where CarPlay draws inside the width×height frame; the rest stays black.
+    var viewArea = DisplayViewArea.full
+    var browserPerformance: BrowserPerformance = .auto
+    var showTouches = false
+    /// Square PNG (≤ 192 px) for the car button on the CarPlay home screen; nil hides it.
+    var oemIconPNG: Data?
+    var oemIconLabel = "CarWithin"
+
+    /// Choices for "CarPlay 图标大小", as declared screen widths (OpenXPlay offers the same four).
+    static let iconSizes: [(title: String, widthMM: Int)] = [(CWL("大"), 125), (CWL("默认"), 200), (CWL("较小"), 250), (CWL("最小"), 300)]
+
+    /// CarPlay day/night appearance. Raw values are persisted.
+    enum Appearance: Int, CaseIterable {
+        case system = 0, light = 1, dark = 2
+        var title: String { [CWL("跟随系统"), CWL("白天"), CWL("夜间")][rawValue] }
+    }
+
+    struct Resolution { let label: String; let width: Int; let height: Int }
+    /// Offered display sizes, landscape. Index order matches the settings control.
+    static let resolutions = [
+        Resolution(label: "480P", width: 800, height: 480),
+        Resolution(label: "720P", width: 1280, height: 720),
+        Resolution(label: "1080P", width: 1920, height: 1080),
+        Resolution(label: "2K", width: 2560, height: 1440),
+        Resolution(label: "4K", width: 3840, height: 2160)
+    ]
+    static let defaultResolutionIndex = 1
+
+    struct AspectRatio {
+        let width: Int
+        let height: Int
+        var title: String { "\(width):\(height)" }
+    }
+    static let aspectRatios = [
+        AspectRatio(width: 16, height: 9), .init(width: 16, height: 10),
+        .init(width: 4, height: 3), .init(width: 3, height: 2), .init(width: 1, height: 1),
+        .init(width: 21, height: 9), .init(width: 32, height: 9),
+        .init(width: 3, height: 1), .init(width: 4, height: 1),
+        .init(width: 3, height: 4), .init(width: 9, height: 16), .init(width: 9, height: 19),
+        .init(width: 9, height: 20), .init(width: 1, height: 3), .init(width: 1, height: 4)
+    ]
+
+    /// Treat the resolution tier as a pixel budget. Align both edges for video encoding.
+    static func fixedDisplaySize(area: Int, ratio: AspectRatio, maxWidth: Int, maxHeight: Int) -> (Int, Int) {
+        let aspect = min(max(Double(ratio.width) / Double(ratio.height), 320 / Double(maxHeight)),
+                         Double(maxWidth) / 320)
+        let height = max(320, 320 / aspect, min(Double(maxHeight), Double(maxWidth) / aspect,
+                                               (Double(area) / aspect).squareRoot()))
+        return (min(maxWidth, max(320, Int(height * aspect / 2) * 2)),
+                min(maxHeight, max(320, Int(height / 2) * 2)))
+    }
+
+    static func wifiIPv4Address() -> String? {
+        localIPv4Addresses(interface: "en0").first
+    }
+
+    static func localIPv4Addresses(interface: String? = nil) -> [String] {
+        var first: UnsafeMutablePointer<ifaddrs>?
+        guard getifaddrs(&first) == 0 else { return [] }
+        defer { freeifaddrs(first) }
+        var result: [String] = []
+        var current = first
+        while let entry = current {
+            defer { current = entry.pointee.ifa_next }
+            let name = String(cString: entry.pointee.ifa_name)
+            guard interface == nil || interface == name,
+                  let address = entry.pointee.ifa_addr, address.pointee.sa_family == UInt8(AF_INET),
+                  entry.pointee.ifa_flags & UInt32(IFF_UP) != 0,
+                  entry.pointee.ifa_flags & UInt32(IFF_LOOPBACK) == 0 else { continue }
+            var host = [CChar](repeating: 0, count: Int(NI_MAXHOST))
+            if getnameinfo(address, socklen_t(address.pointee.sa_len), &host, socklen_t(host.count), nil, 0, NI_NUMERICHOST) == 0 {
+                let value = String(cString: host)
+                if interface != nil && (value.hasPrefix("169.254.") || value.hasPrefix("0.")) { continue }
+                if name == "en0" { result.insert(value, at: 0) }
+                else { result.append(value) }
+            }
+        }
+        return result
+    }
+
+    static func persistentDeviceID() -> String {
+        if let existing = UserDefaults.standard.string(forKey: "receiverDeviceID") { return existing }
+        var random = [UInt8](repeating: 0, count: 6)
+        _ = SecRandomCopyBytes(kSecRandomDefault, random.count, &random)
+        random[0] = (random[0] | 2) & 0xfe
+        let value = random.map { String(format: "%02X", $0) }.joined(separator: ":")
+        UserDefaults.standard.set(value, forKey: "receiverDeviceID")
+        return value
+    }
+
+    func validate(requiresLocalAddress: Bool = true, requiresWiFiCredentials: Bool = true) throws {
+        var parsed = in_addr()
+        guard inet_pton(AF_INET, address, &parsed) == 1 else {
+            throw ConfigurationError(CWL("请选择有效的 IPv4 地址。"))
+        }
+        if requiresLocalAddress && !Self.localIPv4Addresses().contains(address) {
+            throw ConfigurationError(CWL("请选择属于本机当前网络连接的 IP 地址。"))
+        }
+        guard (320...3840).contains(width), (320...3840).contains(height), width % 2 == 0, height % 2 == 0,
+              width * height <= 3840 * 2160,
+              (30...60).contains(maxFPS), maxFPS % 5 == 0, (100...400).contains(widthPhysicalMM) else {
+            throw ConfigurationError(CWL("请选择受支持的分辨率和帧率。"))
+        }
+        if let ninebotAddress {
+            var target = in_addr()
+            guard inet_pton(AF_INET, ninebotAddress, &target) == 1, ninebotAddress != address,
+                  !ninebotAddress.hasPrefix("127."), !ninebotAddress.hasPrefix("0."),
+                  !ninebotAddress.hasPrefix("169.254."), UInt32(bigEndian: target.s_addr) < 0xe0000000 else {
+                throw ConfigurationError(CWL("请输入有效的九号仪表 IPv4 地址，与本机 IP 不同。"))
+            }
+        }
+        guard requiresWiFiCredentials else { return }
+        guard !ssid.isEmpty, ssid.utf8.count <= 32 else {
+            throw ConfigurationError(ssid.isEmpty ? CWL("启动前请输入 Wi-Fi 名称。") : CWL("Wi-Fi 名称不能超过 32 个 UTF-8 字节。"))
+        }
+        guard password.isEmpty || (8...63).contains(password.utf8.count) else {
+            throw ConfigurationError(CWL("请输入 8–63 字节的 Wi-Fi 密码，开放网络则留空。"))
+        }
+    }
+}
+
+struct ConfigurationError: LocalizedError {
+    let message: String
+    init(_ message: String) { self.message = message }
+    var errorDescription: String? { message }
+}

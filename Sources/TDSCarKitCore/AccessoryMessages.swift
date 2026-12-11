@@ -1,1 +1,53 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIGlBUDIgYWNjZXNzb3J5IGlkZW50aWZpY2F0aW9uIGFuZCB3aXJlbGVzcyBzZXNzaW9uIHJlcXVlc3QgZmllbGRzLg0KcHVibGljIGVudW0gQWNjZXNzb3J5TWVzc2FnZXMgew0KICAgIHB1YmxpYyBzdHJ1Y3QgV2lGaSB7DQogICAgICAgIHB1YmxpYyBsZXQgc3NpZDogU3RyaW5nDQogICAgICAgIHB1YmxpYyBsZXQgcGFzc3dvcmQ6IFN0cmluZw0KICAgICAgICBwdWJsaWMgbGV0IGNoYW5uZWw6IFVJbnQ4DQogICAgICAgIHB1YmxpYyBpbml0KHNzaWQ6IFN0cmluZywgcGFzc3dvcmQ6IFN0cmluZywgY2hhbm5lbDogVUludDggPSAzNikgdGhyb3dzIHsNCiAgICAgICAgICAgIGd1YXJkICgxLi4uMzIpLmNvbnRhaW5zKHNzaWQudXRmOC5jb3VudCksICFzc2lkLmNvbnRhaW5zKCJcMCIpLA0KICAgICAgICAgICAgICAgICAgcGFzc3dvcmQuaXNFbXB0eSB8fCAoKDguLi42MykuY29udGFpbnMocGFzc3dvcmQudXRmOC5jb3VudCkgJiYgIXBhc3N3b3JkLmNvbnRhaW5zKCJcMCIpKSwNCiAgICAgICAgICAgICAgICAgICgxLi4uMTk2KS5jb250YWlucyhjaGFubmVsKSBlbHNlIHsNCiAgICAgICAgICAgICAgICB0aHJvdyBQcm90b2NvbEVycm9yLm1hbGZvcm1lZCgiV2ktRmkgbmFtZSwgcGFzc3dvcmQgb3IgY2hhbm5lbCIpDQogICAgICAgICAgICB9DQogICAgICAgICAgICBzZWxmLnNzaWQgPSBzc2lkOyBzZWxmLnBhc3N3b3JkID0gcGFzc3dvcmQ7IHNlbGYuY2hhbm5lbCA9IGNoYW5uZWwNCiAgICAgICAgfQ0KICAgIH0NCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIHN0cmluZyhfIGlkOiBVSW50MTYsIF8gdmFsdWU6IFN0cmluZykgLT4gSUFQMlBhcmFtZXRlciB7DQogICAgICAgIElBUDJQYXJhbWV0ZXIoaWQ6IGlkLCB2YWx1ZTogRGF0YSh2YWx1ZS51dGY4KSArIERhdGEoWzBdKSkNCiAgICB9DQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBncm91cChfIGlkOiBVSW50MTYsIF8gdmFsdWVzOiBbSUFQMlBhcmFtZXRlcl0pIHRocm93cyAtPiBJQVAyUGFyYW1ldGVyIHsNCiAgICAgICAgSUFQMlBhcmFtZXRlcihpZDogaWQsIHZhbHVlOiB0cnkgdmFsdWVzLnJlZHVjZShpbnRvOiBEYXRhKCkpIHsgJDAuYXBwZW5kKHRyeSAkMS5lbmNvZGVkKCkpIH0pDQogICAgfQ0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyBpZGVudGlmaWNhdGlvbihuYW1lOiBTdHJpbmcsIGRldmljZUlEOiBTdHJpbmcpIHRocm93cyAtPiBJQVAyTWVzc2FnZSB7DQogICAgICAgIGxldCBtYWMgPSBkZXZpY2VJRC5zcGxpdChzZXBhcmF0b3I6ICI6IikuY29tcGFjdE1hcCB7IFVJbnQ4KCQwLCByYWRpeDogMTYpIH0NCiAgICAgICAgZ3VhcmQgbWFjLmNvdW50ID09IDYgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubWFsZm9ybWVkKCJhY2Nlc3NvcnkgZGV2aWNlIElEIikgfQ0KICAgICAgICB2YXIgZmllbGRzID0gW3N0cmluZygwLCBuYW1lKSwgc3RyaW5nKDEsICJDUC1SZWNlaXZlci0xIiksIHN0cmluZygyLCAiT0VNIiksIHN0cmluZygzLCAiU04wMDAwMDEiKSwNCiAgICAgICAgICAgIHN0cmluZyg0LCAiMS4wLjAiKSwgc3RyaW5nKDUsICIxLjAuMCIpLA0KICAgICAgICAgICAgSUFQMlBhcmFtZXRlcihpZDogNiwgdmFsdWU6IERhdGEoWzB4NDMsIDFdKSksIElBUDJQYXJhbWV0ZXIoaWQ6IDcsIHZhbHVlOiBEYXRhKFsweDQzLCAwXSkpLA0KICAgICAgICAgICAgSUFQMlBhcmFtZXRlcihpZDogOCwgdmFsdWU6IERhdGEoWzBdKSksIElBUDJQYXJhbWV0ZXIoaWQ6IDksIHZhbHVlOiBEYXRhKFswLCAwXSkpLA0KICAgICAgICAgICAgc3RyaW5nKDEyLCAiZW4iKSwgc3RyaW5nKDEzLCAiZW4iKV0NCiAgICAgICAgZmllbGRzLmFwcGVuZCh0cnkgZ3JvdXAoMTYsIFtJQVAyUGFyYW1ldGVyKGlkOiAwLCB2YWx1ZTogRGF0YShbMCwgMV0pKSwgc3RyaW5nKDEsICJVU0JIb3N0IiksDQogICAgICAgICAgICBJQVAyUGFyYW1ldGVyKGlkOiAyLCB2YWx1ZTogRGF0YSgpKSwgSUFQMlBhcmFtZXRlcihpZDogMywgdmFsdWU6IERhdGEoWzFdKSksIElBUDJQYXJhbWV0ZXIoaWQ6IDQsIHZhbHVlOiBEYXRhKCkpXSkpDQogICAgICAgIGZpZWxkcy5hcHBlbmQodHJ5IGdyb3VwKDE3LCBbSUFQMlBhcmFtZXRlcihpZDogMCwgdmFsdWU6IERhdGEoWzAsIDJdKSksIHN0cmluZygxLCAiQmx1ZXRvb3RoIiksDQogICAgICAgICAgICBJQVAyUGFyYW1ldGVyKGlkOiAyLCB2YWx1ZTogRGF0YSgpKSwgSUFQMlBhcmFtZXRlcihpZDogMywgdmFsdWU6IERhdGEobWFjKSldKSkNCiAgICAgICAgZmllbGRzLmFwcGVuZCh0cnkgZ3JvdXAoMjQsIFtJQVAyUGFyYW1ldGVyKGlkOiAwLCB2YWx1ZTogRGF0YShbMCwgM10pKSwgc3RyaW5nKDEsICJXaUZpQ2FyUGxheSIpLA0KICAgICAgICAgICAgSUFQMlBhcmFtZXRlcihpZDogMiwgdmFsdWU6IERhdGEoKSksIElBUDJQYXJhbWV0ZXIoaWQ6IDQsIHZhbHVlOiBEYXRhKCkpXSkpDQogICAgICAgIHJldHVybiBJQVAyTWVzc2FnZShpZDogMHgxZDAxLCBwYXJhbWV0ZXJzOiBmaWVsZHMpDQogICAgfQ0KICAgIHB1YmxpYyBzdGF0aWMgZnVuYyBzdGFydFNlc3Npb24oYWRkcmVzczogU3RyaW5nLCBwb3J0OiBVSW50MTYsIGRldmljZUlEOiBTdHJpbmcsIHdpZmk6IFdpRmk/ID0gbmlsKSB0aHJvd3MgLT4gSUFQMk1lc3NhZ2Ugew0KICAgICAgICAvLyBzZW5kQ2FyUGxheVN0YXJ0U2Vzc2lvbk1hbnVhbCBjYWxscyBhcHBlbmRVMzJUTFYgZm9yIHBhcmFtZXRlciAyLg0KICAgICAgICBsZXQgcG9ydEJ5dGVzID0gRGF0YShbMCwgMCwgVUludDgodHJ1bmNhdGluZ0lmTmVlZGVkOiBwb3J0ID4+IDgpLCBVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IHBvcnQpXSkNCiAgICAgICAgdmFyIGZpZWxkcyA9IFt0cnkgZ3JvdXAoMCwgW3N0cmluZygwLCBhZGRyZXNzKV0pXQ0KICAgICAgICBpZiBsZXQgd2lmaSB7DQogICAgICAgICAgICAvLyBXaXJlbGVzcyBncm91cCB3aXRoIHNpbmdsZS1ieXRlIGNoYW5uZWwgYW5kIHNlY3VyaXR5IGZpZWxkcy4NCiAgICAgICAgICAgIGZpZWxkcy5hcHBlbmQodHJ5IGdyb3VwKDEsIFtzdHJpbmcoMCwgd2lmaS5zc2lkKSwgc3RyaW5nKDEsIHdpZmkucGFzc3dvcmQpLA0KICAgICAgICAgICAgICAgIElBUDJQYXJhbWV0ZXIoaWQ6IDIsIHZhbHVlOiBEYXRhKFt3aWZpLmNoYW5uZWxdKSksIHN0cmluZygzLCBhZGRyZXNzKSwNCiAgICAgICAgICAgICAgICBJQVAyUGFyYW1ldGVyKGlkOiA0LCB2YWx1ZTogRGF0YShbd2lmaS5wYXNzd29yZC5pc0VtcHR5ID8gMCA6IDJdKSldKSkNCiAgICAgICAgfQ0KICAgICAgICBmaWVsZHMgKz0gW0lBUDJQYXJhbWV0ZXIoaWQ6IDIsIHZhbHVlOiBwb3J0Qnl0ZXMpLCBzdHJpbmcoMywgZGV2aWNlSUQpLCBzdHJpbmcoNCwgIiIpLCBzdHJpbmcoNSwgIjUwOS4xMSIpXQ0KICAgICAgICByZXR1cm4gSUFQMk1lc3NhZ2UoaWQ6IDB4NDMwMSwgcGFyYW1ldGVyczogZmllbGRzKQ0KICAgIH0NCn0NCg==
+import Foundation
+
+/// iAP2 accessory identification and wireless session request fields.
+public enum AccessoryMessages {
+    public struct WiFi {
+        public let ssid: String
+        public let password: String
+        public let channel: UInt8
+        public init(ssid: String, password: String, channel: UInt8 = 36) throws {
+            guard (1...32).contains(ssid.utf8.count), !ssid.contains("\0"),
+                  password.isEmpty || ((8...63).contains(password.utf8.count) && !password.contains("\0")),
+                  (1...196).contains(channel) else {
+                throw ProtocolError.malformed("Wi-Fi name, password or channel")
+            }
+            self.ssid = ssid; self.password = password; self.channel = channel
+        }
+    }
+    private static func string(_ id: UInt16, _ value: String) -> IAP2Parameter {
+        IAP2Parameter(id: id, value: Data(value.utf8) + Data([0]))
+    }
+    private static func group(_ id: UInt16, _ values: [IAP2Parameter]) throws -> IAP2Parameter {
+        IAP2Parameter(id: id, value: try values.reduce(into: Data()) { $0.append(try $1.encoded()) })
+    }
+    public static func identification(name: String, deviceID: String) throws -> IAP2Message {
+        let mac = deviceID.split(separator: ":").compactMap { UInt8($0, radix: 16) }
+        guard mac.count == 6 else { throw ProtocolError.malformed("accessory device ID") }
+        var fields = [string(0, name), string(1, "CP-Receiver-1"), string(2, "OEM"), string(3, "SN000001"),
+            string(4, "1.0.0"), string(5, "1.0.0"),
+            IAP2Parameter(id: 6, value: Data([0x43, 1])), IAP2Parameter(id: 7, value: Data([0x43, 0])),
+            IAP2Parameter(id: 8, value: Data([0])), IAP2Parameter(id: 9, value: Data([0, 0])),
+            string(12, "en"), string(13, "en")]
+        fields.append(try group(16, [IAP2Parameter(id: 0, value: Data([0, 1])), string(1, "USBHost"),
+            IAP2Parameter(id: 2, value: Data()), IAP2Parameter(id: 3, value: Data([1])), IAP2Parameter(id: 4, value: Data())]))
+        fields.append(try group(17, [IAP2Parameter(id: 0, value: Data([0, 2])), string(1, "Bluetooth"),
+            IAP2Parameter(id: 2, value: Data()), IAP2Parameter(id: 3, value: Data(mac))]))
+        fields.append(try group(24, [IAP2Parameter(id: 0, value: Data([0, 3])), string(1, "WiFiCarPlay"),
+            IAP2Parameter(id: 2, value: Data()), IAP2Parameter(id: 4, value: Data())]))
+        return IAP2Message(id: 0x1d01, parameters: fields)
+    }
+    public static func startSession(address: String, port: UInt16, deviceID: String, wifi: WiFi? = nil) throws -> IAP2Message {
+        // sendCarPlayStartSessionManual calls appendU32TLV for parameter 2.
+        let portBytes = Data([0, 0, UInt8(truncatingIfNeeded: port >> 8), UInt8(truncatingIfNeeded: port)])
+        var fields = [try group(0, [string(0, address)])]
+        if let wifi {
+            // Wireless group with single-byte channel and security fields.
+            fields.append(try group(1, [string(0, wifi.ssid), string(1, wifi.password),
+                IAP2Parameter(id: 2, value: Data([wifi.channel])), string(3, address),
+                IAP2Parameter(id: 4, value: Data([wifi.password.isEmpty ? 0 : 2]))]))
+        }
+        fields += [IAP2Parameter(id: 2, value: portBytes), string(3, deviceID), string(4, ""), string(5, "509.11")]
+        return IAP2Message(id: 0x4301, parameters: fields)
+    }
+}

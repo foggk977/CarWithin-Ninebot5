@@ -1,1 +1,82 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIEEgaGVhZC11bml0IHNjcmVlbiBhcyByZXBvcnRlZCBieSBpdHMgYnJvd3NlciBwYWdlLg0Kc3RydWN0IENhclNjcmVlbjogQ29kYWJsZSwgRXF1YXRhYmxlIHsNCiAgICB2YXIgd2lkdGg6IEludA0KICAgIHZhciBoZWlnaHQ6IEludA0KICAgIHZhciBkZXZpY2VQaXhlbFJhdGlvOiBEb3VibGUNCiAgICB2YXIgcmVmcmVzaEh6OiBJbnQNCiAgICB2YXIgc3VwcG9ydHNIMjY1OiBCb29sDQogICAgdmFyIGxhc3RVc2VkOiBEYXRlDQogICAgdmFyIHByb2ZpbGVLZXk6IFN0cmluZz8NCiAgICB2YXIgaWNvbldpZHRoTU06IEludD8NCiAgICB2YXIga2V5OiBTdHJpbmcgeyBwcm9maWxlS2V5ID8/ICJcKHdpZHRoKXhcKGhlaWdodCkiIH0NCiAgICB2YXIgdGl0bGU6IFN0cmluZyB7ICJcKHdpZHRoKSDDlyBcKGhlaWdodClcKHJlZnJlc2hIeiA+IDAgPyAiIMK3IFwocmVmcmVzaEh6KSBIeiIgOiAiIikiIH0NCiAgICB2YXIgc3VidGl0bGU6IFN0cmluZyB7DQogICAgICAgIENXTCgi5YOP57Sg5q+UIHsxfSDCtyBILjI2NSB7Mn0gwrcg5LiK5qyh5L2/55SoICIsIFtTdHJpbmcoZGVzY3JpYmluZzogU3RyaW5nKGZvcm1hdDogIiVnIiwgZGV2aWNlUGl4ZWxSYXRpbykpLCBTdHJpbmcoZGVzY3JpYmluZzogc3VwcG9ydHNIMjY1ID8gQ1dMKCLlj6/noazop6MiKSA6IENXTCgi5LiN5Y+v56Gs6KejIikpXSkNCiAgICAgICAgICAgICsgRGF0ZUZvcm1hdHRlci5sb2NhbGl6ZWRTdHJpbmcoZnJvbTogbGFzdFVzZWQsIGRhdGVTdHlsZTogLnNob3J0LCB0aW1lU3R5bGU6IC5zaG9ydCkNCiAgICB9DQp9DQoNCi8vLyBTY3JlZW5zIHNlZW4gYnkgIui3n+maj+i9puacuiIsIG5ld2VzdCBmaXJzdC4gU3RvcmVkIGluIFVzZXJEZWZhdWx0cyAobm8gcGVyc29uYWwgZGF0YSkuDQplbnVtIENhclNjcmVlblN0b3JlIHsNCiAgICBwcml2YXRlIHN0YXRpYyBsZXQgc2NyZWVuc0tleSA9ICJjYXJTY3JlZW5zIg0KICAgIHByaXZhdGUgc3RhdGljIGxldCBkZWZhdWx0S2V5ID0gImNhclNjcmVlbkRlZmF1bHQiDQogICAgcHJpdmF0ZSBzdGF0aWMgbGV0IG1heGltdW0gPSA4DQoNCiAgICBzdGF0aWMgZnVuYyBzY3JlZW5zKCkgLT4gW0NhclNjcmVlbl0gew0KICAgICAgICBndWFyZCBsZXQgZGF0YSA9IFVzZXJEZWZhdWx0cy5zdGFuZGFyZC5kYXRhKGZvcktleTogc2NyZWVuc0tleSksDQogICAgICAgICAgICAgIGxldCBsaXN0ID0gdHJ5PyBKU09ORGVjb2RlcigpLmRlY29kZShbQ2FyU2NyZWVuXS5zZWxmLCBmcm9tOiBkYXRhKSBlbHNlIHsgcmV0dXJuIFtdIH0NCiAgICAgICAgcmV0dXJuIGxpc3Quc29ydGVkIHsgJDAubGFzdFVzZWQgPiAkMS5sYXN0VXNlZCB9DQogICAgfQ0KDQogICAgLy8vIFRoZSBzY3JlZW4gdGhlIHVzZXIgdGlja2VkLCBlbHNlIHRoZSBtb3N0IHJlY2VudGx5IHVzZWQgb25lLg0KICAgIHN0YXRpYyBmdW5jIHByZWZlcnJlZCgpIC0+IENhclNjcmVlbj8gew0KICAgICAgICBsZXQgbGlzdCA9IHNjcmVlbnMoKQ0KICAgICAgICBpZiBsZXQga2V5ID0gVXNlckRlZmF1bHRzLnN0YW5kYXJkLnN0cmluZyhmb3JLZXk6IGRlZmF1bHRLZXkpLCBsZXQgY2hvc2VuID0gbGlzdC5maXJzdCh3aGVyZTogeyAkMC5rZXkgPT0ga2V5IH0pIHsgcmV0dXJuIGNob3NlbiB9DQogICAgICAgIHJldHVybiBsaXN0LmZpcnN0DQogICAgfQ0KDQogICAgc3RhdGljIHZhciBkZWZhdWx0S2V5VmFsdWU6IFN0cmluZz8geyBVc2VyRGVmYXVsdHMuc3RhbmRhcmQuc3RyaW5nKGZvcktleTogZGVmYXVsdEtleSkgfQ0KDQogICAgQGRpc2NhcmRhYmxlUmVzdWx0DQogICAgc3RhdGljIGZ1bmMgcmVjb3JkKF8gZGlzcGxheTogQnJvd3NlckRpc3BsYXkpIC0+IENhclNjcmVlbiB7DQogICAgICAgIGxldCBwcm9maWxlS2V5ID0gcHJvZmlsZUtleShmb3I6IGRpc3BsYXkpDQogICAgICAgIGxldCBsaXN0QmVmb3JlVXBkYXRlID0gc2NyZWVucygpDQogICAgICAgIGxldCBsZWdhY3lLZXkgPSAiXChkaXNwbGF5LndpZHRoKXhcKGRpc3BsYXkuaGVpZ2h0KSINCiAgICAgICAgbGV0IGxlZ2FjeSA9IGxpc3RCZWZvcmVVcGRhdGUuZmlyc3QgeyAkMC5wcm9maWxlS2V5ID09IG5pbCAmJiAkMC5rZXkgPT0gbGVnYWN5S2V5IH0NCiAgICAgICAgbGV0IGV4aXN0aW5nID0gbGlzdEJlZm9yZVVwZGF0ZS5maXJzdCB7ICQwLmtleSA9PSAocHJvZmlsZUtleSA/PyBsZWdhY3lLZXkpIH0gPz8gbGVnYWN5DQogICAgICAgIGxldCBzY3JlZW4gPSBDYXJTY3JlZW4od2lkdGg6IGRpc3BsYXkud2lkdGgsIGhlaWdodDogZGlzcGxheS5oZWlnaHQsIGRldmljZVBpeGVsUmF0aW86IGRpc3BsYXkuZGV2aWNlUGl4ZWxSYXRpbywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZWZyZXNoSHo6IGRpc3BsYXkucmVmcmVzaEh6LCBzdXBwb3J0c0gyNjU6IGRpc3BsYXkuc3VwcG9ydHNIMjY1LCBsYXN0VXNlZDogRGF0ZSgpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb2ZpbGVLZXk6IHByb2ZpbGVLZXksIGljb25XaWR0aE1NOiBleGlzdGluZz8uaWNvbldpZHRoTU0pDQogICAgICAgIHZhciBsaXN0ID0gbGlzdEJlZm9yZVVwZGF0ZS5maWx0ZXIgeyAkMC5rZXkgIT0gc2NyZWVuLmtleSAmJiAkMC5rZXkgIT0gbGVnYWN5Py5rZXkgfQ0KICAgICAgICBsaXN0Lmluc2VydChzY3JlZW4sIGF0OiAwKQ0KICAgICAgICBzYXZlKEFycmF5KGxpc3QucHJlZml4KG1heGltdW0pKSkNCiAgICAgICAgaWYgbGV0IGxlZ2FjeSwgZGVmYXVsdEtleVZhbHVlID09IGxlZ2FjeS5rZXkgeyBzZXREZWZhdWx0KHNjcmVlbi5rZXkpIH0NCiAgICAgICAgcmV0dXJuIHNjcmVlbg0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgcHJvZmlsZUtleShmb3IgZGlzcGxheTogQnJvd3NlckRpc3BsYXkpIC0+IFN0cmluZz8gew0KICAgICAgICBndWFyZCBsZXQgdyA9IGRpc3BsYXkuc2NyZWVuV2lkdGgsIGxldCBoID0gZGlzcGxheS5zY3JlZW5IZWlnaHQgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBsZXQgc2NhbGUgPSBJbnQoKGRpc3BsYXkuZGV2aWNlUGl4ZWxSYXRpbyAqIDEwMCkucm91bmRlZCgpKQ0KICAgICAgICByZXR1cm4gInNjcmVlbjpcKG1pbih3LCBoKSl4XChtYXgodywgaCkpQFwoc2NhbGUpIg0KICAgIH0NCg0KICAgIHN0YXRpYyBmdW5jIHNldEljb25XaWR0aChfIHdpZHRoOiBJbnQ/LCBmb3Iga2V5OiBTdHJpbmcpIHsNCiAgICAgICAgdmFyIGxpc3QgPSBzY3JlZW5zKCkNCiAgICAgICAgZ3VhcmQgbGV0IGluZGV4ID0gbGlzdC5maXJzdEluZGV4KHdoZXJlOiB7ICQwLmtleSA9PSBrZXkgfSkgZWxzZSB7IHJldHVybiB9DQogICAgICAgIGxpc3RbaW5kZXhdLmljb25XaWR0aE1NID0gd2lkdGgNCiAgICAgICAgc2F2ZShsaXN0KQ0KICAgIH0NCg0KICAgIHN0YXRpYyBmdW5jIHNldERlZmF1bHQoXyBrZXk6IFN0cmluZz8pIHsgVXNlckRlZmF1bHRzLnN0YW5kYXJkLnNldChrZXksIGZvcktleTogZGVmYXVsdEtleSkgfQ0KDQogICAgc3RhdGljIGZ1bmMgcmVtb3ZlKF8ga2V5OiBTdHJpbmcpIHsNCiAgICAgICAgc2F2ZShzY3JlZW5zKCkuZmlsdGVyIHsgJDAua2V5ICE9IGtleSB9KQ0KICAgICAgICBpZiBkZWZhdWx0S2V5VmFsdWUgPT0ga2V5IHsgc2V0RGVmYXVsdChuaWwpIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIHNhdmUoXyBsaXN0OiBbQ2FyU2NyZWVuXSkgew0KICAgICAgICBpZiBsZXQgZGF0YSA9IHRyeT8gSlNPTkVuY29kZXIoKS5lbmNvZGUobGlzdCkgeyBVc2VyRGVmYXVsdHMuc3RhbmRhcmQuc2V0KGRhdGEsIGZvcktleTogc2NyZWVuc0tleSkgfQ0KICAgIH0NCn0NCg==
+import Foundation
+
+/// A head-unit screen as reported by its browser page.
+struct CarScreen: Codable, Equatable {
+    var width: Int
+    var height: Int
+    var devicePixelRatio: Double
+    var refreshHz: Int
+    var supportsH265: Bool
+    var lastUsed: Date
+    var profileKey: String?
+    var iconWidthMM: Int?
+    var key: String { profileKey ?? "\(width)x\(height)" }
+    var title: String { "\(width) × \(height)\(refreshHz > 0 ? " · \(refreshHz) Hz" : "")" }
+    var subtitle: String {
+        CWL("像素比 {1} · H.265 {2} · 上次使用 ", [String(describing: String(format: "%g", devicePixelRatio)), String(describing: supportsH265 ? CWL("可硬解") : CWL("不可硬解"))])
+            + DateFormatter.localizedString(from: lastUsed, dateStyle: .short, timeStyle: .short)
+    }
+}
+
+/// Screens seen by "跟随车机", newest first. Stored in UserDefaults (no personal data).
+enum CarScreenStore {
+    private static let screensKey = "carScreens"
+    private static let defaultKey = "carScreenDefault"
+    private static let maximum = 8
+
+    static func screens() -> [CarScreen] {
+        guard let data = UserDefaults.standard.data(forKey: screensKey),
+              let list = try? JSONDecoder().decode([CarScreen].self, from: data) else { return [] }
+        return list.sorted { $0.lastUsed > $1.lastUsed }
+    }
+
+    /// The screen the user ticked, else the most recently used one.
+    static func preferred() -> CarScreen? {
+        let list = screens()
+        if let key = UserDefaults.standard.string(forKey: defaultKey), let chosen = list.first(where: { $0.key == key }) { return chosen }
+        return list.first
+    }
+
+    static var defaultKeyValue: String? { UserDefaults.standard.string(forKey: defaultKey) }
+
+    @discardableResult
+    static func record(_ display: BrowserDisplay) -> CarScreen {
+        let profileKey = profileKey(for: display)
+        let listBeforeUpdate = screens()
+        let legacyKey = "\(display.width)x\(display.height)"
+        let legacy = listBeforeUpdate.first { $0.profileKey == nil && $0.key == legacyKey }
+        let existing = listBeforeUpdate.first { $0.key == (profileKey ?? legacyKey) } ?? legacy
+        let screen = CarScreen(width: display.width, height: display.height, devicePixelRatio: display.devicePixelRatio,
+                               refreshHz: display.refreshHz, supportsH265: display.supportsH265, lastUsed: Date(),
+                               profileKey: profileKey, iconWidthMM: existing?.iconWidthMM)
+        var list = listBeforeUpdate.filter { $0.key != screen.key && $0.key != legacy?.key }
+        list.insert(screen, at: 0)
+        save(Array(list.prefix(maximum)))
+        if let legacy, defaultKeyValue == legacy.key { setDefault(screen.key) }
+        return screen
+    }
+
+    private static func profileKey(for display: BrowserDisplay) -> String? {
+        guard let w = display.screenWidth, let h = display.screenHeight else { return nil }
+        let scale = Int((display.devicePixelRatio * 100).rounded())
+        return "screen:\(min(w, h))x\(max(w, h))@\(scale)"
+    }
+
+    static func setIconWidth(_ width: Int?, for key: String) {
+        var list = screens()
+        guard let index = list.firstIndex(where: { $0.key == key }) else { return }
+        list[index].iconWidthMM = width
+        save(list)
+    }
+
+    static func setDefault(_ key: String?) { UserDefaults.standard.set(key, forKey: defaultKey) }
+
+    static func remove(_ key: String) {
+        save(screens().filter { $0.key != key })
+        if defaultKeyValue == key { setDefault(nil) }
+    }
+
+    private static func save(_ list: [CarScreen]) {
+        if let data = try? JSONEncoder().encode(list) { UserDefaults.standard.set(data, forKey: screensKey) }
+    }
+}

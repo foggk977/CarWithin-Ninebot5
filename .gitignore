@@ -1,1 +1,39 @@
-IyBMb2NhbCBhdXRoZW50aWNhdGlvbiwgY3JlZGVudGlhbHMgYW5kIHBlcnNvbmFsIGNvbmZpZ3VyYXRpb24NCi5sb2NhbC8NCm1maS8NCm9mZmxpbmUtbWZpLw0KSWRlbnRpdHlJbXBvcnQvDQouZW52DQouZW52LioNCiEuZW52LmV4YW1wbGUNCioucDEyDQoqLnA4DQoqLnBrOA0KKi5wN2INCiouY2VyDQoqLnBlbQ0KKi5rZXkNCioueDk2Mw0KKi5tb2JpbGVwcm92aXNpb24NCioucHJvdmlzaW9ucHJvZmlsZQ0KIyBCdWlsZCBvdXRwdXQgYW5kIGNhY2hlcw0KLmJ1aWxkLw0KLmJ1aWxkLWNhY2hlLw0KLnN3aWZ0cG0vDQpidWlsZC8NCmJ1aWxkLSovDQpEZXJpdmVkRGF0YS8NCiouYXBwLw0KKi5pcGENCioueGNhcmNoaXZlLw0KKi5kU1lNLw0KKi5sb2cNCl9fcHljYWNoZV9fLw0KKi5weWMNCiMgWGNvZGUgLyBtYWNPUyB1c2VyIHN0YXRlDQoqKi94Y3VzZXJkYXRhLw0KKi54Y3VzZXJzdGF0ZQ0KLkRTX1N0b3JlDQojIExvY2FsIGFuYWx5c2lzIGFydGlmYWN0cw0KYW5hbHlzaXMvDQpyZWZlcmVuY2UvDQo=
+# Local authentication, credentials and personal configuration
+.local/
+mfi/
+offline-mfi/
+IdentityImport/
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.pk8
+*.p7b
+*.cer
+*.pem
+*.key
+*.x963
+*.mobileprovision
+*.provisionprofile
+# Build output and caches
+.build/
+.build-cache/
+.swiftpm/
+build/
+build-*/
+DerivedData/
+*.app/
+*.ipa
+*.xcarchive/
+*.dSYM/
+*.log
+__pycache__/
+*.pyc
+# Xcode / macOS user state
+**/xcuserdata/
+*.xcuserstate
+.DS_Store
+# Local analysis artifacts
+analysis/
+reference/

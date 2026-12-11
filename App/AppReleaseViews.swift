@@ -1,1 +1,470 @@
-aW1wb3J0IFN3aWZ0VUkNCmltcG9ydCBVbmlmb3JtVHlwZUlkZW50aWZpZXJzDQoNCkBNYWluQWN0b3INCmZpbmFsIGNsYXNzIFJlbGVhc2VEb3dubG9hZDogTlNPYmplY3QsIE9ic2VydmFibGVPYmplY3QsIFVSTFNlc3Npb25Eb3dubG9hZERlbGVnYXRlIHsNCiAgICBAUHVibGlzaGVkIHByaXZhdGUoc2V0KSB2YXIgcHJvZ3Jlc3M6IERvdWJsZT8NCiAgICBAUHVibGlzaGVkIHByaXZhdGUoc2V0KSB2YXIgaXNEb3dubG9hZGluZyA9IGZhbHNlDQogICAgQFB1Ymxpc2hlZCBwcml2YXRlKHNldCkgdmFyIGZpbGU6IFVSTD8NCiAgICBAUHVibGlzaGVkIHZhciBlcnJvcjogU3RyaW5nPw0KICAgIHByaXZhdGUgdmFyIHNlc3Npb246IFVSTFNlc3Npb24/DQogICAgcHJpdmF0ZSB2YXIgdGFzazogVVJMU2Vzc2lvbkRvd25sb2FkVGFzaz8NCiAgICBwcml2YXRlIHZhciByZXF1ZXN0SUQ6IFN0cmluZz8NCiAgICBub25pc29sYXRlZCBsZXQgYXNzZXQ6IEFwcFJlbGVhc2UuQXNzZXQNCg0KICAgIGluaXQoYXNzZXQ6IEFwcFJlbGVhc2UuQXNzZXQpIHsgc2VsZi5hc3NldCA9IGFzc2V0IH0NCg0KICAgIGZ1bmMgc3RhcnQoKSB7DQogICAgICAgIGd1YXJkICFpc0Rvd25sb2FkaW5nIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBlcnJvciA9IG5pbA0KICAgICAgICBmaWxlID0gbmlsDQogICAgICAgIHByb2dyZXNzID0gbmlsDQogICAgICAgIGlzRG93bmxvYWRpbmcgPSB0cnVlDQogICAgICAgIGxldCBpZGVudGlmaWVyID0gVVVJRCgpLnV1aWRTdHJpbmcNCiAgICAgICAgcmVxdWVzdElEID0gaWRlbnRpZmllcg0KICAgICAgICBsZXQgY29uZmlndXJhdGlvbiA9IFVSTFNlc3Npb25Db25maWd1cmF0aW9uLmVwaGVtZXJhbA0KICAgICAgICBjb25maWd1cmF0aW9uLnRpbWVvdXRJbnRlcnZhbEZvclJlcXVlc3QgPSAzMA0KICAgICAgICBjb25maWd1cmF0aW9uLnRpbWVvdXRJbnRlcnZhbEZvclJlc291cmNlID0gMTAgKiA2MA0KICAgICAgICBsZXQgc2Vzc2lvbiA9IFVSTFNlc3Npb24oY29uZmlndXJhdGlvbjogY29uZmlndXJhdGlvbiwgZGVsZWdhdGU6IHNlbGYsIGRlbGVnYXRlUXVldWU6IG5pbCkNCiAgICAgICAgc2VsZi5zZXNzaW9uID0gc2Vzc2lvbg0KICAgICAgICB2YXIgcmVxdWVzdCA9IFVSTFJlcXVlc3QodXJsOiBhc3NldC5icm93c2VyX2Rvd25sb2FkX3VybCkNCiAgICAgICAgcmVxdWVzdC5zZXRWYWx1ZSgiQ2FyV2l0aGluLWlPUyIsIGZvckhUVFBIZWFkZXJGaWVsZDogIlVzZXItQWdlbnQiKQ0KICAgICAgICBsZXQgdGFzayA9IHNlc3Npb24uZG93bmxvYWRUYXNrKHdpdGg6IHJlcXVlc3QpDQogICAgICAgIHRhc2sudGFza0Rlc2NyaXB0aW9uID0gaWRlbnRpZmllcg0KICAgICAgICBzZWxmLnRhc2sgPSB0YXNrDQogICAgICAgIHRhc2sucmVzdW1lKCkNCiAgICB9DQoNCiAgICBmdW5jIGNhbmNlbCgpIHsNCiAgICAgICAgcmVxdWVzdElEID0gbmlsDQogICAgICAgIHRhc2s/LmNhbmNlbCgpDQogICAgICAgIHNlc3Npb24/LmludmFsaWRhdGVBbmRDYW5jZWwoKQ0KICAgICAgICB0YXNrID0gbmlsDQogICAgICAgIHNlc3Npb24gPSBuaWwNCiAgICAgICAgaXNEb3dubG9hZGluZyA9IGZhbHNlDQogICAgICAgIHByb2dyZXNzID0gbmlsDQogICAgfQ0KDQogICAgbm9uaXNvbGF0ZWQgZnVuYyB1cmxTZXNzaW9uKF8gc2Vzc2lvbjogVVJMU2Vzc2lvbiwgZG93bmxvYWRUYXNrOiBVUkxTZXNzaW9uRG93bmxvYWRUYXNrLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkaWRXcml0ZURhdGEgYnl0ZXNXcml0dGVuOiBJbnQ2NCwgdG90YWxCeXRlc1dyaXR0ZW46IEludDY0LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0b3RhbEJ5dGVzRXhwZWN0ZWRUb1dyaXRlOiBJbnQ2NCkgew0KICAgICAgICBsZXQgaWRlbnRpZmllciA9IGRvd25sb2FkVGFzay50YXNrRGVzY3JpcHRpb24NCiAgICAgICAgaWYgdG90YWxCeXRlc1dyaXR0ZW4gPiBhc3NldC5zaXplIHsNCiAgICAgICAgICAgIGRvd25sb2FkVGFzay5jYW5jZWwoKQ0KICAgICAgICAgICAgVGFzayB7IEBNYWluQWN0b3IgW3dlYWsgc2VsZl0gaW4NCiAgICAgICAgICAgICAgICBndWFyZCBsZXQgc2VsZiwgc2VsZi5yZXF1ZXN0SUQgPT0gaWRlbnRpZmllciBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgICAgICBzZWxmLmVycm9yID0gUmVsZWFzZUVycm9yLmZpbGVTaXplLmxvY2FsaXplZERlc2NyaXB0aW9uDQogICAgICAgICAgICAgICAgc2VsZi5jYW5jZWwoKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgbGV0IGFtb3VudCA9IG1pbigxLCBEb3VibGUodG90YWxCeXRlc1dyaXR0ZW4pIC8gRG91YmxlKG1heCgxLCBhc3NldC5zaXplKSkpDQogICAgICAgIFRhc2sgeyBATWFpbkFjdG9yIFt3ZWFrIHNlbGZdIGluDQogICAgICAgICAgICBndWFyZCBsZXQgc2VsZiwgc2VsZi5yZXF1ZXN0SUQgPT0gaWRlbnRpZmllciBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgIHNlbGYucHJvZ3Jlc3MgPSBhbW91bnQNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIG5vbmlzb2xhdGVkIGZ1bmMgdXJsU2Vzc2lvbihfIHNlc3Npb246IFVSTFNlc3Npb24sIGRvd25sb2FkVGFzazogVVJMU2Vzc2lvbkRvd25sb2FkVGFzaywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZGlkRmluaXNoRG93bmxvYWRpbmdUbyBsb2NhdGlvbjogVVJMKSB7DQogICAgICAgIGxldCBpZGVudGlmaWVyID0gZG93bmxvYWRUYXNrLnRhc2tEZXNjcmlwdGlvbg0KICAgICAgICBkbyB7DQogICAgICAgICAgICBndWFyZCBsZXQgcmVzcG9uc2UgPSBkb3dubG9hZFRhc2sucmVzcG9uc2UgYXM/IEhUVFBVUkxSZXNwb25zZSBlbHNlIHsgdGhyb3cgUmVsZWFzZUVycm9yLmludmFsaWQgfQ0KICAgICAgICAgICAgZ3VhcmQgcmVzcG9uc2Uuc3RhdHVzQ29kZSA9PSAyMDAgZWxzZSB7IHRocm93IFJlbGVhc2VFcnJvci5yZXNwb25zZShyZXNwb25zZS5zdGF0dXNDb2RlKSB9DQogICAgICAgICAgICB0cnkgQXBwUmVsZWFzZVNlcnZpY2UudmVyaWZ5KGxvY2F0aW9uLCBhc3NldDogYXNzZXQpDQogICAgICAgICAgICBsZXQgZm9sZGVyID0gRmlsZU1hbmFnZXIuZGVmYXVsdC51cmxzKGZvcjogLmNhY2hlc0RpcmVjdG9yeSwgaW46IC51c2VyRG9tYWluTWFzaylbMF0NCiAgICAgICAgICAgICAgICAuYXBwZW5kaW5nUGF0aENvbXBvbmVudCgiUmVsZWFzZURvd25sb2FkcyIsIGlzRGlyZWN0b3J5OiB0cnVlKQ0KICAgICAgICAgICAgICAgIC5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KFVVSUQoKS51dWlkU3RyaW5nLCBpc0RpcmVjdG9yeTogdHJ1ZSkNCiAgICAgICAgICAgIHRyeSBGaWxlTWFuYWdlci5kZWZhdWx0LmNyZWF0ZURpcmVjdG9yeShhdDogZm9sZGVyLCB3aXRoSW50ZXJtZWRpYXRlRGlyZWN0b3JpZXM6IHRydWUpDQogICAgICAgICAgICBsZXQgZGVzdGluYXRpb24gPSBmb2xkZXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudChhc3NldC5uYW1lKQ0KICAgICAgICAgICAgdHJ5IEZpbGVNYW5hZ2VyLmRlZmF1bHQubW92ZUl0ZW0oYXQ6IGxvY2F0aW9uLCB0bzogZGVzdGluYXRpb24pDQogICAgICAgICAgICBUYXNrIHsgQE1haW5BY3RvciBbd2VhayBzZWxmXSBpbg0KICAgICAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmLCBzZWxmLnJlcXVlc3RJRCA9PSBpZGVudGlmaWVyIGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQucmVtb3ZlSXRlbShhdDogZm9sZGVyKQ0KICAgICAgICAgICAgICAgICAgICByZXR1cm4NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgc2VsZi5maWxlID0gZGVzdGluYXRpb24NCiAgICAgICAgICAgICAgICBzZWxmLnByb2dyZXNzID0gMQ0KICAgICAgICAgICAgICAgIHNlbGYuaXNEb3dubG9hZGluZyA9IGZhbHNlDQogICAgICAgICAgICB9DQogICAgICAgIH0gY2F0Y2ggew0KICAgICAgICAgICAgbGV0IG1lc3NhZ2UgPSBlcnJvci5sb2NhbGl6ZWREZXNjcmlwdGlvbg0KICAgICAgICAgICAgVGFzayB7IEBNYWluQWN0b3IgW3dlYWsgc2VsZl0gaW4NCiAgICAgICAgICAgICAgICBndWFyZCBsZXQgc2VsZiwgc2VsZi5yZXF1ZXN0SUQgPT0gaWRlbnRpZmllciBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgICAgICBzZWxmLmVycm9yID0gbWVzc2FnZQ0KICAgICAgICAgICAgICAgIHNlbGYuaXNEb3dubG9hZGluZyA9IGZhbHNlDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBub25pc29sYXRlZCBmdW5jIHVybFNlc3Npb24oXyBzZXNzaW9uOiBVUkxTZXNzaW9uLCB0YXNrOiBVUkxTZXNzaW9uVGFzaywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZGlkQ29tcGxldGVXaXRoRXJyb3IgZXJyb3I6IEVycm9yPykgew0KICAgICAgICBzZXNzaW9uLmZpbmlzaFRhc2tzQW5kSW52YWxpZGF0ZSgpDQogICAgICAgIGxldCBpZGVudGlmaWVyID0gdGFzay50YXNrRGVzY3JpcHRpb24NCiAgICAgICAgbGV0IG1lc3NhZ2UgPSBlcnJvcj8ubG9jYWxpemVkRGVzY3JpcHRpb24NCiAgICAgICAgVGFzayB7IEBNYWluQWN0b3IgW3dlYWsgc2VsZl0gaW4NCiAgICAgICAgICAgIGd1YXJkIGxldCBzZWxmLCBzZWxmLnJlcXVlc3RJRCA9PSBpZGVudGlmaWVyIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICAgICAgc2VsZi5pc0Rvd25sb2FkaW5nID0gZmFsc2UNCiAgICAgICAgICAgIHNlbGYudGFzayA9IG5pbA0KICAgICAgICAgICAgc2VsZi5zZXNzaW9uID0gbmlsDQogICAgICAgICAgICBpZiBsZXQgbWVzc2FnZSB7IHNlbGYuZXJyb3IgPSBtZXNzYWdlIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg0Kc3RydWN0IFJlbGVhc2VIaXN0b3J5VmlldzogVmlldyB7DQogICAgbGV0IGluc3RhbGxlZDogU3RyaW5nDQogICAgbGV0IGNhbkRvd25sb2FkOiAoKSAtPiBCb29sDQogICAgQFN0YXRlIHByaXZhdGUgdmFyIHJlbGVhc2VzOiBbQXBwUmVsZWFzZV0gPSBbXQ0KICAgIEBTdGF0ZSBwcml2YXRlIHZhciBsYXRlc3RUYWc6IFN0cmluZz8NCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgcGFnZSA9IDENCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgaGFzTmV4dCA9IHRydWUNCiAgICBAU3RhdGUgcHJpdmF0ZSB2YXIgbG9hZGluZyA9IGZhbHNlDQogICAgQFN0YXRlIHByaXZhdGUgdmFyIGVycm9yOiBTdHJpbmc/DQoNCiAgICB2YXIgYm9keTogc29tZSBWaWV3IHsNCiAgICAgICAgTGlzdCB7DQogICAgICAgICAgICBGb3JFYWNoKHJlbGVhc2VzKSB7IHJlbGVhc2UgaW4NCiAgICAgICAgICAgICAgICBOYXZpZ2F0aW9uTGluayB7DQogICAgICAgICAgICAgICAgICAgIFJlbGVhc2VEZXRhaWxWaWV3KHJlbGVhc2U6IHJlbGVhc2UsIGluc3RhbGxlZDogaW5zdGFsbGVkLCBsYXRlc3RUYWc6IGxhdGVzdFRhZywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2FuRG93bmxvYWQ6IGNhbkRvd25sb2FkKQ0KICAgICAgICAgICAgICAgIH0gbGFiZWw6IHsNCiAgICAgICAgICAgICAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDYpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIEhTdGFjayB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChyZWxlYXNlLm5hbWUgPz8gIkNhcldpdGhpbiBcKHJlbGVhc2UudmVyc2lvbikiKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZm9yZWdyb3VuZFN0eWxlKC5wcmltYXJ5KQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIFNwYWNlcigpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgUmVsZWFzZVZlcnNpb24ocmVsZWFzZS52ZXJzaW9uKSA9PSBSZWxlYXNlVmVyc2lvbihpbnN0YWxsZWQpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChDV0woIuW9k+WJjeWuieijhSIpKS5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkuZm9udCguY2FwdGlvbikNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgcmVsZWFzZS50YWdfbmFtZSA9PSBsYXRlc3RUYWcgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KENXTCgi5pyA5paw5Y+R5biDIikpLmZvcmVncm91bmRTdHlsZSguYmx1ZSkuZm9udCguY2FwdGlvbikNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICBpZiBsZXQgZGF0ZSA9IHJlbGVhc2UucHVibGlzaGVkX2F0IHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KGRhdGUsIHN0eWxlOiAuZGF0ZSkuZm9udCguY2FwdGlvbikuZm9yZWdyb3VuZFN0eWxlKC5zZWNvbmRhcnkpDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoLnZlcnRpY2FsLCA0KQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIGxldCBlcnJvciB7DQogICAgICAgICAgICAgICAgU2VjdGlvbiB7DQogICAgICAgICAgICAgICAgICAgIFRleHQoZXJyb3IpLmZvcmVncm91bmRTdHlsZSguc2Vjb25kYXJ5KQ0KICAgICAgICAgICAgICAgICAgICBCdXR0b24oQ1dMKCLph43or5UiKSkgeyBUYXNrIHsgYXdhaXQgbG9hZCgpIH0gfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0gZWxzZSBpZiBsb2FkaW5nIHsNCiAgICAgICAgICAgICAgICBIU3RhY2sgeyBTcGFjZXIoKTsgUHJvZ3Jlc3NWaWV3KCk7IFNwYWNlcigpIH0NCiAgICAgICAgICAgIH0gZWxzZSBpZiByZWxlYXNlcy5pc0VtcHR5IHsNCiAgICAgICAgICAgICAgICBUZXh0KENXTCgi5pqC5peg5YWs5byA54mI5pysIikpLmZvcmVncm91bmRTdHlsZSguc2Vjb25kYXJ5KQ0KICAgICAgICAgICAgfSBlbHNlIGlmIGhhc05leHQgew0KICAgICAgICAgICAgICAgIEJ1dHRvbihDV0woIuWKoOi9veabtOWkmiIpKSB7IFRhc2sgeyBhd2FpdCBsb2FkKCkgfSB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICBTZWN0aW9uIHsNCiAgICAgICAgICAgICAgICBMaW5rKENXTCgi5ZyoIEdpdEh1YiDmn6XnnIsiKSwgZGVzdGluYXRpb246IEFwcFJlbGVhc2UucmVwb3NpdG9yeS5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJyZWxlYXNlcyIpKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIC5uYXZpZ2F0aW9uVGl0bGUoQ1dMKCLniYjmnKzorrDlvZUiKSkNCiAgICAgICAgLm5hdmlnYXRpb25CYXJUaXRsZURpc3BsYXlNb2RlKC5pbmxpbmUpDQogICAgICAgIC50YXNrIHsNCiAgICAgICAgICAgIGlmIHJlbGVhc2VzLmlzRW1wdHkgeyBhd2FpdCBsb2FkKCkgfQ0KICAgICAgICAgICAgaWYgbGF0ZXN0VGFnID09IG5pbCB7IGxhdGVzdFRhZyA9IHRyeT8gYXdhaXQgQXBwUmVsZWFzZVNlcnZpY2UoKS5sYXRlc3RUYWcoKSB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBATWFpbkFjdG9yDQogICAgcHJpdmF0ZSBmdW5jIGxvYWQoKSBhc3luYyB7DQogICAgICAgIGd1YXJkICFsb2FkaW5nIGVsc2UgeyByZXR1cm4gfQ0KICAgICAgICBsb2FkaW5nID0gdHJ1ZQ0KICAgICAgICBlcnJvciA9IG5pbA0KICAgICAgICBkZWZlciB7IGxvYWRpbmcgPSBmYWxzZSB9DQogICAgICAgIGRvIHsNCiAgICAgICAgICAgIGxldCByZXN1bHQgPSB0cnkgYXdhaXQgQXBwUmVsZWFzZVNlcnZpY2UoKS5oaXN0b3J5KHBhZ2U6IHBhZ2UpDQogICAgICAgICAgICB0cnkgVGFzay5jaGVja0NhbmNlbGxhdGlvbigpDQogICAgICAgICAgICBsZXQgaWRzID0gU2V0KHJlbGVhc2VzLm1hcChcLmlkKSkNCiAgICAgICAgICAgIHJlbGVhc2VzICs9IHJlc3VsdC5yZWxlYXNlcy5maWx0ZXIgeyAhaWRzLmNvbnRhaW5zKCQwLmlkKSB9DQogICAgICAgICAgICBoYXNOZXh0ID0gcmVzdWx0Lmhhc05leHQNCiAgICAgICAgICAgIHBhZ2UgKz0gMQ0KICAgICAgICB9IGNhdGNoIGlzIENhbmNlbGxhdGlvbkVycm9yIHsNCiAgICAgICAgfSBjYXRjaCB7DQogICAgICAgICAgICBzZWxmLmVycm9yID0gZXJyb3IubG9jYWxpemVkRGVzY3JpcHRpb24NCiAgICAgICAgfQ0KICAgIH0NCn0NCg0Kc3RydWN0IFJlbGVhc2VEZXRhaWxWaWV3OiBWaWV3IHsNCiAgICBsZXQgcmVsZWFzZTogQXBwUmVsZWFzZQ0KICAgIGxldCBpbnN0YWxsZWQ6IFN0cmluZw0KICAgIGxldCBsYXRlc3RUYWc6IFN0cmluZz8NCiAgICBsZXQgY2FuRG93bmxvYWQ6ICgpIC0+IEJvb2wNCiAgICB2YXIgYXV0b21hdGljID0gZmFsc2UNCiAgICB2YXIgY2xvc2U6ICgoKSAtPiBWb2lkKT8NCiAgICBARW52aXJvbm1lbnQoXC5kaXNtaXNzKSBwcml2YXRlIHZhciBkaXNtaXNzDQogICAgQFN0YXRlIHByaXZhdGUgdmFyIGV4cGFuZGVkTm90ZXMgPSBmYWxzZQ0KDQogICAgcHJpdmF0ZSB2YXIgaW5zdGFsbGVkQnVpbGQ6IEludCB7DQogICAgICAgIEludChCdW5kbGUubWFpbi5vYmplY3QoZm9ySW5mb0RpY3Rpb25hcnlLZXk6ICJDRkJ1bmRsZVZlcnNpb24iKSBhcz8gU3RyaW5nID8/ICIwIikgPz8gMA0KICAgIH0NCiAgICBwcml2YXRlIHZhciBzdXBwb3J0ZWRPUzogQm9vbCB7DQogICAgICAgIGd1YXJkIGxldCBtaW5pbXVtID0gcmVsZWFzZS51cGRhdGU/Lm1pbmltdW1PU1ZlcnNpb24sIGxldCByZXF1aXJlZCA9IFJlbGVhc2VWZXJzaW9uKG1pbmltdW0pIGVsc2UgeyByZXR1cm4gdHJ1ZSB9DQogICAgICAgIGxldCBvcyA9IFByb2Nlc3NJbmZvLnByb2Nlc3NJbmZvLm9wZXJhdGluZ1N5c3RlbVZlcnNpb24NCiAgICAgICAgbGV0IGN1cnJlbnQgPSBSZWxlYXNlVmVyc2lvbigiXChvcy5tYWpvclZlcnNpb24pLlwob3MubWlub3JWZXJzaW9uKS5cKG9zLnBhdGNoVmVyc2lvbikiKSENCiAgICAgICAgcmV0dXJuIHJlcXVpcmVkIDw9IGN1cnJlbnQNCiAgICB9DQoNCiAgICBwcml2YXRlIHZhciBzdGF0dXM6IFN0cmluZyB7DQogICAgICAgIGd1YXJkIHJlbGVhc2UudGFnX25hbWUgPT0gbGF0ZXN0VGFnLCBsZXQgdXBkYXRlID0gcmVsZWFzZS51cGRhdGUgZWxzZSB7DQogICAgICAgICAgICByZXR1cm4gQ1dMKCLniYjmnKzor6bmg4UiKQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiB1cGRhdGUuYnVpbGQgPiBpbnN0YWxsZWRCdWlsZCA/IENXTCgi5Y+R546w5paw54mI5pysIikgOiBDV0woIuW3suaYr+acgOaWsOWPkeW4g+eJiOacrCIpDQogICAgfQ0KDQogICAgdmFyIGJvZHk6IHNvbWUgVmlldyB7DQogICAgICAgIFNjcm9sbFZpZXcgew0KICAgICAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDIyKSB7DQogICAgICAgICAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDEwKSB7DQogICAgICAgICAgICAgICAgICAgIExhYmVsKHN0YXR1cywgc3lzdGVtSW1hZ2U6IGF1dG9tYXRpYyA/ICJhcnJvdy5kb3duLmNpcmNsZSIgOiAiaW5mby5jaXJjbGUiKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmZvbnQoLnN1YmhlYWRsaW5lLndlaWdodCgubWVkaXVtKSkuZm9yZWdyb3VuZFN0eWxlKC5ibHVlKQ0KICAgICAgICAgICAgICAgICAgICBUZXh0KCJDYXJXaXRoaW4gXChyZWxlYXNlLnZlcnNpb24pIikuZm9udCgudGl0bGUyLmJvbGQoKSkNCiAgICAgICAgICAgICAgICAgICAgaWYgbGV0IHVwZGF0ZSA9IHJlbGVhc2UudXBkYXRlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoQ1dMKCLlj5HluIPmnoTlu7ogezF9IiwgW1N0cmluZyhkZXNjcmliaW5nOiB1cGRhdGUuYnVpbGQpXSkpLmZvbnQoLnN1YmhlYWRsaW5lKS5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICBUZXh0KENXTCgi5b2T5YmN5a6J6KOFIHsxfe+8iHsyfe+8iSIsIFtTdHJpbmcoZGVzY3JpYmluZzogaW5zdGFsbGVkKSwgU3RyaW5nKGRlc2NyaWJpbmc6IEJ1bmRsZS5tYWluLm9iamVjdChmb3JJbmZvRGljdGlvbmFyeUtleTogIkNGQnVuZGxlVmVyc2lvbiIpIGFzPyBTdHJpbmcgPz8gIi0iKV0pKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmZvbnQoLnN1YmhlYWRsaW5lKS5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkNCiAgICAgICAgICAgICAgICAgICAgaWYgbGV0IGRhdGUgPSByZWxlYXNlLnB1Ymxpc2hlZF9hdCB7DQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KGRhdGUsIHN0eWxlOiAuZGF0ZSkuZm9udCguc3ViaGVhZGxpbmUpLmZvcmVncm91bmRTdHlsZSguc2Vjb25kYXJ5KQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIFJlbGVhc2VOb3Rlc1ZpZXcobWFya2Rvd246IHJlbGVhc2UudXBkYXRlPy5sb2NhbGl6ZWROb3RlcygpID8/IHJlbGVhc2UuYm9keSA/PyBDV0woIuatpOeJiOacrOaaguaXoOabtOaWsOivtOaYjuOAgiIpKQ0KICAgICAgICAgICAgICAgIGlmIHJlbGVhc2UudXBkYXRlICE9IG5pbCwgbGV0IGJvZHkgPSByZWxlYXNlLmJvZHksICFib2R5LmlzRW1wdHkgew0KICAgICAgICAgICAgICAgICAgICBEaXNjbG9zdXJlR3JvdXAoQ1dMKCLlrozmlbTlj5HluIPor7TmmI4iKSwgaXNFeHBhbmRlZDogJGV4cGFuZGVkTm90ZXMpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIFJlbGVhc2VOb3Rlc1ZpZXcobWFya2Rvd246IGJvZHkpLnBhZGRpbmcoLnRvcCwgMTIpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgTGluayhDV0woIuWcqCBHaXRIdWIg5p+l55yLIiksIGRlc3RpbmF0aW9uOiByZWxlYXNlLnBhZ2VVUkwpDQogICAgICAgICAgICAgICAgICAgIC5mcmFtZShtYXhXaWR0aDogLmluZmluaXR5KQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgLnBhZGRpbmcoMjQpDQogICAgICAgICAgICAuZnJhbWUobWF4V2lkdGg6IDcyMCwgYWxpZ25tZW50OiAubGVhZGluZykNCiAgICAgICAgICAgIC5mcmFtZShtYXhXaWR0aDogLmluZmluaXR5KQ0KICAgICAgICB9DQogICAgICAgIC5iYWNrZ3JvdW5kKENvbG9yKHVpQ29sb3I6IC5zeXN0ZW1Hcm91cGVkQmFja2dyb3VuZCkpDQogICAgICAgIC5zYWZlQXJlYUluc2V0KGVkZ2U6IC5ib3R0b20sIHNwYWNpbmc6IDApIHsNCiAgICAgICAgICAgIFZTdGFjayhzcGFjaW5nOiAxMCkgew0KICAgICAgICAgICAgICAgIGlmICFzdXBwb3J0ZWRPUyB7DQogICAgICAgICAgICAgICAgICAgIFRleHQoQ1dMKCLmraTniYjmnKzpnIDopoEgaU9TIHsxfSDmiJbmm7Tpq5jniYjmnKzjgIIiLCBbU3RyaW5nKGRlc2NyaWJpbmc6IHJlbGVhc2UudXBkYXRlPy5taW5pbXVtT1NWZXJzaW9uID8/ICIiKV0pKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmZvbnQoLmZvb3Rub3RlKS5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkNCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgbGV0IGFzc2V0ID0gcmVsZWFzZS5pcGEgew0KICAgICAgICAgICAgICAgICAgICBSZWxlYXNlRG93bmxvYWRWaWV3KGFzc2V0OiBhc3NldCwgY2FuRG93bmxvYWQ6IGNhbkRvd25sb2FkKQ0KICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgIFRleHQoQ1dMKCLmraTniYjmnKzmmoLml6AgSVBBIOmZhOS7tuOAgiIpKS5mb250KC5mb290bm90ZSkuZm9yZWdyb3VuZFN0eWxlKC5zZWNvbmRhcnkpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGlmIGF1dG9tYXRpYyB7DQogICAgICAgICAgICAgICAgICAgIEJ1dHRvbihDV0woIuS4i+asoeWGjeivtCIpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBBcHBVcGRhdGVQb2xpY3koKS5zbm9vemUoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgZmluaXNoKCkNCiAgICAgICAgICAgICAgICAgICAgfS5idXR0b25TdHlsZShSZWxlYXNlQWN0aW9uU3R5bGUoa2luZDogLnNlY29uZGFyeSkpDQogICAgICAgICAgICAgICAgICAgIEJ1dHRvbihDV0woIuatpOeJiOacrOS4jeWGjeaPkOmGkiIpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBBcHBVcGRhdGVQb2xpY3koKS5pZ25vcmUocmVsZWFzZSkNCiAgICAgICAgICAgICAgICAgICAgICAgIGZpbmlzaCgpDQogICAgICAgICAgICAgICAgICAgIH0uYnV0dG9uU3R5bGUoUmVsZWFzZUFjdGlvblN0eWxlKGtpbmQ6IC5vdXRsaW5lKSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICAucGFkZGluZyguaG9yaXpvbnRhbCwgMjQpDQogICAgICAgICAgICAucGFkZGluZygudG9wLCAxNikNCiAgICAgICAgICAgIC5wYWRkaW5nKC5ib3R0b20sIDEyKQ0KICAgICAgICAgICAgLmZyYW1lKG1heFdpZHRoOiA3MjApDQogICAgICAgICAgICAuZnJhbWUobWF4V2lkdGg6IC5pbmZpbml0eSkNCiAgICAgICAgICAgIC5iYWNrZ3JvdW5kKENvbG9yKHVpQ29sb3I6IC5zeXN0ZW1Hcm91cGVkQmFja2dyb3VuZCkpDQogICAgICAgICAgICAub3ZlcmxheShhbGlnbm1lbnQ6IC50b3ApIHsgRGl2aWRlcigpIH0NCiAgICAgICAgfQ0KICAgICAgICAubmF2aWdhdGlvblRpdGxlKGF1dG9tYXRpYyA/IENXTCgi54mI5pys5pu05pawIikgOiBDV0woIueJiOacrOivpuaDhSIpKQ0KICAgICAgICAubmF2aWdhdGlvbkJhclRpdGxlRGlzcGxheU1vZGUoLmlubGluZSkNCiAgICAgICAgLnRvb2xiYXIgew0KICAgICAgICAgICAgaWYgY2xvc2UgIT0gbmlsIHsNCiAgICAgICAgICAgICAgICBUb29sYmFySXRlbShwbGFjZW1lbnQ6IC5jb25maXJtYXRpb25BY3Rpb24pIHsNCiAgICAgICAgICAgICAgICAgICAgQnV0dG9uKENXTCgi5a6M5oiQIikpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIGF1dG9tYXRpYyB7IEFwcFVwZGF0ZVBvbGljeSgpLnNub296ZSgpIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIGZpbmlzaCgpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgZmluaXNoKCkgew0KICAgICAgICBpZiBsZXQgY2xvc2UgeyBjbG9zZSgpIH0gZWxzZSB7IGRpc21pc3MoKSB9DQogICAgfQ0KfQ0KDQovLy8gS2VlcCBhbGwgcmVsZWFzZSBhY3Rpb25zIGNvbnNpc3RlbnQgYWNyb3NzIE9TIHZlcnNpb25zIGFuZCBkb3dubG9hZCBzdGF0ZXMuDQpwcml2YXRlIHN0cnVjdCBSZWxlYXNlQWN0aW9uU3R5bGU6IEJ1dHRvblN0eWxlIHsNCiAgICBlbnVtIEtpbmQgeyBjYXNlIHByaW1hcnksIHNlY29uZGFyeSwgb3V0bGluZSB9DQogICAgbGV0IGtpbmQ6IEtpbmQNCg0KICAgIGZ1bmMgbWFrZUJvZHkoY29uZmlndXJhdGlvbjogQ29uZmlndXJhdGlvbikgLT4gc29tZSBWaWV3IHsNCiAgICAgICAgY29uZmlndXJhdGlvbi5sYWJlbA0KICAgICAgICAgICAgLmZvbnQoLmhlYWRsaW5lKQ0KICAgICAgICAgICAgLm11bHRpbGluZVRleHRBbGlnbm1lbnQoLmNlbnRlcikNCiAgICAgICAgICAgIC5wYWRkaW5nKC5ob3Jpem9udGFsLCAxNCkNCiAgICAgICAgICAgIC5wYWRkaW5nKC52ZXJ0aWNhbCwgMTIpDQogICAgICAgICAgICAuZnJhbWUobWF4V2lkdGg6IC5pbmZpbml0eSwgbWluSGVpZ2h0OiA1MCkNCiAgICAgICAgICAgIC5mb3JlZ3JvdW5kU3R5bGUoa2luZCA9PSAucHJpbWFyeSA/IENvbG9yLndoaXRlIDoga2luZCA9PSAuc2Vjb25kYXJ5ID8gQ29sb3IuYmx1ZSA6IENvbG9yLnNlY29uZGFyeSkNCiAgICAgICAgICAgIC5iYWNrZ3JvdW5kKGtpbmQgPT0gLnByaW1hcnkgPyBDb2xvci5ibHVlIDoga2luZCA9PSAuc2Vjb25kYXJ5ID8gQ29sb3IuYmx1ZS5vcGFjaXR5KDAuMSkgOiBDb2xvci5jbGVhciwNCiAgICAgICAgICAgICAgICAgICAgICAgIGluOiBSb3VuZGVkUmVjdGFuZ2xlKGNvcm5lclJhZGl1czogMTQpKQ0KICAgICAgICAgICAgLm92ZXJsYXkgew0KICAgICAgICAgICAgICAgIGlmIGtpbmQgPT0gLm91dGxpbmUgew0KICAgICAgICAgICAgICAgICAgICBSb3VuZGVkUmVjdGFuZ2xlKGNvcm5lclJhZGl1czogMTQpLnN0cm9rZUJvcmRlcihDb2xvci5zZWNvbmRhcnkub3BhY2l0eSgwLjMpLCBsaW5lV2lkdGg6IDEpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgLmNvbnRlbnRTaGFwZShSb3VuZGVkUmVjdGFuZ2xlKGNvcm5lclJhZGl1czogMTQpKQ0KICAgICAgICAgICAgLm9wYWNpdHkoY29uZmlndXJhdGlvbi5pc1ByZXNzZWQgPyAwLjY1IDogMSkNCiAgICB9DQp9DQoNCnByaXZhdGUgc3RydWN0IFJlbGVhc2VEb3dubG9hZFZpZXc6IFZpZXcgew0KICAgIEBTdGF0ZU9iamVjdCBwcml2YXRlIHZhciBkb3dubG9hZDogUmVsZWFzZURvd25sb2FkDQogICAgbGV0IGNhbkRvd25sb2FkOiAoKSAtPiBCb29sDQogICAgQFN0YXRlIHByaXZhdGUgdmFyIHNoYXJpbmcgPSBmYWxzZQ0KICAgIEBTdGF0ZSBwcml2YXRlIHZhciBleHBvcnRpbmcgPSBmYWxzZQ0KDQogICAgaW5pdChhc3NldDogQXBwUmVsZWFzZS5Bc3NldCwgY2FuRG93bmxvYWQ6IEBlc2NhcGluZyAoKSAtPiBCb29sKSB7DQogICAgICAgIF9kb3dubG9hZCA9IFN0YXRlT2JqZWN0KHdyYXBwZWRWYWx1ZTogUmVsZWFzZURvd25sb2FkKGFzc2V0OiBhc3NldCkpDQogICAgICAgIHNlbGYuY2FuRG93bmxvYWQgPSBjYW5Eb3dubG9hZA0KICAgIH0NCg0KICAgIHZhciBib2R5OiBzb21lIFZpZXcgew0KICAgICAgICBWU3RhY2soYWxpZ25tZW50OiAubGVhZGluZywgc3BhY2luZzogMTApIHsNCiAgICAgICAgICAgIGlmIGRvd25sb2FkLmlzRG93bmxvYWRpbmcgew0KICAgICAgICAgICAgICAgIGlmIGxldCBwcm9ncmVzcyA9IGRvd25sb2FkLnByb2dyZXNzIHsNCiAgICAgICAgICAgICAgICAgICAgUHJvZ3Jlc3NWaWV3KHZhbHVlOiBwcm9ncmVzcykNCiAgICAgICAgICAgICAgICAgICAgVGV4dChDV0woIuato+WcqOS4i+i9vSB7MX0lIiwgW1N0cmluZyhkZXNjcmliaW5nOiBJbnQocHJvZ3Jlc3MgKiAxMDApKV0pKS5mb250KC5zdWJoZWFkbGluZSkNCiAgICAgICAgICAgICAgICB9IGVsc2UgeyBQcm9ncmVzc1ZpZXcoQ1dMKCLmraPlnKjov57mjqXkuIvovb3igKYiKSkgfQ0KICAgICAgICAgICAgICAgIEJ1dHRvbihDV0woIuWPlua2iOS4i+i9vSIpLCByb2xlOiAuY2FuY2VsKSB7IGRvd25sb2FkLmNhbmNlbCgpIH0NCiAgICAgICAgICAgICAgICAgICAgLmJ1dHRvblN0eWxlKFJlbGVhc2VBY3Rpb25TdHlsZShraW5kOiAub3V0bGluZSkpDQogICAgICAgICAgICB9IGVsc2UgaWYgbGV0IGZpbGUgPSBkb3dubG9hZC5maWxlIHsNCiAgICAgICAgICAgICAgICBCdXR0b24geyBzaGFyaW5nID0gdHJ1ZSB9IGxhYmVsOiB7DQogICAgICAgICAgICAgICAgICAgIExhYmVsKENXTCgi5omT5byA5oiW5YiG5LqrIElQQSIpLCBzeXN0ZW1JbWFnZTogInNxdWFyZS5hbmQuYXJyb3cudXAiKS5mcmFtZShtYXhXaWR0aDogLmluZmluaXR5KQ0KICAgICAgICAgICAgICAgIH0uYnV0dG9uU3R5bGUoUmVsZWFzZUFjdGlvblN0eWxlKGtpbmQ6IC5wcmltYXJ5KSkNCiAgICAgICAgICAgICAgICBCdXR0b24geyBleHBvcnRpbmcgPSB0cnVlIH0gbGFiZWw6IHsNCiAgICAgICAgICAgICAgICAgICAgTGFiZWwoQ1dMKCLkv53lrZjliLDmlofku7YiKSwgc3lzdGVtSW1hZ2U6ICJmb2xkZXIiKS5mcmFtZShtYXhXaWR0aDogLmluZmluaXR5KQ0KICAgICAgICAgICAgICAgIH0uYnV0dG9uU3R5bGUoUmVsZWFzZUFjdGlvblN0eWxlKGtpbmQ6IC5zZWNvbmRhcnkpKQ0KICAgICAgICAgICAgICAgIFRleHQoQ1dMKCLkuIvovb3lrozmiJAgwrcgezF9IiwgW1N0cmluZyhkZXNjcmliaW5nOiBmaWxlLmxhc3RQYXRoQ29tcG9uZW50KV0pKQ0KICAgICAgICAgICAgICAgICAgICAuZm9udCguY2FwdGlvbikuZm9yZWdyb3VuZFN0eWxlKC5zZWNvbmRhcnkpDQogICAgICAgICAgICAgICAgaWYgZG93bmxvYWQuYXNzZXQuc2hhMjU2ID09IG5pbCB7DQogICAgICAgICAgICAgICAgICAgIFRleHQoQ1dMKCLmraTljoblj7LniYjmnKzmnKrmj5DkvpsgU0hBLTI1Nu+8jOW3suaguOWvueaWh+S7tuWkp+Wwj+S4juagvOW8j+OAgiIpKS5mb250KC5jYXB0aW9uKS5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIEJ1dHRvbiB7DQogICAgICAgICAgICAgICAgICAgIGd1YXJkIGNhbkRvd25sb2FkKCkgZWxzZSB7DQogICAgICAgICAgICAgICAgICAgICAgICBkb3dubG9hZC5lcnJvciA9IENXTCgi6K+35YWI5YGc5q2iIENhclBsYXnvvIzlho3kuIvovb0gSVBB44CCIikNCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybg0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIGRvd25sb2FkLnN0YXJ0KCkNCiAgICAgICAgICAgICAgICB9IGxhYmVsOiB7DQogICAgICAgICAgICAgICAgICAgIExhYmVsKENXTCgi5LiL6L295q2k54mI5pysIMK3IHsxfSIsIFtTdHJpbmcoZGVzY3JpYmluZzogQnl0ZUNvdW50Rm9ybWF0dGVyLnN0cmluZyhmcm9tQnl0ZUNvdW50OiBkb3dubG9hZC5hc3NldC5zaXplLCBjb3VudFN0eWxlOiAuZmlsZSkpXSksDQogICAgICAgICAgICAgICAgICAgICAgICAgIHN5c3RlbUltYWdlOiAiYXJyb3cuZG93bi5jaXJjbGUiKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmZyYW1lKG1heFdpZHRoOiAuaW5maW5pdHkpDQogICAgICAgICAgICAgICAgfS5idXR0b25TdHlsZShSZWxlYXNlQWN0aW9uU3R5bGUoa2luZDogLnByaW1hcnkpKQ0KICAgICAgICAgICAgICAgIFRleHQoQ1dMKCJJUEEg6ZyA6Ieq6KGM562+5ZCN5a6J6KOF77yb5LiL6L295ZCO5Y+v5YiG5Lqr57uZ562+5ZCN5bel5YW35oiW5L+d5a2Y5Yiw5paH5Lu244CCIikpDQogICAgICAgICAgICAgICAgICAgIC5mb250KC5jYXB0aW9uKS5mb3JlZ3JvdW5kU3R5bGUoLnNlY29uZGFyeSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIGxldCBlcnJvciA9IGRvd25sb2FkLmVycm9yIHsNCiAgICAgICAgICAgICAgICBUZXh0KGVycm9yKS5mb3JlZ3JvdW5kU3R5bGUoLnJlZCkuZm9udCguZm9vdG5vdGUpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgLnNoZWV0KGlzUHJlc2VudGVkOiAkc2hhcmluZykgew0KICAgICAgICAgICAgaWYgbGV0IGZpbGUgPSBkb3dubG9hZC5maWxlIHsgUmVsZWFzZVNoYXJlU2hlZXQoZmlsZTogZmlsZSkgfQ0KICAgICAgICB9DQogICAgICAgIC5zaGVldChpc1ByZXNlbnRlZDogJGV4cG9ydGluZykgew0KICAgICAgICAgICAgaWYgbGV0IGZpbGUgPSBkb3dubG9hZC5maWxlIHsgUmVsZWFzZUV4cG9ydFNoZWV0KGZpbGU6IGZpbGUpIH0NCiAgICAgICAgfQ0KICAgICAgICAub25DaGFuZ2Uob2Y6IGRvd25sb2FkLmZpbGUpIHsgZmlsZSBpbg0KICAgICAgICAgICAgaWYgZmlsZSAhPSBuaWwgeyBzaGFyaW5nID0gdHJ1ZSB9DQogICAgICAgIH0NCiAgICAgICAgLm9uRGlzYXBwZWFyIHsgZG93bmxvYWQuY2FuY2VsKCkgfQ0KICAgIH0NCn0NCg0KcHJpdmF0ZSBzdHJ1Y3QgUmVsZWFzZVNoYXJlU2hlZXQ6IFVJVmlld0NvbnRyb2xsZXJSZXByZXNlbnRhYmxlIHsNCiAgICBsZXQgZmlsZTogVVJMDQogICAgZnVuYyBtYWtlVUlWaWV3Q29udHJvbGxlcihjb250ZXh0OiBDb250ZXh0KSAtPiBVSUFjdGl2aXR5Vmlld0NvbnRyb2xsZXIgew0KICAgICAgICBsZXQgY29udHJvbGxlciA9IFVJQWN0aXZpdHlWaWV3Q29udHJvbGxlcihhY3Rpdml0eUl0ZW1zOiBbZmlsZV0sIGFwcGxpY2F0aW9uQWN0aXZpdGllczogbmlsKQ0KICAgICAgICBjb250cm9sbGVyLnBvcG92ZXJQcmVzZW50YXRpb25Db250cm9sbGVyPy5zb3VyY2VWaWV3ID0gY29udHJvbGxlci52aWV3DQogICAgICAgIGNvbnRyb2xsZXIucG9wb3ZlclByZXNlbnRhdGlvbkNvbnRyb2xsZXI/LnNvdXJjZVJlY3QgPSBjb250cm9sbGVyLnZpZXcuYm91bmRzDQogICAgICAgIGNvbnRyb2xsZXIucG9wb3ZlclByZXNlbnRhdGlvbkNvbnRyb2xsZXI/LnBlcm1pdHRlZEFycm93RGlyZWN0aW9ucyA9IFtdDQogICAgICAgIHJldHVybiBjb250cm9sbGVyDQogICAgfQ0KICAgIGZ1bmMgdXBkYXRlVUlWaWV3Q29udHJvbGxlcihfIGNvbnRyb2xsZXI6IFVJQWN0aXZpdHlWaWV3Q29udHJvbGxlciwgY29udGV4dDogQ29udGV4dCkge30NCn0NCg0KcHJpdmF0ZSBzdHJ1Y3QgUmVsZWFzZUV4cG9ydFNoZWV0OiBVSVZpZXdDb250cm9sbGVyUmVwcmVzZW50YWJsZSB7DQogICAgbGV0IGZpbGU6IFVSTA0KICAgIGZ1bmMgbWFrZVVJVmlld0NvbnRyb2xsZXIoY29udGV4dDogQ29udGV4dCkgLT4gVUlEb2N1bWVudFBpY2tlclZpZXdDb250cm9sbGVyIHsNCiAgICAgICAgVUlEb2N1bWVudFBpY2tlclZpZXdDb250cm9sbGVyKGZvckV4cG9ydGluZzogW2ZpbGVdLCBhc0NvcHk6IHRydWUpDQogICAgfQ0KICAgIGZ1bmMgdXBkYXRlVUlWaWV3Q29udHJvbGxlcihfIGNvbnRyb2xsZXI6IFVJRG9jdW1lbnRQaWNrZXJWaWV3Q29udHJvbGxlciwgY29udGV4dDogQ29udGV4dCkge30NCn0NCg0KLy8vIFByZXNlcnZlIHBhcmFncmFwaHMgYW5kIGNvZGUgYmxvY2tzIHdoaWxlIHVzaW5nIG5hdGl2ZSBNYXJrZG93biBmb3IgaW5saW5lIGxpbmtzIGFuZCBlbXBoYXNpcy4NCnByaXZhdGUgc3RydWN0IFJlbGVhc2VOb3Rlc1ZpZXc6IFZpZXcgew0KICAgIHN0cnVjdCBCbG9jazogSWRlbnRpZmlhYmxlIHsNCiAgICAgICAgbGV0IGlkOiBJbnQNCiAgICAgICAgbGV0IHRleHQ6IFN0cmluZw0KICAgICAgICBsZXQgaGVhZGluZzogSW50DQogICAgICAgIGxldCBjb2RlOiBCb29sDQogICAgfQ0KICAgIGxldCBtYXJrZG93bjogU3RyaW5nDQoNCiAgICBwcml2YXRlIHZhciBibG9ja3M6IFtCbG9ja10gew0KICAgICAgICB2YXIgcmVzdWx0OiBbQmxvY2tdID0gW10NCiAgICAgICAgdmFyIHBhcmFncmFwaDogW1N0cmluZ10gPSBbXQ0KICAgICAgICB2YXIgaW5Db2RlID0gZmFsc2UNCiAgICAgICAgZnVuYyBmbHVzaCgpIHsNCiAgICAgICAgICAgIGd1YXJkICFwYXJhZ3JhcGguaXNFbXB0eSBlbHNlIHsgcmV0dXJuIH0NCiAgICAgICAgICAgIHJlc3VsdC5hcHBlbmQoQmxvY2soaWQ6IHJlc3VsdC5jb3VudCwgdGV4dDogcGFyYWdyYXBoLmpvaW5lZChzZXBhcmF0b3I6ICJcbiIpLCBoZWFkaW5nOiAwLCBjb2RlOiBpbkNvZGUpKQ0KICAgICAgICAgICAgcGFyYWdyYXBoID0gW10NCiAgICAgICAgfQ0KICAgICAgICBmb3IgbGluZSBpbiBtYXJrZG93bi5jb21wb25lbnRzKHNlcGFyYXRlZEJ5OiAubmV3bGluZXMpIHsNCiAgICAgICAgICAgIGlmIGxpbmUudHJpbW1pbmdDaGFyYWN0ZXJzKGluOiAud2hpdGVzcGFjZXMpLmhhc1ByZWZpeCgiYGBgIikgew0KICAgICAgICAgICAgICAgIGZsdXNoKCkNCiAgICAgICAgICAgICAgICBpbkNvZGUudG9nZ2xlKCkNCiAgICAgICAgICAgIH0gZWxzZSBpZiBpbkNvZGUgew0KICAgICAgICAgICAgICAgIHBhcmFncmFwaC5hcHBlbmQobGluZSkNCiAgICAgICAgICAgIH0gZWxzZSBpZiBsaW5lLmlzRW1wdHkgew0KICAgICAgICAgICAgICAgIGZsdXNoKCkNCiAgICAgICAgICAgIH0gZWxzZSBpZiBsaW5lLmhhc1ByZWZpeCgiIyIpIHsNCiAgICAgICAgICAgICAgICBmbHVzaCgpDQogICAgICAgICAgICAgICAgbGV0IGxldmVsID0gbGluZS5wcmVmaXgod2hpbGU6IHsgJDAgPT0gIiMiIH0pLmNvdW50DQogICAgICAgICAgICAgICAgaWYgbGV2ZWwgPD0gNiwgbGluZS5kcm9wRmlyc3QobGV2ZWwpLmhhc1ByZWZpeCgiICIpIHsNCiAgICAgICAgICAgICAgICAgICAgcmVzdWx0LmFwcGVuZChCbG9jayhpZDogcmVzdWx0LmNvdW50LCB0ZXh0OiBTdHJpbmcobGluZS5kcm9wRmlyc3QobGV2ZWwgKyAxKSksIGhlYWRpbmc6IGxldmVsLCBjb2RlOiBmYWxzZSkpDQogICAgICAgICAgICAgICAgfSBlbHNlIHsgcGFyYWdyYXBoLmFwcGVuZChsaW5lKSB9DQogICAgICAgICAgICB9IGVsc2UgaWYgbGluZS5oYXNQcmVmaXgoIi0gIikgfHwgbGluZS5oYXNQcmVmaXgoIiogIikgfHwgbGluZS5oYXNQcmVmaXgoIj4gIikgew0KICAgICAgICAgICAgICAgIGZsdXNoKCkNCiAgICAgICAgICAgICAgICBsZXQgcHJlZml4ID0gbGluZS5oYXNQcmVmaXgoIj4gIikgPyAi4pSCICIgOiAi4oCiICINCiAgICAgICAgICAgICAgICByZXN1bHQuYXBwZW5kKEJsb2NrKGlkOiByZXN1bHQuY291bnQsIHRleHQ6IHByZWZpeCArIGxpbmUuZHJvcEZpcnN0KDIpLCBoZWFkaW5nOiAwLCBjb2RlOiBmYWxzZSkpDQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIHBhcmFncmFwaC5hcHBlbmQobGluZSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBmbHVzaCgpDQogICAgICAgIHJldHVybiByZXN1bHQNCiAgICB9DQoNCiAgICB2YXIgYm9keTogc29tZSBWaWV3IHsNCiAgICAgICAgVlN0YWNrKGFsaWdubWVudDogLmxlYWRpbmcsIHNwYWNpbmc6IDE0KSB7DQogICAgICAgICAgICBGb3JFYWNoKGJsb2NrcykgeyBibG9jayBpbg0KICAgICAgICAgICAgICAgIGlmIGJsb2NrLmNvZGUgew0KICAgICAgICAgICAgICAgICAgICBUZXh0KGJsb2NrLnRleHQpLmZvbnQoLnN5c3RlbSguZm9vdG5vdGUsIGRlc2lnbjogLm1vbm9zcGFjZWQpKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmZyYW1lKG1heFdpZHRoOiAuaW5maW5pdHksIGFsaWdubWVudDogLmxlYWRpbmcpDQogICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZygxMikuYmFja2dyb3VuZChDb2xvcih1aUNvbG9yOiAuc2Vjb25kYXJ5U3lzdGVtR3JvdXBlZEJhY2tncm91bmQpLCBpbjogUm91bmRlZFJlY3RhbmdsZShjb3JuZXJSYWRpdXM6IDEwKSkNCiAgICAgICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICBUZXh0KC5pbml0KGJsb2NrLnRleHQpKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmZvbnQoYmxvY2suaGVhZGluZyA+IDAgPyAuaGVhZGxpbmUgOiAuYm9keSkNCiAgICAgICAgICAgICAgICAgICAgICAgIC5mcmFtZShtYXhXaWR0aDogLmluZmluaXR5LCBhbGlnbm1lbnQ6IC5sZWFkaW5nKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICAudGV4dFNlbGVjdGlvbiguZW5hYmxlZCkNCiAgICB9DQp9DQo=
+import SwiftUI
+import UniformTypeIdentifiers
+
+@MainActor
+final class ReleaseDownload: NSObject, ObservableObject, URLSessionDownloadDelegate {
+    @Published private(set) var progress: Double?
+    @Published private(set) var isDownloading = false
+    @Published private(set) var file: URL?
+    @Published var error: String?
+    private var session: URLSession?
+    private var task: URLSessionDownloadTask?
+    private var requestID: String?
+    nonisolated let asset: AppRelease.Asset
+
+    init(asset: AppRelease.Asset) { self.asset = asset }
+
+    func start() {
+        guard !isDownloading else { return }
+        error = nil
+        file = nil
+        progress = nil
+        isDownloading = true
+        let identifier = UUID().uuidString
+        requestID = identifier
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.timeoutIntervalForRequest = 30
+        configuration.timeoutIntervalForResource = 10 * 60
+        let session = URLSession(configuration: configuration, delegate: self, delegateQueue: nil)
+        self.session = session
+        var request = URLRequest(url: asset.browser_download_url)
+        request.setValue("CarWithin-iOS", forHTTPHeaderField: "User-Agent")
+        let task = session.downloadTask(with: request)
+        task.taskDescription = identifier
+        self.task = task
+        task.resume()
+    }
+
+    func cancel() {
+        requestID = nil
+        task?.cancel()
+        session?.invalidateAndCancel()
+        task = nil
+        session = nil
+        isDownloading = false
+        progress = nil
+    }
+
+    nonisolated func urlSession(_ session: URLSession, downloadTask: URLSessionDownloadTask,
+                                didWriteData bytesWritten: Int64, totalBytesWritten: Int64,
+                                totalBytesExpectedToWrite: Int64) {
+        let identifier = downloadTask.taskDescription
+        if totalBytesWritten > asset.size {
+            downloadTask.cancel()
+            Task { @MainActor [weak self] in
+                guard let self, self.requestID == identifier else { return }
+                self.error = ReleaseError.fileSize.localizedDescription
+                self.cancel()
+            }
+            return
+        }
+        let amount = min(1, Double(totalBytesWritten) / Double(max(1, asset.size)))
+        Task { @MainActor [weak self] in
+            guard let self, self.requestID == identifier else { return }
+            self.progress = amount
+        }
+    }
+
+    nonisolated func urlSession(_ session: URLSession, downloadTask: URLSessionDownloadTask,
+                                didFinishDownloadingTo location: URL) {
+        let identifier = downloadTask.taskDescription
+        do {
+            guard let response = downloadTask.response as? HTTPURLResponse else { throw ReleaseError.invalid }
+            guard response.statusCode == 200 else { throw ReleaseError.response(response.statusCode) }
+            try AppReleaseService.verify(location, asset: asset)
+            let folder = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
+                .appendingPathComponent("ReleaseDownloads", isDirectory: true)
+                .appendingPathComponent(UUID().uuidString, isDirectory: true)
+            try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+            let destination = folder.appendingPathComponent(asset.name)
+            try FileManager.default.moveItem(at: location, to: destination)
+            Task { @MainActor [weak self] in
+                guard let self, self.requestID == identifier else {
+                    try? FileManager.default.removeItem(at: folder)
+                    return
+                }
+                self.file = destination
+                self.progress = 1
+                self.isDownloading = false
+            }
+        } catch {
+            let message = error.localizedDescription
+            Task { @MainActor [weak self] in
+                guard let self, self.requestID == identifier else { return }
+                self.error = message
+                self.isDownloading = false
+            }
+        }
+    }
+
+    nonisolated func urlSession(_ session: URLSession, task: URLSessionTask,
+                                didCompleteWithError error: Error?) {
+        session.finishTasksAndInvalidate()
+        let identifier = task.taskDescription
+        let message = error?.localizedDescription
+        Task { @MainActor [weak self] in
+            guard let self, self.requestID == identifier else { return }
+            self.isDownloading = false
+            self.task = nil
+            self.session = nil
+            if let message { self.error = message }
+        }
+    }
+}
+
+struct ReleaseHistoryView: View {
+    let installed: String
+    let canDownload: () -> Bool
+    @State private var releases: [AppRelease] = []
+    @State private var latestTag: String?
+    @State private var page = 1
+    @State private var hasNext = true
+    @State private var loading = false
+    @State private var error: String?
+
+    var body: some View {
+        List {
+            ForEach(releases) { release in
+                NavigationLink {
+                    ReleaseDetailView(release: release, installed: installed, latestTag: latestTag,
+                                      canDownload: canDownload)
+                } label: {
+                    VStack(alignment: .leading, spacing: 6) {
+                        HStack {
+                            Text(release.name ?? "CarWithin \(release.version)")
+                                .foregroundStyle(.primary)
+                            Spacer()
+                            if ReleaseVersion(release.version) == ReleaseVersion(installed) {
+                                Text(CWL("当前安装")).foregroundStyle(.secondary).font(.caption)
+                            }
+                            if release.tag_name == latestTag {
+                                Text(CWL("最新发布")).foregroundStyle(.blue).font(.caption)
+                            }
+                        }
+                        if let date = release.published_at {
+                            Text(date, style: .date).font(.caption).foregroundStyle(.secondary)
+                        }
+                    }
+                    .padding(.vertical, 4)
+                }
+            }
+            if let error {
+                Section {
+                    Text(error).foregroundStyle(.secondary)
+                    Button(CWL("重试")) { Task { await load() } }
+                }
+            } else if loading {
+                HStack { Spacer(); ProgressView(); Spacer() }
+            } else if releases.isEmpty {
+                Text(CWL("暂无公开版本")).foregroundStyle(.secondary)
+            } else if hasNext {
+                Button(CWL("加载更多")) { Task { await load() } }
+            }
+            Section {
+                Link(CWL("在 GitHub 查看"), destination: AppRelease.repository.appendingPathComponent("releases"))
+            }
+        }
+        .navigationTitle(CWL("版本记录"))
+        .navigationBarTitleDisplayMode(.inline)
+        .task {
+            if releases.isEmpty { await load() }
+            if latestTag == nil { latestTag = try? await AppReleaseService().latestTag() }
+        }
+    }
+
+    @MainActor
+    private func load() async {
+        guard !loading else { return }
+        loading = true
+        error = nil
+        defer { loading = false }
+        do {
+            let result = try await AppReleaseService().history(page: page)
+            try Task.checkCancellation()
+            let ids = Set(releases.map(\.id))
+            releases += result.releases.filter { !ids.contains($0.id) }
+            hasNext = result.hasNext
+            page += 1
+        } catch is CancellationError {
+        } catch {
+            self.error = error.localizedDescription
+        }
+    }
+}
+
+struct ReleaseDetailView: View {
+    let release: AppRelease
+    let installed: String
+    let latestTag: String?
+    let canDownload: () -> Bool
+    var automatic = false
+    var close: (() -> Void)?
+    @Environment(\.dismiss) private var dismiss
+    @State private var expandedNotes = false
+
+    private var installedBuild: Int {
+        Int(Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "0") ?? 0
+    }
+    private var supportedOS: Bool {
+        guard let minimum = release.update?.minimumOSVersion, let required = ReleaseVersion(minimum) else { return true }
+        let os = ProcessInfo.processInfo.operatingSystemVersion
+        let current = ReleaseVersion("\(os.majorVersion).\(os.minorVersion).\(os.patchVersion)")!
+        return required <= current
+    }
+
+    private var status: String {
+        guard release.tag_name == latestTag, let update = release.update else {
+            return CWL("版本详情")
+        }
+        return update.build > installedBuild ? CWL("发现新版本") : CWL("已是最新发布版本")
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 22) {
+                VStack(alignment: .leading, spacing: 10) {
+                    Label(status, systemImage: automatic ? "arrow.down.circle" : "info.circle")
+                        .font(.subheadline.weight(.medium)).foregroundStyle(.blue)
+                    Text("CarWithin \(release.version)").font(.title2.bold())
+                    if let update = release.update {
+                        Text(CWL("发布构建 {1}", [String(describing: update.build)])).font(.subheadline).foregroundStyle(.secondary)
+                    }
+                    Text(CWL("当前安装 {1}（{2}）", [String(describing: installed), String(describing: Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "-")]))
+                        .font(.subheadline).foregroundStyle(.secondary)
+                    if let date = release.published_at {
+                        Text(date, style: .date).font(.subheadline).foregroundStyle(.secondary)
+                    }
+                }
+                ReleaseNotesView(markdown: release.update?.localizedNotes() ?? release.body ?? CWL("此版本暂无更新说明。"))
+                if release.update != nil, let body = release.body, !body.isEmpty {
+                    DisclosureGroup(CWL("完整发布说明"), isExpanded: $expandedNotes) {
+                        ReleaseNotesView(markdown: body).padding(.top, 12)
+                    }
+                }
+                Link(CWL("在 GitHub 查看"), destination: release.pageURL)
+                    .frame(maxWidth: .infinity)
+            }
+            .padding(24)
+            .frame(maxWidth: 720, alignment: .leading)
+            .frame(maxWidth: .infinity)
+        }
+        .background(Color(uiColor: .systemGroupedBackground))
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            VStack(spacing: 10) {
+                if !supportedOS {
+                    Text(CWL("此版本需要 iOS {1} 或更高版本。", [String(describing: release.update?.minimumOSVersion ?? "")]))
+                        .font(.footnote).foregroundStyle(.secondary)
+                } else if let asset = release.ipa {
+                    ReleaseDownloadView(asset: asset, canDownload: canDownload)
+                } else {
+                    Text(CWL("此版本暂无 IPA 附件。")).font(.footnote).foregroundStyle(.secondary)
+                }
+                if automatic {
+                    Button(CWL("下次再说")) {
+                        AppUpdatePolicy().snooze()
+                        finish()
+                    }.buttonStyle(ReleaseActionStyle(kind: .secondary))
+                    Button(CWL("此版本不再提醒")) {
+                        AppUpdatePolicy().ignore(release)
+                        finish()
+                    }.buttonStyle(ReleaseActionStyle(kind: .outline))
+                }
+            }
+            .padding(.horizontal, 24)
+            .padding(.top, 16)
+            .padding(.bottom, 12)
+            .frame(maxWidth: 720)
+            .frame(maxWidth: .infinity)
+            .background(Color(uiColor: .systemGroupedBackground))
+            .overlay(alignment: .top) { Divider() }
+        }
+        .navigationTitle(automatic ? CWL("版本更新") : CWL("版本详情"))
+        .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            if close != nil {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button(CWL("完成")) {
+                        if automatic { AppUpdatePolicy().snooze() }
+                        finish()
+                    }
+                }
+            }
+        }
+    }
+
+    private func finish() {
+        if let close { close() } else { dismiss() }
+    }
+}
+
+/// Keep all release actions consistent across OS versions and download states.
+private struct ReleaseActionStyle: ButtonStyle {
+    enum Kind { case primary, secondary, outline }
+    let kind: Kind
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(.headline)
+            .multilineTextAlignment(.center)
+            .padding(.horizontal, 14)
+            .padding(.vertical, 12)
+            .frame(maxWidth: .infinity, minHeight: 50)
+            .foregroundStyle(kind == .primary ? Color.white : kind == .secondary ? Color.blue : Color.secondary)
+            .background(kind == .primary ? Color.blue : kind == .secondary ? Color.blue.opacity(0.1) : Color.clear,
+                        in: RoundedRectangle(cornerRadius: 14))
+            .overlay {
+                if kind == .outline {
+                    RoundedRectangle(cornerRadius: 14).strokeBorder(Color.secondary.opacity(0.3), lineWidth: 1)
+                }
+            }
+            .contentShape(RoundedRectangle(cornerRadius: 14))
+            .opacity(configuration.isPressed ? 0.65 : 1)
+    }
+}
+
+private struct ReleaseDownloadView: View {
+    @StateObject private var download: ReleaseDownload
+    let canDownload: () -> Bool
+    @State private var sharing = false
+    @State private var exporting = false
+
+    init(asset: AppRelease.Asset, canDownload: @escaping () -> Bool) {
+        _download = StateObject(wrappedValue: ReleaseDownload(asset: asset))
+        self.canDownload = canDownload
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            if download.isDownloading {
+                if let progress = download.progress {
+                    ProgressView(value: progress)
+                    Text(CWL("正在下载 {1}%", [String(describing: Int(progress * 100))])).font(.subheadline)
+                } else { ProgressView(CWL("正在连接下载…")) }
+                Button(CWL("取消下载"), role: .cancel) { download.cancel() }
+                    .buttonStyle(ReleaseActionStyle(kind: .outline))
+            } else if let file = download.file {
+                Button { sharing = true } label: {
+                    Label(CWL("打开或分享 IPA"), systemImage: "square.and.arrow.up").frame(maxWidth: .infinity)
+                }.buttonStyle(ReleaseActionStyle(kind: .primary))
+                Button { exporting = true } label: {
+                    Label(CWL("保存到文件"), systemImage: "folder").frame(maxWidth: .infinity)
+                }.buttonStyle(ReleaseActionStyle(kind: .secondary))
+                Text(CWL("下载完成 · {1}", [String(describing: file.lastPathComponent)]))
+                    .font(.caption).foregroundStyle(.secondary)
+                if download.asset.sha256 == nil {
+                    Text(CWL("此历史版本未提供 SHA-256，已核对文件大小与格式。")).font(.caption).foregroundStyle(.secondary)
+                }
+            } else {
+                Button {
+                    guard canDownload() else {
+                        download.error = CWL("请先停止 CarPlay，再下载 IPA。")
+                        return
+                    }
+                    download.start()
+                } label: {
+                    Label(CWL("下载此版本 · {1}", [String(describing: ByteCountFormatter.string(fromByteCount: download.asset.size, countStyle: .file))]),
+                          systemImage: "arrow.down.circle")
+                        .frame(maxWidth: .infinity)
+                }.buttonStyle(ReleaseActionStyle(kind: .primary))
+                Text(CWL("IPA 需自行签名安装；下载后可分享给签名工具或保存到文件。"))
+                    .font(.caption).foregroundStyle(.secondary)
+            }
+            if let error = download.error {
+                Text(error).foregroundStyle(.red).font(.footnote)
+            }
+        }
+        .sheet(isPresented: $sharing) {
+            if let file = download.file { ReleaseShareSheet(file: file) }
+        }
+        .sheet(isPresented: $exporting) {
+            if let file = download.file { ReleaseExportSheet(file: file) }
+        }
+        .onChange(of: download.file) { file in
+            if file != nil { sharing = true }
+        }
+        .onDisappear { download.cancel() }
+    }
+}
+
+private struct ReleaseShareSheet: UIViewControllerRepresentable {
+    let file: URL
+    func makeUIViewController(context: Context) -> UIActivityViewController {
+        let controller = UIActivityViewController(activityItems: [file], applicationActivities: nil)
+        controller.popoverPresentationController?.sourceView = controller.view
+        controller.popoverPresentationController?.sourceRect = controller.view.bounds
+        controller.popoverPresentationController?.permittedArrowDirections = []
+        return controller
+    }
+    func updateUIViewController(_ controller: UIActivityViewController, context: Context) {}
+}
+
+private struct ReleaseExportSheet: UIViewControllerRepresentable {
+    let file: URL
+    func makeUIViewController(context: Context) -> UIDocumentPickerViewController {
+        UIDocumentPickerViewController(forExporting: [file], asCopy: true)
+    }
+    func updateUIViewController(_ controller: UIDocumentPickerViewController, context: Context) {}
+}
+
+/// Preserve paragraphs and code blocks while using native Markdown for inline links and emphasis.
+private struct ReleaseNotesView: View {
+    struct Block: Identifiable {
+        let id: Int
+        let text: String
+        let heading: Int
+        let code: Bool
+    }
+    let markdown: String
+
+    private var blocks: [Block] {
+        var result: [Block] = []
+        var paragraph: [String] = []
+        var inCode = false
+        func flush() {
+            guard !paragraph.isEmpty else { return }
+            result.append(Block(id: result.count, text: paragraph.joined(separator: "\n"), heading: 0, code: inCode))
+            paragraph = []
+        }
+        for line in markdown.components(separatedBy: .newlines) {
+            if line.trimmingCharacters(in: .whitespaces).hasPrefix("```") {
+                flush()
+                inCode.toggle()
+            } else if inCode {
+                paragraph.append(line)
+            } else if line.isEmpty {
+                flush()
+            } else if line.hasPrefix("#") {
+                flush()
+                let level = line.prefix(while: { $0 == "#" }).count
+                if level <= 6, line.dropFirst(level).hasPrefix(" ") {
+                    result.append(Block(id: result.count, text: String(line.dropFirst(level + 1)), heading: level, code: false))
+                } else { paragraph.append(line) }
+            } else if line.hasPrefix("- ") || line.hasPrefix("* ") || line.hasPrefix("> ") {
+                flush()
+                let prefix = line.hasPrefix("> ") ? "│ " : "• "
+                result.append(Block(id: result.count, text: prefix + line.dropFirst(2), heading: 0, code: false))
+            } else {
+                paragraph.append(line)
+            }
+        }
+        flush()
+        return result
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            ForEach(blocks) { block in
+                if block.code {
+                    Text(block.text).font(.system(.footnote, design: .monospaced))
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(12).background(Color(uiColor: .secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 10))
+                } else {
+                    Text(.init(block.text))
+                        .font(block.heading > 0 ? .headline : .body)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                }
+            }
+        }
+        .textSelection(.enabled)
+    }
+}

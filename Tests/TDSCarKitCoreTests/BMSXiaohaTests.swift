@@ -1,1 +1,102 @@
-aW1wb3J0IEZvdW5kYXRpb24NCmltcG9ydCBYQ1Rlc3QNCkB0ZXN0YWJsZSBpbXBvcnQgVERTQ2FyS2l0Q29yZQ0KDQpmaW5hbCBjbGFzcyBCTVNYaWFvaGFUZXN0czogWENUZXN0Q2FzZSB7DQogICAgcHJpdmF0ZSBsZXQgc2VsZWN0ZWQgPSBVVUlEKHV1aWRTdHJpbmc6ICIwMDAwMDAwMC0wMDAwLTAwMDAtMDAwMC0wMDAwMDAwMDAwMDEiKSENCiAgICBwcml2YXRlIGxldCBvdGhlciA9IFVVSUQodXVpZFN0cmluZzogIjAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMiIpIQ0KICAgIHByaXZhdGUgZnVuYyBzYW1wbGUoXyBuYW1lOiBTdHJpbmcgPSAiSEJCMTJTT0MwNzgiLCBkZXZpY2VJRDogVVVJRD8gPSBuaWwsDQogICAgICAgICAgICAgICAgICAgICAgICBmYW1pbHk6IEJNU0ZhbWlseSA9IC54aWFvaGEsIGFjY2VwdGluZzogQm9vbCA9IHRydWUsIHVwdGltZTogRG91YmxlID0gMTApIC0+IEFOVEJNU1NhbXBsZT8gew0KICAgICAgICBCTVNYaWFvaGFBZHZlcnRpc2VtZW50LnNhbXBsZShuYW1lOiBuYW1lLCBkZXZpY2VJRDogZGV2aWNlSUQgPz8gc2VsZWN0ZWQsIHNlbGVjdGVkSUQ6IHNlbGVjdGVkLA0KICAgICAgICAgICAgZmFtaWx5OiBmYW1pbHksIGFjY2VwdGluZ1VwZGF0ZXM6IGFjY2VwdGluZywgdXB0aW1lOiB1cHRpbWUpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0T25seUNvbXBsZXRlU09DTmFtZXNQcm9kdWNlVmFsaWRQZXJjZW50YWdlcygpIHsNCiAgICAgICAgZm9yIChuYW1lLCBzb2MpIGluIFsoIkhCQjEyU09DMDAwIiwgMCksICgiSEJCMTJTT0MwNzgiLCA3OCksICgiSEJCMTJTT0MxMDAiLCAxMDApLCAoIiBoYmIxMnNvYzAwMSAiLCAxKV0gew0KICAgICAgICAgICAgWENUQXNzZXJ0RXF1YWwoQk1TRmFtaWx5LmFkdmVydGlzZWRTT0MobmFtZSksIHNvYykNCiAgICAgICAgICAgIFhDVEFzc2VydEVxdWFsKEJNU0ZhbWlseS5pZGVudGlmeShuYW1lOiBuYW1lKSwgLnhpYW9oYSkNCiAgICAgICAgfQ0KICAgICAgICBmb3IgbmFtZSBpbiBbIkhCQjEyU09DMTAxIiwgIkhCQjEyU09DOTk5IiwgIkhCQjEyU09DNzgiLCAiSEJCMTJTT0MwNzhYIiwgIkhCQjEyU09DLTAxIiwNCiAgICAgICAgICAgICAgICAgICAgICJIQkIxMlNPQyswMSIsICJIQkJTT0MwNzgiLCAiSEJCMTJTT0PvvJDvvJfvvJgiLCAiQlQtQVVESU8iLCAi5bCP5ZOI6ZSC55S1Il0gew0KICAgICAgICAgICAgWENUQXNzZXJ0TmlsKEJNU0ZhbWlseS5hZHZlcnRpc2VkU09DKG5hbWUpLCBuYW1lKQ0KICAgICAgICAgICAgWENUQXNzZXJ0TmlsKHNhbXBsZShuYW1lKSwgbmFtZSkNCiAgICAgICAgfQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChCTVNGYW1pbHkuaWRlbnRpZnkobmFtZTogIuWwj+WTiOmUgueUtSIpLCAueGlhb2hhKSAvLyBIaW50IGFsb25lIG5ldmVyIGNyZWF0ZXMgYSByZWFkaW5nLg0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChCTVNGYW1pbHkuaWRlbnRpZnkobmFtZTogIkhCQjEyU09DMDc4Iiwgc2VydmljZXM6IFsiRkYwMCJdKSwgLmpiZCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoQk1TRmFtaWx5LmlkZW50aWZ5KG5hbWU6ICLlsI/lk4jplILnlLUiLCBzZXJ2aWNlczogWyJGRUU5Il0pLCAueWFueWFuZykNCiAgICAgICAgWENUQXNzZXJ0TmlsKEJNU0ZhbWlseS5pZGVudGlmeShuYW1lOiAidW5rbm93biIsIHNlcnZpY2VzOiBbIkZGRTAiXSkpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0T25seVNlbGVjdGVkRGV2aWNlQW5kRW5hYmxlZEJyb2FkY2FzdEZhbWlseUNhblVwZGF0ZSgpIHsNCiAgICAgICAgWENUQXNzZXJ0Tm90TmlsKHNhbXBsZSgpKQ0KICAgICAgICBYQ1RBc3NlcnROaWwoc2FtcGxlKGRldmljZUlEOiBvdGhlcikpDQogICAgICAgIFhDVEFzc2VydE5pbChzYW1wbGUoZmFtaWx5OiAuYW50KSkNCiAgICAgICAgWENUQXNzZXJ0TmlsKHNhbXBsZShmYW1pbHk6IC5kbCkpDQogICAgICAgIFhDVEFzc2VydE5pbChzYW1wbGUoYWNjZXB0aW5nOiBmYWxzZSkpDQogICAgICAgIFhDVEFzc2VydE5pbChCTVNYaWFvaGFBZHZlcnRpc2VtZW50LnNhbXBsZShuYW1lOiAiSEJCMTJTT0MwNzgiLCBkZXZpY2VJRDogc2VsZWN0ZWQsDQogICAgICAgICAgICBzZWxlY3RlZElEOiBuaWwsIGZhbWlseTogLnhpYW9oYSwgYWNjZXB0aW5nVXBkYXRlczogdHJ1ZSwgdXB0aW1lOiAxMCkpDQogICAgICAgIGZvciB1cHRpbWUgaW4gWy0xLjAsIC5uYW4sIC5pbmZpbml0eV0geyBYQ1RBc3NlcnROaWwoc2FtcGxlKHVwdGltZTogdXB0aW1lKSkgfQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdEJyb2FkY2FzdEZhbWlseU5ldmVyQ29ubmVjdHNPckVtaXRzR0FUVFJlcXVlc3RzKCkgew0KICAgICAgICBYQ1RBc3NlcnRGYWxzZShCTVNGYW1pbHkueGlhb2hhLnN1cHBvcnRzR0FUVCkNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShCTVNGYW1pbHkueGlhb2hhLmNoYW5uZWxzLmlzRW1wdHkpDQogICAgICAgIGxldCBwYXJzZXIgPSBCTVNSZWFkT25seVByb3RvY29sKGZhbWlseTogLnhpYW9oYSkNCiAgICAgICAgZm9yIG5vdyBpbiBbMC4wLCAxLCA0LCAzMF0gew0KICAgICAgICAgICAgWENUQXNzZXJ0TmlsKHBhcnNlci5uZXh0UmVxdWVzdChub3c6IG5vdykpDQogICAgICAgICAgICBYQ1RBc3NlcnRUcnVlKHBhcnNlci5hcHBlbmQoRGF0YShyZXBlYXRpbmc6IDB4ZmYsIGNvdW50OiAyMDAwMCksIG5vdzogbm93KS5pc0VtcHR5KQ0KICAgICAgICAgICAgWENUQXNzZXJ0VHJ1ZShwYXJzZXIuYnVmZmVyLmlzRW1wdHkpDQogICAgICAgIH0NCiAgICAgICAgZm9yIGZyYW1lIGluIFtEYXRhKCksIEFOVEJNU1Byb3RvY29sLnJlYWx0aW1lUmVxdWVzdCwgRGF0YSgic3RhdGVyZWFkIi51dGY4KV0gew0KICAgICAgICAgICAgWENUQXNzZXJ0RmFsc2UocGFyc2VyLnBlcm1pdHNSZXF1ZXN0KGZyYW1lKSkNCiAgICAgICAgICAgIFhDVEFzc2VydEZhbHNlKEJNU1JlYWRPbmx5UHJvdG9jb2wucGVybWl0cyhmcmFtZSwgZmFtaWx5OiAueGlhb2hhKSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGZ1bmMgdGVzdFplcm9TT0NJc1JlYWxBbmRBbGxPdGhlckZpZWxkc1JlbWFpblVuYXZhaWxhYmxlKCkgdGhyb3dzIHsNCiAgICAgICAgbGV0IHZhbHVlID0gdHJ5IFhDVFVud3JhcChzYW1wbGUoIkhCQjEyU09DMDAwIikpLnJlYWRpbmcNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwodmFsdWUuZmFtaWx5LCAueGlhb2hhKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbCh2YWx1ZS5hdmFpbGFibGUsIFsiY2hhcmdlIl0pDQogICAgICAgIFhDVEFzc2VydEVxdWFsKEFOVEJNU0NhcmRDb25maWd1cmF0aW9uLkZpZWxkLmNoYXJnZS50ZXh0KHZhbHVlKSwgIjAlIikNCiAgICAgICAgZm9yIGZpZWxkIGluIEFOVEJNU0NhcmRDb25maWd1cmF0aW9uLkZpZWxkLmFsbENhc2VzIHdoZXJlIGZpZWxkICE9IC5jaGFyZ2Ugew0KICAgICAgICAgICAgWENUQXNzZXJ0VHJ1ZShmaWVsZC50ZXh0KHZhbHVlKS5jb250YWlucygiLS0iKSwgZmllbGQucmF3VmFsdWUpDQogICAgICAgIH0NCiAgICAgICAgWENUQXNzZXJ0VHJ1ZSh2YWx1ZS5jZWxscy5pc0VtcHR5KTsgWENUQXNzZXJ0VHJ1ZSh2YWx1ZS50ZW1wZXJhdHVyZXMuaXNFbXB0eSkNCiAgICAgICAgWENUQXNzZXJ0TmlsKHZhbHVlLmNlbGxEZWx0YSk7IFhDVEFzc2VydE5pbCh2YWx1ZS5zdGF0ZU9mSGVhbHRoKQ0KICAgICAgICB2YXIgY2FwYWJpbGl0aWVzID0gQk1TRmllbGRDYXBhYmlsaXRpZXMoZmFtaWx5OiAueGlhb2hhKQ0KICAgICAgICBjYXBhYmlsaXRpZXMub2JzZXJ2ZSh2YWx1ZSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoY2FwYWJpbGl0aWVzLm9ic2VydmVkLCBbLmNoYXJnZV0pDQogICAgICAgIFhDVEFzc2VydEVxdWFsKGNhcGFiaWxpdGllcy5yZWNvbW1lbmRlZEZpZWxkcywgWy5jaGFyZ2VdKQ0KICAgICAgICBmb3IgZmllbGQgaW4gQU5UQk1TQ2FyZENvbmZpZ3VyYXRpb24uRmllbGQuYWxsQ2FzZXMgd2hlcmUgZmllbGQgIT0gLmNoYXJnZSB7DQogICAgICAgICAgICBYQ1RBc3NlcnRFcXVhbChjYXBhYmlsaXRpZXMuYXZhaWxhYmlsaXR5KG9mOiBmaWVsZCwgcmVhZGluZzogdmFsdWUpLCAubm90UHJvdmlkZWQpDQogICAgICAgIH0NCiAgICAgICAgdmFyIHN0YXRpc3RpY3MgPSBBTlRCTVNTZXNzaW9uU3RhdGlzdGljcygpDQogICAgICAgIFhDVEFzc2VydFRydWUoc3RhdGlzdGljcy5hcHBlbmQodHJ5IFhDVFVud3JhcChzYW1wbGUoIkhCQjEyU09DMDAwIikpLCBub3c6IDEwKSkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoc3RhdGlzdGljcy5maXJzdENoYXJnZSwgMCkNCiAgICAgICAgWENUQXNzZXJ0TmlsKHN0YXRpc3RpY3MubWluaW11bVZvbHRhZ2UpOyBYQ1RBc3NlcnROaWwoc3RhdGlzdGljcy5wZWFrQWJzb2x1dGVDdXJyZW50KQ0KICAgICAgICBYQ1RBc3NlcnROaWwoc3RhdGlzdGljcy5wZWFrQWJzb2x1dGVQb3dlcikNCiAgICB9DQoNCiAgICBmdW5jIHRlc3RNaXNzaW5nQnJvYWRjYXN0c0V4cGlyZUFuZE5ld1ZhbGlkQnJvYWRjYXN0UmVzdG9yZXNGcmVzaG5lc3MoKSB0aHJvd3Mgew0KICAgICAgICBsZXQgZmlyc3QgPSB0cnkgWENUVW53cmFwKHNhbXBsZSh1cHRpbWU6IDEwKSkNCiAgICAgICAgWENUQXNzZXJ0VHJ1ZShmaXJzdC5pc0ZyZXNoKGF0OiAxNCkpDQogICAgICAgIFhDVEFzc2VydEZhbHNlKGZpcnN0LmlzRnJlc2goYXQ6IDE1LjEpKQ0KICAgICAgICBYQ1RBc3NlcnROaWwoc2FtcGxlKCJIQkIxMlNPQzEwMSIsIHVwdGltZTogMTYpKQ0KICAgICAgICBsZXQgcmVzdW1lZCA9IHRyeSBYQ1RVbndyYXAoc2FtcGxlKCJIQkIxMlNPQzA3NyIsIHVwdGltZTogMTcpKQ0KICAgICAgICBYQ1RBc3NlcnRUcnVlKHJlc3VtZWQuaXNGcmVzaChhdDogMTcpKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChyZXN1bWVkLnJlYWRpbmcuc3RhdGVPZkNoYXJnZSwgNzcpDQogICAgfQ0KDQogICAgZnVuYyB0ZXN0TGFiZWxzR3JvdXBpbmdBbmRDb25uZWN0aW9uUHJlc2VudGF0aW9uRGVzY3JpYmVCcm9hZGNhc3RPbmx5KCkgdGhyb3dzIHsNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoQk1TRmFtaWx5LnhpYW9oYS5jYXRlZ29yeSwgLnByb3RlY3Rpb25Cb2FyZCkNCiAgICAgICAgWENUQXNzZXJ0RXF1YWwoQk1TRmFtaWx5LkNhdGVnb3J5LnByb3RlY3Rpb25Cb2FyZC5mYW1pbGllcy5sYXN0LCAueGlhb2hhKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbCh0cnkgSlNPTkRlY29kZXIoKS5kZWNvZGUoQk1TRmFtaWx5LnNlbGYsIGZyb206IEpTT05FbmNvZGVyKCkuZW5jb2RlKEJNU0ZhbWlseS54aWFvaGEpKSwgLnhpYW9oYSkNCiAgICAgICAgbGV0IHN0YXRlID0gQk1TQ29ubmVjdGlvblByZXNlbnRhdGlvbihlbmFibGVkOiB0cnVlLCBoYXNTZWxlY3Rpb246IHRydWUsIGZhbWlseTogLnhpYW9oYSwNCiAgICAgICAgICAgIHBoYXNlOiAucmVjZWl2aW5nLCBoYXNGcmVzaERhdGE6IHRydWUsIGxhc3RSZWFkaW5nQWdlOiAyLCByZWFzb246ICIiKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChzdGF0ZS50aXRsZSwgIuW5v+aSreeUtemHj+ato+W4uCIpDQogICAgICAgIFhDVEFzc2VydFRydWUoc3RhdGUuZGV0YWlsLmNvbnRhaW5zKCLku4Xmj5DkvpvnlLXph48iKSkNCiAgICAgICAgbGV0IGV4cGlyZWQgPSBCTVNDb25uZWN0aW9uUHJlc2VudGF0aW9uKGVuYWJsZWQ6IHRydWUsIGhhc1NlbGVjdGlvbjogdHJ1ZSwgZmFtaWx5OiAueGlhb2hhLA0KICAgICAgICAgICAgcGhhc2U6IC5yZWNlaXZpbmcsIGhhc0ZyZXNoRGF0YTogZmFsc2UsIGxhc3RSZWFkaW5nQWdlOiA3LCByZWFzb246ICLnrYnlvoXmlrDlub/mkq0iKQ0KICAgICAgICBYQ1RBc3NlcnRFcXVhbChleHBpcmVkLnRvbmUsIC5hdHRlbnRpb24pDQogICAgfQ0KfQ0K
+import Foundation
+import XCTest
+@testable import TDSCarKitCore
+
+final class BMSXiaohaTests: XCTestCase {
+    private let selected = UUID(uuidString: "00000000-0000-0000-0000-000000000001")!
+    private let other = UUID(uuidString: "00000000-0000-0000-0000-000000000002")!
+    private func sample(_ name: String = "HBB12SOC078", deviceID: UUID? = nil,
+                        family: BMSFamily = .xiaoha, accepting: Bool = true, uptime: Double = 10) -> ANTBMSSample? {
+        BMSXiaohaAdvertisement.sample(name: name, deviceID: deviceID ?? selected, selectedID: selected,
+            family: family, acceptingUpdates: accepting, uptime: uptime)
+    }
+
+    func testOnlyCompleteSOCNamesProduceValidPercentages() {
+        for (name, soc) in [("HBB12SOC000", 0), ("HBB12SOC078", 78), ("HBB12SOC100", 100), (" hbb12soc001 ", 1)] {
+            XCTAssertEqual(BMSFamily.advertisedSOC(name), soc)
+            XCTAssertEqual(BMSFamily.identify(name: name), .xiaoha)
+        }
+        for name in ["HBB12SOC101", "HBB12SOC999", "HBB12SOC78", "HBB12SOC078X", "HBB12SOC-01",
+                     "HBB12SOC+01", "HBBSOC078", "HBB12SOC０７８", "BT-AUDIO", "小哈锂电"] {
+            XCTAssertNil(BMSFamily.advertisedSOC(name), name)
+            XCTAssertNil(sample(name), name)
+        }
+        XCTAssertEqual(BMSFamily.identify(name: "小哈锂电"), .xiaoha) // Hint alone never creates a reading.
+        XCTAssertEqual(BMSFamily.identify(name: "HBB12SOC078", services: ["FF00"]), .jbd)
+        XCTAssertEqual(BMSFamily.identify(name: "小哈锂电", services: ["FEE9"]), .yanyang)
+        XCTAssertNil(BMSFamily.identify(name: "unknown", services: ["FFE0"]))
+    }
+
+    func testOnlySelectedDeviceAndEnabledBroadcastFamilyCanUpdate() {
+        XCTAssertNotNil(sample())
+        XCTAssertNil(sample(deviceID: other))
+        XCTAssertNil(sample(family: .ant))
+        XCTAssertNil(sample(family: .dl))
+        XCTAssertNil(sample(accepting: false))
+        XCTAssertNil(BMSXiaohaAdvertisement.sample(name: "HBB12SOC078", deviceID: selected,
+            selectedID: nil, family: .xiaoha, acceptingUpdates: true, uptime: 10))
+        for uptime in [-1.0, .nan, .infinity] { XCTAssertNil(sample(uptime: uptime)) }
+    }
+
+    func testBroadcastFamilyNeverConnectsOrEmitsGATTRequests() {
+        XCTAssertFalse(BMSFamily.xiaoha.supportsGATT)
+        XCTAssertTrue(BMSFamily.xiaoha.channels.isEmpty)
+        let parser = BMSReadOnlyProtocol(family: .xiaoha)
+        for now in [0.0, 1, 4, 30] {
+            XCTAssertNil(parser.nextRequest(now: now))
+            XCTAssertTrue(parser.append(Data(repeating: 0xff, count: 20000), now: now).isEmpty)
+            XCTAssertTrue(parser.buffer.isEmpty)
+        }
+        for frame in [Data(), ANTBMSProtocol.realtimeRequest, Data("stateread".utf8)] {
+            XCTAssertFalse(parser.permitsRequest(frame))
+            XCTAssertFalse(BMSReadOnlyProtocol.permits(frame, family: .xiaoha))
+        }
+    }
+
+    func testZeroSOCIsRealAndAllOtherFieldsRemainUnavailable() throws {
+        let value = try XCTUnwrap(sample("HBB12SOC000")).reading
+        XCTAssertEqual(value.family, .xiaoha)
+        XCTAssertEqual(value.available, ["charge"])
+        XCTAssertEqual(ANTBMSCardConfiguration.Field.charge.text(value), "0%")
+        for field in ANTBMSCardConfiguration.Field.allCases where field != .charge {
+            XCTAssertTrue(field.text(value).contains("--"), field.rawValue)
+        }
+        XCTAssertTrue(value.cells.isEmpty); XCTAssertTrue(value.temperatures.isEmpty)
+        XCTAssertNil(value.cellDelta); XCTAssertNil(value.stateOfHealth)
+        var capabilities = BMSFieldCapabilities(family: .xiaoha)
+        capabilities.observe(value)
+        XCTAssertEqual(capabilities.observed, [.charge])
+        XCTAssertEqual(capabilities.recommendedFields, [.charge])
+        for field in ANTBMSCardConfiguration.Field.allCases where field != .charge {
+            XCTAssertEqual(capabilities.availability(of: field, reading: value), .notProvided)
+        }
+        var statistics = ANTBMSSessionStatistics()
+        XCTAssertTrue(statistics.append(try XCTUnwrap(sample("HBB12SOC000")), now: 10))
+        XCTAssertEqual(statistics.firstCharge, 0)
+        XCTAssertNil(statistics.minimumVoltage); XCTAssertNil(statistics.peakAbsoluteCurrent)
+        XCTAssertNil(statistics.peakAbsolutePower)
+    }
+
+    func testMissingBroadcastsExpireAndNewValidBroadcastRestoresFreshness() throws {
+        let first = try XCTUnwrap(sample(uptime: 10))
+        XCTAssertTrue(first.isFresh(at: 14))
+        XCTAssertFalse(first.isFresh(at: 15.1))
+        XCTAssertNil(sample("HBB12SOC101", uptime: 16))
+        let resumed = try XCTUnwrap(sample("HBB12SOC077", uptime: 17))
+        XCTAssertTrue(resumed.isFresh(at: 17))
+        XCTAssertEqual(resumed.reading.stateOfCharge, 77)
+    }
+
+    func testLabelsGroupingAndConnectionPresentationDescribeBroadcastOnly() throws {
+        XCTAssertEqual(BMSFamily.xiaoha.category, .protectionBoard)
+        XCTAssertEqual(BMSFamily.Category.protectionBoard.families.last, .xiaoha)
+        XCTAssertEqual(try JSONDecoder().decode(BMSFamily.self, from: JSONEncoder().encode(BMSFamily.xiaoha)), .xiaoha)
+        let state = BMSConnectionPresentation(enabled: true, hasSelection: true, family: .xiaoha,
+            phase: .receiving, hasFreshData: true, lastReadingAge: 2, reason: "")
+        XCTAssertEqual(state.title, "广播电量正常")
+        XCTAssertTrue(state.detail.contains("仅提供电量"))
+        let expired = BMSConnectionPresentation(enabled: true, hasSelection: true, family: .xiaoha,
+            phase: .receiving, hasFreshData: false, lastReadingAge: 7, reason: "等待新广播")
+        XCTAssertEqual(expired.tone, .attention)
+    }
+}

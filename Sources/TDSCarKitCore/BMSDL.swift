@@ -1,1 +1,195 @@
-Ly8gREwgd2lyZSBsYXlvdXQgYWRhcHRlZCBmcm9tIE5pbmVib3RFbmhhbmNlIDJlYjU0YmIgKEFwYWNoZS0yLjApLg0KLy8gU3dpZnQgc2Vzc2lvbiwgdmFsaWRhdGlvbiBhbmQgdGVsZW1ldHJ5IG1hcHBpbmcgYXJlIG1vZGlmaWVkIGZvciBDYXJXaXRoaW4uDQovLyBTZWUgQXBwL0RMLUJNUy1MSUNFTlNFLnR4dC4gTm8gcGFyYW1ldGVyIG9yIHByb3RlY3Rpb24gY29udHJvbCBjb21tYW5kcy4NCmltcG9ydCBGb3VuZGF0aW9uDQojaWYgU1dJRlRfUEFDS0FHRQ0KaW1wb3J0IENURFNDYXJLaXRDcnlwdG8NCiNlbmRpZg0KDQovLy8gQSBuZXcgZXBoZW1lcmFsIGtleSBmb3IgZWFjaCBCTEUgY2hhbm5lbC4gQWxsIGJ1ZmZlcnMgYW5kIHJlcXVlc3RzIGFyZSBib3VuZGVkLg0KZmluYWwgY2xhc3MgQk1TRExTZXNzaW9uIHsNCiAgICBlbnVtIEZhaWx1cmU6IEVycm9yIHsgY2FzZSBjcnlwdG8gfQ0KICAgIHN0cnVjdCBSZXF1ZXN0IHsgbGV0IGZ1bmN0aW9uOiBVSW50ODsgbGV0IHNlcmlhbDogVUludDE2OyBsZXQgc2VudEF0OiBEb3VibGUgfQ0KICAgIHByaXZhdGUgdmFyIHByaXZhdGVLZXk6IFtVSW50OF0gPSBbXQ0KICAgIHByaXZhdGUgdmFyIHB1YmxpY0tleTogW1VJbnQ4XSA9IFtdDQogICAgcHJpdmF0ZSB2YXIgc2hhcmVkOiBbVUludDhdID0gW10NCiAgICBwcml2YXRlIHZhciBzZXJpYWw6IFVJbnQxNiA9IDANCiAgICBwcml2YXRlIHZhciBwZW5kaW5nOiBSZXF1ZXN0Pw0KICAgIHByaXZhdGUgdmFyIGJ1ZmZlcjogW1VJbnQ4XSA9IFtdDQogICAgcHJpdmF0ZSB2YXIgaXNzdWVkOiBEYXRhPw0KICAgIHByaXZhdGUgdmFyIG5leHRBdCA9IDAuMA0KICAgIHByaXZhdGUoc2V0KSB2YXIgZXJyb3I6IFN0cmluZz8NCiAgICBwcml2YXRlKHNldCkgdmFyIGhhbHRlZCA9IGZhbHNlDQogICAgdmFyIGlzQXV0aGVudGljYXRlZDogQm9vbCB7IHNoYXJlZC5jb3VudCA9PSAzMiB9DQogICAgc3RhdGljIGxldCBtYXhpbXVtRnJhbWVCeXRlcyA9IDE1NyAvLyAxMy1ieXRlIGhlYWRlciArIDE0Mi1ieXRlIGZ1bGwgRkMxNyArIGNoZWNrc3VtLg0KICAgIHN0YXRpYyBsZXQgbWF4aW11bVdpcmVCeXRlcyA9IDE2MA0KDQogICAgaW5pdCgpIHt9DQogICAgZGVpbml0IHsNCiAgICAgICAgXyA9IHByaXZhdGVLZXkud2l0aFVuc2FmZU11dGFibGVCeXRlcyB7ICQwLmluaXRpYWxpemVNZW1vcnkoYXM6IFVJbnQ4LnNlbGYsIHJlcGVhdGluZzogMCkgfQ0KICAgICAgICBfID0gc2hhcmVkLndpdGhVbnNhZmVNdXRhYmxlQnl0ZXMgeyAkMC5pbml0aWFsaXplTWVtb3J5KGFzOiBVSW50OC5zZWxmLCByZXBlYXRpbmc6IDApIH0NCiAgICB9DQogICAgc3RhdGljIGZ1bmMga2V5UGFpcihwcml2YXRlS2V5IHN1cHBsaWVkOiBbVUludDhdPyA9IG5pbCkgdGhyb3dzIC0+IChwcml2YXRlS2V5OiBbVUludDhdLCBwdWJsaWNLZXk6IFtVSW50OF0pIHsNCiAgICAgICAgdmFyIHNlY3JldCA9IHN1cHBsaWVkID8/IFtVSW50OF0ocmVwZWF0aW5nOiAwLCBjb3VudDogMzIpDQogICAgICAgIGd1YXJkIHNlY3JldC5jb3VudCA9PSAzMiBlbHNlIHsgdGhyb3cgRmFpbHVyZS5jcnlwdG8gfQ0KICAgICAgICB2YXIgcHViID0gW1VJbnQ4XShyZXBlYXRpbmc6IDAsIGNvdW50OiA2NCkNCiAgICAgICAgbGV0IHN0YXR1cyA9IHN1cHBsaWVkID09IG5pbCA/IHRkc19kbF9tYWtlX2tleSgmc2VjcmV0LCAmcHViKSA6IHRkc19kbF9wdWJsaWNfa2V5KHNlY3JldCwgJnB1YikNCiAgICAgICAgZ3VhcmQgc3RhdHVzID09IDEgZWxzZSB7IHRocm93IEZhaWx1cmUuY3J5cHRvIH0NCiAgICAgICAgcmV0dXJuIChzZWNyZXQsIHB1YikNCiAgICB9DQogICAgc3RhdGljIGZ1bmMgc2VjcmV0KHByaXZhdGVLZXk6IFtVSW50OF0sIHBlZXI6IFtVSW50OF0pIHRocm93cyAtPiBbVUludDhdIHsNCiAgICAgICAgZ3VhcmQgcHJpdmF0ZUtleS5jb3VudCA9PSAzMiwgcGVlci5jb3VudCA9PSA2NCBlbHNlIHsgdGhyb3cgRmFpbHVyZS5jcnlwdG8gfQ0KICAgICAgICB2YXIgcmVzdWx0ID0gW1VJbnQ4XShyZXBlYXRpbmc6IDAsIGNvdW50OiAzMikNCiAgICAgICAgZ3VhcmQgdGRzX2RsX3NoYXJlZF9zZWNyZXQocHJpdmF0ZUtleSwgcGVlciwgJnJlc3VsdCkgPT0gMSwNCiAgICAgICAgICAgICAgcmVzdWx0LmNvbnRhaW5zKHdoZXJlOiB7ICQwICE9IDAgfSkgZWxzZSB7IHRocm93IEZhaWx1cmUuY3J5cHRvIH0NCiAgICAgICAgcmV0dXJuIHJlc3VsdA0KICAgIH0NCiAgICBzdGF0aWMgZnVuYyBjcnlwdChfIGJ5dGVzOiBbVUludDhdLCBzaGFyZWQ6IFtVSW50OF0sIGVuY3J5cHQ6IEJvb2wpIHRocm93cyAtPiBbVUludDhdIHsNCiAgICAgICAgZ3VhcmQgc2hhcmVkLmNvdW50ID09IDMyLCAhYnl0ZXMuaXNFbXB0eSwgYnl0ZXMuY291bnQgPD0gbWF4aW11bVdpcmVCeXRlcyBlbHNlIHsgdGhyb3cgRmFpbHVyZS5jcnlwdG8gfQ0KICAgICAgICB2YXIgaW5wdXQgPSBieXRlcw0KICAgICAgICBpZiBlbmNyeXB0IHsgaW5wdXQgKz0gW1VJbnQ4XShyZXBlYXRpbmc6IDAsIGNvdW50OiAoMTYgLSBpbnB1dC5jb3VudCAlIDE2KSAlIDE2KSB9DQogICAgICAgIGd1YXJkIGlucHV0LmNvdW50ICUgMTYgPT0gMCBlbHNlIHsgdGhyb3cgRmFpbHVyZS5jcnlwdG8gfQ0KICAgICAgICB2YXIgb3V0cHV0ID0gW1VJbnQ4XShyZXBlYXRpbmc6IDAsIGNvdW50OiBpbnB1dC5jb3VudCkNCiAgICAgICAgbGV0IGtleSA9IEFycmF5KHNoYXJlZC5wcmVmaXgoMTYpKSwgaXYgPSBBcnJheShzaGFyZWQuc3VmZml4KDE2KSkNCiAgICAgICAgZ3VhcmQgdGRzX2RsX2Flc19jYmMoZW5jcnlwdCA/IDEgOiAwLCBrZXksIGl2LCBpbnB1dCwgaW5wdXQuY291bnQsICZvdXRwdXQpID09IDAgZWxzZSB7IHRocm93IEZhaWx1cmUuY3J5cHRvIH0NCiAgICAgICAgcmV0dXJuIG91dHB1dA0KICAgIH0NCiAgICBzdGF0aWMgZnVuYyBmcmFtZShmdW5jdGlvbjogVUludDgsIGNvbnRlbnQ6IFtVSW50OF0sIHNlcmlhbDogVUludDE2LCByZXNwb25zZTogQm9vbCA9IGZhbHNlKSAtPiBbVUludDhdIHsNCiAgICAgICAgdmFyIGJ5dGVzOiBbVUludDhdID0gcmVzcG9uc2UgPyBbMHg1YSwgMHhhNSwgMCwgMHg0MF0gOiBbMHhhNSwgMHg1YSwgMCwgMHg0MF0NCiAgICAgICAgZnVuYyBsZShfIG46IEludCkgLT4gW1VJbnQ4XSB7IFtVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IG4pLCBVSW50OCh0cnVuY2F0aW5nSWZOZWVkZWQ6IG4gPj4gOCldIH0NCiAgICAgICAgYnl0ZXMgKz0gW2Z1bmN0aW9uXSArIGxlKEludChzZXJpYWwpKSArIFsxLCAwLCAxLCAwXSArIGxlKGNvbnRlbnQuY291bnQpDQogICAgICAgIGJ5dGVzICs9ICFyZXNwb25zZSAmJiBjb250ZW50LmNvdW50IDw9IDQgPyBBcnJheShjb250ZW50LnJldmVyc2VkKCkpIDogY29udGVudA0KICAgICAgICBieXRlcyArPSBsZShJbnQoYnl0ZXMucmVkdWNlKFVJbnQxNigwKSkgeyAkMCAmKyBVSW50MTYoJDEpIH0pKQ0KICAgICAgICByZXR1cm4gYnl0ZXMNCiAgICB9DQogICAgLy8vIE9ubHkgYSB3ZWxsLWZvcm1lZCBlcGhlbWVyYWwtcHVibGljLWtleSByZXF1ZXN0IGlzIHN0YXRpY2FsbHkgcmVjb2duaXphYmxlLg0KICAgIHN0YXRpYyBmdW5jIHBlcm1pdHNIYW5kc2hha2UoXyBkYXRhOiBEYXRhKSAtPiBCb29sIHsNCiAgICAgICAgbGV0IGIgPSBbVUludDhdKGRhdGEpDQogICAgICAgIGd1YXJkIGIuY291bnQgPT0gNzksIGJbNF0gPT0gMCwgYlswLi48NF0gPT0gWzB4YTUsIDB4NWEsIDAsIDB4NDBdIGVsc2UgeyByZXR1cm4gZmFsc2UgfQ0KICAgICAgICBsZXQgcHViID0gQXJyYXkoYlsxMy4uPDc3XSkNCiAgICAgICAgcmV0dXJuIHRkc19kbF92YWxpZF9wdWJsaWNfa2V5KHB1YikgPT0gMSAmJiBiID09IGZyYW1lKGZ1bmN0aW9uOiAwLCBjb250ZW50OiBwdWIsIHNlcmlhbDogVUludDE2KEJNU0J5dGVzKGIpLmxlMTYoNSkpKQ0KICAgIH0NCiAgICAvLy8gVmFsaWRhdGUgdGhlIGV4YWN0IGlzc3VlZCBmcmFtZSBhZ2FpbiBhdCB0aGUgQkxFIGJvdW5kYXJ5LCBpbmNsdWRpbmcgZW5jcnlwdGVkIEZDMTcuDQogICAgZnVuYyBwZXJtaXRzKF8gZGF0YTogRGF0YSkgLT4gQm9vbCB7DQogICAgICAgIGd1YXJkIGRhdGEgPT0gaXNzdWVkLCBsZXQgcGVuZGluZyBlbHNlIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgaWYgcGVuZGluZy5mdW5jdGlvbiA9PSAwIHsgcmV0dXJuIFNlbGYucGVybWl0c0hhbmRzaGFrZShkYXRhKSB9DQogICAgICAgIGd1YXJkIHBlbmRpbmcuZnVuY3Rpb24gPT0gMHgxNywgaXNBdXRoZW50aWNhdGVkLA0KICAgICAgICAgICAgICBsZXQgcGxhaW4gPSB0cnk/IFNlbGYuY3J5cHQoW1VJbnQ4XShkYXRhKSwgc2hhcmVkOiBzaGFyZWQsIGVuY3J5cHQ6IGZhbHNlKSBlbHNlIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgbGV0IHJlcXVlc3QgPSBTZWxmLmZyYW1lKGZ1bmN0aW9uOiAweDE3LCBjb250ZW50OiBbXSwgc2VyaWFsOiBwZW5kaW5nLnNlcmlhbCkNCiAgICAgICAgcmV0dXJuIHBsYWluID09IHJlcXVlc3QgKyBbVUludDhdKHJlcGVhdGluZzogMCwgY291bnQ6ICgxNiAtIHJlcXVlc3QuY291bnQgJSAxNikgJSAxNikNCiAgICB9DQogICAgZnVuYyBuZXh0UmVxdWVzdChub3c6IERvdWJsZSkgLT4gRGF0YT8gew0KICAgICAgICBndWFyZCAhaGFsdGVkIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgaWYgbGV0IHBlbmRpbmcgew0KICAgICAgICAgICAgZ3VhcmQgbm93IC0gcGVuZGluZy5zZW50QXQgPj0gMyBlbHNlIHsgcmV0dXJuIG5pbCB9DQogICAgICAgICAgICBzZWxmLnBlbmRpbmcgPSBuaWw7IGlzc3VlZCA9IG5pbDsgYnVmZmVyLnJlbW92ZUFsbCgpDQogICAgICAgICAgICBlcnJvciA9IGlzQXV0aGVudGljYXRlZCA/ICJETCDlrp7ml7bor7vlj5botoXml7YiIDogIkRMIOacrOWcsOaPoeaJi+i2heaXtiINCiAgICAgICAgfQ0KICAgICAgICBndWFyZCBub3cgPj0gbmV4dEF0IGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgZG8gew0KICAgICAgICAgICAgaWYgcHJpdmF0ZUtleS5pc0VtcHR5IHsNCiAgICAgICAgICAgICAgICBsZXQgcGFpciA9IHRyeSBTZWxmLmtleVBhaXIoKTsgcHJpdmF0ZUtleSA9IHBhaXIucHJpdmF0ZUtleTsgcHVibGljS2V5ID0gcGFpci5wdWJsaWNLZXkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHNlcmlhbCAmKz0gMQ0KICAgICAgICAgICAgbGV0IGZjOiBVSW50OCA9IGlzQXV0aGVudGljYXRlZCA/IDB4MTcgOiAwDQogICAgICAgICAgICB2YXIgYnl0ZXMgPSBTZWxmLmZyYW1lKGZ1bmN0aW9uOiBmYywgY29udGVudDogZmMgPT0gMCA/IHB1YmxpY0tleSA6IFtdLCBzZXJpYWw6IHNlcmlhbCkNCiAgICAgICAgICAgIGlmIGZjICE9IDAgeyBieXRlcyA9IHRyeSBTZWxmLmNyeXB0KGJ5dGVzLCBzaGFyZWQ6IHNoYXJlZCwgZW5jcnlwdDogdHJ1ZSkgfQ0KICAgICAgICAgICAgcGVuZGluZyA9IFJlcXVlc3QoZnVuY3Rpb246IGZjLCBzZXJpYWw6IHNlcmlhbCwgc2VudEF0OiBub3cpDQogICAgICAgICAgICBpc3N1ZWQgPSBEYXRhKGJ5dGVzKTsgYnVmZmVyLnJlbW92ZUFsbChrZWVwaW5nQ2FwYWNpdHk6IHRydWUpDQogICAgICAgICAgICByZXR1cm4gaXNzdWVkDQogICAgICAgIH0gY2F0Y2ggew0KICAgICAgICAgICAgc2VsZi5lcnJvciA9ICJETCDliqDlr4bkvJror53liJ3lp4vljJblpLHotKXvvIzor7fph43or5Xov57mjqUiOyBoYWx0ZWQgPSB0cnVlOyByZXR1cm4gbmlsDQogICAgICAgIH0NCiAgICB9DQogICAgZnVuYyBhcHBlbmQoXyBkYXRhOiBEYXRhLCBub3c6IERvdWJsZSkgLT4gW0FOVEJNU1JlYWRpbmddIHsNCiAgICAgICAgZ3VhcmQgIWhhbHRlZCwgbGV0IHJlcXVlc3QgPSBwZW5kaW5nLCBub3cgPj0gcmVxdWVzdC5zZW50QXQsIG5vdyAtIHJlcXVlc3Quc2VudEF0IDwgMyBlbHNlIHsgcmV0dXJuIFtdIH0NCiAgICAgICAgdmFyIHJlYWRpbmdzOiBbQU5UQk1TUmVhZGluZ10gPSBbXQ0KICAgICAgICAvLyBEcmFpbiBjb21wbGV0ZSBmcmFtZXMgYmVmb3JlIHJlYWRpbmcgdGhlIG5leHQgYnl0ZTsgaGFuZGxlcyBmcmFnbWVudGF0aW9uIGFuZCBjb2FsZXNjaW5nLg0KICAgICAgICBmb3IgYnl0ZSBpbiBkYXRhLnByZWZpeCg0MDk2KSB7DQogICAgICAgICAgICBpZiBidWZmZXIuY291bnQgPj0gU2VsZi5tYXhpbXVtV2lyZUJ5dGVzIHsgYnVmZmVyLnJlbW92ZUFsbCgpOyBlcnJvciA9ICJETCDlm57lpI3otoXlh7rplb/luqbkuIrpmZAiIH0NCiAgICAgICAgICAgIGJ1ZmZlci5hcHBlbmQoYnl0ZSkNCiAgICAgICAgICAgIHdoaWxlIGxldCBmcmFtZSA9IHRha2VGcmFtZSgpIHsNCiAgICAgICAgICAgICAgICBsZXQgZCA9IEJNU0J5dGVzKGZyYW1lKQ0KICAgICAgICAgICAgICAgIGd1YXJkIGxldCBjdXJyZW50ID0gcGVuZGluZywgZnJhbWVbNF0gPT0gY3VycmVudC5mdW5jdGlvbiwgZC5sZTE2KDUpID09IEludChjdXJyZW50LnNlcmlhbCksDQogICAgICAgICAgICAgICAgICAgICAgZC5sZTE2KDcpID09IDEsIGQubGUxNig5KSA9PSAxIGVsc2UgeyBjb250aW51ZSB9DQogICAgICAgICAgICAgICAgbGV0IGNvbnRlbnQgPSBBcnJheShmcmFtZVsxMy4uPChmcmFtZS5jb3VudCAtIDIpXSkNCiAgICAgICAgICAgICAgICBpZiBjdXJyZW50LmZ1bmN0aW9uID09IDAgew0KICAgICAgICAgICAgICAgICAgICBkbyB7DQogICAgICAgICAgICAgICAgICAgICAgICBzaGFyZWQgPSB0cnkgU2VsZi5zZWNyZXQocHJpdmF0ZUtleTogcHJpdmF0ZUtleSwgcGVlcjogY29udGVudCkNCiAgICAgICAgICAgICAgICAgICAgICAgIF8gPSBwcml2YXRlS2V5LndpdGhVbnNhZmVNdXRhYmxlQnl0ZXMgeyAkMC5pbml0aWFsaXplTWVtb3J5KGFzOiBVSW50OC5zZWxmLCByZXBlYXRpbmc6IDApIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIHBlbmRpbmcgPSBuaWw7IGlzc3VlZCA9IG5pbDsgZXJyb3IgPSBuaWw7IG5leHRBdCA9IG5vdw0KICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIHsgc2VsZi5lcnJvciA9ICJETCDmj6HmiYvlhazpkqXml6DmlYjvvIznrYnlvoXmnInmlYjlm57lpI0iIH0NCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgbGV0IHZhbHVlID0gU2VsZi5kZWNvZGUoY29udGVudCkgew0KICAgICAgICAgICAgICAgICAgICByZWFkaW5ncy5hcHBlbmQodmFsdWUpOyBwZW5kaW5nID0gbmlsOyBpc3N1ZWQgPSBuaWw7IGVycm9yID0gbmlsOyBuZXh0QXQgPSBub3cgKyAxDQogICAgICAgICAgICAgICAgfSBlbHNlIHsgZXJyb3IgPSAiREwg5a6e5pe25pWw5o2u5biD5bGA5oiW6IyD5Zu05LiN5Yy56YWNIiB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHJlYWRpbmdzDQogICAgfQ0KICAgIHByaXZhdGUgZnVuYyB0YWtlRnJhbWUoKSAtPiBbVUludDhdPyB7DQogICAgICAgIGxldCBlbmNyeXB0ZWQgPSBpc0F1dGhlbnRpY2F0ZWQNCiAgICAgICAgaWYgZW5jcnlwdGVkICYmIChidWZmZXIuY291bnQgPCAxNiB8fCBidWZmZXIuY291bnQgJSAxNiAhPSAwKSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBndWFyZCBsZXQgcGxhaW4gPSBlbmNyeXB0ZWQgPyAodHJ5PyBTZWxmLmNyeXB0KGJ1ZmZlciwgc2hhcmVkOiBzaGFyZWQsIGVuY3J5cHQ6IGZhbHNlKSkgOiBidWZmZXIgZWxzZSB7DQogICAgICAgICAgICBidWZmZXIucmVtb3ZlQWxsKCk7IGVycm9yID0gIkRMIOWbnuWkjeino+WvhuWksei0pSI7IHJldHVybiBuaWwNCiAgICAgICAgfQ0KICAgICAgICBndWFyZCBwbGFpbi5jb3VudCA+PSA0IGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgZ3VhcmQgcGxhaW5bMC4uPDRdID09IFsweDVhLCAweGE1LCAwLCAweDQwXSBlbHNlIHsNCiAgICAgICAgICAgIGlmIGVuY3J5cHRlZCB7IGJ1ZmZlci5yZW1vdmVGaXJzdCgxNikgfSBlbHNlIHsgYnVmZmVyLnJlbW92ZUZpcnN0KCkgfQ0KICAgICAgICAgICAgcmV0dXJuIHRha2VGcmFtZSgpDQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgcGxhaW4uY291bnQgPj0gMTMgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBsZXQgbGVuZ3RoID0gMTUgKyBCTVNCeXRlcyhwbGFpbikubGUxNigxMSkNCiAgICAgICAgZ3VhcmQgbGVuZ3RoIDw9IFNlbGYubWF4aW11bUZyYW1lQnl0ZXMgZWxzZSB7DQogICAgICAgICAgICBidWZmZXIucmVtb3ZlQWxsKCk7IGVycm9yID0gIkRMIOWbnuWkjemVv+W6puaXoOaViCI7IHJldHVybiBuaWwNCiAgICAgICAgfQ0KICAgICAgICBsZXQgd2lyZUxlbmd0aCA9IGVuY3J5cHRlZCA/IChsZW5ndGggKyAxNSkgLyAxNiAqIDE2IDogbGVuZ3RoDQogICAgICAgIGd1YXJkIHBsYWluLmNvdW50ID49IHdpcmVMZW5ndGggZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBsZXQgZnJhbWUgPSBBcnJheShwbGFpbi5wcmVmaXgobGVuZ3RoKSkNCiAgICAgICAgYnVmZmVyLnJlbW92ZUZpcnN0KHdpcmVMZW5ndGgpDQogICAgICAgIGd1YXJkIEJNU0J5dGVzKGZyYW1lKS5sZTE2KGxlbmd0aCAtIDIpID09IEludChmcmFtZS5kcm9wTGFzdCgyKS5yZWR1Y2UoVUludDE2KDApKSB7ICQwICYrIFVJbnQxNigkMSkgfSksDQogICAgICAgICAgICAgICFlbmNyeXB0ZWQgfHwgcGxhaW5bbGVuZ3RoLi48d2lyZUxlbmd0aF0uYWxsU2F0aXNmeSh7ICQwID09IDAgfSkgZWxzZSB7DQogICAgICAgICAgICBlcnJvciA9ICJETCDlm57lpI3moKHpqozlpLHotKUiOyByZXR1cm4gbmlsDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIGZyYW1lDQogICAgfQ0KICAgIHN0YXRpYyBmdW5jIGRlY29kZShfIGJ5dGVzOiBbVUludDhdKSAtPiBBTlRCTVNSZWFkaW5nPyB7DQogICAgICAgIGd1YXJkICg0Ni4uLjE0MikuY29udGFpbnMoYnl0ZXMuY291bnQpIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgLy8gVGhlIGZ1bGwgbGF5b3V0IHByZWZpeGVzIHRoZSBzYW1lIGJhc2ljIGJsb2NrIHdpdGggYSBmaXhlZCAzMi1ieXRlIG5hbWUuDQogICAgICAgIGxldCBuYW1lUHJlZml4ID0gYnl0ZXMucHJlZml4KDMyKQ0KICAgICAgICBsZXQgbmFtZWQgPSBieXRlcy5jb3VudCA+PSA3OCAmJiAoMzIuLi4xMjYpLmNvbnRhaW5zKGJ5dGVzWzBdKSAmJiBuYW1lUHJlZml4LmFsbFNhdGlzZnkgeyAkMCA9PSAwIHx8ICgzMi4uLjEyNikuY29udGFpbnMoJDApIH0NCiAgICAgICAgbGV0IGZ1bGwgPSBieXRlcy5jb3VudCA9PSAxNDIgfHwgbmFtZWQNCiAgICAgICAgbGV0IG9mZnNldCA9IGZ1bGwgPyAzMiA6IDAsIGJhc2UgPSBmdWxsID8gNzggOiA0Ng0KICAgICAgICBndWFyZCBieXRlcy5jb3VudCA+PSBiYXNlIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgbGV0IGQgPSBCTVNCeXRlcyhieXRlcyksIGNlbGxzID0gZC51OChvZmZzZXQgKyAxKSwgc2Vuc29ycyA9IGQudTgob2Zmc2V0ICsgMjApDQogICAgICAgIGd1YXJkICgxLi4uMzIpLmNvbnRhaW5zKGNlbGxzKSwgc2Vuc29ycyA8PSA5LCBieXRlcy5jb3VudCA+PSBiYXNlICsgY2VsbHMgKiAyIGVsc2UgeyByZXR1cm4gbmlsIH0NCiAgICAgICAgbGV0IHZvbHRhZ2UgPSBEb3VibGUoZC5sZTE2KG9mZnNldCArIDEwKSkgLyAxMA0KICAgICAgICBndWFyZCB2b2x0YWdlIDw9IDY1MCBlbHNlIHsgcmV0dXJuIG5pbCB9DQogICAgICAgIHZhciB2ID0gQk1TVmFsdWVzKCkNCiAgICAgICAgdi52b2x0YWdlID0gdm9sdGFnZTsgdi5jdXJyZW50ID0gRG91YmxlKGQubGkxNihvZmZzZXQgKyAxMikpIC8gMTA7IHYucG93ZXIgPSBkLmxpMzIob2Zmc2V0ICsgMTQpDQogICAgICAgIGxldCBzb2MgPSBkLmxlMTYob2Zmc2V0ICsgMTgpOyB2LnNvYyA9IHNvYyA8PSAxMDAgPyBzb2MgOiBuaWwNCiAgICAgICAgbGV0IGNhcGFjaXR5ID0gZC5sZTMyKG9mZnNldCArIDIpLCByZW1haW5pbmcgPSBkLmxlMzIob2Zmc2V0ICsgNikNCiAgICAgICAgdi5jYXBhY2l0eSA9IGNhcGFjaXR5ICE9IFVJbnQzMi5tYXggPyBEb3VibGUoY2FwYWNpdHkpIC8gMTAgOiBuaWwNCiAgICAgICAgdi5yZW1haW5pbmcgPSByZW1haW5pbmcgIT0gVUludDMyLm1heCA/IERvdWJsZShyZW1haW5pbmcpIC8gMTAgOiBuaWwNCiAgICAgICAgLy8gREwncyBuYXRpdmUgY29udmVudGlvbiBpcyBkaXNjaGFyZ2UtcG9zaXRpdmU7IHRoZSBjb21tb24gc3RhdGUgbGFiZWwgdXNlcyBBTlQgY29kZXMuDQogICAgICAgIHYuc3RhdGUgPSAodi5jdXJyZW50ID8/IDApIDwgLTAuMDUgPyAyIDogKHYuY3VycmVudCA/PyAwKSA+IDAuMDUgPyA0IDogMQ0KICAgICAgICB2LmNlbGxzID0gKDAuLjxjZWxscykubWFwIHsgaW5kZXggLT4gRG91YmxlPyBpbg0KICAgICAgICAgICAgbGV0IHJhdyA9IGQubGUxNihiYXNlICsgaW5kZXggKiAyKQ0KICAgICAgICAgICAgZ3VhcmQgcmF3ICE9IDAsIHJhdyAhPSAweGZmZmYgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICAgICAgbGV0IG12ID0gcmF3ID4gMTAwMDAgPyAoRG91YmxlKHJhdykgLyAxMy40KS5yb3VuZGVkKCkgOiBEb3VibGUocmF3KQ0KICAgICAgICAgICAgcmV0dXJuICg1MDAuLi42MDAwKS5jb250YWlucyhtdikgPyBtdiAvIDEwMDAgOiBuaWwNCiAgICAgICAgfQ0KICAgICAgICB2LnRlbXBlcmF0dXJlcyA9ICgwLi48c2Vuc29ycykubWFwIHsgaW5kZXggLT4gRG91YmxlPyBpbg0KICAgICAgICAgICAgbGV0IHJhdyA9IEludChJbnQ4KGJpdFBhdHRlcm46IGJ5dGVzW29mZnNldCArIDIxICsgaW5kZXhdKSkNCiAgICAgICAgICAgIHJldHVybiAoLTUwLi4uMTIwKS5jb250YWlucyhyYXcpID8gRG91YmxlKHJhdykgOiBuaWwNCiAgICAgICAgfQ0KICAgICAgICB2LmRldGFpbHMgPSBbIuWNj+iuriI6IGZ1bGwgPyAiREwgRkMxNyDlrozmlbQiIDogIkRMIEZDMTcg57K+566AIiwgIuS4suaVsCI6IFN0cmluZyhjZWxscyksDQogICAgICAgICAgICAgICAgICAgICAi55S15rWB5pa55ZCRIjogIuato+WAvOaUvueUteOAgei0n+WAvOWFheeUtSIsICJNT1Mg5Y6f5aeL54q25oCBIjogU3RyaW5nKGZvcm1hdDogIjB4JTAyWCIsIGJ5dGVzW29mZnNldF0pXQ0KICAgICAgICBpZiBmdWxsIHsNCiAgICAgICAgICAgIGxldCBuYW1lID0gZC50ZXh0KDAsIDMyKTsgaWYgIW5hbWUuaXNFbXB0eSB7IHYuZGV0YWlsc1si6K6+5aSH5ZCN56ewIl0gPSBuYW1lIH0NCiAgICAgICAgICAgIGxldCBkZWx0YSA9IGQubGUxNig2OCk7IGlmIGRlbHRhICE9IDB4ZmZmZiwgZGVsdGEgPD0gNTUwMCB7IHYuZGVsdGEgPSBEb3VibGUoZGVsdGEpIC8gMTAwMCB9DQogICAgICAgICAgICBsZXQgY3ljbGVzID0gZC5sZTMyKDc0KTsgaWYgY3ljbGVzICE9IFVJbnQzMi5tYXggeyB2LmRldGFpbHNbIuW+queOr+asoeaVsCJdID0gU3RyaW5nKGN5Y2xlcykgfQ0KICAgICAgICAgICAgbGV0IGN5Y2xlQWggPSBkLmxlMzIoNzApOyBpZiBjeWNsZUFoICE9IFVJbnQzMi5tYXggeyB2LmRldGFpbHNbIuW+queOr+WuuemHjyJdID0gU3RyaW5nKGZvcm1hdDogIiUuMWYgQWgiLCBEb3VibGUoY3ljbGVBaCkgLyAxMCkgfQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiB2LnJlYWRpbmcoLmRsKQ0KICAgIH0NCn0NCg==
+// DL wire layout adapted from NinebotEnhance 2eb54bb (Apache-2.0).
+// Swift session, validation and telemetry mapping are modified for CarWithin.
+// See App/DL-BMS-LICENSE.txt. No parameter or protection control commands.
+import Foundation
+#if SWIFT_PACKAGE
+import CTDSCarKitCrypto
+#endif
+
+/// A new ephemeral key for each BLE channel. All buffers and requests are bounded.
+final class BMSDLSession {
+    enum Failure: Error { case crypto }
+    struct Request { let function: UInt8; let serial: UInt16; let sentAt: Double }
+    private var privateKey: [UInt8] = []
+    private var publicKey: [UInt8] = []
+    private var shared: [UInt8] = []
+    private var serial: UInt16 = 0
+    private var pending: Request?
+    private var buffer: [UInt8] = []
+    private var issued: Data?
+    private var nextAt = 0.0
+    private(set) var error: String?
+    private(set) var halted = false
+    var isAuthenticated: Bool { shared.count == 32 }
+    static let maximumFrameBytes = 157 // 13-byte header + 142-byte full FC17 + checksum.
+    static let maximumWireBytes = 160
+
+    init() {}
+    deinit {
+        _ = privateKey.withUnsafeMutableBytes { $0.initializeMemory(as: UInt8.self, repeating: 0) }
+        _ = shared.withUnsafeMutableBytes { $0.initializeMemory(as: UInt8.self, repeating: 0) }
+    }
+    static func keyPair(privateKey supplied: [UInt8]? = nil) throws -> (privateKey: [UInt8], publicKey: [UInt8]) {
+        var secret = supplied ?? [UInt8](repeating: 0, count: 32)
+        guard secret.count == 32 else { throw Failure.crypto }
+        var pub = [UInt8](repeating: 0, count: 64)
+        let status = supplied == nil ? tds_dl_make_key(&secret, &pub) : tds_dl_public_key(secret, &pub)
+        guard status == 1 else { throw Failure.crypto }
+        return (secret, pub)
+    }
+    static func secret(privateKey: [UInt8], peer: [UInt8]) throws -> [UInt8] {
+        guard privateKey.count == 32, peer.count == 64 else { throw Failure.crypto }
+        var result = [UInt8](repeating: 0, count: 32)
+        guard tds_dl_shared_secret(privateKey, peer, &result) == 1,
+              result.contains(where: { $0 != 0 }) else { throw Failure.crypto }
+        return result
+    }
+    static func crypt(_ bytes: [UInt8], shared: [UInt8], encrypt: Bool) throws -> [UInt8] {
+        guard shared.count == 32, !bytes.isEmpty, bytes.count <= maximumWireBytes else { throw Failure.crypto }
+        var input = bytes
+        if encrypt { input += [UInt8](repeating: 0, count: (16 - input.count % 16) % 16) }
+        guard input.count % 16 == 0 else { throw Failure.crypto }
+        var output = [UInt8](repeating: 0, count: input.count)
+        let key = Array(shared.prefix(16)), iv = Array(shared.suffix(16))
+        guard tds_dl_aes_cbc(encrypt ? 1 : 0, key, iv, input, input.count, &output) == 0 else { throw Failure.crypto }
+        return output
+    }
+    static func frame(function: UInt8, content: [UInt8], serial: UInt16, response: Bool = false) -> [UInt8] {
+        var bytes: [UInt8] = response ? [0x5a, 0xa5, 0, 0x40] : [0xa5, 0x5a, 0, 0x40]
+        func le(_ n: Int) -> [UInt8] { [UInt8(truncatingIfNeeded: n), UInt8(truncatingIfNeeded: n >> 8)] }
+        bytes += [function] + le(Int(serial)) + [1, 0, 1, 0] + le(content.count)
+        bytes += !response && content.count <= 4 ? Array(content.reversed()) : content
+        bytes += le(Int(bytes.reduce(UInt16(0)) { $0 &+ UInt16($1) }))
+        return bytes
+    }
+    /// Only a well-formed ephemeral-public-key request is statically recognizable.
+    static func permitsHandshake(_ data: Data) -> Bool {
+        let b = [UInt8](data)
+        guard b.count == 79, b[4] == 0, b[0..<4] == [0xa5, 0x5a, 0, 0x40] else { return false }
+        let pub = Array(b[13..<77])
+        return tds_dl_valid_public_key(pub) == 1 && b == frame(function: 0, content: pub, serial: UInt16(BMSBytes(b).le16(5)))
+    }
+    /// Validate the exact issued frame again at the BLE boundary, including encrypted FC17.
+    func permits(_ data: Data) -> Bool {
+        guard data == issued, let pending else { return false }
+        if pending.function == 0 { return Self.permitsHandshake(data) }
+        guard pending.function == 0x17, isAuthenticated,
+              let plain = try? Self.crypt([UInt8](data), shared: shared, encrypt: false) else { return false }
+        let request = Self.frame(function: 0x17, content: [], serial: pending.serial)
+        return plain == request + [UInt8](repeating: 0, count: (16 - request.count % 16) % 16)
+    }
+    func nextRequest(now: Double) -> Data? {
+        guard !halted else { return nil }
+        if let pending {
+            guard now - pending.sentAt >= 3 else { return nil }
+            self.pending = nil; issued = nil; buffer.removeAll()
+            error = isAuthenticated ? "DL 实时读取超时" : "DL 本地握手超时"
+        }
+        guard now >= nextAt else { return nil }
+        do {
+            if privateKey.isEmpty {
+                let pair = try Self.keyPair(); privateKey = pair.privateKey; publicKey = pair.publicKey
+            }
+            serial &+= 1
+            let fc: UInt8 = isAuthenticated ? 0x17 : 0
+            var bytes = Self.frame(function: fc, content: fc == 0 ? publicKey : [], serial: serial)
+            if fc != 0 { bytes = try Self.crypt(bytes, shared: shared, encrypt: true) }
+            pending = Request(function: fc, serial: serial, sentAt: now)
+            issued = Data(bytes); buffer.removeAll(keepingCapacity: true)
+            return issued
+        } catch {
+            self.error = "DL 加密会话初始化失败，请重试连接"; halted = true; return nil
+        }
+    }
+    func append(_ data: Data, now: Double) -> [ANTBMSReading] {
+        guard !halted, let request = pending, now >= request.sentAt, now - request.sentAt < 3 else { return [] }
+        var readings: [ANTBMSReading] = []
+        // Drain complete frames before reading the next byte; handles fragmentation and coalescing.
+        for byte in data.prefix(4096) {
+            if buffer.count >= Self.maximumWireBytes { buffer.removeAll(); error = "DL 回复超出长度上限" }
+            buffer.append(byte)
+            while let frame = takeFrame() {
+                let d = BMSBytes(frame)
+                guard let current = pending, frame[4] == current.function, d.le16(5) == Int(current.serial),
+                      d.le16(7) == 1, d.le16(9) == 1 else { continue }
+                let content = Array(frame[13..<(frame.count - 2)])
+                if current.function == 0 {
+                    do {
+                        shared = try Self.secret(privateKey: privateKey, peer: content)
+                        _ = privateKey.withUnsafeMutableBytes { $0.initializeMemory(as: UInt8.self, repeating: 0) }
+                        pending = nil; issued = nil; error = nil; nextAt = now
+                    } catch { self.error = "DL 握手公钥无效，等待有效回复" }
+                } else if let value = Self.decode(content) {
+                    readings.append(value); pending = nil; issued = nil; error = nil; nextAt = now + 1
+                } else { error = "DL 实时数据布局或范围不匹配" }
+            }
+        }
+        return readings
+    }
+    private func takeFrame() -> [UInt8]? {
+        let encrypted = isAuthenticated
+        if encrypted && (buffer.count < 16 || buffer.count % 16 != 0) { return nil }
+        guard let plain = encrypted ? (try? Self.crypt(buffer, shared: shared, encrypt: false)) : buffer else {
+            buffer.removeAll(); error = "DL 回复解密失败"; return nil
+        }
+        guard plain.count >= 4 else { return nil }
+        guard plain[0..<4] == [0x5a, 0xa5, 0, 0x40] else {
+            if encrypted { buffer.removeFirst(16) } else { buffer.removeFirst() }
+            return takeFrame()
+        }
+        guard plain.count >= 13 else { return nil }
+        let length = 15 + BMSBytes(plain).le16(11)
+        guard length <= Self.maximumFrameBytes else {
+            buffer.removeAll(); error = "DL 回复长度无效"; return nil
+        }
+        let wireLength = encrypted ? (length + 15) / 16 * 16 : length
+        guard plain.count >= wireLength else { return nil }
+        let frame = Array(plain.prefix(length))
+        buffer.removeFirst(wireLength)
+        guard BMSBytes(frame).le16(length - 2) == Int(frame.dropLast(2).reduce(UInt16(0)) { $0 &+ UInt16($1) }),
+              !encrypted || plain[length..<wireLength].allSatisfy({ $0 == 0 }) else {
+            error = "DL 回复校验失败"; return nil
+        }
+        return frame
+    }
+    static func decode(_ bytes: [UInt8]) -> ANTBMSReading? {
+        guard (46...142).contains(bytes.count) else { return nil }
+        // The full layout prefixes the same basic block with a fixed 32-byte name.
+        let namePrefix = bytes.prefix(32)
+        let named = bytes.count >= 78 && (32...126).contains(bytes[0]) && namePrefix.allSatisfy { $0 == 0 || (32...126).contains($0) }
+        let full = bytes.count == 142 || named
+        let offset = full ? 32 : 0, base = full ? 78 : 46
+        guard bytes.count >= base else { return nil }
+        let d = BMSBytes(bytes), cells = d.u8(offset + 1), sensors = d.u8(offset + 20)
+        guard (1...32).contains(cells), sensors <= 9, bytes.count >= base + cells * 2 else { return nil }
+        let voltage = Double(d.le16(offset + 10)) / 10
+        guard voltage <= 650 else { return nil }
+        var v = BMSValues()
+        v.voltage = voltage; v.current = Double(d.li16(offset + 12)) / 10; v.power = d.li32(offset + 14)
+        let soc = d.le16(offset + 18); v.soc = soc <= 100 ? soc : nil
+        let capacity = d.le32(offset + 2), remaining = d.le32(offset + 6)
+        v.capacity = capacity != UInt32.max ? Double(capacity) / 10 : nil
+        v.remaining = remaining != UInt32.max ? Double(remaining) / 10 : nil
+        // DL's native convention is discharge-positive; the common state label uses ANT codes.
+        v.state = (v.current ?? 0) < -0.05 ? 2 : (v.current ?? 0) > 0.05 ? 4 : 1
+        v.cells = (0..<cells).map { index -> Double? in
+            let raw = d.le16(base + index * 2)
+            guard raw != 0, raw != 0xffff else { return nil }
+            let mv = raw > 10000 ? (Double(raw) / 13.4).rounded() : Double(raw)
+            return (500...6000).contains(mv) ? mv / 1000 : nil
+        }
+        v.temperatures = (0..<sensors).map { index -> Double? in
+            let raw = Int(Int8(bitPattern: bytes[offset + 21 + index]))
+            return (-50...120).contains(raw) ? Double(raw) : nil
+        }
+        v.details = ["协议": full ? "DL FC17 完整" : "DL FC17 精简", "串数": String(cells),
+                     "电流方向": "正值放电、负值充电", "MOS 原始状态": String(format: "0x%02X", bytes[offset])]
+        if full {
+            let name = d.text(0, 32); if !name.isEmpty { v.details["设备名称"] = name }
+            let delta = d.le16(68); if delta != 0xffff, delta <= 5500 { v.delta = Double(delta) / 1000 }
+            let cycles = d.le32(74); if cycles != UInt32.max { v.details["循环次数"] = String(cycles) }
+            let cycleAh = d.le32(70); if cycleAh != UInt32.max { v.details["循环容量"] = String(format: "%.1f Ah", Double(cycleAh) / 10) }
+        }
+        return v.reading(.dl)
+    }
+}

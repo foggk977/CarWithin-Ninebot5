@@ -1,1 +1,28 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIEJMRSBmcmFtZXMgdXNlIGEgYmlnLWVuZGlhbiB1MTYgdHlwZSBhbmQgdTMyIE9QQUNLIHBheWxvYWQgc2l6ZS4NCnB1YmxpYyBzdHJ1Y3QgQkxFRnJhbWU6IEVxdWF0YWJsZSB7DQogICAgcHVibGljIGxldCB0eXBlOiBVSW50MTYNCiAgICBwdWJsaWMgbGV0IHBheWxvYWQ6IERhdGENCiAgICBwdWJsaWMgaW5pdCh0eXBlOiBVSW50MTYsIHBheWxvYWQ6IERhdGEpIHsgc2VsZi50eXBlID0gdHlwZTsgc2VsZi5wYXlsb2FkID0gcGF5bG9hZCB9DQogICAgcHVibGljIGZ1bmMgZW5jb2RlZCgpIHRocm93cyAtPiBEYXRhIHsNCiAgICAgICAgZ3VhcmQgcGF5bG9hZC5jb3VudCA8PSA2NTUzNiBlbHNlIHsgdGhyb3cgUHJvdG9jb2xFcnJvci5saW1pdEV4Y2VlZGVkKCJCTEUgY29udHJvbCBwYXlsb2FkIikgfQ0KICAgICAgICB2YXIgZGF0YSA9IERhdGEoKTsgZGF0YS5wdXRCRTE2KHR5cGUpOyBkYXRhLnB1dEJFMzIoVUludDMyKHBheWxvYWQuY291bnQpKTsgZGF0YS5hcHBlbmQocGF5bG9hZCk7IHJldHVybiBkYXRhDQogICAgfQ0KfQ0KcHVibGljIHN0cnVjdCBCTEVGcmFtZVBhcnNlciB7DQogICAgcHJpdmF0ZSB2YXIgYnVmZmVyID0gRGF0YSgpDQogICAgcHVibGljIGluaXQoKSB7fQ0KICAgIHB1YmxpYyBtdXRhdGluZyBmdW5jIGFwcGVuZChfIGRhdGE6IERhdGEpIHRocm93cyAtPiBbQkxFRnJhbWVdIHsNCiAgICAgICAgZ3VhcmQgYnVmZmVyLmNvdW50ICsgZGF0YS5jb3VudCA8PSAxMzEwODQgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubGltaXRFeGNlZWRlZCgiQkxFIGlucHV0IGJ1ZmZlciIpIH0NCiAgICAgICAgYnVmZmVyLmFwcGVuZChkYXRhKTsgdmFyIGZyYW1lczogW0JMRUZyYW1lXSA9IFtdDQogICAgICAgIHdoaWxlIGJ1ZmZlci5jb3VudCA+PSA2IHsNCiAgICAgICAgICAgIGxldCBsZW5ndGggPSBJbnQoYnVmZmVyLmJlMzIoMikpDQogICAgICAgICAgICBndWFyZCBsZW5ndGggPD0gNjU1MzYgZWxzZSB7IHRocm93IFByb3RvY29sRXJyb3IubGltaXRFeGNlZWRlZCgiQkxFIGNvbnRyb2wgcGF5bG9hZCIpIH0NCiAgICAgICAgICAgIGd1YXJkIGJ1ZmZlci5jb3VudCA+PSBsZW5ndGggKyA2IGVsc2UgeyBicmVhayB9DQogICAgICAgICAgICBmcmFtZXMuYXBwZW5kKEJMRUZyYW1lKHR5cGU6IGJ1ZmZlci5iZTE2KDApLCBwYXlsb2FkOiBEYXRhKGJ1ZmZlci5kcm9wRmlyc3QoNikucHJlZml4KGxlbmd0aCkpKSkNCiAgICAgICAgICAgIGJ1ZmZlciA9IERhdGEoYnVmZmVyLmRyb3BGaXJzdChsZW5ndGggKyA2KSkNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gZnJhbWVzDQogICAgfQ0KfQ0K
+import Foundation
+
+/// BLE frames use a big-endian u16 type and u32 OPACK payload size.
+public struct BLEFrame: Equatable {
+    public let type: UInt16
+    public let payload: Data
+    public init(type: UInt16, payload: Data) { self.type = type; self.payload = payload }
+    public func encoded() throws -> Data {
+        guard payload.count <= 65536 else { throw ProtocolError.limitExceeded("BLE control payload") }
+        var data = Data(); data.putBE16(type); data.putBE32(UInt32(payload.count)); data.append(payload); return data
+    }
+}
+public struct BLEFrameParser {
+    private var buffer = Data()
+    public init() {}
+    public mutating func append(_ data: Data) throws -> [BLEFrame] {
+        guard buffer.count + data.count <= 131084 else { throw ProtocolError.limitExceeded("BLE input buffer") }
+        buffer.append(data); var frames: [BLEFrame] = []
+        while buffer.count >= 6 {
+            let length = Int(buffer.be32(2))
+            guard length <= 65536 else { throw ProtocolError.limitExceeded("BLE control payload") }
+            guard buffer.count >= length + 6 else { break }
+            frames.append(BLEFrame(type: buffer.be16(0), payload: Data(buffer.dropFirst(6).prefix(length))))
+            buffer = Data(buffer.dropFirst(length + 6))
+        }
+        return frames
+    }
+}

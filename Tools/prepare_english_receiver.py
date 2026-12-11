@@ -1,1 +1,19 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMw0KIiIiUmVnZW5lcmF0ZSB0aGUgRW5nbGlzaCByZWNlaXZlciBmcm9tIHRoZSBDaGluZXNlIHBsYXllciBhbmQgcmV2aWV3ZWQgdHJhbnNsYXRpb24gdGFibGUuIiIiDQppbXBvcnQganNvbixyZQ0KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoDQpyb290PVBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdDQpyb3dzPWpzb24ubG9hZHMoKHJvb3QvJ2RvY3MvbG9jYWxpemF0aW9uL2VuL3RyYW5zbGF0aW9ucy5qc29uJykucmVhZF90ZXh0KCkpWydlbnRyaWVzJ10NCnM9KHJvb3QvJ0FwcC9Ccm93c2VyUmVjZWl2ZXJQYWdlLnN3aWZ0JykucmVhZF90ZXh0KCkuc3BsaXQoJyMiIiInLDEpWzFdLnNwbGl0KCciIiIjJywxKVswXS5zdHJpcCgpDQpyZXBsYWNlbWVudHM9e30NCmZvciByIGluIHJvd3M6DQogaWYgclsnc2NvcGUnXSE9J2Jyb3dzZXInOmNvbnRpbnVlDQogenM9cmUuc3BsaXQocidce1xkK1x9JyxyWyd6aCddKTtlcz1yZS5zcGxpdChyJ1x7XGQrXH0nLHJbJ2VuJ10pDQogYXNzZXJ0IGxlbih6cyk9PWxlbihlcykNCiBmb3IgeixlIGluIHppcCh6cyxlcyk6DQogIGlmIHJlLnNlYXJjaCgnW1x1MzQwMC1cdTlmZmZdJyx6KTpyZXBsYWNlbWVudHNbel09ZQ0KZm9yIHosZSBpbiBzb3J0ZWQocmVwbGFjZW1lbnRzLml0ZW1zKCksa2V5PWxhbWJkYSB4Oi1sZW4oeFswXSkpOnM9cy5yZXBsYWNlKHosZSkNCnM9cy5yZXBsYWNlKCdsYW5nPSJ6aC1DTiInLCdsYW5nPSJlbiInKQ0KaWYgcmUuc2VhcmNoKCdbXHUzNDAwLVx1OWZmZl0nLCBzKToNCiByYWlzZSBTeXN0ZW1FeGl0KCdVbnRyYW5zbGF0ZWQgYnJvd3NlciB0ZXh0IHJlbWFpbnM7IHVwZGF0ZSB0cmFuc2xhdGlvbnMuanNvbiBiZWZvcmUgZ2VuZXJhdGluZy4nKQ0KcD1yb290LydBcHAvTG9jYWxpemF0aW9uL1JlY2VpdmVyLmVuLmh0bWwnO3Aud3JpdGVfdGV4dChzKydcbicpDQo=
+#!/usr/bin/env python3
+"""Regenerate the English receiver from the Chinese player and reviewed translation table."""
+import json,re
+from pathlib import Path
+root=Path(__file__).resolve().parents[1]
+rows=json.loads((root/'docs/localization/en/translations.json').read_text())['entries']
+s=(root/'App/BrowserReceiverPage.swift').read_text().split('#"""',1)[1].split('"""#',1)[0].strip()
+replacements={}
+for r in rows:
+ if r['scope']!='browser':continue
+ zs=re.split(r'\{\d+\}',r['zh']);es=re.split(r'\{\d+\}',r['en'])
+ assert len(zs)==len(es)
+ for z,e in zip(zs,es):
+  if re.search('[\u3400-\u9fff]',z):replacements[z]=e
+for z,e in sorted(replacements.items(),key=lambda x:-len(x[0])):s=s.replace(z,e)
+s=s.replace('lang="zh-CN"','lang="en"')
+if re.search('[\u3400-\u9fff]', s):
+ raise SystemExit('Untranslated browser text remains; update translations.json before generating.')
+p=root/'App/Localization/Receiver.en.html';p.write_text(s+'\n')

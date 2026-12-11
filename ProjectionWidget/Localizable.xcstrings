@@ -1,1 +1,39 @@
-ew0KICAic291cmNlTGFuZ3VhZ2UiOiAiZW4iLA0KICAic3RyaW5ncyI6IHsNCiAgIkJhdHRlcnkgc3RhdHVzIjogew0KICAgICJsb2NhbGl6YXRpb25zIjogew0KICAgICAgInpoLUhhbnMiOiB7DQogICAgICAgICJzdHJpbmdVbml0Ijogew0KICAgICAgICAgICJzdGF0ZSI6ICJ0cmFuc2xhdGVkIiwNCiAgICAgICAgICAidmFsdWUiOiAi55S15rGg54q25oCBIg0KICAgICAgICB9DQogICAgICB9DQogICAgfQ0KICB9LA0KICAiV2FpdGluZyBmb3IgYmF0dGVyeSBkYXRhIjogew0KICAgICJsb2NhbGl6YXRpb25zIjogew0KICAgICAgInpoLUhhbnMiOiB7DQogICAgICAgICJzdHJpbmdVbml0Ijogew0KICAgICAgICAgICJzdGF0ZSI6ICJ0cmFuc2xhdGVkIiwNCiAgICAgICAgICAidmFsdWUiOiAi562J5b6F55S15rGg5pWw5o2uIg0KICAgICAgICB9DQogICAgICB9DQogICAgfQ0KICB9LA0KICAiV2FpdGluZyI6IHsNCiAgICAibG9jYWxpemF0aW9ucyI6IHsNCiAgICAgICJ6aC1IYW5zIjogew0KICAgICAgICAic3RyaW5nVW5pdCI6IHsNCiAgICAgICAgICAic3RhdGUiOiAidHJhbnNsYXRlZCIsDQogICAgICAgICAgInZhbHVlIjogIuetieW+heaVsOaNriINCiAgICAgICAgfQ0KICAgICAgfQ0KICAgIH0NCiAgfSwNCiAgICAiQ2FyUGxheSB2aWRlbyBhY3RpdmUiOiB7ICJsb2NhbGl6YXRpb25zIjogeyAiemgtSGFucyI6IHsgInN0cmluZ1VuaXQiOiB7ICJzdGF0ZSI6ICJ0cmFuc2xhdGVkIiwgInZhbHVlIjogIkNhclBsYXkg55S76Z2i5bey5bCx57uqIiB9IH0gfSB9LA0KICAgICJDb25uZWN0aW5nIjogeyAibG9jYWxpemF0aW9ucyI6IHsgInpoLUhhbnMiOiB7ICJzdHJpbmdVbml0IjogeyAic3RhdGUiOiAidHJhbnNsYXRlZCIsICJ2YWx1ZSI6ICLov57mjqXkuK0iIH0gfSB9IH0sDQogICAgIlJlY29ubmVjdGluZyI6IHsgImxvY2FsaXphdGlvbnMiOiB7ICJ6aC1IYW5zIjogeyAic3RyaW5nVW5pdCI6IHsgInN0YXRlIjogInRyYW5zbGF0ZWQiLCAidmFsdWUiOiAi6YeN6L+e5LitIiB9IH0gfSB9DQogIH0sDQogICJ2ZXJzaW9uIjogIjEuMCINCn0NCg==
+{
+  "sourceLanguage": "en",
+  "strings": {
+  "Battery status": {
+    "localizations": {
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "电池状态"
+        }
+      }
+    }
+  },
+  "Waiting for battery data": {
+    "localizations": {
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "等待电池数据"
+        }
+      }
+    }
+  },
+  "Waiting": {
+    "localizations": {
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "等待数据"
+        }
+      }
+    }
+  },
+    "CarPlay video active": { "localizations": { "zh-Hans": { "stringUnit": { "state": "translated", "value": "CarPlay 画面已就绪" } } } },
+    "Connecting": { "localizations": { "zh-Hans": { "stringUnit": { "state": "translated", "value": "连接中" } } } },
+    "Reconnecting": { "localizations": { "zh-Hans": { "stringUnit": { "state": "translated", "value": "重连中" } } } }
+  },
+  "version": "1.0"
+}

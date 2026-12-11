@@ -1,1 +1,74 @@
-Ly8NCi8vICBCaWdJbnQuc3dpZnQNCi8vICBCaWdJbnQNCi8vDQovLyAgQ3JlYXRlZCBieSBLw6Fyb2x5IEzFkXJlbnRleSBvbiAyMDE1LTEyLTI3Lg0KLy8gIENvcHlyaWdodCDCqSAyMDE2LTIwMTcgS8Ohcm9seSBMxZFyZW50ZXkuDQovLw0KDQovL01BUks6IEJpZ0ludA0KDQovLy8gQW4gYXJiaXRhcnkgcHJlY2lzaW9uIHNpZ25lZCBpbnRlZ2VyIHR5cGUsIGFsc28ga25vd24gYXMgYSAiYmlnIGludGVnZXIiLg0KLy8vDQovLy8gT3BlcmF0aW9ucyBvbiBiaWcgaW50ZWdlcnMgbmV2ZXIgb3ZlcmZsb3csIGJ1dCB0aGV5IG1pZ2h0IHRha2UgYSBsb25nIHRpbWUgdG8gZXhlY3V0ZS4NCi8vLyBUaGUgYW1vdW50IG9mIG1lbW9yeSAoYW5kIGFkZHJlc3Mgc3BhY2UpIGF2YWlsYWJsZSBpcyB0aGUgb25seSBjb25zdHJhaW50IHRvIHRoZSBtYWduaXR1ZGUgb2YgdGhlc2UgbnVtYmVycy4NCi8vLw0KLy8vIFRoaXMgcGFydGljdWxhciBiaWcgaW50ZWdlciB0eXBlIHVzZXMgYmFzZS0yXjY0IGRpZ2l0cyB0byByZXByZXNlbnQgaW50ZWdlcnMuDQovLy8NCi8vLyBgQmlnSW50YCBpcyBlc3NlbnRpYWxseSBhIHRpbnkgd3JhcHBlciB0aGF0IGV4dGVuZHMgYEJpZ1VJbnRgIHdpdGggYSBzaWduIGJpdCBhbmQgcHJvdmlkZXMgc2lnbmVkIGludGVnZXINCi8vLyBvcGVyYXRpb25zLiBCb3RoIHRoZSB1bmRlcmx5aW5nIGFic29sdXRlIHZhbHVlIGFuZCB0aGUgbmVnYXRpdmUvcG9zaXRpdmUgZmxhZyBhcmUgYXZhaWxhYmxlIGFzIHJlYWQtd3JpdGUgDQovLy8gcHJvcGVydGllcy4NCi8vLw0KLy8vIE5vdCBhbGwgYWxnb3JpdGhtcyBvZiBgQmlnVUludGAgYXJlIGF2YWlsYWJsZSBmb3IgYEJpZ0ludGAgdmFsdWVzOyBmb3IgZXhhbXBsZSwgdGhlcmUgaXMgbm8gc3F1YXJlIHJvb3Qgb3INCi8vLyBwcmltYWxpdHkgdGVzdCBmb3Igc2lnbmVkIGludGVnZXJzLiBXaGVuIHlvdSBuZWVkIHRvIGNhbGwgb25lIG9mIHRoZXNlLCBqdXN0IGV4dHJhY3QgdGhlIGFic29sdXRlIHZhbHVlOg0KLy8vDQovLy8gYGBgU3dpZnQNCi8vLyBCaWdJbnQoMjU1KS5tYWduaXR1ZGUuaXNQcmltZSgpICAgLy8gUmV0dXJucyBmYWxzZQ0KLy8vIGBgYA0KLy8vDQpwdWJsaWMgc3RydWN0IEJpZ0ludDogU2lnbmVkSW50ZWdlciwgU2VuZGFibGUgew0KICAgIHB1YmxpYyBlbnVtIFNpZ246IFNlbmRhYmxlIHsNCiAgICAgICAgY2FzZSBwbHVzDQogICAgICAgIGNhc2UgbWludXMNCiAgICB9DQoNCiAgICBwdWJsaWMgdHlwZWFsaWFzIE1hZ25pdHVkZSA9IEJpZ1VJbnQNCg0KICAgIC8vLyBUaGUgdHlwZSByZXByZXNlbnRpbmcgYSBkaWdpdCBpbiBgQmlnSW50YCdzIHVuZGVybHlpbmcgbnVtYmVyIHN5c3RlbS4NCiAgICBwdWJsaWMgdHlwZWFsaWFzIFdvcmQgPSBCaWdVSW50LldvcmQNCiAgICANCiAgICBwdWJsaWMgc3RhdGljIHZhciBpc1NpZ25lZDogQm9vbCB7DQogICAgICAgIHJldHVybiB0cnVlDQogICAgfQ0KDQogICAgLy8vIFRoZSBhYnNvbHV0ZSB2YWx1ZSBvZiB0aGlzIGludGVnZXIuDQogICAgcHVibGljIHZhciBtYWduaXR1ZGU6IEJpZ1VJbnQNCg0KICAgIC8vLyBUcnVlIGlmZiB0aGUgdmFsdWUgb2YgdGhpcyBpbnRlZ2VyIGlzIG5lZ2F0aXZlLg0KICAgIHB1YmxpYyB2YXIgc2lnbjogU2lnbg0KDQogICAgLy8vIEluaXRpYWxpemVzIGEgbmV3IGJpZyBpbnRlZ2VyIHdpdGggdGhlIHByb3ZpZGVkIGFic29sdXRlIG51bWJlciBhbmQgc2lnbiBmbGFnLg0KICAgIHB1YmxpYyBpbml0KHNpZ246IFNpZ24sIG1hZ25pdHVkZTogQmlnVUludCkgew0KICAgICAgICBzZWxmLnNpZ24gPSAobWFnbml0dWRlLmlzWmVybyA/IC5wbHVzIDogc2lnbikNCiAgICAgICAgc2VsZi5tYWduaXR1ZGUgPSBtYWduaXR1ZGUNCiAgICB9DQoNCiAgICAvLy8gUmV0dXJuIHRydWUgaWZmIHRoaXMgaW50ZWdlciBpcyB6ZXJvLg0KICAgIC8vLw0KICAgIC8vLyAtIENvbXBsZXhpdHk6IE8oMSkNCiAgICBwdWJsaWMgdmFyIGlzWmVybzogQm9vbCB7DQogICAgICAgIHJldHVybiBtYWduaXR1ZGUuaXNaZXJvDQogICAgfQ0KDQogICAgLy8vIFJldHVybnMgYC0xYCBpZiB0aGlzIHZhbHVlIGlzIG5lZ2F0aXZlIGFuZCBgMWAgaWYgaXTigJlzIHBvc2l0aXZlOyBvdGhlcndpc2UsIGAwYC4NCiAgICAvLy8NCiAgICAvLy8gLSBSZXR1cm5zOiBUaGUgc2lnbiBvZiB0aGlzIG51bWJlciwgZXhwcmVzc2VkIGFzIGFuIGludGVnZXIgb2YgdGhlIHNhbWUgdHlwZS4NCiAgICBwdWJsaWMgZnVuYyBzaWdudW0oKSAtPiBCaWdJbnQgew0KICAgICAgICBzd2l0Y2ggc2lnbiB7DQogICAgICAgIGNhc2UgLnBsdXM6DQogICAgICAgICAgICByZXR1cm4gaXNaZXJvID8gMCA6IDENCiAgICAgICAgY2FzZSAubWludXM6DQogICAgICAgICAgICByZXR1cm4gLTENCiAgICAgICAgfQ0KICAgIH0NCn0NCg==
+//
+//  BigInt.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2015-12-27.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+//MARK: BigInt
+
+/// An arbitary precision signed integer type, also known as a "big integer".
+///
+/// Operations on big integers never overflow, but they might take a long time to execute.
+/// The amount of memory (and address space) available is the only constraint to the magnitude of these numbers.
+///
+/// This particular big integer type uses base-2^64 digits to represent integers.
+///
+/// `BigInt` is essentially a tiny wrapper that extends `BigUInt` with a sign bit and provides signed integer
+/// operations. Both the underlying absolute value and the negative/positive flag are available as read-write 
+/// properties.
+///
+/// Not all algorithms of `BigUInt` are available for `BigInt` values; for example, there is no square root or
+/// primality test for signed integers. When you need to call one of these, just extract the absolute value:
+///
+/// ```Swift
+/// BigInt(255).magnitude.isPrime()   // Returns false
+/// ```
+///
+public struct BigInt: SignedInteger, Sendable {
+    public enum Sign: Sendable {
+        case plus
+        case minus
+    }
+
+    public typealias Magnitude = BigUInt
+
+    /// The type representing a digit in `BigInt`'s underlying number system.
+    public typealias Word = BigUInt.Word
+    
+    public static var isSigned: Bool {
+        return true
+    }
+
+    /// The absolute value of this integer.
+    public var magnitude: BigUInt
+
+    /// True iff the value of this integer is negative.
+    public var sign: Sign
+
+    /// Initializes a new big integer with the provided absolute number and sign flag.
+    public init(sign: Sign, magnitude: BigUInt) {
+        self.sign = (magnitude.isZero ? .plus : sign)
+        self.magnitude = magnitude
+    }
+
+    /// Return true iff this integer is zero.
+    ///
+    /// - Complexity: O(1)
+    public var isZero: Bool {
+        return magnitude.isZero
+    }
+
+    /// Returns `-1` if this value is negative and `1` if it’s positive; otherwise, `0`.
+    ///
+    /// - Returns: The sign of this number, expressed as an integer of the same type.
+    public func signum() -> BigInt {
+        switch sign {
+        case .plus:
+            return isZero ? 0 : 1
+        case .minus:
+            return -1
+        }
+    }
+}

@@ -1,1 +1,126 @@
-Ly8gUmVhZC1vbmx5IFN3aWZ0IGFkYXB0YXRpb24gb2YgbHN3bGMzMy9tYWlibXMgTHVYaW5nUHJvdG9jb2wgKE1JVCkuDQovLyBSZWZlcmVuY2U6IDZiYmI1ZDY0ZWY4MjMzODVkZjVmNWI4ZGQ1NDU4MDU5NGE2MDRiYTUuIFNlZSBMSUNFTlNFUy9tYWlibXMtTUlULnR4dC4NCmltcG9ydCBGb3VuZGF0aW9uDQoNCmV4dGVuc2lvbiBCTVNSZWFkT25seVByb3RvY29sIHsNCiAgICAvLyBFTTAyJ3MgcmVnaXN0ZXIgdGFibGUsIG5vdCB0aGUgdW5yZWxhdGVkIENKMDEvRUNVMDIgdGFibGUuDQogICAgc3RhdGljIGxldCBsdXhpbmdCbG9ja3M6IFsoYWRkcmVzczogSW50LCBjb3VudDogSW50LCBsZW5ndGg6IEludCldID0gWw0KICAgICAgICAoNDAwMCwgODksIDE3OCksICg0MDkyLCA1NCwgMTA4KSwgKDQyMDAsIDQ1LCA5MCksICg0MTUyLCA0OCwgOTYpDQogICAgXQ0KDQogICAgZnVuYyBkcmFpbkx1WGluZyhfIG5vdzogRG91YmxlKSAtPiBbQU5UQk1TUmVhZGluZ10gew0KICAgICAgICBndWFyZCBidWZmZXIuZmlyc3QgPT0gMSBlbHNlIHsgYnVmZmVyLnJlbW92ZUZpcnN0KCk7IHJldHVybiBbXSB9DQogICAgICAgIGd1YXJkIGJ1ZmZlci5jb3VudCA+PSAyIGVsc2UgeyByZXR1cm4gW10gfQ0KICAgICAgICBsZXQgZXhjZXB0aW9uID0gYnVmZmVyWzFdID09IDB4ODMNCiAgICAgICAgZ3VhcmQgZXhjZXB0aW9uIHx8IGJ1ZmZlclsxXSA9PSAzIGVsc2UgeyBidWZmZXIucmVtb3ZlRmlyc3QoKTsgcmV0dXJuIFtdIH0NCiAgICAgICAgZ3VhcmQgYnVmZmVyLmNvdW50ID49IDMgZWxzZSB7IHJldHVybiBbXSB9DQogICAgICAgIGxldCBjb3VudCA9IEludChidWZmZXJbMl0pDQogICAgICAgIGd1YXJkIGV4Y2VwdGlvbiB8fCBTZWxmLmx1eGluZ0Jsb2Nrcy5jb250YWlucyh3aGVyZTogeyAkMC5sZW5ndGggPT0gY291bnQgfSkgZWxzZSB7DQogICAgICAgICAgICBidWZmZXIucmVtb3ZlRmlyc3QoKTsgcmV0dXJuIFtdDQogICAgICAgIH0NCiAgICAgICAgbGV0IGxlbmd0aCA9IGV4Y2VwdGlvbiA/IDUgOiBjb3VudCArIDUNCiAgICAgICAgZ3VhcmQgYnVmZmVyLmNvdW50ID49IGxlbmd0aCBlbHNlIHsgcmV0dXJuIFtdIH0NCiAgICAgICAgbGV0IGZyYW1lID0gQXJyYXkoYnVmZmVyLnByZWZpeChsZW5ndGgpKQ0KICAgICAgICAvLyBWYWxpZGF0ZSByZWNlaXZlIENSQyB0b28uIEEgbWFsZm9ybWVkIGZyYW1lIGNhbm5vdCByZWZyZXNoIGEgc2FtcGxlLg0KICAgICAgICBndWFyZCBTZWxmLndpdGhDUkMoQXJyYXkoZnJhbWUuZHJvcExhc3QoMikpKSA9PSBmcmFtZSBlbHNlIHsNCiAgICAgICAgICAgIGJ1ZmZlci5yZW1vdmVGaXJzdCgpOyBlcnJvciA9ICLpmYbooYwgQ1JDIOagoemqjOWksei0pSI7IHJldHVybiBbXQ0KICAgICAgICB9DQogICAgICAgIGJ1ZmZlci5yZW1vdmVGaXJzdChsZW5ndGgpDQogICAgICAgIGd1YXJkIGxldCBwZW5kaW5nIGVsc2UgeyByZXR1cm4gW10gfQ0KICAgICAgICBpZiBleGNlcHRpb24gew0KICAgICAgICAgICAgY29tcGxldGUobm93OiBub3cpOyBzdGVwID0gKHN0ZXAgKyAxKSAlIDQNCiAgICAgICAgICAgIGVycm9yID0gIumZhuihjOivu+WPluW8guW4uO+8iFwoY291bnQp77yJ77yM57un57ut6K+75Y+W5LiL5LiA5Z2XIg0KICAgICAgICAgICAgcmV0dXJuIFtdDQogICAgICAgIH0NCiAgICAgICAgZ3VhcmQgY291bnQgPT0gcGVuZGluZyBlbHNlIHsgcmV0dXJuIFtdIH0NCiAgICAgICAgbGV0IGQgPSBCTVNCeXRlcyhBcnJheShmcmFtZVszLi48KGxlbmd0aCAtIDIpXSkpDQogICAgICAgIGNvbXBsZXRlKG5vdzogbm93KTsgc3RlcCA9IChzdGVwICsgMSkgJSA0DQogICAgICAgIHN3aXRjaCBjb3VudCB7DQogICAgICAgIGNhc2UgOTA6DQogICAgICAgICAgICAvLyBSZWxheS1ib2FyZCB2b2x0YWdlIGF0IG9mZnNldCAxOCBtdXN0IE5FVkVSIGJlY29tZSBtZXRlciB2b2x0YWdlLg0KICAgICAgICAgICAgbHV4aW5nUmVsYXkgPSBbOl07IGx1eGluZ1JlbGF5QXQgPSBub3cNCiAgICAgICAgICAgIGx1eGluZ1JlbGF5WyLkuK3nu6fnu5HlrpoiXSA9IGQudTgoMCkgPT0gMSA/ICLlt7Lnu5HlrpoiIDogIuacque7keWumiINCiAgICAgICAgICAgIGx1eGluZ1JlbGF5WyLkuK3nu6fov57mjqUiXSA9IGQudTgoMSkgPT0gMSA/ICLlt7Lov57mjqUiIDogIuacqui/nuaOpSINCiAgICAgICAgICAgIGx1eGluZ1JlbGF5WyLkuK3nu6flk4HniYwiXSA9IFNlbGYubHV4aW5nVmVuZG9yKGQudTgoNTApKSA/PyAi5pyq55+l77yIXChkLnU4KDUwKSnvvIkiDQogICAgICAgICAgICBsZXQgbmFtZSA9IGQudGV4dCg1MSwgMzMpDQogICAgICAgICAgICBpZiAhbmFtZS5pc0VtcHR5IHsgbHV4aW5nUmVsYXlbIuS4ree7p+WQjeensCJdID0gbmFtZSB9DQogICAgICAgICAgICBsZXQgbWFjID0gQXJyYXkoZC5iWzg0Li48OTBdKQ0KICAgICAgICAgICAgaWYgIW1hYy5hbGxTYXRpc2Z5KHsgJDAgPT0gMCB9KSAmJiAhbWFjLmFsbFNhdGlzZnkoeyAkMCA9PSAyNTUgfSkgew0KICAgICAgICAgICAgICAgIGx1eGluZ1JlbGF5WyLkuK3nu6cgTUFDIl0gPSBtYWMubWFwIHsgU3RyaW5nKGZvcm1hdDogIiUwMlgiLCAkMCkgfS5qb2luZWQoc2VwYXJhdG9yOiAiOiIpDQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gW10NCiAgICAgICAgY2FzZSA5NjoNCiAgICAgICAgICAgIGx1eGluZ0N5Y2xlcyA9IGQubGUxNigwKSA9PSAweGZmZmYgPyBuaWwgOiBkLmxlMTYoMCkNCiAgICAgICAgICAgIGx1eGluZ0N5Y2xlc0F0ID0gbm93DQogICAgICAgICAgICByZXR1cm4gW10NCiAgICAgICAgY2FzZSAxMDg6DQogICAgICAgICAgICByZXR1cm4gZGVjb2RlTHVYaW5nUmVhbHRpbWUoZCwgbm93OiBub3cpDQogICAgICAgIGRlZmF1bHQ6DQogICAgICAgICAgICByZXR1cm4gW10gLy8gRGV2aWNlIGluZm9ybWF0aW9uIGNhbm5vdCByZXZpdmUgc3RhbGUgcmVhbHRpbWUgZGF0YS4NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuYyBkZWNvZGVMdVhpbmdSZWFsdGltZShfIGQ6IEJNU0J5dGVzLCBub3c6IERvdWJsZSkgLT4gW0FOVEJNU1JlYWRpbmddIHsNCiAgICAgICAgZ3VhcmQgZC51OCgwKSA8PSAzMCwgZC51OCgyKSA8PSAxLCBkLnU4KDQpIDw9IDEsIGQudTgoNykgPD0gOCBlbHNlIHsNCiAgICAgICAgICAgIGVycm9yID0gIumZhuihjCBFTTAyIOWunuaXtuW4g+WxgOS4jeWFvOWuuSI7IHJldHVybiBbXQ0KICAgICAgICB9DQogICAgICAgIHZhciByZWFkaW5nID0gQk1TVmFsdWVzKCkNCiAgICAgICAgbGV0IHJhd1ZvbHRhZ2UgPSBkLmxlMzIoMjIpLCByYXdDdXJyZW50ID0gZC5sZTMyKDI2KQ0KICAgICAgICBpZiByYXdWb2x0YWdlICE9IDB4ZmZmZmZmZmYgew0KICAgICAgICAgICAgbGV0IHZvbHRhZ2UgPSBEb3VibGUocmF3Vm9sdGFnZSkgLyAxMDAwDQogICAgICAgICAgICBpZiB2b2x0YWdlID4gMCAmJiB2b2x0YWdlIDw9IDY1MCB7IHJlYWRpbmcudm9sdGFnZSA9IHZvbHRhZ2UgfQ0KICAgICAgICB9DQogICAgICAgIGlmIHJhd0N1cnJlbnQgIT0gMHg3ZmZmZmZmZiB7DQogICAgICAgICAgICBsZXQgY3VycmVudCA9IERvdWJsZShkLmxpMzIoMjYpKSAvIDEwMA0KICAgICAgICAgICAgaWYgYWJzKGN1cnJlbnQpIDw9IDEwXzAwMCB7DQogICAgICAgICAgICAgICAgcmVhZGluZy5jdXJyZW50ID0gY3VycmVudA0KICAgICAgICAgICAgICAgIC8vIFByZXNlcnZlIGZhY3Rvcnkgc2lnbjogcG9zaXRpdmUgY2hhcmdpbmcsIG5lZ2F0aXZlIGRpc2NoYXJnaW5nLg0KICAgICAgICAgICAgICAgIHJlYWRpbmcuc3RhdGUgPSBhYnMoY3VycmVudCkgPD0gMC4zID8gMSA6IGN1cnJlbnQgPiAwID8gMiA6IDQNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBpZiBkLmxpMTYoMjApICE9IDMyNzY3IHsgcmVhZGluZy5wb3dlciA9IGQubGkxNigyMCkgfQ0KICAgICAgICBpZiBkLnU4KDEwNikgPD0gMTAwIHsgcmVhZGluZy5zb2MgPSBkLnU4KDEwNikgfQ0KICAgICAgICBpZiBkLmxlMTYoMTAyKSAhPSAweGZmZmYsIGQubGUxNigxMDIpID4gMCB7DQogICAgICAgICAgICByZWFkaW5nLmNhcGFjaXR5ID0gRG91YmxlKGQubGUxNigxMDIpKSAvIDEwDQogICAgICAgICAgICBpZiBsZXQgc29jID0gcmVhZGluZy5zb2MgeyByZWFkaW5nLnJlbWFpbmluZyA9IHJlYWRpbmcuY2FwYWNpdHkhICogRG91YmxlKHNvYykgLyAxMDAgfQ0KICAgICAgICB9DQogICAgICAgIC8vIGFjdHVhbENhcGFjaXR5ICgxMDQpIGFuZCBTT0ggKDEwNykgaGF2ZSBubyBhZG9wdGVkIG1hcHBpbmcuDQogICAgICAgIHJlYWRpbmcuY2VsbHMgPSAoMC4uPGQudTgoMCkpLm1hcCB7IGluZGV4IGluDQogICAgICAgICAgICBsZXQgcmF3ID0gZC5sZTE2KDMwICsgaW5kZXggKiAyKQ0KICAgICAgICAgICAgcmV0dXJuICg1MDAuLi42MDAwKS5jb250YWlucyhyYXcpID8gRG91YmxlKHJhdykgLyAxMDAwIDogbmlsDQogICAgICAgIH0NCiAgICAgICAgZnVuYyB0ZW1wZXJhdHVyZShfIG9mZnNldDogSW50KSAtPiBEb3VibGU/IHsNCiAgICAgICAgICAgIGxldCB2YWx1ZSA9IEludChJbnQ4KGJpdFBhdHRlcm46IGQuYltvZmZzZXRdKSkgLSA0MA0KICAgICAgICAgICAgcmV0dXJuIHZhbHVlICE9IC00MCAmJiAoLTUwLi4uMTUwKS5jb250YWlucyh2YWx1ZSkgPyBEb3VibGUodmFsdWUpIDogbmlsDQogICAgICAgIH0NCiAgICAgICAgaWYgZC51OCgyKSA+IDAgeyByZWFkaW5nLm1vcyA9IHRlbXBlcmF0dXJlKDMpIH0NCiAgICAgICAgaWYgZC51OCg0KSA+IDAgeyByZWFkaW5nLnRlbXBlcmF0dXJlcy5hcHBlbmQodGVtcGVyYXR1cmUoNSkpIH0NCiAgICAgICAgcmVhZGluZy50ZW1wZXJhdHVyZXMgKz0gKDAuLjxkLnU4KDcpKS5tYXAgeyB0ZW1wZXJhdHVyZSg4ICsgJDApIH0NCiAgICAgICAgbGV0IGhpZ2ggPSBkLmxlMTYoOTIpLCBsb3cgPSBkLmxlMTYoOTQpDQogICAgICAgIGlmICg1MDAuLi42MDAwKS5jb250YWlucyhsb3cpLCAobG93Li4uNjAwMCkuY29udGFpbnMoaGlnaCkgew0KICAgICAgICAgICAgcmVhZGluZy5kZWx0YSA9IERvdWJsZShoaWdoIC0gbG93KSAvIDEwMDANCiAgICAgICAgICAgIHJlYWRpbmcuZGV0YWlsc1si5pyA6auY5Y2V5L2TIl0gPSBTdHJpbmcoZm9ybWF0OiAiJS4zZiBWIiwgRG91YmxlKGhpZ2gpIC8gMTAwMCkNCiAgICAgICAgICAgIHJlYWRpbmcuZGV0YWlsc1si5pyA5L2O5Y2V5L2TIl0gPSBTdHJpbmcoZm9ybWF0OiAiJS4zZiBWIiwgRG91YmxlKGxvdykgLyAxMDAwKQ0KICAgICAgICB9DQogICAgICAgIGlmIG5vdyAtIGx1eGluZ1JlbGF5QXQgPD0gMTUgeyByZWFkaW5nLmRldGFpbHMubWVyZ2UobHV4aW5nUmVsYXkpIHsgXywgbmV3IGluIG5ldyB9IH0NCiAgICAgICAgaWYgbm93IC0gbHV4aW5nQ3ljbGVzQXQgPD0gMTUsIGxldCBsdXhpbmdDeWNsZXMgeyByZWFkaW5nLmRldGFpbHNbIuW+queOr+asoeaVsCJdID0gU3RyaW5nKGx1eGluZ0N5Y2xlcykgfQ0KICAgICAgICByZWFkaW5nLmRldGFpbHNbIuWNj+iuriJdID0gIumZhuihjCBFTTJBUFAgLyBFTTAyIMK3IEZDMDMgwrcgQ1JDMTYiDQogICAgICAgIHJlYWRpbmcuZGV0YWlsc1si5oC75Y6L5p2l5rqQIl0gPSAi55S16YeP6K6h6Ieq5rWLIHN5c3RlbVZvbHRhZ2XvvIgxMDgg5a2X6IqC5a6e5pe25Z2X77yJIg0KICAgICAgICByZWFkaW5nLmRldGFpbHNbIueUtea1geaWueWQkSJdID0gIuS/neeVmeWOn+WOguespuWPt++8muato+WAvOWFheeUte+8jOi0n+WAvOaUvueUtSINCiAgICAgICAgaWYgcmVhZGluZy5yZW1haW5pbmcgIT0gbmlsIHsgcmVhZGluZy5kZXRhaWxzWyLliankvZnlrrnph4/mnaXmupAiXSA9ICLorqHnrpflgLzvvJpTT0Mgw5cg6aKd5a6a5a656YeP77yM6Z2e55u05o6l5rWL6YePIiB9DQogICAgICAgIGd1YXJkIHJlYWRpbmcudm9sdGFnZSAhPSBuaWwgfHwgcmVhZGluZy5jdXJyZW50ICE9IG5pbCB8fCByZWFkaW5nLnNvYyAhPSBuaWwgfHwNCiAgICAgICAgICAgICAgICByZWFkaW5nLmNlbGxzLmNvbnRhaW5zKHdoZXJlOiB7ICQwICE9IG5pbCB9KSBlbHNlIHsgcmV0dXJuIFtdIH0NCiAgICAgICAgdmFsdWVzID0gcmVhZGluZw0KICAgICAgICByZXR1cm4gW3JlYWRpbmcucmVhZGluZygubHV4aW5nKV0NCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIGx1eGluZ1ZlbmRvcihfIGlkOiBJbnQpIC0+IFN0cmluZz8gew0KICAgICAgICBbMTogIuW9pumYs+S/neaKpOadvyIsIDI6ICLomoLomoHkv53miqTmnb8iLCAzOiAi5ZiJ5L2w6L6+5L+d5oqk5p2/IiwgNDogIuaegeepuuS/neaKpOadvyIsDQogICAgICAgICA1OiAi6LaF5Yqb5rqQ5L+d5oqk5p2/IiwgNjogIui+vueQhuS/neaKpOadvyIsIDc6ICLlsI/lk4jkuKrkuroiLCA4OiAi6ZmG6KGM55S16YeP6K6hIiwNCiAgICAgICAgIDk6ICLok53lrp3nlLXph4/orqEiLCAxMDogIuiTneWuneeUtemHj+iuoe+8iOW4puWkqee6v++8iSIsIDExOiAi6buR6JuH57K+54G1IiwgMTI6ICLmmI7llJAiLA0KICAgICAgICAgMTM6ICLlsI/lk4jmjaLnlLUiLCAxNDogIueUteWyrSIsIDE1OiAi6ZSL6ZSQIiwgMTY6ICLmr5Tkuprov6oiLCAxNzogIuS6v+e6rCIsIDE4OiAi6LaF5aiBIiwNCiAgICAgICAgIDE5OiAi5aSp6IO9IiwgMjA6ICLpl6rlhYUiLCAyMTogIuS9sOmTreWfjiIsIDIyOiAi6buE6YeR6ZSC55S1IiwgMjM6ICLljY7pm4bmupAiLCAyNDogIuW8l+mTrSIsDQogICAgICAgICAyNTogIuaYn+aBkiIsIDI2OiAi5paw6YCUIiwgMjg6ICLkvJjml6YiLCAyOTogIuS4reiIuea1t+S4uiIsIDMwOiAi5YWL5p6XIiwgMzE6ICLkuZDlhYUiLA0KICAgICAgICAgMzI6ICLmvoToiq8iLCAzMzogIuaWsOiDveWuiSIsIDM0OiAi576O6aG6Il1baWRdDQogICAgfQ0KfQ0K
+// Read-only Swift adaptation of lswlc33/maibms LuXingProtocol (MIT).
+// Reference: 6bbb5d64ef823385df5f5b8dd54580594a604ba5. See LICENSES/maibms-MIT.txt.
+import Foundation
+
+extension BMSReadOnlyProtocol {
+    // EM02's register table, not the unrelated CJ01/ECU02 table.
+    static let luxingBlocks: [(address: Int, count: Int, length: Int)] = [
+        (4000, 89, 178), (4092, 54, 108), (4200, 45, 90), (4152, 48, 96)
+    ]
+
+    func drainLuXing(_ now: Double) -> [ANTBMSReading] {
+        guard buffer.first == 1 else { buffer.removeFirst(); return [] }
+        guard buffer.count >= 2 else { return [] }
+        let exception = buffer[1] == 0x83
+        guard exception || buffer[1] == 3 else { buffer.removeFirst(); return [] }
+        guard buffer.count >= 3 else { return [] }
+        let count = Int(buffer[2])
+        guard exception || Self.luxingBlocks.contains(where: { $0.length == count }) else {
+            buffer.removeFirst(); return []
+        }
+        let length = exception ? 5 : count + 5
+        guard buffer.count >= length else { return [] }
+        let frame = Array(buffer.prefix(length))
+        // Validate receive CRC too. A malformed frame cannot refresh a sample.
+        guard Self.withCRC(Array(frame.dropLast(2))) == frame else {
+            buffer.removeFirst(); error = "陆行 CRC 校验失败"; return []
+        }
+        buffer.removeFirst(length)
+        guard let pending else { return [] }
+        if exception {
+            complete(now: now); step = (step + 1) % 4
+            error = "陆行读取异常（\(count)），继续读取下一块"
+            return []
+        }
+        guard count == pending else { return [] }
+        let d = BMSBytes(Array(frame[3..<(length - 2)]))
+        complete(now: now); step = (step + 1) % 4
+        switch count {
+        case 90:
+            // Relay-board voltage at offset 18 must NEVER become meter voltage.
+            luxingRelay = [:]; luxingRelayAt = now
+            luxingRelay["中继绑定"] = d.u8(0) == 1 ? "已绑定" : "未绑定"
+            luxingRelay["中继连接"] = d.u8(1) == 1 ? "已连接" : "未连接"
+            luxingRelay["中继品牌"] = Self.luxingVendor(d.u8(50)) ?? "未知（\(d.u8(50))）"
+            let name = d.text(51, 33)
+            if !name.isEmpty { luxingRelay["中继名称"] = name }
+            let mac = Array(d.b[84..<90])
+            if !mac.allSatisfy({ $0 == 0 }) && !mac.allSatisfy({ $0 == 255 }) {
+                luxingRelay["中继 MAC"] = mac.map { String(format: "%02X", $0) }.joined(separator: ":")
+            }
+            return []
+        case 96:
+            luxingCycles = d.le16(0) == 0xffff ? nil : d.le16(0)
+            luxingCyclesAt = now
+            return []
+        case 108:
+            return decodeLuXingRealtime(d, now: now)
+        default:
+            return [] // Device information cannot revive stale realtime data.
+        }
+    }
+
+    private func decodeLuXingRealtime(_ d: BMSBytes, now: Double) -> [ANTBMSReading] {
+        guard d.u8(0) <= 30, d.u8(2) <= 1, d.u8(4) <= 1, d.u8(7) <= 8 else {
+            error = "陆行 EM02 实时布局不兼容"; return []
+        }
+        var reading = BMSValues()
+        let rawVoltage = d.le32(22), rawCurrent = d.le32(26)
+        if rawVoltage != 0xffffffff {
+            let voltage = Double(rawVoltage) / 1000
+            if voltage > 0 && voltage <= 650 { reading.voltage = voltage }
+        }
+        if rawCurrent != 0x7fffffff {
+            let current = Double(d.li32(26)) / 100
+            if abs(current) <= 10_000 {
+                reading.current = current
+                // Preserve factory sign: positive charging, negative discharging.
+                reading.state = abs(current) <= 0.3 ? 1 : current > 0 ? 2 : 4
+            }
+        }
+        if d.li16(20) != 32767 { reading.power = d.li16(20) }
+        if d.u8(106) <= 100 { reading.soc = d.u8(106) }
+        if d.le16(102) != 0xffff, d.le16(102) > 0 {
+            reading.capacity = Double(d.le16(102)) / 10
+            if let soc = reading.soc { reading.remaining = reading.capacity! * Double(soc) / 100 }
+        }
+        // actualCapacity (104) and SOH (107) have no adopted mapping.
+        reading.cells = (0..<d.u8(0)).map { index in
+            let raw = d.le16(30 + index * 2)
+            return (500...6000).contains(raw) ? Double(raw) / 1000 : nil
+        }
+        func temperature(_ offset: Int) -> Double? {
+            let value = Int(Int8(bitPattern: d.b[offset])) - 40
+            return value != -40 && (-50...150).contains(value) ? Double(value) : nil
+        }
+        if d.u8(2) > 0 { reading.mos = temperature(3) }
+        if d.u8(4) > 0 { reading.temperatures.append(temperature(5)) }
+        reading.temperatures += (0..<d.u8(7)).map { temperature(8 + $0) }
+        let high = d.le16(92), low = d.le16(94)
+        if (500...6000).contains(low), (low...6000).contains(high) {
+            reading.delta = Double(high - low) / 1000
+            reading.details["最高单体"] = String(format: "%.3f V", Double(high) / 1000)
+            reading.details["最低单体"] = String(format: "%.3f V", Double(low) / 1000)
+        }
+        if now - luxingRelayAt <= 15 { reading.details.merge(luxingRelay) { _, new in new } }
+        if now - luxingCyclesAt <= 15, let luxingCycles { reading.details["循环次数"] = String(luxingCycles) }
+        reading.details["协议"] = "陆行 EM2APP / EM02 · FC03 · CRC16"
+        reading.details["总压来源"] = "电量计自测 systemVoltage（108 字节实时块）"
+        reading.details["电流方向"] = "保留原厂符号：正值充电，负值放电"
+        if reading.remaining != nil { reading.details["剩余容量来源"] = "计算值：SOC × 额定容量，非直接测量" }
+        guard reading.voltage != nil || reading.current != nil || reading.soc != nil ||
+                reading.cells.contains(where: { $0 != nil }) else { return [] }
+        values = reading
+        return [reading.reading(.luxing)]
+    }
+
+    private static func luxingVendor(_ id: Int) -> String? {
+        [1: "彦阳保护板", 2: "蚂蚁保护板", 3: "嘉佰达保护板", 4: "极空保护板",
+         5: "超力源保护板", 6: "达理保护板", 7: "小哈个人", 8: "陆行电量计",
+         9: "蓝宝电量计", 10: "蓝宝电量计（带天线）", 11: "黑蛇精灵", 12: "明唐",
+         13: "小哈换电", 14: "电岭", 15: "锋锐", 16: "比亚迪", 17: "亿纬", 18: "超威",
+         19: "天能", 20: "闪充", 21: "佰铭城", 22: "黄金锂电", 23: "华集源", 24: "弗铭",
+         25: "星恒", 26: "新途", 28: "优旦", 29: "中船海为", 30: "克林", 31: "乐充",
+         32: "澄芯", 33: "新能安", 34: "美顺"][id]
+    }
+}

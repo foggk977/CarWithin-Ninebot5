@@ -1,1 +1,41 @@
-Ly8NCi8vICBTcXVhcmUgUm9vdC5zd2lmdA0KLy8gIEJpZ0ludA0KLy8NCi8vICBDcmVhdGVkIGJ5IEvDoXJvbHkgTMWRcmVudGV5IG9uIDIwMTYtMDEtMDMuDQovLyAgQ29weXJpZ2h0IMKpIDIwMTYtMjAxNyBLw6Fyb2x5IEzFkXJlbnRleS4NCi8vDQoNCi8vTUFSSzogU3F1YXJlIFJvb3QNCg0KZXh0ZW5zaW9uIEJpZ1VJbnQgew0KICAgIC8vLyBSZXR1cm5zIHRoZSBpbnRlZ2VyIHNxdWFyZSByb290IG9mIGEgYmlnIGludGVnZXI7IGkuZS4sIHRoZSBsYXJnZXN0IGludGVnZXIgd2hvc2Ugc3F1YXJlIGlzbid0IGdyZWF0ZXIgdGhhbiBgdmFsdWVgLg0KICAgIC8vLw0KICAgIC8vLyAtIFJldHVybnM6IGZsb29yKHNxcnQoc2VsZikpDQogICAgcHVibGljIGZ1bmMgc3F1YXJlUm9vdCgpIC0+IEJpZ1VJbnQgew0KICAgICAgICAvLyBUaGlzIGltcGxlbWVudGF0aW9uIHVzZXMgTmV3dG9uJ3MgbWV0aG9kLg0KICAgICAgICBndWFyZCAhc2VsZi5pc1plcm8gZWxzZSB7IHJldHVybiBCaWdVSW50KCkgfQ0KICAgICAgICB2YXIgeCA9IEJpZ1VJbnQoMSkgPDwgKChzZWxmLmJpdFdpZHRoICsgMSkgLyAyKQ0KICAgICAgICB2YXIgeTogQmlnVUludCA9IDANCiAgICAgICAgd2hpbGUgdHJ1ZSB7DQogICAgICAgICAgICB5LmxvYWQoc2VsZikNCiAgICAgICAgICAgIHkgLz0geA0KICAgICAgICAgICAgeSArPSB4DQogICAgICAgICAgICB5ID4+PSAxDQogICAgICAgICAgICBpZiB4ID09IHkgfHwgeCA9PSB5IC0gMSB7IGJyZWFrIH0NCiAgICAgICAgICAgIHggPSB5DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHgNCiAgICB9DQp9DQoNCmV4dGVuc2lvbiBCaWdJbnQgew0KICAgIC8vLyBSZXR1cm5zIHRoZSBpbnRlZ2VyIHNxdWFyZSByb290IG9mIGEgYmlnIGludGVnZXI7IGkuZS4sIHRoZSBsYXJnZXN0IGludGVnZXIgd2hvc2Ugc3F1YXJlIGlzbid0IGdyZWF0ZXIgdGhhbiBgdmFsdWVgLg0KICAgIC8vLw0KICAgIC8vLyAtIFJlcXVpcmVzOiBzZWxmID49IDANCiAgICAvLy8gLSBSZXR1cm5zOiBmbG9vcihzcXJ0KHNlbGYpKQ0KICAgIHB1YmxpYyBmdW5jIHNxdWFyZVJvb3QoKSAtPiBCaWdJbnQgew0KICAgICAgICBwcmVjb25kaXRpb24oc2VsZi5zaWduID09IC5wbHVzKQ0KICAgICAgICByZXR1cm4gQmlnSW50KHNpZ246IC5wbHVzLCBtYWduaXR1ZGU6IHNlbGYubWFnbml0dWRlLnNxdWFyZVJvb3QoKSkNCiAgICB9DQp9DQo=
+//
+//  Square Root.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2016-01-03.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+//MARK: Square Root
+
+extension BigUInt {
+    /// Returns the integer square root of a big integer; i.e., the largest integer whose square isn't greater than `value`.
+    ///
+    /// - Returns: floor(sqrt(self))
+    public func squareRoot() -> BigUInt {
+        // This implementation uses Newton's method.
+        guard !self.isZero else { return BigUInt() }
+        var x = BigUInt(1) << ((self.bitWidth + 1) / 2)
+        var y: BigUInt = 0
+        while true {
+            y.load(self)
+            y /= x
+            y += x
+            y >>= 1
+            if x == y || x == y - 1 { break }
+            x = y
+        }
+        return x
+    }
+}
+
+extension BigInt {
+    /// Returns the integer square root of a big integer; i.e., the largest integer whose square isn't greater than `value`.
+    ///
+    /// - Requires: self >= 0
+    /// - Returns: floor(sqrt(self))
+    public func squareRoot() -> BigInt {
+        precondition(self.sign == .plus)
+        return BigInt(sign: .plus, magnitude: self.magnitude.squareRoot())
+    }
+}

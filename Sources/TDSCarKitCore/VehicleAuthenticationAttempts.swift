@@ -1,1 +1,15 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIE9uZSBleHBsaWNpdCBjb25uZWN0aW9uIGludGVudCBtYXkgdHJ5IGVhY2ggc2F2ZWQga2V5IG9uY2UuIEtlZXAgcmVqZWN0aW9uDQovLy8gc3RhdGUgYWNyb3NzIGZyZXNoIEJMRSBoYW5kc2hha2VzOyBhIG1hbnVhbCByZXRyeSBzdGFydHMgYSBuZXcgaW5zdGFuY2UuDQpwdWJsaWMgc3RydWN0IFZlaGljbGVBdXRoZW50aWNhdGlvbkF0dGVtcHRzIHsNCiAgICBwcml2YXRlIHZhciByZWplY3RlZCA9IFNldDxEYXRhPigpDQogICAgcHVibGljIGluaXQoKSB7fQ0KDQogICAgcHVibGljIGZ1bmMgcmVtYWluaW5nKGZyb20gY2FuZGlkYXRlczogW0RhdGFdKSAtPiBbRGF0YV0gew0KICAgICAgICB2YXIgc2VlbiA9IFNldDxEYXRhPigpDQogICAgICAgIHJldHVybiBjYW5kaWRhdGVzLmZpbHRlciB7ICFyZWplY3RlZC5jb250YWlucygkMCkgJiYgc2Vlbi5pbnNlcnQoJDApLmluc2VydGVkIH0NCiAgICB9DQoNCiAgICBwdWJsaWMgbXV0YXRpbmcgZnVuYyByZWplY3QoXyBrZXk6IERhdGEpIHsgcmVqZWN0ZWQuaW5zZXJ0KGtleSkgfQ0KfQ0K
+import Foundation
+
+/// One explicit connection intent may try each saved key once. Keep rejection
+/// state across fresh BLE handshakes; a manual retry starts a new instance.
+public struct VehicleAuthenticationAttempts {
+    private var rejected = Set<Data>()
+    public init() {}
+
+    public func remaining(from candidates: [Data]) -> [Data] {
+        var seen = Set<Data>()
+        return candidates.filter { !rejected.contains($0) && seen.insert($0).inserted }
+    }
+
+    public mutating func reject(_ key: Data) { rejected.insert(key) }
+}

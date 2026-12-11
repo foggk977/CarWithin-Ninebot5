@@ -1,1 +1,153 @@
-Ly8NCi8vICBQcmltZSBUZXN0LnN3aWZ0DQovLyAgQmlnSW50DQovLw0KLy8gIENyZWF0ZWQgYnkgS8Ohcm9seSBMxZFyZW50ZXkgb24gMjAxNi0wMS0wNC4NCi8vICBDb3B5cmlnaHQgwqkgMjAxNi0yMDE3IEvDoXJvbHkgTMWRcmVudGV5Lg0KLy8NCg0KLy8vIFRoZSBmaXJzdCBzZXZlcmFsIFtwcmltZSBudW1iZXJzXVtwcmltZXNdLiANCi8vLw0KLy8vIFtwcmltZXNdOiBodHRwczovL29laXMub3JnL0EwMDAwNDANCmxldCBwcmltZXM6IFtCaWdVSW50LldvcmRdID0gWzIsIDMsIDUsIDcsIDExLCAxMywgMTcsIDE5LCAyMywgMjksIDMxLCAzNywgNDFdDQoNCi8vLyBUaGUgaXRoIGVsZW1lbnQgaW4gdGhpcyBzZXF1ZW5jZSBpcyB0aGUgc21hbGxlc3QgY29tcG9zaXRlIG51bWJlciB0aGF0IHBhc3NlcyB0aGUgc3Ryb25nIHByb2JhYmxlIHByaW1lIHRlc3QNCi8vLyBmb3IgYWxsIG9mIHRoZSBmaXJzdCAoaSsxKSBwcmltZXMuDQovLy8NCi8vLyBUaGlzIGlzIHNlcXVlbmNlIFtBMDE0MjMzXShodHRwOi8vb2Vpcy5vcmcvQTAxNDIzMykgb24gdGhlIFtPbmxpbmUgRW5jeWNsb3BhZWRpYSBvZiBJbnRlZ2VyIFNlcXVlbmNlc10oaHR0cDovL29laXMub3JnKS4NCmxldCBwc2V1ZG9QcmltZXM6IFtCaWdVSW50XSA9IFsNCiAgICAvKiAgMiAqLyAyXzA0NywNCiAgICAvKiAgMyAqLyAxXzM3M182NTMsDQogICAgLyogIDUgKi8gMjVfMzI2XzAwMSwNCiAgICAvKiAgNyAqLyAzXzIxNV8wMzFfNzUxLA0KICAgIC8qIDExICovIDJfMTUyXzMwMl84OThfNzQ3LA0KICAgIC8qIDEzICovIDNfNDc0Xzc0OV82NjBfMzgzLA0KICAgIC8qIDE3ICovIDM0MV81NTBfMDcxXzcyOF8zMjEsDQogICAgLyogMTkgKi8gMzQxXzU1MF8wNzFfNzI4XzMyMSwNCiAgICAvKiAyMyAqLyAzXzgyNV8xMjNfMDU2XzU0Nl80MTNfMDUxLA0KICAgIC8qIDI5ICovIDNfODI1XzEyM18wNTZfNTQ2XzQxM18wNTEsDQogICAgLyogMzEgKi8gM184MjVfMTIzXzA1Nl81NDZfNDEzXzA1MSwNCiAgICAvKiAzNyAqLyAiMzE4NjY1ODU3ODM0MDMxMTUxMTY3NDYxIiwNCiAgICAvKiA0MSAqLyAiMzMxNzA0NDA2NDY3OTg4NzM4NTk2MTk4MSIsDQpdDQoNCmV4dGVuc2lvbiBCaWdVSW50IHsNCiAgICAvL01BUks6IFByaW1hbGl0eSBUZXN0aW5nDQoNCiAgICAvLy8gUmV0dXJucyB0cnVlIGlmZiB0aGlzIGludGVnZXIgcGFzc2VzIHRoZSBbc3Ryb25nIHByb2JhYmxlIHByaW1lIHRlc3RdW3NwcHRdIGZvciB0aGUgc3BlY2lmaWVkIGJhc2UuDQogICAgLy8vDQogICAgLy8vIFtzcHB0XTogaHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUHJvYmFibGVfcHJpbWUNCiAgICBwdWJsaWMgZnVuYyBpc1N0cm9uZ1Byb2JhYmxlUHJpbWUoXyBiYXNlOiBCaWdVSW50KSAtPiBCb29sIHsNCiAgICAgICAgcHJlY29uZGl0aW9uKGJhc2UgPiAoMSBhcyBCaWdVSW50KSkNCiAgICAgICAgcHJlY29uZGl0aW9uKHNlbGYgPiAoMCBhcyBCaWdVSW50KSkNCiAgICAgICAgbGV0IGRlYyA9IHNlbGYgLSAxDQoNCiAgICAgICAgbGV0IHIgPSBkZWMudHJhaWxpbmdaZXJvQml0Q291bnQNCiAgICAgICAgbGV0IGQgPSBkZWMgPj4gcg0KDQogICAgICAgIHZhciB0ZXN0ID0gYmFzZS5wb3dlcihkLCBtb2R1bHVzOiBzZWxmKQ0KICAgICAgICBpZiB0ZXN0ID09IDEgfHwgdGVzdCA9PSBkZWMgeyByZXR1cm4gdHJ1ZSB9DQoNCiAgICAgICAgaWYgciA+IDAgew0KICAgICAgICAgICAgbGV0IHNoaWZ0ID0gc2VsZi5sZWFkaW5nWmVyb0JpdENvdW50DQogICAgICAgICAgICBsZXQgbm9ybWFsaXplZCA9IHNlbGYgPDwgc2hpZnQNCiAgICAgICAgICAgIGZvciBfIGluIDEgLi48IHIgew0KICAgICAgICAgICAgICAgIHRlc3QgKj0gdGVzdA0KICAgICAgICAgICAgICAgIHRlc3QuZm9ybVJlbWFpbmRlcihkaXZpZGluZ0J5OiBub3JtYWxpemVkLCBub3JtYWxpemVkQnk6IHNoaWZ0KQ0KICAgICAgICAgICAgICAgIGlmIHRlc3QgPT0gMSB7DQogICAgICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBpZiB0ZXN0ID09IGRlYyB7IHJldHVybiB0cnVlIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gZmFsc2UNCiAgICB9DQoNCiAgICAvLy8gUmV0dXJucyB0cnVlIGlmIHRoaXMgaW50ZWdlciBpcyBwcm9iYWJseSBwcmltZS4gUmV0dXJucyBmYWxzZSBpZiB0aGlzIGludGVnZXIgaXMgZGVmaW5pdGVseSBub3QgcHJpbWUuDQogICAgLy8vDQogICAgLy8vIFRoaXMgZnVuY3Rpb24gcGVyZm9ybXMgYSBwcm9iYWJpbGlzdGljIFtNaWxsZXItUmFiaW4gUHJpbWFsaXR5IFRlc3RdW21ycHRdLCBjb25zaXN0aW5nIG9mIGByb3VuZHNgIGl0ZXJhdGlvbnMsIA0KICAgIC8vLyBlYWNoIGNhbGN1bGF0aW5nIHRoZSBzdHJvbmcgcHJvYmFibGUgcHJpbWUgdGVzdCBmb3IgYSByYW5kb20gYmFzZS4gVGhlIG51bWJlciBvZiByb3VuZHMgaXMgMTAgYnkgZGVmYXVsdCwNCiAgICAvLy8gYnV0IHlvdSBtYXkgc3BlY2lmeSB5b3VyIG93biBjaG9pY2UuDQogICAgLy8vDQogICAgLy8vIFRvIHNwZWVkIHRoaW5ncyB1cCwgdGhlIGZ1bmN0aW9uIGNoZWNrcyBpZiBgc2VsZmAgaXMgZGl2aXNpYmxlIGJ5IHRoZSBmaXJzdCBmZXcgcHJpbWUgbnVtYmVycyBiZWZvcmUNCiAgICAvLy8gZGl2aW5nIGludG8gKHNsb3dlcikgTWlsbGVyLVJhYmluIHRlc3RpbmcuDQogICAgLy8vDQogICAgLy8vIEFsc28sIHdoZW4gYHNlbGZgIGlzIGxlc3MgdGhhbiA4MiBiaXRzIHdpZGUsIGBpc1ByaW1lYCBkb2VzIGEgZGV0ZXJtaW5pc3RpYyB0ZXN0IHRoYXQgaXMgZ3VhcmFudGVlZCB0byANCiAgICAvLy8gcmV0dXJuIGEgY29ycmVjdCByZXN1bHQuDQogICAgLy8vDQogICAgLy8vIFttcnB0XTogaHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvTWlsbGVy4oCTUmFiaW5fcHJpbWFsaXR5X3Rlc3QNCiAgICBwdWJsaWMgZnVuYyBpc1ByaW1lKHJvdW5kczogSW50ID0gMTApIC0+IEJvb2wgew0KICAgICAgICBpZiBjb3VudCA8PSAxICYmIHNlbGZbMF0gPCAyIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgaWYgY291bnQgPT0gMSAmJiBzZWxmWzBdIDwgNCB7IHJldHVybiB0cnVlIH0NCg0KICAgICAgICAvLyBFdmVuIG51bWJlcnMgYWJvdmUgMiBhcmVuJ3QgcHJpbWUuDQogICAgICAgIGlmIHNlbGZbMF0gJiAxID09IDAgeyByZXR1cm4gZmFsc2UgfQ0KDQogICAgICAgIC8vIFF1aWNrbHkgY2hlY2sgZm9yIHNtYWxsIHByaW1lcy4NCiAgICAgICAgZm9yIGkgaW4gMSAuLjwgcHJpbWVzLmNvdW50IHsNCiAgICAgICAgICAgIGxldCBwID0gcHJpbWVzW2ldDQogICAgICAgICAgICBpZiBzZWxmLmNvdW50ID09IDEgJiYgc2VsZlswXSA9PSBwIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYgc2VsZi5xdW90aWVudEFuZFJlbWFpbmRlcihkaXZpZGluZ0J5V29yZDogcCkucmVtYWluZGVyID09IDAgew0KICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQoNCiAgICAgICAgLy8vIEdpdmUgYW4gZXhhY3QgYW5zd2VyIHdoZW4gd2UgY2FuLg0KICAgICAgICBpZiBzZWxmIDwgcHNldWRvUHJpbWVzLmxhc3QhIHsNCiAgICAgICAgICAgIGZvciBpIGluIDAgLi48IHBzZXVkb1ByaW1lcy5jb3VudCB7DQogICAgICAgICAgICAgICAgZ3VhcmQgaXNTdHJvbmdQcm9iYWJsZVByaW1lKEJpZ1VJbnQocHJpbWVzW2ldKSkgZWxzZSB7DQogICAgICAgICAgICAgICAgICAgIGJyZWFrDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGlmIHNlbGYgPCBwc2V1ZG9QcmltZXNbaV0gew0KICAgICAgICAgICAgICAgICAgICAvLyBgc2VsZmAgaXMgYmVsb3cgdGhlIGxvd2VzdCBwc2V1ZG9wcmltZSBjb3JyZXNwb25kaW5nIHRvIHRoZSBwcmltZSBiYXNlcyB3ZSB0ZXN0ZWQuIEl0J3MgYSBwcmltZSENCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWUNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gZmFsc2UNCiAgICAgICAgfQ0KDQogICAgICAgIC8vLyBPdGhlcndpc2UgZG8gYXMgbWFueSByb3VuZHMgb2YgcmFuZG9tIFNQUFQgYXMgcmVxdWlyZWQuDQogICAgICAgIGZvciBfIGluIDAgLi48IHJvdW5kcyB7DQogICAgICAgICAgICBsZXQgcmFuZG9tID0gQmlnVUludC5yYW5kb21JbnRlZ2VyKGxlc3NUaGFuOiBzZWxmIC0gMikgKyAyDQogICAgICAgICAgICBndWFyZCBpc1N0cm9uZ1Byb2JhYmxlUHJpbWUocmFuZG9tKSBlbHNlIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIC8vIFdlbGwsIGl0IHNtZWxscyBwcmltZXkgdG8gbWUuDQogICAgICAgIHJldHVybiB0cnVlDQogICAgfQ0KfQ0KDQpleHRlbnNpb24gQmlnSW50IHsNCiAgICAvL01BUks6IFByaW1hbGl0eSBUZXN0aW5nDQoNCiAgICAvLy8gUmV0dXJucyB0cnVlIGlmZiB0aGlzIGludGVnZXIgcGFzc2VzIHRoZSBbc3Ryb25nIHByb2JhYmxlIHByaW1lIHRlc3RdW3NwcHRdIGZvciB0aGUgc3BlY2lmaWVkIGJhc2UuDQogICAgLy8vDQogICAgLy8vIFtzcHB0XTogaHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUHJvYmFibGVfcHJpbWUNCiAgICBwdWJsaWMgZnVuYyBpc1N0cm9uZ1Byb2JhYmxlUHJpbWUoXyBiYXNlOiBCaWdJbnQpIC0+IEJvb2wgew0KICAgICAgICBwcmVjb25kaXRpb24oYmFzZS5zaWduID09IC5wbHVzKQ0KICAgICAgICBpZiBzZWxmLnNpZ24gPT0gLm1pbnVzIHsgcmV0dXJuIGZhbHNlIH0NCiAgICAgICAgcmV0dXJuIHNlbGYubWFnbml0dWRlLmlzU3Ryb25nUHJvYmFibGVQcmltZShiYXNlLm1hZ25pdHVkZSkNCiAgICB9DQoNCiAgICAvLy8gUmV0dXJucyB0cnVlIGlmIHRoaXMgaW50ZWdlciBpcyBwcm9iYWJseSBwcmltZS4gUmV0dXJucyBmYWxzZSBpZiB0aGlzIGludGVnZXIgaXMgZGVmaW5pdGVseSBub3QgcHJpbWUuDQogICAgLy8vDQogICAgLy8vIFRoaXMgZnVuY3Rpb24gcGVyZm9ybXMgYSBwcm9iYWJpbGlzdGljIFtNaWxsZXItUmFiaW4gUHJpbWFsaXR5IFRlc3RdW21ycHRdLCBjb25zaXN0aW5nIG9mIGByb3VuZHNgIGl0ZXJhdGlvbnMsDQogICAgLy8vIGVhY2ggY2FsY3VsYXRpbmcgdGhlIHN0cm9uZyBwcm9iYWJsZSBwcmltZSB0ZXN0IGZvciBhIHJhbmRvbSBiYXNlLiBUaGUgbnVtYmVyIG9mIHJvdW5kcyBpcyAxMCBieSBkZWZhdWx0LA0KICAgIC8vLyBidXQgeW91IG1heSBzcGVjaWZ5IHlvdXIgb3duIGNob2ljZS4NCiAgICAvLy8NCiAgICAvLy8gVG8gc3BlZWQgdGhpbmdzIHVwLCB0aGUgZnVuY3Rpb24gY2hlY2tzIGlmIGBzZWxmYCBpcyBkaXZpc2libGUgYnkgdGhlIGZpcnN0IGZldyBwcmltZSBudW1iZXJzIGJlZm9yZQ0KICAgIC8vLyBkaXZpbmcgaW50byAoc2xvd2VyKSBNaWxsZXItUmFiaW4gdGVzdGluZy4NCiAgICAvLy8NCiAgICAvLy8gQWxzbywgd2hlbiBgc2VsZmAgaXMgbGVzcyB0aGFuIDgyIGJpdHMgd2lkZSwgYGlzUHJpbWVgIGRvZXMgYSBkZXRlcm1pbmlzdGljIHRlc3QgdGhhdCBpcyBndWFyYW50ZWVkIHRvDQogICAgLy8vIHJldHVybiBhIGNvcnJlY3QgcmVzdWx0Lg0KICAgIC8vLw0KICAgIC8vLyBbbXJwdF06IGh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL01pbGxlcuKAk1JhYmluX3ByaW1hbGl0eV90ZXN0DQogICAgcHVibGljIGZ1bmMgaXNQcmltZShyb3VuZHM6IEludCA9IDEwKSAtPiBCb29sIHsNCiAgICAgICAgaWYgc2VsZi5zaWduID09IC5taW51cyB7IHJldHVybiBmYWxzZSB9DQogICAgICAgIHJldHVybiBzZWxmLm1hZ25pdHVkZS5pc1ByaW1lKHJvdW5kczogcm91bmRzKQ0KICAgIH0NCn0NCg==
+//
+//  Prime Test.swift
+//  BigInt
+//
+//  Created by Károly Lőrentey on 2016-01-04.
+//  Copyright © 2016-2017 Károly Lőrentey.
+//
+
+/// The first several [prime numbers][primes]. 
+///
+/// [primes]: https://oeis.org/A000040
+let primes: [BigUInt.Word] = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41]
+
+/// The ith element in this sequence is the smallest composite number that passes the strong probable prime test
+/// for all of the first (i+1) primes.
+///
+/// This is sequence [A014233](http://oeis.org/A014233) on the [Online Encyclopaedia of Integer Sequences](http://oeis.org).
+let pseudoPrimes: [BigUInt] = [
+    /*  2 */ 2_047,
+    /*  3 */ 1_373_653,
+    /*  5 */ 25_326_001,
+    /*  7 */ 3_215_031_751,
+    /* 11 */ 2_152_302_898_747,
+    /* 13 */ 3_474_749_660_383,
+    /* 17 */ 341_550_071_728_321,
+    /* 19 */ 341_550_071_728_321,
+    /* 23 */ 3_825_123_056_546_413_051,
+    /* 29 */ 3_825_123_056_546_413_051,
+    /* 31 */ 3_825_123_056_546_413_051,
+    /* 37 */ "318665857834031151167461",
+    /* 41 */ "3317044064679887385961981",
+]
+
+extension BigUInt {
+    //MARK: Primality Testing
+
+    /// Returns true iff this integer passes the [strong probable prime test][sppt] for the specified base.
+    ///
+    /// [sppt]: https://en.wikipedia.org/wiki/Probable_prime
+    public func isStrongProbablePrime(_ base: BigUInt) -> Bool {
+        precondition(base > (1 as BigUInt))
+        precondition(self > (0 as BigUInt))
+        let dec = self - 1
+
+        let r = dec.trailingZeroBitCount
+        let d = dec >> r
+
+        var test = base.power(d, modulus: self)
+        if test == 1 || test == dec { return true }
+
+        if r > 0 {
+            let shift = self.leadingZeroBitCount
+            let normalized = self << shift
+            for _ in 1 ..< r {
+                test *= test
+                test.formRemainder(dividingBy: normalized, normalizedBy: shift)
+                if test == 1 {
+                    return false
+                }
+                if test == dec { return true }
+            }
+        }
+        return false
+    }
+
+    /// Returns true if this integer is probably prime. Returns false if this integer is definitely not prime.
+    ///
+    /// This function performs a probabilistic [Miller-Rabin Primality Test][mrpt], consisting of `rounds` iterations, 
+    /// each calculating the strong probable prime test for a random base. The number of rounds is 10 by default,
+    /// but you may specify your own choice.
+    ///
+    /// To speed things up, the function checks if `self` is divisible by the first few prime numbers before
+    /// diving into (slower) Miller-Rabin testing.
+    ///
+    /// Also, when `self` is less than 82 bits wide, `isPrime` does a deterministic test that is guaranteed to 
+    /// return a correct result.
+    ///
+    /// [mrpt]: https://en.wikipedia.org/wiki/Miller–Rabin_primality_test
+    public func isPrime(rounds: Int = 10) -> Bool {
+        if count <= 1 && self[0] < 2 { return false }
+        if count == 1 && self[0] < 4 { return true }
+
+        // Even numbers above 2 aren't prime.
+        if self[0] & 1 == 0 { return false }
+
+        // Quickly check for small primes.
+        for i in 1 ..< primes.count {
+            let p = primes[i]
+            if self.count == 1 && self[0] == p {
+                return true
+            }
+            if self.quotientAndRemainder(dividingByWord: p).remainder == 0 {
+                return false
+            }
+        }
+
+        /// Give an exact answer when we can.
+        if self < pseudoPrimes.last! {
+            for i in 0 ..< pseudoPrimes.count {
+                guard isStrongProbablePrime(BigUInt(primes[i])) else {
+                    break
+                }
+                if self < pseudoPrimes[i] {
+                    // `self` is below the lowest pseudoprime corresponding to the prime bases we tested. It's a prime!
+                    return true
+                }
+            }
+            return false
+        }
+
+        /// Otherwise do as many rounds of random SPPT as required.
+        for _ in 0 ..< rounds {
+            let random = BigUInt.randomInteger(lessThan: self - 2) + 2
+            guard isStrongProbablePrime(random) else {
+                return false
+            }
+        }
+
+        // Well, it smells primey to me.
+        return true
+    }
+}
+
+extension BigInt {
+    //MARK: Primality Testing
+
+    /// Returns true iff this integer passes the [strong probable prime test][sppt] for the specified base.
+    ///
+    /// [sppt]: https://en.wikipedia.org/wiki/Probable_prime
+    public func isStrongProbablePrime(_ base: BigInt) -> Bool {
+        precondition(base.sign == .plus)
+        if self.sign == .minus { return false }
+        return self.magnitude.isStrongProbablePrime(base.magnitude)
+    }
+
+    /// Returns true if this integer is probably prime. Returns false if this integer is definitely not prime.
+    ///
+    /// This function performs a probabilistic [Miller-Rabin Primality Test][mrpt], consisting of `rounds` iterations,
+    /// each calculating the strong probable prime test for a random base. The number of rounds is 10 by default,
+    /// but you may specify your own choice.
+    ///
+    /// To speed things up, the function checks if `self` is divisible by the first few prime numbers before
+    /// diving into (slower) Miller-Rabin testing.
+    ///
+    /// Also, when `self` is less than 82 bits wide, `isPrime` does a deterministic test that is guaranteed to
+    /// return a correct result.
+    ///
+    /// [mrpt]: https://en.wikipedia.org/wiki/Miller–Rabin_primality_test
+    public func isPrime(rounds: Int = 10) -> Bool {
+        if self.sign == .minus { return false }
+        return self.magnitude.isPrime(rounds: rounds)
+    }
+}

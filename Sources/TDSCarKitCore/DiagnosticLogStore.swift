@@ -1,1 +1,306 @@
-aW1wb3J0IEZvdW5kYXRpb24NCg0KLy8vIFN0b3JlcyBib3VuZGVkIGRpYWdub3N0aWMgbG9ncyBmb3IgbWFudWFsIGV4cG9ydC4NCnB1YmxpYyBmaW5hbCBjbGFzcyBEaWFnbm9zdGljTG9nU3RvcmUgew0KICAgIHB1YmxpYyBzdHJ1Y3QgTG9nRmlsZTogRXF1YXRhYmxlIHsNCiAgICAgICAgcHVibGljIGxldCB1cmw6IFVSTA0KICAgICAgICBwdWJsaWMgbGV0IG5hbWU6IFN0cmluZw0KICAgICAgICBwdWJsaWMgbGV0IHNpemVCeXRlczogSW50NjQNCiAgICAgICAgcHVibGljIGxldCBtb2RpZmllZEF0OiBEYXRlDQogICAgfQ0KDQogICAgcHVibGljIHN0cnVjdCBTdG9yYWdlU3VtbWFyeTogRXF1YXRhYmxlIHsNCiAgICAgICAgcHVibGljIGxldCB0b3RhbEJ5dGVzOiBJbnQ2NA0KICAgICAgICBwdWJsaWMgbGV0IGZpbGVDb3VudDogSW50DQogICAgfQ0KDQogICAgcHVibGljIHN0cnVjdCBDb250ZW50UHJldmlldzogRXF1YXRhYmxlIHsNCiAgICAgICAgcHVibGljIGxldCB0ZXh0OiBTdHJpbmcNCiAgICAgICAgcHVibGljIGxldCB0b3RhbEJ5dGVzOiBJbnQ2NA0KICAgICAgICBwdWJsaWMgbGV0IGlzVHJ1bmNhdGVkOiBCb29sDQogICAgfQ0KDQogICAgcHVibGljIHN0YXRpYyBsZXQgZGVidWdNb2RlRGVmYXVsdHNLZXkgPSAiZGVidWdNb2RlRW5hYmxlZCINCiAgICBwdWJsaWMgc3RhdGljIGxldCBkZWZhdWx0UHJldmlld01heEJ5dGVzID0gNTEyICogMTAyNA0KICAgIHByaXZhdGUgc3RhdGljIGxldCBkZWJ1Z0ZpbGVDb3VudCA9IDQNCiAgICBwcml2YXRlIHN0YXRpYyBsZXQgZGVidWdGaWxlQnl0ZXM6IFVJbnQ2NCA9IDQgKiAxMDI0ICogMTAyNA0KICAgIHByaXZhdGUgc3RhdGljIGxldCBiYXNpY0ZpbGVCeXRlczogVUludDY0ID0gNTEyICogMTAyNA0KDQogICAgcHJpdmF0ZSBzdGF0aWMgbGV0IHJlZGFjdGlvblJlZ2V4ID0gdHJ5ISBOU1JlZ3VsYXJFeHByZXNzaW9uKA0KICAgICAgICBwYXR0ZXJuOiAjIigoPzpwYXNzd29yZHxwd2R8cHJpdmF0ZUtleXxwYWlyaW5nS2V5KSI/XHMqWz06XVxzKikoPzoiKD86XFwufFteIlxcXSkqInxbXlxzLH1dKykiIywNCiAgICAgICAgb3B0aW9uczogWy5jYXNlSW5zZW5zaXRpdmVdDQogICAgKQ0KDQogICAgcHVibGljIGxldCBkaXJlY3Rvcnk6IFVSTA0KICAgIHByaXZhdGUgbGV0IHVzZXJEZWZhdWx0czogVXNlckRlZmF1bHRzDQogICAgcHJpdmF0ZSBsZXQgY2FsZW5kYXI6IENhbGVuZGFyDQogICAgcHJpdmF0ZSBsZXQga2VlcHNCYXNpY0xvZzogQm9vbA0KICAgIHByaXZhdGUgbGV0IHF1ZXVlID0gRGlzcGF0Y2hRdWV1ZShsYWJlbDogIkNhcldpdGhpbi5kaWFnbm9zdGljLWxvZyIsIHFvczogLnV0aWxpdHkpDQogICAgcHJpdmF0ZSB2YXIgbGFzdFBydW5lZERlYnVnRmlsZTogVVJMPw0KDQogICAgcHVibGljIGluaXQoZGlyZWN0b3J5OiBVUkwsIHVzZXJEZWZhdWx0czogVXNlckRlZmF1bHRzID0gLnN0YW5kYXJkLCBjYWxlbmRhcjogQ2FsZW5kYXIgPSAuY3VycmVudCwNCiAgICAgICAgICAgICAgICBrZWVwc0Jhc2ljTG9nOiBCb29sID0gZmFsc2UpIHsNCiAgICAgICAgc2VsZi5kaXJlY3RvcnkgPSBkaXJlY3RvcnkNCiAgICAgICAgc2VsZi51c2VyRGVmYXVsdHMgPSB1c2VyRGVmYXVsdHMNCiAgICAgICAgc2VsZi5jYWxlbmRhciA9IGNhbGVuZGFyDQogICAgICAgIHNlbGYua2VlcHNCYXNpY0xvZyA9IGtlZXBzQmFzaWNMb2cNCiAgICB9DQoNCiAgICBwdWJsaWMgdmFyIGlzRGVidWdNb2RlRW5hYmxlZDogQm9vbCB7DQogICAgICAgIGdldCB7IHVzZXJEZWZhdWx0cy5ib29sKGZvcktleTogU2VsZi5kZWJ1Z01vZGVEZWZhdWx0c0tleSkgfQ0KICAgICAgICBzZXQgeyB1c2VyRGVmYXVsdHMuc2V0KG5ld1ZhbHVlLCBmb3JLZXk6IFNlbGYuZGVidWdNb2RlRGVmYXVsdHNLZXkpIH0NCiAgICB9DQoNCiAgICAvLy8gQXBwZW5kcyB0byB0aGUgZGFpbHkgZGVidWcgbG9nIG9yLCB3aGVuIGNvbmZpZ3VyZWQsIHRoZSBzbWFsbGVyIGJhc2ljIGxvZy4NCiAgICBwdWJsaWMgZnVuYyBhcHBlbmQoXyBsaW5lOiBTdHJpbmcsIGRhdGU6IERhdGUgPSBEYXRlKCksIGNvbXBsZXRpb246ICgoKSAtPiBWb2lkKT8gPSBuaWwpIHsNCiAgICAgICAgbGV0IGRlYnVnID0gaXNEZWJ1Z01vZGVFbmFibGVkDQogICAgICAgIGd1YXJkIGRlYnVnIHx8IGtlZXBzQmFzaWNMb2cgZWxzZSB7DQogICAgICAgICAgICBpZiBsZXQgY29tcGxldGlvbiB7IERpc3BhdGNoUXVldWUubWFpbi5hc3luYyhleGVjdXRlOiBjb21wbGV0aW9uKSB9DQogICAgICAgICAgICByZXR1cm4NCiAgICAgICAgfQ0KICAgICAgICBxdWV1ZS5hc3luYyB7DQogICAgICAgICAgICBkZWZlciB7DQogICAgICAgICAgICAgICAgaWYgbGV0IGNvbXBsZXRpb24geyBEaXNwYXRjaFF1ZXVlLm1haW4uYXN5bmMoZXhlY3V0ZTogY29tcGxldGlvbikgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgZG8gew0KICAgICAgICAgICAgICAgIHZhciBmb2xkZXIgPSBzZWxmLmRpcmVjdG9yeQ0KICAgICAgICAgICAgICAgIHRyeSBGaWxlTWFuYWdlci5kZWZhdWx0LmNyZWF0ZURpcmVjdG9yeShhdDogZm9sZGVyLCB3aXRoSW50ZXJtZWRpYXRlRGlyZWN0b3JpZXM6IHRydWUpDQogICAgICAgICAgICAgICAgdmFyIHZhbHVlcyA9IFVSTFJlc291cmNlVmFsdWVzKCkNCiAgICAgICAgICAgICAgICB2YWx1ZXMuaXNFeGNsdWRlZEZyb21CYWNrdXAgPSB0cnVlDQogICAgICAgICAgICAgICAgdHJ5PyBmb2xkZXIuc2V0UmVzb3VyY2VWYWx1ZXModmFsdWVzKQ0KDQogICAgICAgICAgICAgICAgbGV0IG5hbWUgPSBkZWJ1ZyA/IFNlbGYuZmlsZU5hbWUoZm9yOiBkYXRlLCBjYWxlbmRhcjogc2VsZi5jYWxlbmRhcikgOiAiY3VycmVudC5sb2ciDQogICAgICAgICAgICAgICAgbGV0IGZpbGUgPSBmb2xkZXIuYXBwZW5kaW5nUGF0aENvbXBvbmVudChuYW1lKQ0KICAgICAgICAgICAgICAgIGxldCBjbGVhbiA9IFNlbGYucmVkYWN0Q3JlZGVudGlhbHMoaW46IGxpbmUpDQogICAgICAgICAgICAgICAgbGV0IGxpbWl0ID0gZGVidWcgPyBTZWxmLmRlYnVnRmlsZUJ5dGVzIDogU2VsZi5iYXNpY0ZpbGVCeXRlcw0KICAgICAgICAgICAgICAgIGxldCBtZXNzYWdlID0gZGVidWcgPyBjbGVhbiA6IFN0cmluZyhjbGVhbi5wcmVmaXgoODE5MikpDQogICAgICAgICAgICAgICAgbGV0IGJ5dGVzID0gbWVzc2FnZS51dGY4LmNvdW50IDwgbGltaXQgPyBEYXRhKChtZXNzYWdlICsgIlxuIikudXRmOCkNCiAgICAgICAgICAgICAgICAgICAgOiBEYXRhKCJbRGlhZ25vc3RpYyBlbnRyeSBleGNlZWRlZCB0aGUgZmlsZSBzaXplIGxpbWl0XVxuIi51dGY4KQ0KICAgICAgICAgICAgICAgIHRyeSBzZWxmLmFwcGVuZChieXRlcywgdG86IGZpbGUsIGxpbWl0OiBsaW1pdCkNCiAgICAgICAgICAgICAgICBpZiBkZWJ1Zywgc2VsZi5sYXN0UHJ1bmVkRGVidWdGaWxlICE9IGZpbGUgew0KICAgICAgICAgICAgICAgICAgICBsZXQgb2xkZXIgPSBzZWxmLmVudW1lcmF0ZUZpbGVzKCkuZmlsdGVyIHsgU2VsZi5pc0RlYnVnRmlsZSgkMC5uYW1lKSAmJiAkMC5uYW1lICE9IG5hbWUgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgLnNvcnRlZCB7ICQwLm5hbWUgPiAkMS5uYW1lIH0NCiAgICAgICAgICAgICAgICAgICAgZm9yIGVudHJ5IGluIG9sZGVyLmRyb3BGaXJzdChTZWxmLmRlYnVnRmlsZUNvdW50IC0gMSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IEZpbGVNYW5hZ2VyLmRlZmF1bHQucmVtb3ZlSXRlbShhdDogZW50cnkudXJsKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIHNlbGYubGFzdFBydW5lZERlYnVnRmlsZSA9IGZpbGUNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9IGNhdGNoIHsNCiAgICAgICAgICAgICAgICAvLyBEaWFnbm9zdGljcyBtdXN0IG5vdCBpbnRlcnJ1cHQgYSBDYXJQbGF5IHByb2plY3Rpb24gc2Vzc2lvbi4NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuYyBhcHBlbmQoXyBieXRlczogRGF0YSwgdG8gZmlsZTogVVJMLCBsaW1pdDogVUludDY0KSB0aHJvd3Mgew0KICAgICAgICBndWFyZCBGaWxlTWFuYWdlci5kZWZhdWx0LmZpbGVFeGlzdHMoYXRQYXRoOiBmaWxlLnBhdGgpIGVsc2Ugew0KICAgICAgICAgICAgdHJ5IFNlbGYud3JpdGUoYnl0ZXMsIHRvOiBmaWxlKQ0KICAgICAgICAgICAgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgbGV0IGhhbmRsZSA9IHRyeSBGaWxlSGFuZGxlKGZvclVwZGF0aW5nOiBmaWxlKQ0KICAgICAgICBkZWZlciB7IHRyeT8gaGFuZGxlLmNsb3NlKCkgfQ0KICAgICAgICBsZXQgc2l6ZSA9IHRyeSBoYW5kbGUuc2Vla1RvRW5kKCkNCiAgICAgICAgaWYgc2l6ZSArIFVJbnQ2NChieXRlcy5jb3VudCkgPD0gbGltaXQgew0KICAgICAgICAgICAgdHJ5IGhhbmRsZS53cml0ZShjb250ZW50c09mOiBieXRlcykNCiAgICAgICAgICAgIHJldHVybg0KICAgICAgICB9DQogICAgICAgIGxldCBrZWVwID0gbWluKHNpemUsIG1pbihsaW1pdCAvIDIsIGxpbWl0IC0gVUludDY0KGJ5dGVzLmNvdW50KSkpDQogICAgICAgIHRyeSBoYW5kbGUuc2Vlayh0b09mZnNldDogc2l6ZSAtIGtlZXApDQogICAgICAgIHZhciB0YWlsID0gdHJ5IGhhbmRsZS5yZWFkKHVwVG9Db3VudDogSW50KGtlZXApKSA/PyBEYXRhKCkNCiAgICAgICAgaWYgc2l6ZSA+IGtlZXAgew0KICAgICAgICAgICAgaWYgbGV0IG5ld2xpbmUgPSB0YWlsLmZpcnN0SW5kZXgob2Y6IDB4MEEpIHsNCiAgICAgICAgICAgICAgICB0YWlsLnJlbW92ZVN1YnJhbmdlKHRhaWwuc3RhcnRJbmRleC4uLm5ld2xpbmUpDQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIHRhaWwucmVtb3ZlQWxsKCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICB0YWlsLmFwcGVuZChieXRlcykNCiAgICAgICAgdHJ5IFNlbGYud3JpdGUodGFpbCwgdG86IGZpbGUpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyB3cml0ZShfIGJ5dGVzOiBEYXRhLCB0byBmaWxlOiBVUkwpIHRocm93cyB7DQogICAgICAgICNpZiBvcyhpT1MpDQogICAgICAgIHRyeSBieXRlcy53cml0ZSh0bzogZmlsZSwgb3B0aW9uczogWy5hdG9taWMsIC5jb21wbGV0ZUZpbGVQcm90ZWN0aW9uVW50aWxGaXJzdFVzZXJBdXRoZW50aWNhdGlvbl0pDQogICAgICAgICNlbHNlDQogICAgICAgIHRyeSBieXRlcy53cml0ZSh0bzogZmlsZSwgb3B0aW9uczogWy5hdG9taWNdKQ0KICAgICAgICAjZW5kaWYNCiAgICB9DQoNCiAgICAvLy8gUmV0dXJucyB0b3RhbCBkaXNrIHVzYWdlIGFuZCBmaWxlIGNvdW50IG9mIHN0b3JlZCBkaWFnbm9zdGljIGxvZ3MuDQogICAgcHVibGljIGZ1bmMgc3RvcmFnZVN1bW1hcnkoKSAtPiBTdG9yYWdlU3VtbWFyeSB7DQogICAgICAgIHF1ZXVlLnN5bmMgew0KICAgICAgICAgICAgbGV0IGZpbGVzID0gZW51bWVyYXRlRmlsZXMoKQ0KICAgICAgICAgICAgbGV0IHRvdGFsID0gZmlsZXMucmVkdWNlKEludDY0KDApKSB7ICQwICsgJDEuc2l6ZUJ5dGVzIH0NCiAgICAgICAgICAgIHJldHVybiBTdG9yYWdlU3VtbWFyeSh0b3RhbEJ5dGVzOiB0b3RhbCwgZmlsZUNvdW50OiBmaWxlcy5jb3VudCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8vLyBMaXN0cyBzdG9yZWQgbG9nIGZpbGVzIG9yZGVyZWQgbmV3ZXN0IGZpcnN0Lg0KICAgIHB1YmxpYyBmdW5jIGxpc3RGaWxlcygpIC0+IFtMb2dGaWxlXSB7DQogICAgICAgIHF1ZXVlLnN5bmMgeyBlbnVtZXJhdGVGaWxlcygpIH0NCiAgICB9DQoNCiAgICAvLy8gUmVhZHMgdXAgdG8gYG1heEJ5dGVzYCBmcm9tIHRoZSB0YWlsIG9mIGBmaWxlVVJMYCBvbiB0aGUgc3RvcmUgcXVldWUgZm9yIHJlc3BvbnNpdmUgVUkgZGlzcGxheS4NCiAgICBwdWJsaWMgZnVuYyByZWFkUHJldmlldygNCiAgICAgICAgb2YgZmlsZVVSTDogVVJMLA0KICAgICAgICBtYXhCeXRlczogSW50ID0gRGlhZ25vc3RpY0xvZ1N0b3JlLmRlZmF1bHRQcmV2aWV3TWF4Qnl0ZXMsDQogICAgICAgIGNvbXBsZXRpb246IEBlc2NhcGluZyAoQ29udGVudFByZXZpZXc/KSAtPiBWb2lkDQogICAgKSB7DQogICAgICAgIHF1ZXVlLmFzeW5jIHsNCiAgICAgICAgICAgIGxldCBwcmV2aWV3ID0gc2VsZi5yZWFkUHJldmlld1N5bmMob2Y6IGZpbGVVUkwsIG1heEJ5dGVzOiBtYXhCeXRlcykNCiAgICAgICAgICAgIERpc3BhdGNoUXVldWUubWFpbi5hc3luYyB7IGNvbXBsZXRpb24ocHJldmlldykgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8vIEV4cG9ydHMgc3RvcmVkIGxvZyBmaWxlcyBpbnRvIGEgc2hhcmVhYmxlIGZpbGUgVVJMIChkaXJlY3QgVVJMIGlmIHNpbmdsZSBmaWxlLCBjb21iaW5lZCB0ZW1wIGZpbGUgaWYgbXVsdGlwbGUpLg0KICAgIHB1YmxpYyBmdW5jIGV4cG9ydEZvclNoYXJpbmcoDQogICAgICAgIHRlbXBvcmFyeURpcmVjdG9yeTogVVJMID0gRmlsZU1hbmFnZXIuZGVmYXVsdC50ZW1wb3JhcnlEaXJlY3RvcnksDQogICAgICAgIGNvbXBsZXRpb246IEBlc2NhcGluZyAoVVJMPykgLT4gVm9pZA0KICAgICkgew0KICAgICAgICBxdWV1ZS5hc3luYyB7DQogICAgICAgICAgICBsZXQgZmlsZXMgPSBzZWxmLmVudW1lcmF0ZUZpbGVzKCkNCiAgICAgICAgICAgIGd1YXJkICFmaWxlcy5pc0VtcHR5IGVsc2Ugew0KICAgICAgICAgICAgICAgIERpc3BhdGNoUXVldWUubWFpbi5hc3luYyB7IGNvbXBsZXRpb24obmlsKSB9DQogICAgICAgICAgICAgICAgcmV0dXJuDQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiBmaWxlcy5jb3VudCA9PSAxIHsNCiAgICAgICAgICAgICAgICBEaXNwYXRjaFF1ZXVlLm1haW4uYXN5bmMgeyBjb21wbGV0aW9uKGZpbGVzWzBdLnVybCkgfQ0KICAgICAgICAgICAgICAgIHJldHVybg0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgbGV0IGNocm9ub2xvZ2ljYWwgPSBmaWxlcy5yZXZlcnNlZCgpDQogICAgICAgICAgICBsZXQgZXhwb3J0VVJMID0gdGVtcG9yYXJ5RGlyZWN0b3J5LmFwcGVuZGluZ1BhdGhDb21wb25lbnQoIkNhcldpdGhpbi1kaWFnbm9zdGljcy50eHQiKQ0KICAgICAgICAgICAgZG8gew0KICAgICAgICAgICAgICAgIHRyeSBGaWxlTWFuYWdlci5kZWZhdWx0LmNyZWF0ZURpcmVjdG9yeShhdDogdGVtcG9yYXJ5RGlyZWN0b3J5LCB3aXRoSW50ZXJtZWRpYXRlRGlyZWN0b3JpZXM6IHRydWUpDQogICAgICAgICAgICAgICAgdHJ5IERhdGEoKS53cml0ZSh0bzogZXhwb3J0VVJMLCBvcHRpb25zOiAuYXRvbWljKQ0KICAgICAgICAgICAgICAgIGxldCBvdXRwdXQgPSB0cnkgRmlsZUhhbmRsZShmb3JXcml0aW5nVG86IGV4cG9ydFVSTCkNCiAgICAgICAgICAgICAgICBkZWZlciB7IHRyeT8gb3V0cHV0LmNsb3NlKCkgfQ0KICAgICAgICAgICAgICAgIGZvciAoaW5kZXgsIGZpbGUpIGluIGNocm9ub2xvZ2ljYWwuZW51bWVyYXRlZCgpIHsNCiAgICAgICAgICAgICAgICAgICAgaWYgaW5kZXggPiAwIHsgdHJ5IG91dHB1dC53cml0ZShjb250ZW50c09mOiBEYXRhKCJcbiIudXRmOCkpIH0NCiAgICAgICAgICAgICAgICAgICAgdHJ5IG91dHB1dC53cml0ZShjb250ZW50c09mOiBEYXRhKCI9PT09PSBcKGZpbGUubmFtZSkgPT09PT1cbiIudXRmOCkpDQogICAgICAgICAgICAgICAgICAgIHRyeSBTZWxmLnN0cmVhbUZpbGUoZnJvbTogZmlsZS51cmwsIHRvOiBvdXRwdXQpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIERpc3BhdGNoUXVldWUubWFpbi5hc3luYyB7IGNvbXBsZXRpb24oZXhwb3J0VVJMKSB9DQogICAgICAgICAgICB9IGNhdGNoIHsNCiAgICAgICAgICAgICAgICBEaXNwYXRjaFF1ZXVlLm1haW4uYXN5bmMgeyBjb21wbGV0aW9uKG5pbCkgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8vIEV4cG9ydHMgdHJhbnNpZW50IGluLW1lbW9yeSBsaW5lcyB0byBhIHRlbXBvcmFyeSBmaWxlIGZvciBzaGFyaW5nIHdoZW4gbm8gc3RvcmVkIGxvZ3MgZXhpc3QuDQogICAgcHVibGljIGZ1bmMgZXhwb3J0VHJhbnNpZW50TGluZXMoDQogICAgICAgIF8gbGluZXM6IFtTdHJpbmddLA0KICAgICAgICB0ZW1wb3JhcnlEaXJlY3Rvcnk6IFVSTCA9IEZpbGVNYW5hZ2VyLmRlZmF1bHQudGVtcG9yYXJ5RGlyZWN0b3J5LA0KICAgICAgICBjb21wbGV0aW9uOiBAZXNjYXBpbmcgKFVSTD8pIC0+IFZvaWQNCiAgICApIHsNCiAgICAgICAgcXVldWUuYXN5bmMgew0KICAgICAgICAgICAgZ3VhcmQgIWxpbmVzLmlzRW1wdHkgZWxzZSB7DQogICAgICAgICAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jIHsgY29tcGxldGlvbihuaWwpIH0NCiAgICAgICAgICAgICAgICByZXR1cm4NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGxldCBjb250ZW50ID0gbGluZXMubWFwKFNlbGYucmVkYWN0Q3JlZGVudGlhbHMpLmpvaW5lZChzZXBhcmF0b3I6ICJcbiIpICsgIlxuIg0KICAgICAgICAgICAgbGV0IHVybCA9IHRlbXBvcmFyeURpcmVjdG9yeS5hcHBlbmRpbmdQYXRoQ29tcG9uZW50KCJDYXJXaXRoaW4tZGlhZ25vc3RpY3MudHh0IikNCiAgICAgICAgICAgIGRvIHsNCiAgICAgICAgICAgICAgICB0cnkgRmlsZU1hbmFnZXIuZGVmYXVsdC5jcmVhdGVEaXJlY3RvcnkoYXQ6IHRlbXBvcmFyeURpcmVjdG9yeSwgd2l0aEludGVybWVkaWF0ZURpcmVjdG9yaWVzOiB0cnVlKQ0KICAgICAgICAgICAgICAgIHRyeSBEYXRhKGNvbnRlbnQudXRmOCkud3JpdGUodG86IHVybCwgb3B0aW9uczogLmF0b21pYykNCiAgICAgICAgICAgICAgICBEaXNwYXRjaFF1ZXVlLm1haW4uYXN5bmMgeyBjb21wbGV0aW9uKHVybCkgfQ0KICAgICAgICAgICAgfSBjYXRjaCB7DQogICAgICAgICAgICAgICAgRGlzcGF0Y2hRdWV1ZS5tYWluLmFzeW5jIHsgY29tcGxldGlvbihuaWwpIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8vLyBEZWxldGVzIGFsbCBzdG9yZWQgbG9nIGZpbGVzIGFuZCByZW1vdmVzIHRoZSBkaWFnbm9zdGljcyBkaXJlY3RvcnkuDQogICAgcHVibGljIGZ1bmMgY2xlYXIoY29tcGxldGlvbjogKCgpIC0+IFZvaWQpPyA9IG5pbCkgew0KICAgICAgICBxdWV1ZS5hc3luYyB7DQogICAgICAgICAgICBmb3IgZmlsZSBpbiBzZWxmLmVudW1lcmF0ZUZpbGVzKCkgeyB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQucmVtb3ZlSXRlbShhdDogZmlsZS51cmwpIH0NCiAgICAgICAgICAgIHNlbGYubGFzdFBydW5lZERlYnVnRmlsZSA9IG5pbA0KICAgICAgICAgICAgaWYgKHRyeT8gRmlsZU1hbmFnZXIuZGVmYXVsdC5jb250ZW50c09mRGlyZWN0b3J5KGF0UGF0aDogc2VsZi5kaXJlY3RvcnkucGF0aCkuaXNFbXB0eSkgPT0gdHJ1ZSB7DQogICAgICAgICAgICAgICAgdHJ5PyBGaWxlTWFuYWdlci5kZWZhdWx0LnJlbW92ZUl0ZW0oYXQ6IHNlbGYuZGlyZWN0b3J5KQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYgbGV0IGNvbXBsZXRpb24geyBEaXNwYXRjaFF1ZXVlLm1haW4uYXN5bmMoZXhlY3V0ZTogY29tcGxldGlvbikgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHVibGljIHN0YXRpYyBmdW5jIGZvcm1hdEJ5dGVDb3VudChfIGJ5dGVzOiBJbnQ2NCkgLT4gU3RyaW5nIHsNCiAgICAgICAgaWYgYnl0ZXMgPD0gMCB7IHJldHVybiBDV0woIjAg5a2X6IqCIikgfQ0KICAgICAgICByZXR1cm4gQnl0ZUNvdW50Rm9ybWF0dGVyLnN0cmluZyhmcm9tQnl0ZUNvdW50OiBieXRlcywgY291bnRTdHlsZTogLmZpbGUpDQogICAgfQ0KDQogICAgcHVibGljIHN0YXRpYyBmdW5jIGZpbGVOYW1lKGZvciBkYXRlOiBEYXRlLCBjYWxlbmRhcjogQ2FsZW5kYXIgPSAuY3VycmVudCkgLT4gU3RyaW5nIHsNCiAgICAgICAgbGV0IGNvbXBvbmVudHMgPSBjYWxlbmRhci5kYXRlQ29tcG9uZW50cyhbLnllYXIsIC5tb250aCwgLmRheV0sIGZyb206IGRhdGUpDQogICAgICAgIGxldCB5ZWFyID0gY29tcG9uZW50cy55ZWFyID8/IDE5NzANCiAgICAgICAgbGV0IG1vbnRoID0gY29tcG9uZW50cy5tb250aCA/PyAxDQogICAgICAgIGxldCBkYXkgPSBjb21wb25lbnRzLmRheSA/PyAxDQogICAgICAgIHJldHVybiBTdHJpbmcoZm9ybWF0OiAiQ2FyV2l0aGluLSUwNGQtJTAyZC0lMDJkLnR4dCIsIHllYXIsIG1vbnRoLCBkYXkpDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW5jIGVudW1lcmF0ZUZpbGVzKCkgLT4gW0xvZ0ZpbGVdIHsNCiAgICAgICAgZ3VhcmQgbGV0IHVybHMgPSB0cnk/IEZpbGVNYW5hZ2VyLmRlZmF1bHQuY29udGVudHNPZkRpcmVjdG9yeSgNCiAgICAgICAgICAgIGF0OiBkaXJlY3RvcnksDQogICAgICAgICAgICBpbmNsdWRpbmdQcm9wZXJ0aWVzRm9yS2V5czogWy5pc1JlZ3VsYXJGaWxlS2V5LCAuZmlsZVNpemVLZXksIC5jb250ZW50TW9kaWZpY2F0aW9uRGF0ZUtleV0sDQogICAgICAgICAgICBvcHRpb25zOiBbLnNraXBzSGlkZGVuRmlsZXNdDQogICAgICAgICkgZWxzZSB7DQogICAgICAgICAgICByZXR1cm4gW10NCiAgICAgICAgfQ0KICAgICAgICB2YXIgZmlsZXM6IFtMb2dGaWxlXSA9IFtdDQogICAgICAgIGZvciB1cmwgaW4gdXJscyB7DQogICAgICAgICAgICBsZXQgbmFtZSA9IHVybC5sYXN0UGF0aENvbXBvbmVudA0KICAgICAgICAgICAgZ3VhcmQgU2VsZi5pc0RlYnVnRmlsZShuYW1lKSB8fCBuYW1lID09ICJjdXJyZW50LmxvZyIgfHwgbmFtZSA9PSAicHJldmlvdXMubG9nIiBlbHNlIHsgY29udGludWUgfQ0KICAgICAgICAgICAgZ3VhcmQgbGV0IHZhbHVlcyA9IHRyeT8gdXJsLnJlc291cmNlVmFsdWVzKGZvcktleXM6IFsuaXNSZWd1bGFyRmlsZUtleSwgLmZpbGVTaXplS2V5LCAuY29udGVudE1vZGlmaWNhdGlvbkRhdGVLZXldKSwNCiAgICAgICAgICAgICAgICAgIHZhbHVlcy5pc1JlZ3VsYXJGaWxlID09IHRydWUgZWxzZSB7IGNvbnRpbnVlIH0NCiAgICAgICAgICAgIGxldCBzaXplID0gSW50NjQodmFsdWVzLmZpbGVTaXplID8/IDApDQogICAgICAgICAgICBsZXQgbW9kaWZpZWQgPSB2YWx1ZXMuY29udGVudE1vZGlmaWNhdGlvbkRhdGUgPz8gLmRpc3RhbnRQYXN0DQogICAgICAgICAgICBmaWxlcy5hcHBlbmQoTG9nRmlsZSh1cmw6IHVybCwgbmFtZTogdXJsLmxhc3RQYXRoQ29tcG9uZW50LCBzaXplQnl0ZXM6IHNpemUsIG1vZGlmaWVkQXQ6IG1vZGlmaWVkKSkNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gZmlsZXMuc29ydGVkIHsNCiAgICAgICAgICAgIGlmICQwLm1vZGlmaWVkQXQgIT0gJDEubW9kaWZpZWRBdCB7IHJldHVybiAkMC5tb2RpZmllZEF0ID4gJDEubW9kaWZpZWRBdCB9DQogICAgICAgICAgICByZXR1cm4gJDAubmFtZSA+ICQxLm5hbWUNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3RhdGljIGZ1bmMgaXNEZWJ1Z0ZpbGUoXyBuYW1lOiBTdHJpbmcpIC0+IEJvb2wgew0KICAgICAgICBuYW1lLnJhbmdlKG9mOiAjIl5DYXJXaXRoaW4tWzAtOV17NH0tWzAtOV17Mn0tWzAtOV17Mn1cLnR4dCQiIywgb3B0aW9uczogLnJlZ3VsYXJFeHByZXNzaW9uKSAhPSBuaWwNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1bmMgcmVhZFByZXZpZXdTeW5jKG9mIGZpbGVVUkw6IFVSTCwgbWF4Qnl0ZXM6IEludCkgLT4gQ29udGVudFByZXZpZXc/IHsNCiAgICAgICAgZ3VhcmQgbGV0IGhhbmRsZSA9IHRyeT8gRmlsZUhhbmRsZShmb3JSZWFkaW5nRnJvbTogZmlsZVVSTCkgZWxzZSB7IHJldHVybiBuaWwgfQ0KICAgICAgICBkZWZlciB7IHRyeT8gaGFuZGxlLmNsb3NlKCkgfQ0KICAgICAgICBkbyB7DQogICAgICAgICAgICBsZXQgdG90YWxPZmZzZXQgPSB0cnkgaGFuZGxlLnNlZWtUb0VuZCgpDQogICAgICAgICAgICBsZXQgdG90YWxCeXRlcyA9IEludDY0KHRvdGFsT2Zmc2V0KQ0KICAgICAgICAgICAgbGV0IGxpbWl0ID0gVUludDY0KG1heCgxLCBtYXhCeXRlcykpDQogICAgICAgICAgICBpZiB0b3RhbE9mZnNldCA8PSBsaW1pdCB7DQogICAgICAgICAgICAgICAgdHJ5IGhhbmRsZS5zZWVrKHRvT2Zmc2V0OiAwKQ0KICAgICAgICAgICAgICAgIGxldCBkYXRhID0gdHJ5IGhhbmRsZS5yZWFkVG9FbmQoKSA/PyBEYXRhKCkNCiAgICAgICAgICAgICAgICByZXR1cm4gQ29udGVudFByZXZpZXcodGV4dDogU3RyaW5nKGRlY29kaW5nOiBkYXRhLCBhczogVVRGOC5zZWxmKSwgdG90YWxCeXRlczogdG90YWxCeXRlcywgaXNUcnVuY2F0ZWQ6IGZhbHNlKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdHJ5IGhhbmRsZS5zZWVrKHRvT2Zmc2V0OiB0b3RhbE9mZnNldCAtIGxpbWl0KQ0KICAgICAgICAgICAgdmFyIGRhdGEgPSB0cnkgaGFuZGxlLnJlYWRUb0VuZCgpID8/IERhdGEoKQ0KICAgICAgICAgICAgaWYgbGV0IG5ld2xpbmVJbmRleCA9IGRhdGEuZmlyc3RJbmRleChvZjogMHgwQSksIGRhdGEuaW5kZXgoYWZ0ZXI6IG5ld2xpbmVJbmRleCkgPCBkYXRhLmVuZEluZGV4IHsNCiAgICAgICAgICAgICAgICBkYXRhID0gZGF0YVtkYXRhLmluZGV4KGFmdGVyOiBuZXdsaW5lSW5kZXgpLi4uXQ0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAvLyBEcm9wIGxlYWRpbmcgVVRGLTggY29udGludWF0aW9uIGJ5dGVzICgxMHh4eHh4eCkgaWYgdGhlIGN1dCBoYXBwZW5lZCBtaWQtY2hhcmFjdGVyLg0KICAgICAgICAgICAgICAgIHdoaWxlIGxldCBmaXJzdCA9IGRhdGEuZmlyc3QsIChmaXJzdCAmIDB4QzApID09IDB4ODAgew0KICAgICAgICAgICAgICAgICAgICBkYXRhLnJlbW92ZUZpcnN0KCkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gQ29udGVudFByZXZpZXcodGV4dDogU3RyaW5nKGRlY29kaW5nOiBkYXRhLCBhczogVVRGOC5zZWxmKSwgdG90YWxCeXRlczogdG90YWxCeXRlcywgaXNUcnVuY2F0ZWQ6IHRydWUpDQogICAgICAgIH0gY2F0Y2ggew0KICAgICAgICAgICAgcmV0dXJuIG5pbA0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgZnVuYyBzdHJlYW1GaWxlKGZyb20gc291cmNlVVJMOiBVUkwsIHRvIGRlc3RpbmF0aW9uOiBGaWxlSGFuZGxlKSB0aHJvd3Mgew0KICAgICAgICBsZXQgaW5wdXQgPSB0cnkgRmlsZUhhbmRsZShmb3JSZWFkaW5nRnJvbTogc291cmNlVVJMKQ0KICAgICAgICBkZWZlciB7IHRyeT8gaW5wdXQuY2xvc2UoKSB9DQogICAgICAgIGxldCBjaHVua1NpemUgPSA2NCAqIDEwMjQNCiAgICAgICAgd2hpbGUgdHJ1ZSB7DQogICAgICAgICAgICBndWFyZCBsZXQgY2h1bmsgPSB0cnkgaW5wdXQucmVhZCh1cFRvQ291bnQ6IGNodW5rU2l6ZSksICFjaHVuay5pc0VtcHR5IGVsc2UgeyBicmVhayB9DQogICAgICAgICAgICB0cnkgZGVzdGluYXRpb24ud3JpdGUoY29udGVudHNPZjogY2h1bmspDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIHN0YXRpYyBmdW5jIHJlZGFjdENyZWRlbnRpYWxzKGluIGxpbmU6IFN0cmluZykgLT4gU3RyaW5nIHsNCiAgICAgICAgbGV0IHJhbmdlID0gTlNSYW5nZShsaW5lLnN0YXJ0SW5kZXguLi4sIGluOiBsaW5lKQ0KICAgICAgICByZXR1cm4gcmVkYWN0aW9uUmVnZXguc3RyaW5nQnlSZXBsYWNpbmdNYXRjaGVzKGluOiBsaW5lLCByYW5nZTogcmFuZ2UsIHdpdGhUZW1wbGF0ZTogIiQxPHJlZGFjdGVkPiIpDQogICAgfQ0KfQ0K
+import Foundation
+
+/// Stores bounded diagnostic logs for manual export.
+public final class DiagnosticLogStore {
+    public struct LogFile: Equatable {
+        public let url: URL
+        public let name: String
+        public let sizeBytes: Int64
+        public let modifiedAt: Date
+    }
+
+    public struct StorageSummary: Equatable {
+        public let totalBytes: Int64
+        public let fileCount: Int
+    }
+
+    public struct ContentPreview: Equatable {
+        public let text: String
+        public let totalBytes: Int64
+        public let isTruncated: Bool
+    }
+
+    public static let debugModeDefaultsKey = "debugModeEnabled"
+    public static let defaultPreviewMaxBytes = 512 * 1024
+    private static let debugFileCount = 4
+    private static let debugFileBytes: UInt64 = 4 * 1024 * 1024
+    private static let basicFileBytes: UInt64 = 512 * 1024
+
+    private static let redactionRegex = try! NSRegularExpression(
+        pattern: #"((?:password|pwd|privateKey|pairingKey)"?\s*[=:]\s*)(?:"(?:\\.|[^"\\])*"|[^\s,}]+)"#,
+        options: [.caseInsensitive]
+    )
+
+    public let directory: URL
+    private let userDefaults: UserDefaults
+    private let calendar: Calendar
+    private let keepsBasicLog: Bool
+    private let queue = DispatchQueue(label: "CarWithin.diagnostic-log", qos: .utility)
+    private var lastPrunedDebugFile: URL?
+
+    public init(directory: URL, userDefaults: UserDefaults = .standard, calendar: Calendar = .current,
+                keepsBasicLog: Bool = false) {
+        self.directory = directory
+        self.userDefaults = userDefaults
+        self.calendar = calendar
+        self.keepsBasicLog = keepsBasicLog
+    }
+
+    public var isDebugModeEnabled: Bool {
+        get { userDefaults.bool(forKey: Self.debugModeDefaultsKey) }
+        set { userDefaults.set(newValue, forKey: Self.debugModeDefaultsKey) }
+    }
+
+    /// Appends to the daily debug log or, when configured, the smaller basic log.
+    public func append(_ line: String, date: Date = Date(), completion: (() -> Void)? = nil) {
+        let debug = isDebugModeEnabled
+        guard debug || keepsBasicLog else {
+            if let completion { DispatchQueue.main.async(execute: completion) }
+            return
+        }
+        queue.async {
+            defer {
+                if let completion { DispatchQueue.main.async(execute: completion) }
+            }
+            do {
+                var folder = self.directory
+                try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+                var values = URLResourceValues()
+                values.isExcludedFromBackup = true
+                try? folder.setResourceValues(values)
+
+                let name = debug ? Self.fileName(for: date, calendar: self.calendar) : "current.log"
+                let file = folder.appendingPathComponent(name)
+                let clean = Self.redactCredentials(in: line)
+                let limit = debug ? Self.debugFileBytes : Self.basicFileBytes
+                let message = debug ? clean : String(clean.prefix(8192))
+                let bytes = message.utf8.count < limit ? Data((message + "\n").utf8)
+                    : Data("[Diagnostic entry exceeded the file size limit]\n".utf8)
+                try self.append(bytes, to: file, limit: limit)
+                if debug, self.lastPrunedDebugFile != file {
+                    let older = self.enumerateFiles().filter { Self.isDebugFile($0.name) && $0.name != name }
+                        .sorted { $0.name > $1.name }
+                    for entry in older.dropFirst(Self.debugFileCount - 1) {
+                        try FileManager.default.removeItem(at: entry.url)
+                    }
+                    self.lastPrunedDebugFile = file
+                }
+            } catch {
+                // Diagnostics must not interrupt a CarPlay projection session.
+            }
+        }
+    }
+
+    private func append(_ bytes: Data, to file: URL, limit: UInt64) throws {
+        guard FileManager.default.fileExists(atPath: file.path) else {
+            try Self.write(bytes, to: file)
+            return
+        }
+        let handle = try FileHandle(forUpdating: file)
+        defer { try? handle.close() }
+        let size = try handle.seekToEnd()
+        if size + UInt64(bytes.count) <= limit {
+            try handle.write(contentsOf: bytes)
+            return
+        }
+        let keep = min(size, min(limit / 2, limit - UInt64(bytes.count)))
+        try handle.seek(toOffset: size - keep)
+        var tail = try handle.read(upToCount: Int(keep)) ?? Data()
+        if size > keep {
+            if let newline = tail.firstIndex(of: 0x0A) {
+                tail.removeSubrange(tail.startIndex...newline)
+            } else {
+                tail.removeAll()
+            }
+        }
+        tail.append(bytes)
+        try Self.write(tail, to: file)
+    }
+
+    private static func write(_ bytes: Data, to file: URL) throws {
+        #if os(iOS)
+        try bytes.write(to: file, options: [.atomic, .completeFileProtectionUntilFirstUserAuthentication])
+        #else
+        try bytes.write(to: file, options: [.atomic])
+        #endif
+    }
+
+    /// Returns total disk usage and file count of stored diagnostic logs.
+    public func storageSummary() -> StorageSummary {
+        queue.sync {
+            let files = enumerateFiles()
+            let total = files.reduce(Int64(0)) { $0 + $1.sizeBytes }
+            return StorageSummary(totalBytes: total, fileCount: files.count)
+        }
+    }
+
+    /// Lists stored log files ordered newest first.
+    public func listFiles() -> [LogFile] {
+        queue.sync { enumerateFiles() }
+    }
+
+    /// Reads up to `maxBytes` from the tail of `fileURL` on the store queue for responsive UI display.
+    public func readPreview(
+        of fileURL: URL,
+        maxBytes: Int = DiagnosticLogStore.defaultPreviewMaxBytes,
+        completion: @escaping (ContentPreview?) -> Void
+    ) {
+        queue.async {
+            let preview = self.readPreviewSync(of: fileURL, maxBytes: maxBytes)
+            DispatchQueue.main.async { completion(preview) }
+        }
+    }
+
+    /// Exports stored log files into a shareable file URL (direct URL if single file, combined temp file if multiple).
+    public func exportForSharing(
+        temporaryDirectory: URL = FileManager.default.temporaryDirectory,
+        completion: @escaping (URL?) -> Void
+    ) {
+        queue.async {
+            let files = self.enumerateFiles()
+            guard !files.isEmpty else {
+                DispatchQueue.main.async { completion(nil) }
+                return
+            }
+            if files.count == 1 {
+                DispatchQueue.main.async { completion(files[0].url) }
+                return
+            }
+            let chronological = files.reversed()
+            let exportURL = temporaryDirectory.appendingPathComponent("CarWithin-diagnostics.txt")
+            do {
+                try FileManager.default.createDirectory(at: temporaryDirectory, withIntermediateDirectories: true)
+                try Data().write(to: exportURL, options: .atomic)
+                let output = try FileHandle(forWritingTo: exportURL)
+                defer { try? output.close() }
+                for (index, file) in chronological.enumerated() {
+                    if index > 0 { try output.write(contentsOf: Data("\n".utf8)) }
+                    try output.write(contentsOf: Data("===== \(file.name) =====\n".utf8))
+                    try Self.streamFile(from: file.url, to: output)
+                }
+                DispatchQueue.main.async { completion(exportURL) }
+            } catch {
+                DispatchQueue.main.async { completion(nil) }
+            }
+        }
+    }
+
+    /// Exports transient in-memory lines to a temporary file for sharing when no stored logs exist.
+    public func exportTransientLines(
+        _ lines: [String],
+        temporaryDirectory: URL = FileManager.default.temporaryDirectory,
+        completion: @escaping (URL?) -> Void
+    ) {
+        queue.async {
+            guard !lines.isEmpty else {
+                DispatchQueue.main.async { completion(nil) }
+                return
+            }
+            let content = lines.map(Self.redactCredentials).joined(separator: "\n") + "\n"
+            let url = temporaryDirectory.appendingPathComponent("CarWithin-diagnostics.txt")
+            do {
+                try FileManager.default.createDirectory(at: temporaryDirectory, withIntermediateDirectories: true)
+                try Data(content.utf8).write(to: url, options: .atomic)
+                DispatchQueue.main.async { completion(url) }
+            } catch {
+                DispatchQueue.main.async { completion(nil) }
+            }
+        }
+    }
+
+    /// Deletes all stored log files and removes the diagnostics directory.
+    public func clear(completion: (() -> Void)? = nil) {
+        queue.async {
+            for file in self.enumerateFiles() { try? FileManager.default.removeItem(at: file.url) }
+            self.lastPrunedDebugFile = nil
+            if (try? FileManager.default.contentsOfDirectory(atPath: self.directory.path).isEmpty) == true {
+                try? FileManager.default.removeItem(at: self.directory)
+            }
+            if let completion { DispatchQueue.main.async(execute: completion) }
+        }
+    }
+
+    public static func formatByteCount(_ bytes: Int64) -> String {
+        if bytes <= 0 { return CWL("0 字节") }
+        return ByteCountFormatter.string(fromByteCount: bytes, countStyle: .file)
+    }
+
+    public static func fileName(for date: Date, calendar: Calendar = .current) -> String {
+        let components = calendar.dateComponents([.year, .month, .day], from: date)
+        let year = components.year ?? 1970
+        let month = components.month ?? 1
+        let day = components.day ?? 1
+        return String(format: "CarWithin-%04d-%02d-%02d.txt", year, month, day)
+    }
+
+    private func enumerateFiles() -> [LogFile] {
+        guard let urls = try? FileManager.default.contentsOfDirectory(
+            at: directory,
+            includingPropertiesForKeys: [.isRegularFileKey, .fileSizeKey, .contentModificationDateKey],
+            options: [.skipsHiddenFiles]
+        ) else {
+            return []
+        }
+        var files: [LogFile] = []
+        for url in urls {
+            let name = url.lastPathComponent
+            guard Self.isDebugFile(name) || name == "current.log" || name == "previous.log" else { continue }
+            guard let values = try? url.resourceValues(forKeys: [.isRegularFileKey, .fileSizeKey, .contentModificationDateKey]),
+                  values.isRegularFile == true else { continue }
+            let size = Int64(values.fileSize ?? 0)
+            let modified = values.contentModificationDate ?? .distantPast
+            files.append(LogFile(url: url, name: url.lastPathComponent, sizeBytes: size, modifiedAt: modified))
+        }
+        return files.sorted {
+            if $0.modifiedAt != $1.modifiedAt { return $0.modifiedAt > $1.modifiedAt }
+            return $0.name > $1.name
+        }
+    }
+
+    private static func isDebugFile(_ name: String) -> Bool {
+        name.range(of: #"^CarWithin-[0-9]{4}-[0-9]{2}-[0-9]{2}\.txt$"#, options: .regularExpression) != nil
+    }
+
+    private func readPreviewSync(of fileURL: URL, maxBytes: Int) -> ContentPreview? {
+        guard let handle = try? FileHandle(forReadingFrom: fileURL) else { return nil }
+        defer { try? handle.close() }
+        do {
+            let totalOffset = try handle.seekToEnd()
+            let totalBytes = Int64(totalOffset)
+            let limit = UInt64(max(1, maxBytes))
+            if totalOffset <= limit {
+                try handle.seek(toOffset: 0)
+                let data = try handle.readToEnd() ?? Data()
+                return ContentPreview(text: String(decoding: data, as: UTF8.self), totalBytes: totalBytes, isTruncated: false)
+            }
+            try handle.seek(toOffset: totalOffset - limit)
+            var data = try handle.readToEnd() ?? Data()
+            if let newlineIndex = data.firstIndex(of: 0x0A), data.index(after: newlineIndex) < data.endIndex {
+                data = data[data.index(after: newlineIndex)...]
+            } else {
+                // Drop leading UTF-8 continuation bytes (10xxxxxx) if the cut happened mid-character.
+                while let first = data.first, (first & 0xC0) == 0x80 {
+                    data.removeFirst()
+                }
+            }
+            return ContentPreview(text: String(decoding: data, as: UTF8.self), totalBytes: totalBytes, isTruncated: true)
+        } catch {
+            return nil
+        }
+    }
+
+    private static func streamFile(from sourceURL: URL, to destination: FileHandle) throws {
+        let input = try FileHandle(forReadingFrom: sourceURL)
+        defer { try? input.close() }
+        let chunkSize = 64 * 1024
+        while true {
+            guard let chunk = try input.read(upToCount: chunkSize), !chunk.isEmpty else { break }
+            try destination.write(contentsOf: chunk)
+        }
+    }
+
+    private static func redactCredentials(in line: String) -> String {
+        let range = NSRange(line.startIndex..., in: line)
+        return redactionRegex.stringByReplacingMatches(in: line, range: range, withTemplate: "$1<redacted>")
+    }
+}
