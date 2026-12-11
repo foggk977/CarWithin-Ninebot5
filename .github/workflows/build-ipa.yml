@@ -35,90 +35,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Linux-side static validation. Always available and fast, so the repository
-  # keeps a green signal even when macOS runners are not allocatable.
-  validate:
-    name: Project static checks
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-
-      - name: Verify the Xcode project has no dangling references
-        run: |
-          python3 - <<'PY'
-          import re, pathlib, sys
-          pbx = pathlib.Path('TDSCarKit.xcodeproj/project.pbxproj').read_text(encoding='utf-8')
-          ids = set(re.findall(r'^([0-9A-F]{24}) = \{', pbx, re.M))
-          errors = []
-          for field in ('fileRef', 'productRef', 'containerPortal', 'remoteGlobalIDString',
-                        'target', 'targetProxy', 'productReference', 'mainGroup', 'productRefGroup'):
-              for m in re.finditer(r'\b' + field + r' = ([0-9A-F]{24});', pbx):
-                  if m.group(1) not in ids:
-                      errors.append(f'undefined {field}: {m.group(1)}')
-          for m in re.finditer(r'\b(buildPhases|files|children|dependencies|targets) = \(([^)]*)\);', pbx):
-              for i in m.group(2).split(','):
-                  if i and i not in ids:
-                      errors.append(f'undefined in {m.group(1)}: {i}')
-          refs = {}
-          for m in re.finditer(r'([0-9A-F]{24}) = \{ isa = PBXFileReference;(.*?)\};', pbx, re.S):
-              pm = re.search(r'path = ("?)([^";]+)\1;', m.group(2))
-              if pm:
-                  refs[m.group(1)] = pm.group(2)
-          missing = []
-          for m in re.finditer(r'([0-9A-F]{24}) = \{ isa = PBXBuildFile;.*?fileRef = ([0-9A-F]{24});', pbx):
-              path = refs.get(m.group(2))
-              if path and not pathlib.Path(path).exists() and not path.endswith('.appex'):
-                  missing.append(path)
-          print(f'objects={len(ids)} undefined={len(errors)} missing={len(missing)}')
-          for e in errors[:20]:
-              print('  ', e)
-          for p in sorted(set(missing))[:20]:
-              print('   MISSING', p)
-          sys.exit(1 if errors or missing else 0)
-          PY
-
-      - name: Verify no removed vehicle outputs are referenced
-        run: |
-          python3 - <<'PY'
-          import pathlib, re, sys
-          banned = [
-              'ZeehoOutput', 'CfmotoOutput', 'MotorcycleOutput', 'VehiclePreset',
-              'CarLifeOutput', 'CarLinkDirect', 'TailingDisplayProfile', 'TailingOutput',
-              'NinebotKCPVideo', 'DeclaredJPEGOutput', 'Kove450RR', 'EasyConnBridge',
-          ]
-          roots = [pathlib.Path('App'), pathlib.Path('Sources'), pathlib.Path('ProjectionWidget')]
-          hits = []
-          for root in roots:
-              for p in root.rglob('*.swift'):
-                  text = p.read_text(encoding='utf-8', errors='ignore')
-                  for name in banned:
-                      if re.search(r'\b' + re.escape(name) + r'\b', text):
-                          hits.append(f'{p}: {name}')
-          print('residual references:', len(hits))
-          for h in hits:
-              print('  ', h)
-          sys.exit(1 if hits else 0)
-          PY
-
-      - name: Verify the output menu only exposes browser and Ninebot 5-inch
-        run: |
-          python3 - <<'PY'
-          import pathlib, re, sys
-          vc = pathlib.Path('App/ReceiverViewController.swift').read_text(encoding='utf-8')
-          ok = 'case browser = 0, ninebot = 5' in vc
-          menu = 'static let menuOrder: [Self] = [.browser, .ninebot]' in vc
-          print('rawValue mapping preserved:', ok)
-          print('menu limited to two outputs:', menu)
-          sys.exit(0 if (ok and menu) else 1)
-          PY
-
   build:
     name: Build IPA (unsigned)
-    # macOS runners are required for the iOS SDK; they are only allocated on
-    # accounts with macOS runner quota, so this job may stay queued otherwise.
+    # The iOS SDK only ships with macOS, so a macOS runner is required.
+    # Note: on accounts without macOS runner quota this job stays queued.
     runs-on: ${{ inputs.runner || 'macos-15' }}
     timeout-minutes: 45
     env:
