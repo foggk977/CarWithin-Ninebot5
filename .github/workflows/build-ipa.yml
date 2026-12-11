@@ -10,7 +10,7 @@ on:
         options:
           - Release
           - Debug
-  upload_artifacts:
+      upload_artifacts:
         description: Upload the generated IPA as a workflow artifact
         type: boolean
         default: true
