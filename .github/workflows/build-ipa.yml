@@ -1,0 +1,91 @@
+name: Build IPA
+
+on:
+  workflow_dispatch:
+    inputs:
+      configuration:
+        description: Build configuration
+        type: choice
+        default: Release
+        options:
+          - Release
+          - Debug
+  upload_artifacts:
+        description: Upload the generated IPA as a workflow artifact
+        type: boolean
+        default: true
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build IPA (unsigned)
+    runs-on: macos-14
+    timeout-minutes: 45
+    env:
+      CONFIGURATION: ${{ inputs.configuration || 'Release' }}
+      DERIVED_DATA: ${{ github.workspace }}/build/DerivedData
+      APP_PATH: ${{ github.workspace }}/build/Build/Products/${{ inputs.configuration || 'Release' }}-iphoneos/TDSCarKit.app
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Show toolchain
+        run: |
+          xcodebuild -version
+          swift --version
+
+      - name: Build for iOS device (unsigned)
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project TDSCarKit.xcodeproj \
+            -scheme TDSCarKit \
+            -configuration "$CONFIGURATION" \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath "$DERIVED_DATA" \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_ENTITLEMENTS="" \
+            ENABLE_BITCODE=NO \
+            ONLY_ACTIVE_ARCH=NO \
+            build
+
+      - name: Package IPA
+        run: |
+          set -euo pipefail
+          if [[ ! -d "$APP_PATH" ]]; then
+            echo "::error::App bundle not found at $APP_PATH"
+            find "$DERIVED_DATA/Build/Products" -maxdepth 2 -name '*.app' -type d || true
+            exit 1
+          fi
+          staging="${{ github.workspace }}/build/ipa-staging"
+          rm -rf "$staging"
+          mkdir -p "$staging/Payload"
+          cp -R "$APP_PATH" "$staging/Payload/"
+          # Strip the embedded provisioning profile so the bundle stays cleanly unsigned.
+          rm -f "$staging/Payload/TDSCarKit.app/embedded.mobileprovision"
+          cd "$staging"
+          zip -qry "${{ github.workspace }}/build/TDSCarKit-unsigned.ipa" Payload
+          echo "IPA contents:"
+          unzip -l "${{ github.workspace }}/build/TDSCarKit-unsigned.ipa" | head -40
+
+      - name: Upload IPA artifact
+        if: ${{ inputs.upload_artifacts != false }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: TDSCarKit-unsigned-ipa
+          path: ${{ github.workspace }}/build/TDSCarKit-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 30
